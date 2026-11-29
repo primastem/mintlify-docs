@@ -1,0 +1,80 @@
+---
+title: "Answer key to test 1"
+description: "Book 2, answers for the teacher."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-1-key.pdf)
+
+For the teacher. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+
+### Task 1
+
+Board: top row Forward 100, Right, Forward 50, Right, Forward 100. The result is an arch 50 × 100 mm, like half of an M: up 100, right 50, down 100. The finish is 50 mm to the right of the start, the robot faces down.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 2
+
+Board: top row Forward 100, Left, Forward 50, Backward 100. Start in the middle of the bottom edge, the robot faces up.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 3
+
+The first wrong pair is 4: the board has Left, it needs Right. The error is the wrong side of the turn. The fixed program: top row Forward 100, Right, Forward 100, Right, Forward 50. The finish is on the left side of the letter, the robot faces up.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 4
+
+Board: top row Function × 6. Bottom row: Forward 50, Right 60. Only 3 pairs instead of 12. A hexagon 87 × 100 mm, as in activity 3.3.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### How to grade
+
+Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-2/appendix):
+
+- **on their own**: solved it correctly without a hint;
+- **with a hint**: solved it correctly after one question from the teacher;
+- **with help**: solved it together with the teacher.
+
+Accept a different program too, if it is correct. Check it in the simulator.

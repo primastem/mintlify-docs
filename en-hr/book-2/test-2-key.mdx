@@ -1,0 +1,80 @@
+---
+title: "Rješenja provjere 2"
+description: "Knjiga 2, rješenja za učitelja."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-2-key.pdf)
+
+Za učitelja. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
+
+### Zadatak 1
+
+Ploča: gornji red Naprijed 60, Desno 120, Funkcija × 2. Donji red: Naprijed, Desno. Naprijed bez broja vozi 60, Desno bez broja okreće za 120. Trokut sa stranicom 60 mm, crtež 52 × 60 mm. Robot je na startu, gleda prema gore.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 2
+
+Prije poziva: na početku zupca, gleda udesno. Nakon poziva: 40 mm niže nego prije poziva, gleda udesno. Nakon trećeg poziva robot je 120 mm ispod starta, gleda udesno. Češalj s tri zupca, 100 × 120 mm.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 3
+
+Ploča: gornji red Naprijed 100, Lijevo, Naprijed 100, Lijevo, Naprijed 50. Start: gornji lijevi kut okvira, robot gleda prema dolje. Svaki Desno postao je Lijevo, a start se premjestio u drugi kut.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 4
+
+Prvi pogrešan par je par 2: na ploči je Lijevo, a treba Desno. To je pogrešna strana okreta. Prečka je izašla ulijevo iz okvira za 100 mm, a druga okomita crta viri 20 mm iznad okvira. Ispravljeno H završava na desnoj okomitoj crti, robot gleda prema gore.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Kako ocijeniti
+
+Svaki zadatak ocijenite prema tri razine, kao u tablici „Dijete zna” na stranici [Dodatak. Karta tečaja i materijali](/en-hr/book-2/appendix):
+
+- **samostalno**: točno riješeno bez natuknice;
+- **uz natuknicu**: točno riješeno nakon jednog pitanja učitelja;
+- **uz pomoć**: riješeno zajedno s učiteljem.
+
+Priznajte i drugačiji program ako je točan. Provjerite ga u simulatoru.

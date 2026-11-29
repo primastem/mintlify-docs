@@ -1,0 +1,62 @@
+---
+title: "Provjera 1"
+description: "Knjiga 2, nakon poglavlja 4. 20 minuta, bez robota."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-1.pdf)
+
+Nakon poglavlja 4. 20 minuta, bez robota. Kvadratić mreže na listu je 1 cm.
+
+Ime \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Skupina \_\_\_\_\_\_ Razred \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
+
+### Zadatak 1. Predvidi crtež
+
+Ploča: gornji red Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100. Start: donji lijevi kut okvira, robot gleda prema gore. Na listu nacrtaj što će nastati i strelicom označi cilj.
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Nacrtaj ovdje">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="List s mrežom 12 × 12 kvadratića, s okvirom i startom" />
+  </Frame>
+</Columns>
+
+### Zadatak 2. Napiši program prema crtežu
+
+Robot je nacrtao slovo T u okviru. Start: zelena točka na sredini donjeg ruba, robot gleda prema gore. Upiši program na praznu ploču: u svakom paru naredba je gore, a broj ispod nje.
+
+<Columns cols={2}>
+  <Frame caption="Što je robot nacrtao">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Slovo T u okviru" />
+  </Frame>
+  <Frame caption="Upiši program">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Prazna ploča: gornji red 6 parova, donji red 5 parova" />
+  </Frame>
+</Columns>
+
+### Zadatak 3. Pronađi prvi pogrešan par
+
+Htjeli smo slovo J. Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo, Naprijed 50. Start: gornji desni kut slova, robot gleda prema dolje. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što treba staviti umjesto njega?
+
+<Columns cols={3}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što smo htjeli">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Što je robot nacrtao">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
+
+### Zadatak 4. Sažmi u funkciju
+
+Šesterokut je zapisan u dugom obliku: Naprijed 50, Desno 60 šest puta, to je 12 parova. Gornji red ploče ima samo 6 parova, pa program ne stane. Zapiši ga kraće: upiši žetone na praznu ploču. U svakom paru naredba je gore, a broj ispod nje. Donji red ploče je funkcija.
+
+![Prazna ploča: gornji red 6 parova, donji red 5 parova](../../images/book-1/attachment4-empty-board.svg)

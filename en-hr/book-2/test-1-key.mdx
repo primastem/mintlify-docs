@@ -1,0 +1,80 @@
+---
+title: "Rješenja provjere 1"
+description: "Knjiga 2, rješenja za učitelja."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-1-key.pdf)
+
+Za učitelja. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
+
+### Zadatak 1
+
+Ploča: gornji red Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100. Nastat će luk 50 × 100 mm, kao pola slova M: gore 100, desno 50, dolje 100. Cilj je 50 mm desno od starta, robot gleda prema dolje.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 2
+
+Ploča: gornji red Naprijed 100, Lijevo, Naprijed 50, Natrag 100. Start na sredini donjeg ruba, robot gleda prema gore.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 3
+
+Prvi pogrešan par je par 4: na ploči je Lijevo, a treba Desno. To je pogrešna strana okreta. Ispravljeni program: gornji red Naprijed 100, Desno, Naprijed 100, Desno, Naprijed 50. Cilj je na lijevoj strani slova, robot gleda prema gore.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 4
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 50, Desno 60. Ukupno 3 para umjesto 12. Šesterokut 87 × 100 mm, kao u 3.3.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Kako ocijeniti
+
+Svaki zadatak ocijenite prema tri razine, kao u tablici „Dijete zna” na stranici [Dodatak. Karta tečaja i materijali](/en-hr/book-2/appendix):
+
+- **samostalno**: točno riješeno bez natuknice;
+- **uz natuknicu**: točno riješeno nakon jednog pitanja učitelja;
+- **uz pomoć**: riješeno zajedno s učiteljem.
+
+Priznajte i drugačiji program ako je točan. Provjerite ga u simulatoru.

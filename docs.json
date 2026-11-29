@@ -42,6 +42,43 @@
                   "en/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "Book 2",
+                "icon": "book",
+                "root": "en/book-2/book-2",
+                "pages": [
+                  "en/book-2/chapter-0",
+                  "en/book-2/chapter-1",
+                  "en/book-2/chapter-2",
+                  "en/book-2/chapter-3",
+                  "en/book-2/chapter-4",
+                  "en/book-2/test-1",
+                  "en/book-2/test-1-key",
+                  "en/book-2/chapter-5",
+                  "en/book-2/chapter-6",
+                  "en/book-2/chapter-7",
+                  "en/book-2/test-2",
+                  "en/book-2/test-2-key",
+                  "en/book-2/appendix",
+                  {
+                    "group": "Worksheets",
+                    "pages": [
+                    "en/book-2/sheet-blank-1cm",
+                    "en/book-2/sheet-orientation",
+                    "en/book-2/sheet-diagonal",
+                    "en/book-2/sheet-strip",
+                    "en/book-2/sheet-templates",
+                    "en/book-2/card-roles",
+                    "en/book-2/card-protocol",
+                    "en/book-2/card-contract",
+                    "en/book-2/sheet-plan",
+                    "en/book-2/cards-font",
+                    "en/book-2/sheet-paper-board",
+                    "en/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "en/mathdrawings",
               "en/cognitive",
               "en/resources"
@@ -528,6 +565,43 @@
                   "en-hr/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "Knjiga 2",
+                "icon": "book",
+                "root": "en-hr/book-2/book-2",
+                "pages": [
+                  "en-hr/book-2/chapter-0",
+                  "en-hr/book-2/chapter-1",
+                  "en-hr/book-2/chapter-2",
+                  "en-hr/book-2/chapter-3",
+                  "en-hr/book-2/chapter-4",
+                  "en-hr/book-2/test-1",
+                  "en-hr/book-2/test-1-key",
+                  "en-hr/book-2/chapter-5",
+                  "en-hr/book-2/chapter-6",
+                  "en-hr/book-2/chapter-7",
+                  "en-hr/book-2/test-2",
+                  "en-hr/book-2/test-2-key",
+                  "en-hr/book-2/appendix",
+                  {
+                    "group": "Radni listovi",
+                    "pages": [
+                    "en-hr/book-2/sheet-blank-1cm",
+                    "en-hr/book-2/sheet-orientation",
+                    "en-hr/book-2/sheet-diagonal",
+                    "en-hr/book-2/sheet-strip",
+                    "en-hr/book-2/sheet-templates",
+                    "en-hr/book-2/card-roles",
+                    "en-hr/book-2/card-protocol",
+                    "en-hr/book-2/card-contract",
+                    "en-hr/book-2/sheet-plan",
+                    "en-hr/book-2/cards-font",
+                    "en-hr/book-2/sheet-paper-board",
+                    "en-hr/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "en-hr/mathdrawings",
               "en-hr/cognitive",
               "en-hr/resources"
@@ -688,6 +762,43 @@
                   "ru/book-1/attachment-2",
                   "ru/book-1/attachment-3",
                   "ru/book-1/attachment-4"
+                ]
+              },
+              {
+                "group": "Книга 2",
+                "icon": "book",
+                "root": "ru/book-2/book-2",
+                "pages": [
+                  "ru/book-2/chapter-0",
+                  "ru/book-2/chapter-1",
+                  "ru/book-2/chapter-2",
+                  "ru/book-2/chapter-3",
+                  "ru/book-2/chapter-4",
+                  "ru/book-2/test-1",
+                  "ru/book-2/test-1-key",
+                  "ru/book-2/chapter-5",
+                  "ru/book-2/chapter-6",
+                  "ru/book-2/chapter-7",
+                  "ru/book-2/test-2",
+                  "ru/book-2/test-2-key",
+                  "ru/book-2/appendix",
+                  {
+                    "group": "Рабочие листы",
+                    "pages": [
+                    "ru/book-2/sheet-blank-1cm",
+                    "ru/book-2/sheet-orientation",
+                    "ru/book-2/sheet-diagonal",
+                    "ru/book-2/sheet-strip",
+                    "ru/book-2/sheet-templates",
+                    "ru/book-2/card-roles",
+                    "ru/book-2/card-protocol",
+                    "ru/book-2/card-contract",
+                    "ru/book-2/sheet-plan",
+                    "ru/book-2/cards-font",
+                    "ru/book-2/sheet-paper-board",
+                    "ru/book-2/passport"
+                    ]
+                  }
                 ]
               },
               "ru/mathdrawings",

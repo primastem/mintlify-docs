@@ -1,0 +1,293 @@
+---
+title: "Poglavlje 2. Okreti"
+description: "Knjiga 2. Aktivnosti 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/book-2.pdf)
+
+Zadatak poglavlja: slovo M, ježić-sunce i zvijezda za prozor.
+
+Riječ „stupanj” još ne uvodimo. Govorimo „četvrtina”, „pola okreta”, „osmina”, „puni okret”. Brojevi 90, 180, 45, 135 su imena okreta. Ako dijete pita što su ti brojevi, odgovor glasi: to su stupnjevi, puni okret je 360, detaljno u Knjizi 3.
+
+Prije poglavlja kalibrirajte robote: o kalibraciji ovise 45 i 135 (uvod, „Prije prvog sata”).
+
+## Aktivnost 2.1. Pola okreta: slovo M
+
+**Crtamo.** Slovo M od dva luka.
+
+### Ciljevi
+
+**Dijete zna.** Okreće robota parom Lijevo 180 i crta M s dva poziva jedne funkcije.
+
+**Novo.**
+- 180 je pola okreta: robot gleda na suprotnu stranu.
+- Funkciju možemo pozvati dvaput.
+
+### Materijali
+
+List A4 (jedan po djetetu), list s mrežom 1 cm s okvirom 100 × 100, olovka, ravnalo.
+
+Žetoni: Funkcija (2); Naprijed (3), Desno (2), Lijevo; brojevi 100 (2), 50, 180.
+
+### Za ispis
+
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti. Pokažite gotovo M: „Danas crtamo ovo”.
+2. Tijelo, 3 min, po želji. Stanite licem prema školskoj ploči. Pola okreta udesno: kamo gledate? Opet licem prema školskoj ploči. Pola okreta ulijevo: kamo gledate sada? (Na istu stranu, leđima prema školskoj ploči.)
+3. Predvidi, 7 min. Na listu s mrežom nacrtajte zagrijavanje i jedan luk funkcije: 10 kvadratića gore, 5 desno, 10 dolje. Oklada: kamo gleda robot nakon zagrijavanja? Koliko će crtica imati M?
+4. Robot, 20 min. Zagrijavanje na poleđini lista, zatim M na prednjoj strani. Vlastiti zadatak: svatko crta svoje M na svom listu, uloge se mijenjaju u krug.
+5. Pokaži, 7 min. Pravilo u bilježnicu: „Pola okreta je 180. Funkciju možemo pozvati dvaput”. Slova na pod. Svatko nosi svoje M kući: M kao mama, Mom ili Mum.
+
+### Programi
+
+#### Zagrijavanje
+
+Start: sredina donjeg ruba lista, gleda prema gore.
+
+Ploča: gornji red Naprijed 100, Lijevo 180, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Start: donji lijevi kut okvira, gleda prema gore. Za M stavite Lijevo 180, a ne Desno 180: u funkciji je Desno bez broja, i s Desno 180 M neće uspjeti (zašto, djeca saznaju u poglavlju 6).
+
+Ploča: gornji red Funkcija, Lijevo 180, Funkcija. Donji red: Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Zagrijavanje: linija od 100 mm, robot se vratio na start i gleda prema dolje. M je 100 × 100 mm i ima tri crtice: funkcija crta luk širok 50, Lijevo 180 okreće robota prema gore, drugi poziv crta drugi luk. Srednju crticu robot prijeđe dvaput. Cilj je u donjem desnom kutu, robot gleda prema dolje.
+
+### Pronađi pogrešku
+
+Miša je maknuo par Lijevo 180: u gornjem redu su Funkcija, Funkcija. Što je ispalo? (Visok pravokutnik 50 × 200 mm, kao vrata. Drugi poziv otišao je prema dolje, ispod prvog luka. Robot se vratio na start i gleda prema gore.)
+
+Ploča: gornji red Funkcija, Funkcija. Donji red: Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Koliko je milimetara robot prešao dok je crtao M i koliko je linije ostalo na listu? (Prešao je 500 mm, linije je 400 mm: srednju crticu prešao je dvaput.)
+
+## Aktivnost 2.2. Osmina: ježić-sunce
+
+**Crtamo.** Ježića-sunce, u sredini fotografija ili crtež obitelji.
+
+### Ciljevi
+
+**Dijete zna.** Naziva 45 osminom i pronalazi ponavljanje uz koje se ježić zatvori.
+
+**Novo.**
+- 45 je osmina, pola četvrtine.
+- Ponavljanje mijenjamo dok se lik ne zatvori.
+
+### Materijali
+
+List A3 (onima koji brže završe A2), list s mrežom 1 cm, ravnalo, kutomjer za usporedbu (skalu ne čitamo), fotografija ili crtež obitelji, ljepilo.
+
+Žetoni: Funkcija; × 8, × 4 i ponavljanje iz oklade (u kompletu su × 2–× 12); Naprijed, Natrag, Desno; brojevi 100 (2), 45, 90, 150.
+
+### Za ispis
+
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti, križ starta u sredini lista. Pokažite gotovog ježića.
+2. Tijelo, 3 min, po želji. Okrenite se za četvrtinu, zatim za pola četvrtine. Koliko osmina treba da opet gledate prema školskoj ploči?
+3. Predvidi, 7 min. Funkcija crta jednu zraku i okreće za osminu. Na listu s mrežom po ravnalu nacrtajte prve dvije zrake od po 10 cm. Oklada: koliko puta ponoviti da se ježić zatvori?
+4. Robot, 20 min. Ježić s ponavljanjem iz oklade. Ako oklada nije 8, pokrenite još jednom s × 8. Prebrojite zrake. Tko je odmah pogodio 8, prelazi na vlastiti zadatak i „Za one koji brže završe”. Vlastiti zadatak: ježić od četiri zrake.
+5. Pokaži, 7 min. Pravilo u bilježnicu: „8 osmina su 4 četvrtine, to je puni okret”. U sredinu ježića zalijepite fotografiju ili nacrtajte obitelj, može i kod kuće.
+
+### Programi
+
+#### Ježić
+
+Start: sredina lista, gleda prema gore.
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vlastiti zadatak
+
+Start: sredina lista, gleda prema gore.
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Natrag 100, Desno 90.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+8 ponavljanja, 8 zraka od po 100 mm, ježić 200 × 200 mm. Robot je u sredini i gleda prema gore. Četiri zrake: križ 200 × 200 mm, Desno 90 okreće za četvrtinu.
+
+### Pronađi pogrešku
+
+U gornjem redu je Funkcija × 6. Što je ispalo? (Šest zraka: nema zrake ulijevo ni zrake prema gore-lijevo. Robot je u sredini i gleda ulijevo.)
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Natrag 100, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Ježić sa zrakama od 150 mm na listu A2. Natrag bez broja vozi 150. Prije pokretanja isključite i uključite ploču. Ježić je 300 × 300 mm.
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 150, Natrag, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 2.3. Zvijezda
+
+**Crtamo.** Osmerokraku zvijezdu od 15 cm za prozor ili za bor.
+
+### Ciljevi
+
+**Dijete zna.** Zbraja četvrtinu i osminu u okret 135 i crta zvijezdu.
+
+**Novo.**
+- 135 je četvrtina i osmina: 90 + 45.
+
+### Materijali
+
+List A3 (jedan po djetetu), list s mrežom 1 cm, ravnalo, škare i konac (u koraku „Pokaži” ili kod kuće).
+
+Žetoni: Funkcija; × 8, × 4; Naprijed, Desno; brojevi 150, 135, 100.
+
+### Za ispis
+
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti. Pokažite gotovu zvijezdu na prozoru.
+2. Tijelo, 3 min, po želji. Četvrtina udesno, zatim osmina. Rukom pokažite kamo ste gledali na početku i kamo gledate sada: to je 135.
+3. Predvidi, 7 min. Na listu s mrežom po ravnalu nacrtajte prve dvije linije: 15 cm desno, okret za četvrtinu i osminu, još 15 cm. Oklada: koliko će krakova imati zvijezda?
+4. Robot, 20 min. Zvijezda. Svatko crta svoju zvijezdu, uloge se mijenjaju u krug. Ako nema dovoljno vremena, ostali crtaju zvijezdu 100 iz „Za one koji brže završe”.
+5. Pokaži, 7 min. Pravilo u bilježnicu: „135 je 90 i 45”. Izrežite zvijezdu po vanjskom rubu, provucite konac. Može i kod kuće.
+
+### Program
+
+Start: 10 cm od lijevog i 10 cm od gornjeg ruba lista, gleda udesno.
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 150, Desno 135.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Zvijezda s 8 krakova, 150 × 150 mm. Robot se vratio na start i gleda udesno.
+
+### Pronađi pogrešku
+
+U gornjem redu je Funkcija × 4. Što je ispalo? (Pola zvijezde: četiri linije, krajevi se nisu spojili. Robot gleda ulijevo.)
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 150, Desno 135.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Manja zvijezda, za bor. Zvijezda je 100 × 100 mm.
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Desno 135.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,261 @@
+---
+title: "Chapter 0. Bridge: the robot takes a marker"
+description: "Book 2. Activities 0.0, 0.1 and 0.2."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/book-2.pdf)
+
+The chapter task for the children: teach the robot to draw a frame of the right size.
+
+## Activity 0.0. For a class without Book 1 (optional, 20 minutes)
+
+**We draw.** Nothing yet: the robot moves on the map without a marker.
+
+### Goals
+
+**The child can.** Put tokens in pairs, run the robot and say where it will stop.
+
+### Materials
+
+A map with 15 cm cells from Book 1. No map? Make 15 cm cells on the floor with masking tape (Book 1, “Which maps fit”).
+
+Tokens:
+- Forward (2), Right, Left.
+
+### Lesson steps
+
+1. 5 min. The teacher shows the board: the top row has 6 pairs, a token goes into a pair, and the board says its name. ▶ runs the program. A second press of ▶ stops the robot.
+2. 10 min. The robot stands in a corner of the map. The program is Forward, Right, Forward. The children take turns: each child changes one token and predicts where the robot will stop.
+3. 5 min. Roles in the group: Programmer, Checker, Operator, Measurer. One trial run, with the roles changing.
+
+### Program
+
+Start: a corner of the map, the robot faces along the edge.
+
+Board: top row Forward, Right, Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-0-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Robot's path">
+    <img src="../../images/book-2/lessons/b2-0-0-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+The robot moves one cell forward, turns right and moves one more cell.
+
+A class that has done Book 1 can use these 20 minutes as a warm-up before 0.1.
+
+## Activity 0.1. The robot draws
+
+**We draw.** A window: a 15 cm square. The child draws a self-portrait inside it.
+
+### Goals
+
+**The child can.** Place the robot with the marker over the center of the cross and the nose along the arrow. Measure the robot's line: 150 mm = 15 cm.
+
+**New.**
+- The marker, not a wheel, goes over the center of the cross.
+- Forward without a number moves 150 mm.
+
+### Materials
+
+One A3 sheet per group, one 1 cm grid sheet per child, a marker, a pencil, a ruler, tape.
+
+Tokens:
+- the teacher places: Function, × 4;
+- the children place: Forward (2), Right;
+- for fast finishers: Left.
+
+### For printing
+
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+- [Roles card](/en/book-2/card-roles), one per group.
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished window: “The robot draws the window, and you draw yourself in it.” Tape the sheets down by the corners.
+2. Body, 3 min. A child plays the robot and walks a square: “Forward, Right” four times. The class counts the turns.
+3. Predict, 7 min. On the grid sheet, draw the start cross 3 cm from the left edge and 6 cm from the bottom edge, with the arrow up. Draw a corner in pencil: 15 cells up, 15 right. Guess: how long will the line be?
+4. Robot, 20 min. The teacher shows the first run with one kit. The group runs the line, then the corner, on the A3 sheet from the same start: the corner lies on top of the line. Then each child runs the window on their own grid sheet: the square goes over the pencil corner.
+5. Show, 7 min. Measure the line. Rule for the notebook: “Forward without a number moves 150 mm.” Draw yourself in the window. The window goes home.
+
+### Programs
+
+The A3 sheet lies with its long side toward you. Start: the middle of the sheet, 6 cm from the bottom edge, the robot faces up.
+#### Line
+
+Board: top row Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Corner
+
+Board: top row Forward, Right, Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Window, on the grid sheet
+
+Board: top row Function × 4. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+Line: 150 mm up. Corner: 150 up and 150 right. Window: a 150 × 150 square. The robot is back at the start and faces up.
+
+### Find the error
+
+The group next to you got a window without the bottom side. What is on the repeat? (× 3: the function ran three times, not four.)
+
+Board: top row Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+The bottom row has Forward, Left instead of Forward, Right. Where does the window come out? (To the left of the start. Draw the cross 3 cm from the right edge of the grid sheet.)
+
+Board: top row Function × 4. Bottom row: Forward, Left.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,clef&s=l1047402&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 0.2. A number on the board
+
+**We draw.** A door or a phone. The child adds the handle or the screen by hand.
+
+### Goals
+
+**The child can.** Put a number in the same pair as Forward and measure the sides of the frame in mm and cm.
+
+**New.**
+- A number in a pair with a command is millimeters: 100 mm = 10 cm.
+
+### Materials
+
+One 1 cm grid sheet per child, a marker, a pencil, a ruler, tape.
+
+Tokens:
+- the teacher places: Function, × 2;
+- the children place: Forward (2), Right (2);
+- numbers: 150, 100 (two), 60, 50, 15.
+
+### For printing
+
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished 10 × 15 cm door and a phone. “The robot draws the frame. You draw the handle or the screen.”
+2. Body, 3 min. Each child shows 10 cm with their fingers. A neighbor checks it with a ruler.
+3. Predict, 7 min. Each child picks a height (150 or 100) and a width (100, 60 or 50). They draw the frame in pencil on the grid sheet, 10 mm per cell. Guess: which side is longer, and by how many centimeters?
+4. Robot, 20 min. Each child puts their numbers in the bottom row and runs their frame on their own grid sheet. The number goes in the same pair as Forward. A number alone in an empty pair makes the board show a red light.
+5. Show, 7 min. Measure the sides. Rule: “The number with Forward is millimeters. 100 mm is 10 cm.” Draw the handle or the screen.
+
+### Program
+
+Door. Start: the cross 3 cm from the left edge of the grid sheet and 6 cm from the bottom edge, the robot faces up.
+
+Board: top row Function × 2. Bottom row: Forward 150, Right, Forward 100, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n150,crig,cfor.n100,crig&s=l1047402&r=250-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+A 100 × 150 mm door (width × height): the function draws two sides and runs twice. The robot is back at the start and faces up.
+
+### Find the error
+
+Misha wanted a door 15 cm high and put Forward 15. What came out? (A strip 1.5 cm by 10 cm: 15 is millimeters.)
+
+Board: top row Function × 2. Bottom row: Forward 15, Right, Forward 100, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n015,crig,cfor.n100,crig&s=l1047402&r=250-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+Swap 150 and 100. What comes out? (The same door lying on its side: 150 mm wide, 100 high.)
+
+Board: top row Function × 2. Bottom row: Forward 100, Right, Forward 150, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n150,crig&s=l1047402&r=225-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>

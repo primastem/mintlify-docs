@@ -1,0 +1,62 @@
+---
+title: "Test 1"
+description: "Book 2, after chapter 4. 20 minutes, no robot."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-1.pdf)
+
+After chapter 4. 20 minutes, no robot. The grid sheet has 1 cm cells.
+
+Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Group \_\_\_\_\_\_ Class \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
+
+### Task 1. Predict the drawing
+
+Board: top row Forward 100, Right, Forward 50, Right, Forward 100. Start: the bottom-left corner of the frame, the robot faces up. Draw on the sheet what comes out and mark the finish with an arrow.
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Draw here">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Grid sheet of 12 × 12 cells with a frame and a start" />
+  </Frame>
+</Columns>
+
+### Task 2. Write the program for the drawing
+
+The robot drew the letter T in the frame. Start: the green dot in the middle of the bottom edge, the robot faces up. Write the program on the empty board: in each pair, the command goes on top and the number below it.
+
+<Columns cols={2}>
+  <Frame caption="What the robot drew">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Letter T in a frame" />
+  </Frame>
+  <Frame caption="Write the program">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Empty board: top row 6 pairs, bottom row 5 pairs" />
+  </Frame>
+</Columns>
+
+### Task 3. Find the first wrong pair
+
+We wanted the letter J. Board: top row Forward 100, Right, Forward 100, Left, Forward 50. Start: the top-right corner of the letter, the robot faces down. The robot drew something else. Which pair is the first wrong one? What do you put in its place?
+
+<Columns cols={3}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What we wanted">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot drew">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Lines for the answer](../../images/book-2/tests/lines-2.svg)
+
+### Task 4. Fold it into a function
+
+The hexagon is written the long way: Forward 50, Right 60 six times, that is 12 pairs. The top row of the board has only 6 pairs, so the program does not fit. Write it shorter: write the tokens on the empty board. In each pair, the command goes on top and the number below it. The bottom row of the board is the function.
+
+![Empty board: top row 6 pairs, bottom row 5 pairs](../../images/book-1/attachment4-empty-board.svg)

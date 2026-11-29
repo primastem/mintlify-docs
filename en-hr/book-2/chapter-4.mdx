@@ -1,0 +1,291 @@
+---
+title: "Poglavlje 4. Traženje pogreške korak po korak"
+description: "Knjiga 2. Aktivnosti 4.1 i 4.2."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/book-2.pdf)
+
+Zadatak poglavlja: radionica za popravke. Crtež je ispao neispravan. Radionica pronalazi par koji ga je pokvario i mijenja jedan žeton.
+
+U Knjizi 1 djeca su tražila pogrešnu, izostavljenu ili suvišnu naredbu. Ovdje su tri nove vrste pogrešaka: pogrešan broj, pogrešan kut, pogrešna strana okreta.
+
+[Kartica koraka traženja pogreške](/en-hr/book-2/card-protocol) leži na stolu svake skupine do kraja tečaja:
+1. Predvidi: olovkom nacrtaj što bi trebalo ispasti.
+2. Pokreni.
+3. Usporedi crtež robota s predviđanjem.
+4. Pronađi prvi par nakon kojeg je robot krenuo krivo.
+5. Promijeni jedan žeton i pokreni ponovno.
+
+## Aktivnost 4.1. Prvi pogrešan par
+
+**Crtamo.** Ispravljenu brojku 4.
+
+### Ciljevi
+
+**Dijete zna.** Prolazi korake traženja pogreške i kaže broj prvog pogrešnog para.
+
+**Novo.**
+- Pet koraka traženja pogreške.
+
+### Materijali
+
+Kartica koraka traženja pogreške, list s mrežom 1 cm s okvirom 100 × 100, list A3 za neispravan crtež i dva lista A4 po skupini, olovka, ravnalo.
+
+Žetoni: Naprijed (3), Natrag (2, drugi za „Pronađi pogrešku”), Lijevo, Desno (2); brojevi 100 (2), 40, 60. Za vlastiti zadatak žetoni za slova iz poglavlja 1, za one koji brže završe Funkcija, × 3, × 4.
+
+### Za ispis
+
+- [Kartica koraka traženja pogreške](/en-hr/book-2/card-protocol), jedna po skupini.
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Učitelj pokazuje brojku 4 iz 1.3, a pokraj nje neispravan crtež: „Klijent je donio ovo. Danas popravljamo.”
+2. Tijelo, 3 min, po želji. Učitelj-robot hoda ispravnu 4 prema programu na školskoj ploči. Nakon trećeg para razred kaže kamo on gleda.
+3. Predvidi, 7 min. Korak 1 traženja pogreške: nacrtajte ispravnu 4 na listu. Oklada: na kojem će paru robot krenuti krivo?
+4. Robot, 20 min. Koraci 2–5 na programu s pogreškom. Kontrolor prstom prati predviđanje i kaže „stop”, a Programer kaže koji par treperi. Ako ostane vremena, vlastiti zadatak: skupina mijenja jedan žeton u svom slovu iz poglavlja 1 (Lijevo u Desno, jedan broj duljine u drugi ili jedno ponavljanje u drugo) i daje ga susjedima zajedno s crtežom ispravnog slova. Susjedi ga popravljaju prema koracima traženja pogreške.
+5. Pokaži, 7 min. U bilježnicu: „Tražim prvi pogrešan par. Mijenjam jedan žeton.” Ispravljene brojke 4 na pod, zatim kući.
+
+### Program s pogreškom
+
+Treba biti 4. Start: gornji desni kut okvira, robot gleda prema dolje.
+
+Ploča: gornji red Naprijed 100, Natrag 40, Lijevo, Naprijed 100, Desno, Naprijed 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Ispravljeni program
+
+Start je isti.
+
+Ploča: gornji red Naprijed 100, Natrag 40, Desno, Naprijed 100, Desno, Naprijed 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Prvi pogrešan par je treći: Lijevo umjesto Desno. On sam ništa ne crta, ali robot se na njemu okreće na krivu stranu, i to se vidi. Prečka je otišla udesno od okomite crte, a crtica je krenula prema dolje: ispala je kuka 100 × 120 mm. Nakon popravka brojka je 100 × 100, a robot stoji na gornjem kraju lijeve crtice i gleda prema gore.
+
+### Pronađi pogrešku
+
+Petja je vidio da je prečka otišla krivo na četvrtom paru i u njemu promijenio Naprijed 100 u Natrag 100. Što je ispalo? (Prečka je legla ulijevo, kako treba, ali crtica je krenula prema dolje: robot još gleda udesno, okret je ostao pogrešan. Popraviti treba prvi pogrešan par, treći.)
+
+Ploča: gornji red Naprijed 100, Natrag 40, Lijevo, Natrag 100, Desno, Naprijed 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Treba biti C, a ispalo je O. Start: gornji desni kut okvira, robot gleda ulijevo. Koliko je stranica suvišno? Koji žeton je za to odgovoran? (Jedna suvišna stranica. Odgovorno je ponavljanje u prvom paru: treba Funkcija × 3. To je pogrešan broj, istu takvu pogrešku broja popravljamo u 4.2.)
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Lijevo.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 4.2. Radionica za popravke
+
+**Crtamo.** Popravljenog ježa, zvijezdu i slovo L.
+
+### Ciljevi
+
+**Dijete zna.** Imenuje vrstu pogreške (broj, kut, strana) i popravlja je jednim žetonom.
+
+**Novo.**
+- Tri vrste pogrešaka: broj, kut, strana. Broj ovdje znači koliko: koliko puta ponoviti ili koliko milimetara prijeći.
+
+### Materijali
+
+Kartica koraka traženja pogreške, dva lista A3 (jež i zvijezda) i list A4 (L) po skupini, list s mrežom 1 cm, olovka, simulator na školskoj ploči.
+
+Žetoni: Funkcija; × 4, × 8, × 6; Naprijed (2), Natrag, Lijevo, Desno; brojevi 100 (2), 45, 90, 135, 150.
+
+### Za ispis
+
+- [Kartica koraka traženja pogreške](/en-hr/book-2/card-protocol), jedna po skupini.
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Učitelj u simulatoru otvara tri narudžbe s neispravnim crtežom: pola ježa, kvadrat umjesto zvijezde, zrcalno L. „Radionica je otvorena. Do kraja sata popravljamo sve.” Bez projektora pokažite tri neispravna crteža iz knjige.
+2. Tijelo, 3 min, po želji. Svi ustanu i naprave četiri osmine okreta na mjestu. Kamo gledamo? (Iza sebe.) A nakon osam?
+3. Predvidi, 7 min. Korak 1 traženja pogreške za svaku narudžbu: kakav bi crtež trebao biti? Pronađite prvi pogrešan par i vrstu pogreške. Oklada: koju će od tri narudžbe popraviti najbrže?
+4. Robot, 20 min. Skupina slaže program narudžbe, mijenja jedan žeton i pokreće ga. Klijent je neispravan crtež već pokazao u simulatoru, zato se svaka narudžba pokreće jednom, već popravljena. Mjeritelj na poleđini lista piše broj para, vrstu pogreške i što je promijenjeno.
+5. Pokaži, 7 min. U bilježnicu: „Tri vrste pogrešaka: broj, kut, strana.” Tri crteža na pod, zatim kući.
+
+### Programi s pogreškom
+
+#### Treba biti jež
+
+Start: središte lista A3, robot gleda prema gore.
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Natrag 100, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Treba biti zvijezda
+
+Start kao u 2.3: list A3, 10 cm od lijevog i 10 cm od gornjeg ruba, robot gleda udesno.
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 150, Desno 90.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Treba biti L
+
+Start: gornji lijevi kut okvira, robot gleda prema dolje.
+
+Ploča: gornji red Naprijed 100, Desno, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Popravljeni programi
+
+#### Jež
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zvijezda
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 150, Desno 135.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Ploča: gornji red Naprijed 100, Lijevo, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Jež: prvi par, × 4 umjesto × 8, pogrešan broj. Ispale su četiri zrake s jedne strane, 100 × 171 mm, a nakon popravka 200 × 200. Zvijezda: drugi par donjeg reda, 90 umjesto 135, pogrešan kut. Ispao je kvadrat 150 × 150, robot ga je obišao dvaput. L: drugi par, Desno umjesto Lijevo, pogrešna strana. Ispalo je zrcalno L, s crtom ulijevo od okomite crte.
+
+### Pronađi pogrešku
+
+Kiril je popravljao ježa i promijenio Desno 45 u Desno 90, a × 4 je ostavio. Što je ispalo? (Križ od četiri zrake, 200 × 200 mm. Crtež je cijeli, ali to nije jež. Pogrešan je bio prvi par, a Kiril je promijenio drugi.)
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Natrag 100, Desno 90.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Narudžba za susjede. Uzmite program ježa, zvijezde ili mnogokuta iz poglavlja 2–3 i promijenite jedan žeton: ponavljanje ili broj okreta. Na papiru nacrtajte što bi trebalo ispasti i dajte susjedima. Primjer: jež s Funkcija × 6 umjesto × 8. Ispast će šest zraka od osam, 171 × 200 mm.
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Natrag 100, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Sljedeća aktivnost: [Provjera 1](/en-hr/book-2/test-1).

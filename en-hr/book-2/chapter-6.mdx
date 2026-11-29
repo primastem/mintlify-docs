@@ -1,0 +1,353 @@
+---
+title: "Poglavlje 6. Robot pamti"
+description: "Knjiga 2. Aktivnosti 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/book-2.pdf)
+
+Zadatak poglavlja: jedan broj mijenja cijeli lik. Žeton bez broja ponavlja prijašnji broj svoje naredbe. U ovom poglavlju djeca to koriste namjerno.
+
+## Aktivnost 6.1. Što robot pamti: babuška od kvadrata
+
+**Crtamo.** Babušku od tri kvadrata od 5, 10 i 15 cm sa zajedničkim kutom.
+
+### Ciljevi
+
+**Dijete zna.** Mijenja jedan broj u prvom paru i prije pokretanja kaže stranicu kvadrata; objašnjava zašto se ploča isključuje prije novog programa.
+
+**Novo.**
+- Naredba bez broja ponavlja prijašnji broj te naredbe. Broj u prvom paru određuje cijeli lik.
+- Ploča pamti brojeve dok je uključena. Nakon isključivanja Naprijed opet vozi 150 mm, a okret je opet četvrtina (90).
+
+### Materijali
+
+List A4 po skupini, list s mrežom 1 cm, ravnalo.
+
+Žetoni:
+- Naprijed (3), Desno (2), Natrag, Lijevo;
+- Funkcija, × 3, × 2;
+- brojevi 100 (2), 150, 50, 60 (za one koji brže završe).
+
+### Za ispis
+
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite gotovu babušku. „Sva tri kvadrata crta jedan program. Mijenjamo samo jedan broj”.
+2. Tijelo, 3 min. Robot papiga. Učitelj kaže „korak 3”, zatim „korak”, „korak”: papiga svaki put napravi 3 koraka. Učitelj kaže „isključili smo”: papiga je sve zaboravila, sljedeći „korak” je običan.
+3. Predvidi, 7 min. U zapisu programa iznad svakog žetona Naprijed napišite koliko će robot prijeći. Oklada: kolika je stranica kvadrata? A ako je u prvom paru 150? A ako je 50?
+4. Robot, 20 min. Kvadrat 100. Zatim skupina mijenja samo prvi broj: 150, zatim 50. Start je isti za sva tri. Prije novog kvadrata pričekajte da se crte osuše: desni kotač stat će na donju stranicu prijašnjeg kvadrata. Mjeritelj mjeri stranicu i uspoređuje je s okladom. Ostatak vremena za „Pronađi pogrešku”.
+5. Pokaži, 7 min. U bilježnicu: „Bez broja robot uzima prijašnji broj. Isključivanje briše memoriju”. Pitanje razredu: nakon kvadrata 50 ploču nisu isključili, a sljedeća skupina stavlja kvadrat iz 0.1. Koji će kvadrat ispasti? Skupina ima jednu babušku, ona ide na izložbu.
+
+### Program
+
+Start: donji lijevi kut, gleda prema gore.
+#### Kvadrat 100
+
+Ploča: gornji red Naprijed 100, Desno, Funkcija × 3. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat 150
+
+Ploča: gornji red Naprijed 150, Desno, Funkcija × 3. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat 50
+
+Ploča: gornji red Naprijed 50, Desno, Funkcija × 3. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Naprijed 100 crta prvu stranicu i pamti 100. Funkcija tri puta vozi 100 i okreće se. Kvadrati 100 × 100, 150 × 150 i 50 × 50 mm, svi završavaju na startu, robot gleda prema gore. Funkcija ide 3 puta, a ne 4: prva stranica već je u gornjem redu. Pitanje razredu: ispast će kvadrat od 5 cm, a ne od 15. Ploča je pamtila 50.
+
+### Pronađi pogrešku
+
+Petja je na kraj F iz 5.1 dodao Naprijed bez broja da dobije donju crtu. Rekao je: „Bez broja to je 150, crta će izaći iz okvira”. Ispala je crta od 5 cm. Zašto? (Zadnji Naprijed u funkciji bio je Naprijed 50. Naprijed bez broja ponovio je 50.) Start: gornji lijevi kut, gleda udesno.
+
+Ploča: gornji red Funkcija × 2, Naprijed. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 50, Lijevo.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Kvadrat s opsegom 240 mm. Koji broj staviti u prvi par? (60: 240 ÷ 4.) Nacrtajte ga i provjerite ravnalom.
+
+Ploča: gornji red Naprijed 60, Desno, Funkcija × 3. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 6.2. Jedna funkcija, mnogo likova
+
+**Crtamo.** Osmerokut i trokut istom funkcijom kojom smo crtali babušku. Tko stigne, crta zvijezdu za prozor istom funkcijom.
+
+### Ciljevi
+
+**Dijete zna.** Mijenja brojeve u prva dva para i dobiva drugi lik, a funkciju ne dira.
+
+**Novo.**
+- I okret pamti broj: Desno bez broja ponavlja prijašnji okret udesno.
+
+### Materijali
+
+Dva lista A4 po skupini, list s mrežom 1 cm; onima koji brže završe još list A4 za šesterokut i list A3 za zvijezdu.
+
+Žetoni:
+- Naprijed i Desno, po dva;
+- Funkcija, × 7, × 2, × 5;
+- brojevi 60, 45, 100, 120; za one koji brže završe 50, 150, 135.
+
+### Za ispis
+
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite osmerokut i trokut iz 3.3. „Danas ih crta funkcija babuške: Naprijed, Desno”.
+2. Tijelo, 3 min. Papiga s okretom. Učitelj kaže „okreni se za osminu”, zatim „okreni se”, „okreni se”: papiga se svaki put okrene za osminu.
+3. Predvidi, 7 min. Iznad svakog žetona bez broja napišite njegov broj. Oklada: koliko će stranica robot nacrtati? Zašto je u osmerokutu Funkcija × 7, a ne × 8?
+4. Robot, 20 min. Osmerokut. Zatim promijenite tri žetona: 60 u 100, 45 u 120, × 7 u × 2. Ispao je trokut. Zatim „Pronađi pogrešku”.
+5. Pokaži, 7 min. U bilježnicu: „Prvi parovi određuju duljinu i okret. Funkcija ih ponavlja”. Listove stavite na pod: sve skupine imaju istu funkciju, a likovi su različiti. Zatim listovi idu na izložbu, a zvijezdu oni koji brže završe nose kući.
+
+### Program
+
+Svaki lik na svom listu A4, list kraćom stranom prema sebi. Start kao u 3.3: 4 cm od lijevog i 7 cm od donjeg ruba, gleda prema gore.
+#### Osmerokut
+
+Ploča: gornji red Naprijed 60, Desno 45, Funkcija × 7. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Trokut
+
+Ploča: gornji red Naprijed 100, Desno 120, Funkcija × 2. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Osmerokut sa stranicom 60 mm, 145 × 145 mm. Prvu stranicu i prvi okret crta gornji red, a funkcija još 7 puta vozi 60 i okreće se za 45. Trokut sa stranicom 100 mm, 87 × 100 mm: gornji red i još 2 poziva. Oba lika završavaju na startu, robot gleda prema gore.
+
+### Pronađi pogrešku
+
+Olja je zaboravila broj 45. Prije pokretanja isključite i uključite ploču. Ispao je kvadrat 6 × 6 cm, a robot ga je obišao dva puta. Zašto? (Prije tog para u programu nije bilo Desno s brojem. Desno bez broja okrenulo je robota za četvrtinu (90), kao nakon uključivanja.)
+
+Ploča: gornji red Naprijed 60, Desno, Funkcija × 7. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Šesterokut sa stranicom 50 istom funkcijom. Koji brojevi i koje ponavljanje? (Naprijed 50, Desno 60, Funkcija × 5, 87 × 100 mm.)
+
+Ploča: gornji red Naprijed 50, Desno 60, Funkcija × 5. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Zvijezda iz 2.3 istom funkcijom. Start kao u 2.3: list A3, 10 cm od lijevog i 10 cm od gornjeg ruba, gleda udesno. Zvijezda je 150 × 150 mm i nosi se kući.
+
+Ploča: gornji red Naprijed 150, Desno 135, Funkcija × 7. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 6.3. Brojke pamćenja: 5 i 2
+
+**Crtamo.** Brojke 5 (to je i slovo S) i 2, uske 5 × 10 cm. Svaka na svom listu.
+
+### Ciljevi
+
+**Dijete zna.** Pokazuje odakle žeton bez broja u gornjem redu uzima broj; dobiva 2 od 5 tako da sva Lijevo i Desno zamijeni mjestima.
+
+**Novo.**
+- Žeton bez broja u gornjem redu uzima broj koji je ostavila funkcija.
+
+### Materijali
+
+List s mrežom 1 cm, jedan po djetetu (brojku crtaju u uskom okviru 50 × 100), ogledalce od najmanje 10 cm.
+
+Žetoni:
+- Naprijed (4), Desno (2), Lijevo (2);
+- Funkcija, × 2;
+- broj 50.
+
+### Za ispis
+
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite 5 i 2 jednu uz drugu i ogledalce. „Jedan program crta 5. Zamijenimo okrete i ispast će 2”.
+2. Tijelo, 3 min. Zrcalo u parovima: jedan napravi pokret, drugi ga ponovi kao odraz.
+3. Predvidi, 7 min. Nacrtajte 5 na listu s mrežom. Natuknica u jednom retku: „Naprijed pamti 50”. Oklada: koliko je duga srednja crta?
+4. Robot, 20 min. 5. Zatim sva Lijevo i Desno zamijenite mjestima, start u gornjem lijevom kutu: 2. Svatko crta 5 ili 2 na svom listu s mrežom, uloge se izmjenjuju. Zatim „Pronađi pogrešku”.
+5. Pokaži, 7 min. Ogledalce uspravno uz desni rub brojke 5: u njemu se vidi 2. U bilježnicu: „Bez broja Naprijed uzima broj koji je ostavila funkcija”.
+
+### Program
+
+#### 5
+
+Start: gornji desni kut brojke, gleda ulijevo.
+
+Ploča: gornji red Funkcija × 2, Naprijed, Desno, Naprijed, Desno, Naprijed. Donji red: Naprijed 50, Lijevo.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Start: gornji lijevi kut brojke, gleda udesno.
+
+Ploča: gornji red Funkcija × 2, Naprijed, Lijevo, Naprijed, Lijevo, Naprijed. Donji red: Naprijed 50, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Funkcija dva puta crta 50 i okreće se: gornja crta i gornja crtica brojke 5. Tri Naprijed bez broja u gornjem redu voze po 50: srednja crta, donja crtica, donja crta. Brojka je 50 × 100 mm. 5 završava u donjem lijevom kutu, robot gleda ulijevo. 2 završava u donjem desnom kutu, robot gleda udesno. Srednja crta je 5 cm.
+
+### Pronađi pogrešku
+
+Vanja je radio 2 i zamijenio Lijevo i Desno samo u donjem redu. Ispao je kvadrat 5 × 5 cm. Što je zaboravio? (Zamijeniti okrete i u gornjem redu.) Start kao kod 2.
+
+Ploča: gornji red Funkcija × 2, Naprijed, Desno, Naprijed, Desno, Naprijed. Donji red: Naprijed 50, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Veliko S: u funkciji Naprijed 100 umjesto Naprijed 50. Oklada: koliko će biti veliko? (10 × 20 cm, dvaput veće. Jedan broj promijenio je cijelu brojku.) List A4.
+
+Ploča: gornji red Funkcija × 2, Naprijed, Desno, Naprijed, Desno, Naprijed. Donji red: Naprijed 100, Lijevo.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

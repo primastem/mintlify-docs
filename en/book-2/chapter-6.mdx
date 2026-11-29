@@ -1,0 +1,353 @@
+---
+title: "Chapter 6. The robot remembers"
+description: "Book 2. Activities 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/book-2.pdf)
+
+Chapter goal: one number changes the whole shape. A token without a number repeats the last number of its command. In this chapter, the children use this on purpose.
+
+## Activity 6.1. What the robot remembers: nesting squares
+
+**We draw.** Nesting squares: three squares of 5, 10 and 15 cm with a shared corner.
+
+### Goals
+
+**The child can.** Changes one number in the first pair and names the side of the square before the run. Explains why we switch the board off before a new program.
+
+**New.**
+- A command without a number repeats the last number of this command. The number in the first pair sets the whole shape.
+- The board remembers numbers while it is on. After you switch it off, Forward again goes 150 mm, and a turn is again a quarter (90).
+
+### Materials
+
+One A4 sheet per group, 1 cm grid sheet, ruler.
+
+Tokens:
+- Forward (3), Right (2), Backward, Left;
+- Function, × 3, × 2;
+- numbers 100 (2), 150, 50, 60 (for fast finishers).
+
+### For printing
+
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+
+### Lesson steps
+
+1. Opening, 5 min. Show the finished nesting squares. “One program draws all three squares. We change only one number.”
+2. Body, 3 min. Robot parrot. The teacher says “step 3”, then “step”, “step”: each time, the parrot takes 3 steps. The teacher says “switched off”: the parrot forgets everything, and the next “step” is a normal one.
+3. Predict, 7 min. In the written program, write above each Forward token how far it goes. Guess: what is the side of the square? And if the first pair has 150? And if it has 50?
+4. Robot, 20 min. Square 100. Then the group changes only the first number: 150, then 50. One start for all three. Before a new square, wait until the lines are dry: the right wheel will stand on the bottom side of the last square. The Measurer measures the side and compares it with the guess. Use the rest of the time for “Find the error”.
+5. Show, 7 min. In the notebook: “Without a number, the robot takes the last number. Switching off clears the memory.” Question for the class: after square 50, nobody switched the board off, and the next group puts in the square from 0.1. Which square comes out? There is one set of nesting squares per group, and it goes to the exhibition.
+
+### Program
+
+Start: the bottom-left corner, the robot faces up.
+#### Square 100
+
+Board: top row Forward 100, Right, Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Square 150
+
+Board: top row Forward 150, Right, Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Square 50
+
+Board: top row Forward 50, Right, Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+Forward 100 draws the first side and saves 100. The function goes 100 and turns, three times. The squares are 100 × 100, 150 × 150 and 50 × 50 mm. All of them end at the start, and the robot faces up. The function runs 3 times, not 4: the first side is already in the top row. Question for the class: the square comes out 5 cm, not 15. The board remembered 50.
+
+### Find the error
+
+Petya added Forward without a number at the end of F from 5.1 to get a bottom line. He said: “Without a number it is 150, the line will go out of the frame.” The line came out 5 cm. Why? (The last Forward in the function was Forward 50. Forward without a number repeated 50.) Start: the top-left corner, the robot faces right.
+
+Board: top row Function × 2, Forward. Bottom row: Forward 100, Backward 100, Right, Forward 50, Left.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A square with a perimeter of 240 mm. Which number do you put in the first pair? (60: 240 ÷ 4.) Draw it and check it with a ruler.
+
+Board: top row Forward 60, Right, Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 6.2. One function, many shapes
+
+**We draw.** An octagon and a triangle with the same function that drew the nesting squares. Children who finish early draw a star for the window with the same function.
+
+### Goals
+
+**The child can.** Changes the numbers in the first two pairs and gets a different shape without touching the function.
+
+**New.**
+- A turn remembers its number too: Right without a number repeats the last right turn.
+
+### Materials
+
+Two A4 sheets per group, 1 cm grid sheet. Fast finishers also get an A4 sheet for the hexagon and an A3 sheet for the star.
+
+Tokens:
+- Forward and Right, two of each;
+- Function, × 7, × 2, × 5;
+- numbers 60, 45, 100, 120; for fast finishers 50, 150, 135.
+
+### For printing
+
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+
+### Lesson steps
+
+1. Opening, 5 min. Show the octagon and the triangle from 3.3. “Today the nesting-squares function draws them: Forward, Right.”
+2. Body, 3 min. Parrot with a turn. The teacher says “turn an eighth”, then “turn”, “turn”: each time, the parrot turns an eighth.
+3. Predict, 7 min. Above each token without a number, write its number. Guess: how many sides does the robot draw? Why does the octagon have Function × 7 and not × 8?
+4. Robot, 20 min. Octagon. Then change three tokens: 60 to 100, 45 to 120, × 7 to × 2. Now it is a triangle. Then “Find the error”.
+5. Show, 7 min. In the notebook: “The first pairs set the length and the turn. The function repeats them.” Put the sheets on the floor: all groups have one function, but the shapes are different. Then the sheets go to the exhibition, and the fast finishers take the star home.
+
+### Program
+
+Each shape is on its own A4 sheet, short side toward you. Start as in 3.3: 4 cm from the left edge and 7 cm from the bottom edge, the robot faces up.
+#### Octagon
+
+Board: top row Forward 60, Right 45, Function × 7. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triangle
+
+Board: top row Forward 100, Right 120, Function × 2. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+An octagon with a 60 mm side, 145 × 145 mm. The top row draws the first side and the first turn. The function goes 60 and turns 45 seven more times. A triangle with a 100 mm side, 87 × 100 mm: the top row and 2 more calls. Both shapes end at the start, and the robot faces up.
+
+### Find the error
+
+Olya forgot the number 45. Switch the board off and on before the run. A 6 × 6 cm square came out, and the robot went around it two times. Why? (Before this pair, the program had no Right with a number. Right without a number turned a quarter (90), as after switching on.)
+
+Board: top row Forward 60, Right, Function × 7. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A hexagon with a 50 side, with the same function. Which numbers and which repeat? (Forward 50, Right 60, Function × 5, 87 × 100 mm.)
+
+Board: top row Forward 50, Right 60, Function × 5. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+The star from 2.3 with the same function. Start as in 2.3: an A3 sheet, 10 cm from the left edge and 10 cm from the top edge, the robot faces right. The star is 150 × 150 mm, and the children take it home.
+
+Board: top row Forward 150, Right 135, Function × 7. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 6.3. Memory digits: 5 and 2
+
+**We draw.** The digits 5 (also the letter S) and 2, narrow, 5 × 10 cm. Each one is on its own sheet.
+
+### Goals
+
+**The child can.** Shows where a token without a number in the top row takes its number from. Gets 2 from 5 by swapping every Left and Right.
+
+**New.**
+- A token without a number in the top row takes the number that the function left.
+
+### Materials
+
+A 1 cm grid sheet per child (the children draw the digit in the narrow 50 × 100 frame), a small mirror at least 10 cm tall.
+
+Tokens:
+- Forward (4), Right (2), Left (2);
+- Function, × 2;
+- number 50.
+
+### For printing
+
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+
+### Lesson steps
+
+1. Opening, 5 min. Show 5 and 2 side by side, and the small mirror. “One program draws 5. We change the turns, and it is 2.”
+2. Body, 3 min. Mirror in pairs: one child makes a move, the other repeats it as a mirror image.
+3. Predict, 7 min. Draw 5 on the sheet. A one-line hint: “Forward remembers 50.” Guess: how long is the middle line?
+4. Robot, 20 min. 5. Then swap every Left and Right, start in the top-left corner: 2. Each child draws 5 or 2 on their own sheet, and the roles go around. Then “Find the error”.
+5. Show, 7 min. Stand the small mirror upright at the right edge of 5: it shows 2. In the notebook: “Without a number, Forward takes the number that the function left.”
+
+### Program
+
+#### 5
+
+Start: the top-right corner of the digit, the robot faces left.
+
+Board: top row Function × 2, Forward, Right, Forward, Right, Forward. Bottom row: Forward 50, Left.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Start: the top-left corner of the digit, the robot faces right.
+
+Board: top row Function × 2, Forward, Left, Forward, Left, Forward. Bottom row: Forward 50, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+The function draws 50 and turns, two times: the top line and the top vertical line of 5. Three Forward tokens without a number in the top row go 50 each: the middle line, the bottom vertical line, the bottom line. The digit is 50 × 100 mm. 5 ends in the bottom-left corner, and the robot faces left. 2 ends in the bottom-right corner, and the robot faces right. The middle line is 5 cm.
+
+### Find the error
+
+Vanya made 2 and swapped Left and Right only in the bottom row. A 5 × 5 cm square came out. What did he forget? (To swap the turns in the top row too.) Start as for 2.
+
+Board: top row Function × 2, Forward, Right, Forward, Right, Forward. Bottom row: Forward 50, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A big S: Forward 100 instead of Forward 50 in the function. Guess: what size will it be? (10 × 20 cm, two times bigger. One number changed the whole digit.) An A4 sheet.
+
+Board: top row Function × 2, Forward, Right, Forward, Right, Forward. Bottom row: Forward 100, Left.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

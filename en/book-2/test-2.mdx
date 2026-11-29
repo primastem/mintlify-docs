@@ -1,0 +1,70 @@
+---
+title: "Test 2"
+description: "Book 2, at the end of the course. 20 minutes, no robot."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-2.pdf)
+
+At the end of the course. 20 minutes, no robot. The grid sheet has 1 cm cells.
+
+Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Group \_\_\_\_\_\_ Class \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
+
+### Task 1. Predict the drawing
+
+Board: top row Forward 60, Right 120, Function × 2. Bottom row: Forward, Right. Start: the green dot, the robot faces up. Above each token without a number, write the number it takes. Draw on the sheet what comes out and mark the finish with an arrow.
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Draw here">
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Grid sheet of 10 × 10 cells with the start at the bottom" />
+  </Frame>
+</Columns>
+
+### Task 2. Function contract
+
+Board: top row Function × 3. Bottom row: Forward 100, Backward 100, Right, Forward 40, Left. Start: the top-left corner of the frame, the robot faces right. Fill in the contract: where the robot is and where it faces before the function call and after it. Where is the robot after the third call?
+
+![Program on the board](../../images/book-2/tests/test2-comb-board.svg)
+
+| | Where the robot is | Where it faces |
+|---|---|---|
+| Before the call | | |
+| After the call | | |
+| After the third call | | |
+
+### Task 3. Mirror
+
+Board: top row Forward 100, Right, Forward 100, Right, Forward 50. The robot drew a J. Start: the top-right corner, the robot faces down. Write the program for a mirrored J: write the tokens on the empty board, in each pair the command on top and the number below it. In the empty frame, mark the start of the mirrored J and the arrow.
+
+<Columns cols={2}>
+  <Frame caption="What the robot drew">
+    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Letter J in a frame with the start" />
+  </Frame>
+  <Frame caption="Draw the start of the mirrored J">
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Empty frame of 10 × 10 cells" />
+  </Frame>
+</Columns>
+
+![Empty board: top row 6 pairs, bottom row 5 pairs](../../images/book-1/attachment4-empty-board.svg)
+
+### Task 4. Find the first wrong pair
+
+We wanted the letter H. Board: top row Function, Left, Forward 100, Left, Function. Bottom row: Forward 40, Backward 100, Forward 60. Start: the left side of the frame, 60 mm from the bottom, the robot faces up. The robot drew something else. Which pair is the first wrong one? What do you put in its place?
+
+<Columns cols={3}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What we wanted">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot drew">
+    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Lines for the answer](../../images/book-2/tests/lines-2.svg)

@@ -1,0 +1,80 @@
+---
+title: "Answer key to test 2"
+description: "Book 2, answers for the teacher."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-2-key.pdf)
+
+For the teacher. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+
+### Task 1
+
+Board: top row Forward 60, Right 120, Function × 2. Bottom row: Forward, Right. Forward without a number goes 60, Right without a number turns 120. A triangle with 60 mm sides, the drawing is 52 × 60 mm. The robot is at the start and faces up.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 2
+
+Before the call: at the start of a tooth, faces right. After the call: 40 mm lower than before the call, faces right. After the third call, the robot is 120 mm below the start and faces right. A comb with three teeth, 100 × 120 mm.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 3
+
+Board: top row Forward 100, Left, Forward 100, Left, Forward 50. Start: the top-left corner of the frame, the robot faces down. Every Right became Left, and the start moved to the other corner.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 4
+
+The first wrong pair is 2: the board has Left, it needs Right. The error is the wrong side of the turn. The crossbar went 100 mm to the left, out of the frame, and the second post sticks out 20 mm above the frame. The fixed H ends on the right post, the robot faces up.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### How to grade
+
+Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-2/appendix):
+
+- **on their own**: solved it correctly without a hint;
+- **with a hint**: solved it correctly after one question from the teacher;
+- **with help**: solved it together with the teacher.
+
+Accept a different program too, if it is correct. Check it in the simulator.
