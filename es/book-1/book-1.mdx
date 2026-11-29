@@ -78,7 +78,7 @@ Las actividades sirven para distintos fines y contextos educativos. Todas las ac
 
 ### Para quién
 
-- Niños de 4 a 8 años.
+- Niños a partir de 4 años.
 - Grupos de preescolar y primaria (1º y 2º grado).
 
 ### Actividades para el trabajo extraescolar
@@ -180,7 +180,7 @@ El robot y el tablero se comunican por Bluetooth, con un alcance de unos 5 m. De
 > El tablero se puede vincular con otro robot (vincular dispositivos).
 > 1. Encienda el robot que no está vinculado al tablero.
 > 2. Encienda el tablero.
-> 3. Mantenga presionado el botón **▶ Inicio** en el tablero durante 10 segundos, hasta que escuche una señal acústica y vea una señal luminosa.
+> 3. Mantenga pulsado **▶ Inicio** en el tablero durante más de 10 segundos. En el segundo 5 sonará un pitido corto: no suelte el botón. En el segundo 10 empieza el emparejamiento.
 
 ### Cómo crear y ejecutar un programa
 
@@ -224,7 +224,7 @@ En las primeras actividades los niños aprenden algoritmos, programación y núm
 
 También sirven los mapas de otros robots, si el tamaño de la celda es adecuado para este robot.
 
-> Puede cambiar el paso por defecto de 15 cm al tamaño de la celda de su mapa, por ejemplo 10 cm, 12,5 cm o 20 cm. Para ello coloque la ficha especial "Paso predeterminado" con un número en milímetros: 100 para 10 cm, 125 para 12,5 cm, 200 para 20 cm.
+> Puede cambiar el paso por defecto de 15 cm al tamaño de la celda de su mapa, por ejemplo 10 cm o 12 cm. Para ello coloque la ficha especial "Paso predeterminado" con un número en milímetros: 100 para 10 cm, 120 para 12 cm.
 
 Si no tiene un mapa, fabrique uno usted mismo. Pegue cinta adhesiva de papel sobre una mesa o un suelo plano. También puede usar una cartulina (o lona de banner gruesa) y un marcador.
 
@@ -293,7 +293,7 @@ Las instrucciones en vídeo están en nuestro canal de YouTube: https://www.yout
 
 - Planificar el camino por las casillas del punto A al punto B en el mapa.
 
-El ejercicio dura 10 minutos con la puesta en común final.
+El ejercicio dura 10 minutos, la discusión lleva otros 5 minutos.
 
 ### Para imprimir
 
@@ -449,7 +449,7 @@ Los alumnos determinan hacia dónde debe mirar para cumplir la misión.
 
 Ahora el niño entiende que, al programar un desplazamiento, hay que tener en cuenta dónde está el robot y hacia dónde mira.
 
-El robot ejecuta el comando según hacia dónde esté girado. Avanza recto, gira a la izquierda o gira a la derecha, **pero siempre a partir de su orientación inicial.**
+El robot ejecuta el comando según hacia dónde esté girado. Avanza recto, gira a la izquierda o gira a la derecha **desde la dirección hacia la que mira ahora.**
 
 ---
 
@@ -545,10 +545,12 @@ Tocando y mirando se comprende mejor.
 - Ver los límites del mapa.
 - Aprender a pasar los comandos al tablero.
 
+Para esta actividad hacen falta el mapa, el robot, el tablero con las fichas "Adelante" y un dado normal. El dado no viene en el set.
+
 ### Desarrollo del juego
 
 1. Coloque el robot en cualquier casilla del mapa, mejor cerca del borde. Elija la dirección que quiera.
-2. Lance el dado. Mueva el robot con la mano y anote el programa en papel o en una pizarra: dibuje la flecha del comando "Adelante". Si el robot sale de los límites del mapa, lance el dado de nuevo.
+2. Lance un dado normal. Avance el robot con la mano tantas casillas como puntos indique el dado. Anote el programa en papel o en una pizarra: dibuje tantas flechas "Adelante" como casillas. Si el robot sale de los límites del mapa, lance el dado de nuevo.
 
 3. Repita esto hasta tener 2 programas seguidos. El robot no debe salir de los límites del mapa, así que vuelva a lanzar el dado si hace falta.
 
@@ -666,7 +668,7 @@ Ahora añada la ficha "Derecha" al final del programa principal, como en la imag
 
 ![](../../images/book-1/lesson7-2-board.svg)
 
-Antes de iniciar el programa, pregunte a los niños qué sucederá. El programa funciona como si tuviera dos fichas rojas "Adelante" y una ficha "Derecha". El robot avanzará dos casillas y girará a la derecha un cuarto de vuelta.
+Antes de iniciar el programa, pregunte a los niños qué sucederá. El programa funciona como si tuviera dos fichas "Adelante" y una ficha "Derecha". El robot avanzará dos casillas y girará a la derecha un cuarto de vuelta.
 
 Para terminar, muestre el **ciclo**.
 Coloque un programa con cuatro fichas "Función", como en la imagen de abajo.
@@ -699,7 +701,7 @@ Antes de iniciar el programa, pregunte a los niños qué sucederá. Luego inicie
 
 Para esta actividad necesitará:
 - fichas o tarjetas caseras con dibujos de comandos: 4 "Adelante", 4 "Izquierda", 4 "Derecha" y 4 "Función" por grupo;
-- el mapa y el robot, sin tablero.
+- el mapa y el robot; el tablero solo se necesita en la 3ª etapa.
 
 Si hay muchos niños, divídalos en grupos de 3 o 4. Dé a cada grupo las tarjetas con dibujos de comandos o las fichas del set, exactamente 4 de cada tipo.
 
@@ -709,7 +711,7 @@ Si hay muchos niños, divídalos en grupos de 3 o 4. Dé a cada grupo las tarjet
 
 El robot está en la bandera y queremos llevarlo a la casilla "noche", con nubes. Hay que crear un programa con la ficha "Función": colocar sobre la mesa las fichas o los dibujos de comandos.
 
-Primero pregunte a los niños por qué casillas quieren llevar al robot hasta la montaña. La montaña está más o menos a mitad de camino. Hay muchas posibilidades. Esta vez elegimos rutas donde se repitan comandos, para usar la ficha "Función".
+Primero pregunte a los niños por qué casillas quieren llevar al robot hasta la casilla "noche". Hay muchas posibilidades. Esta vez elegimos rutas donde se repitan comandos, para usar la ficha "Función".
 
 ![](../../images/book-1/function-tile.svg)
 
@@ -804,8 +806,8 @@ Pida primero a los niños que dibujen el camino del robot con este programa. En 
 
 ### 2ª etapa: identificar el error
 
-Con el camino dibujado, se ve que el robot no llega a la meta (la bandera negra). Llega a la bandera roja.
-Pregunte a los niños dónde se equivocó el robot. Hay que encontrar la casilla con el error. En la solución está rodeada de rojo.
+Con el camino dibujado, se ve que el robot no llega a la meta (la bandera naranja). Llega a la bandera roja.
+Pregunte a los niños dónde se equivocó el robot. Hay que encontrar la casilla con el error. En la solución está marcada en rojo.
 
 Hay 3 tipos de errores:
 - nos equivocamos con el comando
@@ -814,7 +816,7 @@ Hay 3 tipos de errores:
 
 ### 3ª etapa: corregir el error
 
-Por último, pida a los niños que corrijan el error: que escriban un programa que lleve al robot hasta la bandera negra.
+Por último, pida a los niños que corrijan el error: que escriban un programa que lleve al robot hasta la bandera naranja.
 
 **Nota.** Este ejercicio en papel puede resultar difícil. Si a un niño le cuesta ver el error, tome PrimaSTEM. Pídale que coloque el programa de la hoja en el tablero y lo inicie. Por ejemplo, los niños pueden decir "¡Oh, no!" cuando el robot gira donde no debe. Así es más fácil ver el error.
 
@@ -895,6 +897,10 @@ Después vuelva a poner el robot en la esquina, y el siguiente niño compone su 
 ---
 
 ## Actividad 12. Predecir los movimientos del robot con función
+
+- **45 min**
+- **en grupo**
+- **práctica**
 
 ### Objetivos
 

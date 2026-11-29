@@ -78,7 +78,7 @@ The activities suit different goals and educational settings. All activities in 
 
 ### Who it is for
 
-- Children from 4 to 8 years old.
+- Children from 4 years old.
 - Senior and preparatory groups of kindergarten, 1st and 2nd grades of primary school.
 
 ### Activities for after-school work
@@ -180,7 +180,7 @@ The robot and the control board are linked by Bluetooth with a range of about 5 
 > You can pair the control board with another robot.
 > 1. Turn on a robot that is not yet paired with the control board.
 > 2. Turn on the control board.
-> 3. Hold down the **▶ Start** button on the control board for 10 seconds, until you hear a beep and see a light signal.
+> 3. Hold down the **▶ Start** button on the control board for more than 10 seconds. At the 5th second you will hear a short beep: do not release the button. Pairing starts at the 10th second.
 
 ### How to build and run a program
 
@@ -224,7 +224,7 @@ In the first activities, children learn algorithms, programming, and numbers. Fo
 
 Maps made for other robots also work, if the cell size suits this robot.
 
-> You can change the default step from 15 cm to the cell size of your map, for example 10 cm, 12.5 cm or 20 cm. To do this, place the service token "Default Step" with a number in millimeters: 100 for 10 cm, 125 for 12.5 cm, 200 for 20 cm.
+> You can change the default step from 15 cm to the cell size of your map, for example 10 cm or 12 cm. To do this, place the service token "Default Step" with a number in millimeters: 100 for 10 cm, 120 for 12 cm.
 
 If you don't have a map, make one yourself. Stick thin masking tape on a flat table or floor. You can also take a sheet of Whatman paper (or thick banner fabric) and a marker.
 
@@ -293,7 +293,7 @@ Video instructions are available on our YouTube channel: [https://www.youtube.co
 
 - Plan a path across cells from point A to point B on a map.
 
-The exercise lasts 10 minutes, including the debriefing.
+The exercise lasts 10 minutes, the discussion takes another 5 minutes.
 
 ### For printing
 
@@ -450,7 +450,7 @@ They decide for themselves which way the robot must face to complete the mission
 
 Now the child understands: when you program a move, you must take into account where the robot stands and which way it faces.
 
-The robot runs a command depending on which way it is turned. It moves straight, turns left, or turns right, **but always from its starting direction.**
+The robot runs a command depending on which way it is turned. It moves straight, turns left, or turns right **from the direction it is facing now.**
 
 ---
 
@@ -546,10 +546,12 @@ When children touch and watch, they understand better.
 - See the boundaries of the map.
 - Learn to transfer commands to the control board.
 
+For this activity you need the map, the robot, the control board with "Forward" tokens, and an ordinary die. The die is not in the kit.
+
 ### Game process
 
 1. Put the robot on any cell of the map, preferably at the edge. Choose any direction.
-2. Roll the die. Move the robot by hand and write down the program on paper or on a board: draw an arrow for the "Forward" command. If the robot goes off the edge of the map, roll the die again.
+2. Roll an ordinary die. Move the robot forward by hand as many cells as there are dots. Write down the program on paper or on a board: draw as many "Forward" arrows. If the robot goes off the edge of the map, roll the die again.
 
 3. Repeat this to get 2 programs in a row. The robot must not leave the map, so roll the die again if needed.
 
@@ -668,7 +670,7 @@ Now add the "Right" token at the end of the main program, as in the picture belo
 
 ![](../../images/book-1/lesson7-2-board.svg)
 
-Before you start, ask the children what will happen. The program works as if it had two red "Forward" tokens and one "Right" token. The robot moves two cells and turns right by a quarter turn.
+Before you start, ask the children what will happen. The program works as if it had two "Forward" tokens and one "Right" token. The robot moves two cells and turns right by a quarter turn.
 
 At the end, show the **loop**.
 Lay out a program of four "Function" tokens, as in the picture below.
@@ -702,7 +704,7 @@ Before you start, ask the children what will happen. Then run the program and ch
 For this activity you need:
 
 - tokens or homemade cards with drawings of commands: 4 "Forward", 4 "Left", 4 "Right", and 4 "Function" per group;
-- a map and a robot, without a control board.
+- a map and a robot; the control board is needed only in stage 3.
 
 If there are many children, divide them into groups of 3 or 4. Give each group cards with drawings of commands or tokens from the set, exactly 4 of each kind.
 
@@ -712,7 +714,7 @@ If there are many children, divide them into groups of 3 or 4. Give each group c
 
 The robot is at the flag, and we want to take it to the "Night" cell with clouds. You need to build a program with the "Function" token: lay out tokens or drawings of commands on the table.
 
-First ask the children which cells they want to take the robot through to reach the mountain. The mountain is about midway. There are many options. This time we choose routes where commands repeat, so that the "Function" token is useful.
+First ask the children which cells they want to take the robot through to reach the "Night" cell. There are many options. This time we choose routes where commands repeat, so that the "Function" token is useful.
 
 ![](../../images/book-1/function-tile.svg)
 
@@ -807,8 +809,8 @@ First ask the children to draw the robot's path for this program. On the grid, t
 
 ### 2nd stage: identify the error
 
-When the path is drawn, you can see that the robot does not reach the finish (the black flag). It arrives at the red flag.
-Ask the children where the robot went wrong. They need to find the cell with the error. In the solution it is circled in red.
+When the path is drawn, you can see that the robot does not reach the finish (the orange flag). It arrives at the red flag.
+Ask the children where the robot went wrong. They need to find the cell with the error. In the solution it is marked in red.
 
 There are 3 types of errors:
 
@@ -818,7 +820,7 @@ There are 3 types of errors:
 
 ### 3rd stage: fix the error
 
-Finally, ask the children to fix the error: to write a program that takes the robot to the black flag.
+Finally, ask the children to fix the error: to write a program that takes the robot to the orange flag.
 
 **Note.** This exercise on paper can be difficult. If a child finds it hard to see the error, take PrimaSTEM. Ask the child to lay out the program from the sheet on the control board and run it. For example, the children can say "Oh no!" when the robot turns the wrong way. This makes the error easier to notice.
 
@@ -902,6 +904,10 @@ Then put the robot back in the corner, and the next child builds a program.
 ---
 
 ## Activity 12. Predict the robot's movements with a function
+
+- **45 min**
+- **in a group**
+- **practice**
 
 ### Goals
 

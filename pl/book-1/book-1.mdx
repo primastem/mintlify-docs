@@ -78,7 +78,7 @@ Ale czy potrafią za pomocą tych narzędzi stworzyć coś własnego i się wyra
 
 ### Dla kogo
 
-- Dzieci od 4 do 8 lat.
+- Dzieci od 4 lat.
 - Starsze grupy i oddziały przedszkolne, klasy 1 i 2 szkoły podstawowej.
 
 ### Ćwiczenia na zajęcia pozaszkolne
@@ -179,7 +179,7 @@ Robot i pilot są połączone przez Bluetooth, zasięg wynosi około 5 m. Po pie
 >
 > 1. Włączyć robota, który nie jest jeszcze sparowany z pilotem.
 > 2. Włączyć pilot.
-> 3. Przytrzymać przycisk **▶ Start** na pilocie przez 10 sekund, aż rozlegnie się sygnał dźwiękowy i zaświeci się światło.
+> 3. Nacisnąć i przytrzymać **▶ Start** na pilocie dłużej niż 10 sekund. W 5. sekundzie zabrzmi krótki sygnał: nie należy puszczać przycisku. W 10. sekundzie zacznie się parowanie.
 
 ### Jak ułożyć i uruchomić program
 
@@ -223,7 +223,7 @@ Na pierwszych zajęciach dzieci uczą się algorytmów, programowania i liczb. W
 
 Nadają się też mapy do innych robotów, jeśli wielkość pola pasuje do tego robota.
 
-> Domyślną długość kroku można zmienić z 15 cm na wielkość pola Państwa mapy, na przykład 10 cm, 12,5 cm lub 20 cm. W tym celu należy położyć specjalny żeton „Domyślny krok” z liczbą w milimetrach: 100 dla 10 cm, 125 dla 12,5 cm, 200 dla 20 cm.
+> Domyślną długość kroku można zmienić z 15 cm na wielkość pola Państwa mapy, na przykład 10 cm lub 12 cm. W tym celu należy położyć specjalny żeton „Domyślny krok” z liczbą w milimetrach: 100 dla 10 cm, 120 dla 12 cm.
 
 Jeśli nie mają Państwo mapy, można zrobić ją samemu. Wystarczy przykleić taśmę malarską na płaski stół lub podłogę. Można też wziąć arkusz brystolu (albo grubą tkaninę bannerową) i marker.
 
@@ -292,7 +292,7 @@ Instrukcję wideo znajdą Państwo na naszym kanale YouTube: [https://www.youtub
 
 - Zaplanować drogę po polach z punktu A do punktu B na mapie.
 
-Ćwiczenie trwa 10 minut wraz z omówieniem.
+Ćwiczenie trwa 10 minut, omówienie zajmuje kolejne 5 minut.
 
 ### Do wydruku
 
@@ -449,7 +449,7 @@ Same ustalają, w którą stronę robot musi patrzeć, żeby wykonać zadanie.
 
 Dziecko już rozumie: gdy programuje się ruch, trzeba brać pod uwagę, gdzie stoi robot i w którą stronę patrzy.
 
-Robot wykonuje polecenie zależnie od tego, jak jest obrócony. Jedzie prosto, skręca w lewo albo skręca w prawo, **ale zawsze od swojego początkowego kierunku.**
+Robot wykonuje polecenie zależnie od tego, jak jest obrócony. Jedzie prosto, skręca w lewo albo skręca w prawo **od tego kierunku, w którym patrzy teraz.**
 
 ---
 
@@ -542,10 +542,12 @@ To ćwiczenie na papierze może być trudne. Jeśli dziecku trudno zrozumieć ob
 - Zobaczyć granice mapy.
 - Nauczyć się przenosić polecenia na pilot.
 
+Do tego ćwiczenia potrzebne będą mapa, robot, pilot z żetonami „Naprzód” i zwykła kostka do gry. Kostki nie ma w zestawie.
+
 ### Przebieg gry
 
 1. Postawić robota na dowolnym polu mapy, najlepiej na brzegu. Kierunek wybrać dowolny.
-2. Rzucić kostką. Przesunąć robota ręką i zapisać program na kartce albo na tablicy: narysować strzałkę polecenia „Naprzód”. Jeśli robot wyjedzie poza brzeg mapy, rzucić kostką jeszcze raz.
+2. Rzucić zwykłą kostką do gry. Przesunąć robota ręką do przodu o tyle pól, ile wypadło oczek. Zapisać program na kartce albo na tablicy: narysować tyle strzałek „Naprzód”. Jeśli robot wyjedzie poza brzeg mapy, rzucić kostką jeszcze raz.
 3. Powtórzyć to, aby powstały 2 programy z rzędu. Robot nie może wyjechać poza brzeg mapy, więc w razie potrzeby należy rzucić kostką ponownie.
 
 Na końcu na kartce będą 2 programy z poleceń „Naprzód”. Jeśli wykonać je jeden po drugim, robot przejedzie wymaganą liczbę pól w stronę brzegu mapy.
@@ -663,7 +665,7 @@ Teraz dodać na końcu programu głównego żeton „Prawo”, jak na poniższym
 
 ![](../../images/book-1/lesson7-2-board.svg)
 
-Przed uruchomieniem zapytać dzieci, co się stanie. Program działa tak, jakby składał się z dwóch czerwonych żetonów „Naprzód” i jednego żetonu „Prawo”. Robot pojedzie o dwa pola i skręci w prawo o ćwierć obrotu.
+Przed uruchomieniem zapytać dzieci, co się stanie. Program działa tak, jakby składał się z dwóch żetonów „Naprzód” i jednego żetonu „Prawo”. Robot pojedzie o dwa pola i skręci w prawo o ćwierć obrotu.
 
 Na koniec pokazać **pętlę**.
 Ułożyć program z czterech żetonów „Funkcja”, jak na poniższym rysunku.
@@ -697,7 +699,7 @@ Przed uruchomieniem zapytać dzieci, co się stanie. Potem uruchomić program i 
 Do tego ćwiczenia potrzebne będą:
 
 - żetony albo domowej roboty karty z rysunkami poleceń: po 4 „Naprzód”, 4 „Lewo”, 4 „Prawo” i 4 „Funkcja” na grupę;
-- mapa i robot, bez pilota.
+- mapa i robot; pilot będzie potrzebny dopiero w 3. etapie.
 
 Jeśli dzieci jest dużo, podzielić je na grupy po 3 lub 4 osoby. Dać każdej grupie karty z rysunkami poleceń albo żetony z zestawu, dokładnie po 4 z każdego rodzaju.
 
@@ -707,7 +709,7 @@ Jeśli dzieci jest dużo, podzielić je na grupy po 3 lub 4 osoby. Dać każdej 
 
 Robot stoi przy fladze i chcemy go zaprowadzić na pole „Noc” z chmurami. Trzeba ułożyć program z żetonem „Funkcja”: położyć na stole żetony albo rysunki poleceń.
 
-Najpierw zapytać dzieci, przez które pola chcą poprowadzić robota w góry. Góry są mniej więcej w połowie drogi. Możliwości jest wiele. Tym razem wybieramy trasy, w których polecenia się powtarzają, żeby przydał się żeton „Funkcja”.
+Najpierw zapytać dzieci, przez które pola chcą poprowadzić robota na pole „Noc”. Możliwości jest wiele. Tym razem wybieramy trasy, w których polecenia się powtarzają, żeby przydał się żeton „Funkcja”.
 
 ![](../../images/book-1/function-tile.svg)
 
@@ -802,8 +804,8 @@ Najpierw poprosić dzieci, żeby narysowały drogę robota według tego programu
 
 ### 2. etap: wskazanie błędu
 
-Gdy droga jest narysowana, widać, że robot nie dojeżdża do mety (czarnej flagi). Dojeżdża do czerwonej flagi.
-Zapytać dzieci, w którym miejscu robot się pomylił. Trzeba znaleźć pole z błędem. W rozwiązaniu jest ono zakreślone na czerwono.
+Gdy droga jest narysowana, widać, że robot nie dojeżdża do mety (pomarańczowej flagi). Dojeżdża do czerwonej flagi.
+Zapytać dzieci, w którym miejscu robot się pomylił. Trzeba znaleźć pole z błędem. W rozwiązaniu jest ono zaznaczone na czerwono.
 
 Są 3 rodzaje błędów:
 
@@ -813,7 +815,7 @@ Są 3 rodzaje błędów:
 
 ### 3. etap: poprawienie błędu
 
-Na koniec poprosić dzieci, żeby poprawiły błąd: napisały program, który doprowadzi robota do czarnej flagi.
+Na koniec poprosić dzieci, żeby poprawiły błąd: napisały program, który doprowadzi robota do pomarańczowej flagi.
 
 **Uwaga.** To ćwiczenie na papierze może być trudne. Jeśli dziecku trudno zobaczyć błąd, należy wziąć PrimaSTEM. Poprosić, żeby dziecko ułożyło program z arkusza na pilocie i go uruchomiło. Dzieci mogą na przykład mówić „O nie!”, gdy robot skręci w złą stronę. Łatwiej wtedy zauważyć błąd.
 
@@ -897,6 +899,10 @@ Potem znów postawić robota w rogu, a kolejne dziecko układa swój program.
 ---
 
 ## Ćwiczenie 12. Przewidywanie ruchów robota z funkcją
+
+- **45 min**
+- **w grupie**
+- **praktyka**
 
 ### Cele
 
