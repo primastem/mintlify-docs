@@ -1,0 +1,80 @@
+---
+title: "Soluzioni della verifica 2"
+description: "Libro 2, risposte per l'insegnante."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-2-key.pdf)
+
+Per l'insegnante. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
+
+### Esercizio 1
+
+Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: Avanti, Destra. Avanti senza numero va per 60, Destra senza numero gira di 120. Un triangolo con il lato di 60 mm, il disegno è di 52 × 60 mm. Il robot è alla partenza, guarda in alto.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 2
+
+Prima della chiamata: all'inizio del dente, guarda a destra. Dopo la chiamata: 40 mm più in basso rispetto a prima, guarda a destra. Dopo la terza chiamata il robot è 120 mm sotto la partenza, guarda a destra. Un pettine di tre denti, 100 × 120 mm.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 3
+
+Pulsantiera: riga in alto Avanti 100, Sinistra, Avanti 100, Sinistra, Avanti 50. Partenza: angolo in alto a sinistra della cornice, il robot guarda in basso. Tutti i Destra sono diventati Sinistra, la partenza è passata in un altro angolo.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 4
+
+La prima coppia sbagliata è la 2: c'è Sinistra, serve Destra. È un lato sbagliato nella rotazione. La traversa è andata a sinistra, fuori dalla cornice, di 100 mm, il secondo montante sporge sopra la cornice di 20 mm. La H corretta finisce sul montante destro, il robot guarda in alto.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Come valutare
+
+Valuti ogni esercizio su tre livelli, come nella tabella "Il bambino sa" nell'[Appendice. Mappa del corso e materiali](/it/book-2/appendix):
+
+- **da solo**: ha risolto bene senza suggerimenti;
+- **con un suggerimento**: ha risolto bene dopo una domanda dell'insegnante;
+- **con aiuto**: hanno risolto insieme all'insegnante.
+
+Consideri valido anche un altro programma, se è giusto. Lo controlli nel simulatore.

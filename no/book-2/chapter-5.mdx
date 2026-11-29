@@ -1,0 +1,456 @@
+---
+title: "Kapittel 5. Ditt eget ord: funksjonen"
+description: "Bok 2. Aktivitetene 5.1–5.4."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/book-2.pdf)
+
+Målet med kapitlet: verkstedskriften. Bokstavene bygges av en ferdig del.
+
+Barna kjenner funksjonen fra 0.1 og skriver sin egen fra 3.1. Nytt her er funksjonsavtalen: hvor roboten står og hvor den ser før kallet og etter.
+
+[Kort for funksjonsavtale](/no/book-2/card-contract) ligger på bordet hele kapitlet: «Før: hvor den står, hvor den ser. Etter: hvor den står, hvor den ser».
+
+## Aktivitet 5.1. Funksjonsavtale: kam og F
+
+**Vi tegner.** Bokstaven F og en kam.
+
+### Mål
+
+**Barnet kan.** Fyller ut funksjonsavtalen og sier før kjøringen hvor roboten er etter hvert kall.
+
+**Nytt.**
+- Funksjonsavtale: hvor roboten er før kallet og etter.
+
+### Materialer
+
+Avtalekort, rutenett 1 cm med ramme 100 × 100, to A4-ark per gruppe, blyant, linjal.
+
+Brikker: Funksjon; × 2, × 3 (× 5 for de som blir raskt ferdige); Fremover (2), Bakover, Venstre, Høyre; tallene 100 (2), 50.
+
+### For utskrift
+
+- [Kort for funksjonsavtale](/no/book-2/card-contract), ett per gruppe.
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser F og kammen: «Begge tegnes av én del, tannen».
+2. Kropp, 3 min, valgfritt. «Armen til høyre, tilbake, ett steg ned», to ganger. Hvor står vi? Hvor ser vi?
+3. Forutsi, 7 min. Tegn én tann på arket etter nederste rad. Fyll ut avtalen for tannen. Gjetning: hvor er roboten etter to kall?
+4. Robot, 20 min. F. Så kammen: Programmereren endrer bare × 2 til × 3. Mens roboten kjører, teller Programmereren kallene høyt. Egen oppgave: «Finn feilen» nedenfor, først på papir, så med roboten.
+5. Vis, 7 min. I skriveboken: «Etter tannen er roboten 50 mm lenger ned og ser til høyre, som i starten. Derfor kan tannen gjentas». F og kammen tas med hjem eller til utstillingen.
+
+### Programmer
+
+Start: øvre venstre hjørne av rammen, roboten ser til høyre.
+#### F
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kam
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Avtalen for tannen. Før: i begynnelsen av stolpen, ser til høyre. Etter: 50 mm lenger ned på stolpen, ser til høyre. F er 100 × 100 mm, roboten slutter nederst på stolpen og ser til høyre. Kammen er 100 × 150: tre tenner, og det siste kallet tegner 50 mm til av stolpen, det er håndtaket.
+
+### Finn feilen
+
+I funksjonen for F glemte noen det siste paret Venstre. Hva ble det? (Etter den første tannen ser roboten nedover, ikke til høyre: avtalen er brutt. Det andre kallet forlenget stolpen nedover til 150 mm og satte en strek på 50 mm til venstre. Tegningen er 150 × 150 mm.)
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En kam med fem tenner på et A3-ark: i øverste rad Funksjon × 5. Si før kjøringen hvor roboten stopper. (250 mm under starten, ser til høyre.)
+
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-175-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.2. Funksjon på to steder: H
+
+**Vi tegner.** Bokstaven H.
+
+### Mål
+
+**Barnet kan.** Kaller funksjonen på to steder i programmet og flytter roboten mellom kallene.
+
+**Nytt.**
+- Overgang mellom kall.
+
+### Materialer
+
+Avtalekort, rutenett 1 cm med ramme 100 × 100, to A4-ark per gruppe, blyant, linjal.
+
+Brikker: Funksjon (2); Fremover (3), Bakover, Venstre, Høyre; tallene 40, 60, 100 (2); 150 for de som blir raskt ferdige.
+
+### For utskrift
+
+- [Kort for funksjonsavtale](/no/book-2/card-contract), ett per gruppe.
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser H: «To like stolper. Én del, to kall».
+2. Kropp, 3 min, valgfritt. Et barn går H på gulvet: stolpe, overgang, stolpe. Klassen sier hvor barnet skal se før den andre stolpen.
+3. Forutsi, 7 min. Hva tegner funksjonen? Hvor er roboten etter den? Fyll ut avtalen for stolpen. Gjetning: hvor mange par ville H ta uten funksjon?
+4. Robot, 20 min. H. Egen oppgave: start på den høyre stolpen, roboten ser oppover. Hva må du endre i øverste rad for å få samme H?
+5. Vis, 7 min. I skriveboken: «Funksjonen kan kalles hvor som helst. Mellom kallene går roboten til begynnelsen av den nye delen». H tas med hjem eller til utstillingen.
+
+### Program
+
+Start: på venstre side av rammen, 60 mm fra bunnen, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Funksjonen tegner en stolpe: opp 40, ned 100, opp 60. Avtale: før og etter står roboten der tverrstreken er og ser oppover. Overgangen Høyre, Fremover 100, Venstre tegner tverrstreken. H er 100 × 100 mm, roboten slutter på den høyre stolpen, 60 mm fra bunnen, og ser oppover. Uten funksjon ville H ta 9 par, men øverste rad har bare 6 plasser. Med funksjon er det 5 par i øverste rad og 3 i nederste. Egen oppgave: bytt om Venstre og Høyre i overgangen.
+
+Kontrollpanel: øverste rad Funksjon, Venstre, Fremover 100, Høyre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,clef,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=350-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Finn feilen
+
+Noen glemte Venstre i overgangen: i øverste rad Funksjon, Høyre, Fremover 100, Funksjon. Hva ble det? (Den høyre stolpen mangler, til høyre for tverrstreken stikker det ut en hale på 40 mm. Roboten så til høyre, og funksjonen tegnet stolpen liggende, langs tverrstreken. Tegningen er 140 × 100 mm.)
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=230-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Bred H: i overgangen Fremover 150 i stedet for Fremover 100. Hva endrer seg? (Bare tverrstreken, H er 150 × 100 mm. Delen er den samme.)
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 150, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n150,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=225-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.3. Delen og det som er rundt den: P, 8, G
+
+**Vi tegner.** P, 8 (som også er B), G. Sifferet 8 for dem som er 8 år.
+
+### Mål
+
+**Barnet kan.** Tar en ferdig del og endrer bare parene rundt den.
+
+**Nytt.**
+- Delen er den samme, parene rundt den endres.
+
+### Materialer
+
+Avtalekort, rutenett 1 cm med rammene 100 × 100 og 50 × 100, tre A4-ark per gruppe, blyant, linjal.
+
+Brikker: Funksjon (2); × 3, × 4; Fremover (3), Venstre (2), Høyre (2); tallene 100, 50, 40.
+
+### For utskrift
+
+- [Kort for funksjonsavtale](/no/book-2/card-contract), ett per gruppe.
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser P og 8 ved siden av hverandre: «Begge er laget av én liten firkant. Hva er forskjellen?»
+2. Kropp, 3 min, valgfritt. Et barn går en liten firkant: steg, sving, fire ganger. Hvor står barnet etter tre sider?
+3. Forutsi, 7 min. Tegn P på arket. Hva må legges til i begynnelsen for å få 8? Gjetning: hvor slutter roboten i 8?
+4. Robot, 20 min. P. Så 8: ikke rør nederste rad, legg Funksjon × 4 først i øverste rad. Egen oppgave: G, den er bygd av delen C fra 1.2.
+5. Vis, 7 min. I skriveboken: «Jeg tar en ferdig del og endrer bare det som er rundt den». Bokstavene tas med hjem eller til utstillingen.
+
+### Programmer
+
+#### P
+
+Start: nedre venstre hjørne av rammen 50 × 100, roboten ser oppover.
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Funksjon × 3. Nederste rad: Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 og B
+
+Nederste rad og start som for P.
+
+Kontrollpanel: øverste rad Funksjon × 4, Fremover 100, Høyre, Funksjon × 3. Nederste rad: Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### G
+
+Nederste rad som i C. Start: øvre høyre hjørne av rammen 100 × 100, roboten ser til venstre.
+
+Kontrollpanel: øverste rad Funksjon × 3, Fremover 40, Venstre, Fremover 50. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003,cfor.n040,clef,cfor.n050&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+P og 8 har samme del: Fremover 50, Høyre, en side av den lille firkanten og en sving. P er en stolpe på 100 og en liten firkant øverst, 50 × 100 mm. 8 er den samme P, men før den går roboten hele veien rundt den nederste lille firkanten; 50 × 100 mm, roboten slutter midt på venstre side og ser oppover. G er C og tre par til: opp 40 og en tverrstrek på 50 innover. G er 100 × 100 mm.
+
+### Finn feilen
+
+I 8 la noen Venstre i stedet for Høyre i øverste rad. Hva ble det? (Den øverste lille firkanten flyttet seg til venstre og opp fra stolpen og ble stående åpen. Tegningen er 100 × 150 mm. Feil retning.)
+
+Kontrollpanel: øverste rad Funksjon × 4, Fremover 100, Venstre, Funksjon × 3. Nederste rad: Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,clef,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En liten b med to par i øverste rad: Funksjon × 4, Fremover 100. Nederste rad som for P. Dette er begynnelsen på 8.
+
+Kontrollpanel: øverste rad Funksjon × 4, Fremover 100. Nederste rad: Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004,cfor.n100&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.4. Snu arket og speilet
+
+**Vi tegner.** 6 og 9 med ett program (9 for dem som er 9 år); en speilvendt F som leses i et lite speil.
+
+### Mål
+
+**Barnet kan.** Får en snudd figur ved å endre starten og en speilvendt figur ved å bytte Venstre med Høyre.
+
+**Nytt.**
+- En annen start snur figuren.
+- Venstre og Høyre byttet om gir et speilbilde.
+
+### Materialer
+
+Avtalekort, rutenett 1 cm med rammene 50 × 100 og 100 × 100, tre A4-ark per gruppe, et lite speil som er minst 10 cm høyt, blyant.
+
+Brikker: Funksjon; × 2, × 3; Fremover (3), Bakover, Venstre (3), Høyre; tallene 40, 50, 100 (2).
+
+### For utskrift
+
+- [Kort for funksjonsavtale](/no/book-2/card-contract), ett per gruppe.
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser 6 og snur så arket en halv omdreining: det ble 9. «I dag tegner ett program to sifre».
+2. Kropp, 3 min, valgfritt. To og to: den ene gjør en bevegelse, den andre speiler den.
+3. Forutsi, 7 min. Tegn 6 på arket. Hvor skal starten være for at samme program skal tegne 9? Gjetning: hva blir det av F hvis du bytter om Venstre og Høyre i den?
+4. Robot, 20 min. 6. Så 9: ikke rør brikkene, Operatøren setter roboten på starten for 9. Så den speilvendte F. Sett det lille speilet loddrett ved kanten av tegningen: i speilet ser du en vanlig F.
+5. Vis, 7 min. I skriveboken: «En annen start, samme program: figuren snudde seg. Venstre og Høyre byttet om: figuren ble speilvendt». Tegningene tas med hjem eller til utstillingen.
+
+### Programmer
+
+#### 6
+
+Start: på den øverste linjen av rammen 50 × 100, 10 mm fra høyre hjørne, roboten ser til venstre.
+
+Kontrollpanel: øverste rad Fremover 40, Venstre, Fremover 100, Venstre, Funksjon × 3. Nederste rad: Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=315-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 9
+
+Samme program, annen start: på den nederste linjen av rammen, 10 mm fra venstre hjørne, roboten ser til høyre.
+
+Kontrollpanel: øverste rad Fremover 40, Venstre, Fremover 100, Venstre, Funksjon × 3. Nederste rad: Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=285-350-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Speilvendt F
+
+Start: øvre høyre hjørne av rammen 100 × 100, roboten ser til venstre.
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Venstre, Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,crig&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+6 og 9 er begge 50 × 100 mm. Starten for 9 er starten for 6, flyttet til motsatt hjørne og snudd: figuren snudde seg en halv omdreining. Den speilvendte F er 100 × 100: tennene peker til venstre, stolpen er til høyre, roboten slutter nederst på stolpen og ser til venstre. Starten er også speilvendt: høyre hjørne i stedet for venstre. Svar på gjetningen: fra den gamle starten tegner samme program F opp ned, og stolpen går opp ut av rammen. Derfor flytter vi starten.
+
+### Finn feilen
+
+I den speilvendte F endret noen bare den første svingen: i nederste rad Fremover 100, Bakover 100, Venstre, Fremover 50, Venstre. Hva ble det? (Den øverste tannen peker til venstre, den andre til høyre, stolpen er 50 mm. Tegningen er 200 × 50 mm. Speilet endrer alle svingene, ikke bare én.)
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Venstre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,clef&s=l1047402&r=300-275-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Speilvendt P. Programmet for P fra 5.3: i øverste rad Fremover 100, Høyre, Funksjon × 3, i nederste Fremover 50, Høyre, start i nedre venstre hjørne av rammen 50 × 100, roboten ser oppover. Bytt alle Høyre til Venstre og sett starten i nedre høyre hjørne av rammen 50 × 100. Sjekk med det lille speilet.
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Funksjon × 3. Nederste rad: Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=325-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-5-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-5-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>

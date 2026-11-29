@@ -1,0 +1,353 @@
+---
+title: "Rozdział 6. Robot pamięta"
+description: "Książka 2. Ćwiczenia 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/book-2.pdf)
+
+Zadanie rozdziału: jedna liczba zmienia całą figurę. Żeton bez liczby powtarza poprzednią liczbę swojego polecenia. W tym rozdziale dzieci korzystają z tego celowo.
+
+## Ćwiczenie 6.1. Co pamięta robot: matrioszka z kwadratów
+
+**Rysujemy.** Matrioszkę z trzech kwadratów 5, 10 i 15 cm ze wspólnym rogiem.
+
+### Cele
+
+**Dziecko potrafi.** Zmienia jedną liczbę w pierwszej parze i przed uruchomieniem podaje bok kwadratu; wyjaśnia, dlaczego przed nowym programem wyłącza się pilot.
+
+**Nowe.**
+- Polecenie bez liczby powtarza poprzednią liczbę tego polecenia. Liczba w pierwszej parze wyznacza całą figurę.
+- Pilot pamięta liczby, dopóki jest włączony. Po wyłączeniu Naprzód znowu jedzie 150 mm, a skręt znowu wynosi ćwierć obrotu (90).
+
+### Materiały
+
+Arkusz A4 na grupę, arkusz w kratkę 1 cm, linijka.
+
+Żetony:
+- Naprzód (3), Prawo (2), Wstecz, Lewo;
+- Funkcja, × 3, × 2;
+- liczby 100 (2), 150, 50, 60 (dla tych, którzy skończą szybciej).
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Pokazać gotową matrioszkę. „Wszystkie trzy kwadraty rysuje jeden program. Zmieniamy tylko jedną liczbę”.
+2. Ciało, 3 min. Robot-papuga. Nauczyciel mówi „krok 3”, potem „krok”, „krok”: papuga za każdym razem robi 3 kroki. Nauczyciel mówi „wyłączone”: papuga wszystko zapomniała, następny „krok” jest zwykły.
+3. Przewidywanie, 7 min. Nad każdym żetonem Naprzód w zapisie programu podpisać, ile przejedzie. Zakład: jaki bok ma kwadrat? A jeśli w pierwszej parze jest 150? A jeśli 50?
+4. Robot, 20 min. Kwadrat 100. Potem grupa zmienia tylko pierwszą liczbę: 150, potem 50. Start jest jeden dla wszystkich trzech. Przed nowym kwadratem zaczekać, aż linie wyschną: prawe koło stanie na dolnym boku poprzedniego kwadratu. Mierzący mierzy bok i porównuje z zakładem. Resztę czasu przeznaczyć na „Znajdź błąd”.
+5. Pokaz, 7 min. Do zeszytu: „Bez liczby robot bierze poprzednią liczbę. Wyłączenie kasuje pamięć”. Pytanie do klasy: po kwadracie 50 nie wyłączono pilota, a następna grupa układa kwadrat z 0.1. Jaki kwadrat wyjdzie? Matrioszka jest jedna na grupę, idzie na wystawę.
+
+### Program
+
+Start: lewy dolny róg, patrzy w górę.
+#### Kwadrat 100
+
+Pilot: górny rząd Naprzód 100, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kwadrat 150
+
+Pilot: górny rząd Naprzód 150, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kwadrat 50
+
+Pilot: górny rząd Naprzód 50, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Naprzód 100 rysuje pierwszy bok i zapamiętuje 100. Funkcja trzy razy jedzie o 100 i skręca. Kwadraty 100 × 100, 150 × 150 i 50 × 50 mm, wszystkie kończą się na starcie, robot patrzy w górę. Funkcja idzie 3 razy, a nie 4: pierwszy bok jest już w górnym rzędzie. Pytanie do klasy: wyjdzie kwadrat 5 cm, a nie 15. Pilot pamiętał 50.
+
+### Znajdź błąd
+
+Petia dopisał na końcu F z 5.1 Naprzód bez liczby, żeby wyszła dolna kreska. Powiedział: „Bez liczby to 150, kreska wyjdzie poza ramkę”. Wyszła kreska 5 cm. Dlaczego? (Ostatni Naprzód w funkcji to był Naprzód 50. Naprzód bez liczby powtórzył 50.) Start: lewy górny róg, patrzy w prawo.
+
+Pilot: górny rząd Funkcja × 2, Naprzód. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Kwadrat o obwodzie 240 mm. Jaką liczbę położyć w pierwszej parze? (60: 240 ÷ 4.) Narysuj i sprawdź linijką.
+
+Pilot: górny rząd Naprzód 60, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 6.2. Jedna funkcja, wiele figur
+
+**Rysujemy.** Ośmiokąt i trójkąt tą samą funkcją, która rysowała matrioszkę. Kto zdąży, gwiazdę na okno tą samą funkcją.
+
+### Cele
+
+**Dziecko potrafi.** Zmienia liczby w dwóch pierwszych parach i otrzymuje inną figurę, funkcji nie rusza.
+
+**Nowe.**
+- Skręt też pamięta liczbę: Prawo bez liczby powtarza poprzedni skręt w prawo.
+
+### Materiały
+
+Dwa arkusze A4 na grupę, arkusz w kratkę 1 cm; dla tych, którzy skończą szybciej, jeszcze arkusz A4 na sześciokąt i arkusz A3 na gwiazdę.
+
+Żetony:
+- Naprzód i Prawo, po dwa;
+- Funkcja, × 7, × 2, × 5;
+- liczby 60, 45, 100, 120; dla tych, którzy skończą szybciej, 50, 150, 135.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Pokazać ośmiokąt i trójkąt z 3.3. „Dziś rysuje je funkcja matrioszki: Naprzód, Prawo”.
+2. Ciało, 3 min. Papuga ze skrętem. Nauczyciel mówi „obróć się o ósmą część obrotu”, potem „obróć się”, „obróć się”: papuga za każdym razem obraca się o ósmą część obrotu.
+3. Przewidywanie, 7 min. Nad każdym żetonem bez liczby podpisać jego liczbę. Zakład: ile boków narysuje robot? Dlaczego w ośmiokącie jest Funkcja × 7, a nie × 8?
+4. Robot, 20 min. Ośmiokąt. Potem zmienić trzy żetony: 60 na 100, 45 na 120, × 7 na × 2. Wyszedł trójkąt. Potem „Znajdź błąd”.
+5. Pokaz, 7 min. Do zeszytu: „Pierwsze pary wyznaczają długość i skręt. Funkcja je powtarza”. Arkusze na podłogę: wszystkie grupy mają jedną funkcję, a figury są różne. Potem arkusze idą na wystawę, gwiazdę dzieci, które skończyły szybciej, zabierają do domu.
+
+### Program
+
+Każda figura na osobnym arkuszu A4, arkusz krótszym bokiem do siebie. Start jak w 3.3: 4 cm od lewej i 7 cm od dolnej krawędzi, patrzy w górę.
+#### Ośmiokąt
+
+Pilot: górny rząd Naprzód 60, Prawo 45, Funkcja × 7. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Trójkąt
+
+Pilot: górny rząd Naprzód 100, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Ośmiokąt o boku 60 mm, 145 × 145 mm. Pierwszy bok i pierwszy skręt rysuje górny rząd, funkcja jeszcze 7 razy jedzie o 60 i skręca o 45. Trójkąt o boku 100 mm, 87 × 100 mm: górny rząd i jeszcze 2 wywołania. Obie figury kończą się na starcie, robot patrzy w górę.
+
+### Znajdź błąd
+
+Ola zapomniała liczby 45. Przed uruchomieniem wyłącz i włącz pilot. Wyszedł kwadrat 6 × 6 cm, robot obszedł go dwa razy. Dlaczego? (Przed tą parą w programie nie było Prawo z liczbą. Prawo bez liczby skręciło o ćwierć obrotu (90), jak po włączeniu.)
+
+Pilot: górny rząd Naprzód 60, Prawo, Funkcja × 7. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Sześciokąt o boku 50 tą samą funkcją. Jakie liczby i jakie powtórzenie? (Naprzód 50, Prawo 60, Funkcja × 5, 87 × 100 mm.)
+
+Pilot: górny rząd Naprzód 50, Prawo 60, Funkcja × 5. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Gwiazda z 2.3 tą samą funkcją. Start jak w 2.3: arkusz A3, 10 cm od lewej i 10 cm od górnej krawędzi, patrzy w prawo. Gwiazda 150 × 150 mm, dzieci zabierają ją do domu.
+
+Pilot: górny rząd Naprzód 150, Prawo 135, Funkcja × 7. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 6.3. Cyfry pamięci: 5 i 2
+
+**Rysujemy.** Cyfry 5 (czyli też litera S) i 2, wąskie 5 × 10 cm. Każda na osobnym arkuszu.
+
+### Cele
+
+**Dziecko potrafi.** Pokazuje, skąd żeton bez liczby w górnym rzędzie bierze liczbę; otrzymuje 2 z 5, zamieniając miejscami wszystkie Lewo i Prawo.
+
+**Nowe.**
+- Żeton bez liczby w górnym rzędzie bierze liczbę, którą zostawiła funkcja.
+
+### Materiały
+
+Arkusz w kratkę 1 cm, jeden na dziecko (cyfrę rysuje się w wąskiej ramce 50 × 100), lusterko co najmniej 10 cm.
+
+Żetony:
+- Naprzód (4), Prawo (2), Lewo (2);
+- Funkcja, × 2;
+- liczba 50.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Pokazać 5 i 2 obok siebie oraz lusterko. „Jeden program rysuje 5. Zamienimy skręty, wyjdzie 2”.
+2. Ciało, 3 min. Lustro w parach: jedno dziecko robi ruch, drugie powtarza go jak odbicie.
+3. Przewidywanie, 7 min. Narysować 5 na arkuszu. Podpowiedź w jednym zdaniu: „Naprzód pamięta 50”. Zakład: jak długa jest środkowa kreska?
+4. Robot, 20 min. 5. Potem zamienić miejscami wszystkie Lewo i Prawo, start w lewym górnym rogu: 2. Każde dziecko rysuje 5 albo 2 na swoim arkuszu, role po kolei. Potem „Znajdź błąd”.
+5. Pokaz, 7 min. Lusterko pionowo przy prawej krawędzi 5: widać w nim 2. Do zeszytu: „Bez liczby Naprzód bierze liczbę, którą zostawiła funkcja”.
+
+### Program
+
+#### 5
+
+Start: prawy górny róg cyfry, patrzy w lewo.
+
+Pilot: górny rząd Funkcja × 2, Naprzód, Prawo, Naprzód, Prawo, Naprzód. Dolny rząd: Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Start: lewy górny róg cyfry, patrzy w prawo.
+
+Pilot: górny rząd Funkcja × 2, Naprzód, Lewo, Naprzód, Lewo, Naprzód. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Funkcja dwa razy rysuje 50 i skręca: górna kreska i górna pionowa kreska 5. Trzy Naprzód bez liczby w górnym rzędzie jadą po 50: środkowa kreska, dolna pionowa kreska, dolna kreska. Cyfra 50 × 100 mm. 5 kończy się w lewym dolnym rogu, robot patrzy w lewo. 2 kończy się w prawym dolnym rogu, robot patrzy w prawo. Środkowa kreska ma 5 cm.
+
+### Znajdź błąd
+
+Wania robił 2 i zamienił Lewo i Prawo tylko w dolnym rzędzie. Wyszedł kwadrat 5 × 5 cm. O czym zapomniał? (O zamianie skrętów także w górnym rzędzie.) Start jak w 2.
+
+Pilot: górny rząd Funkcja × 2, Naprzód, Prawo, Naprzód, Prawo, Naprzód. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Duże S: w funkcji Naprzód 100 zamiast Naprzód 50. Zakład: jakiej wielkości wyjdzie? (10 × 20 cm, dwa razy większe. Jedna liczba zmieniła całą cyfrę.) Arkusz A4.
+
+Pilot: górny rząd Funkcja × 2, Naprzód, Prawo, Naprzód, Prawo, Naprzód. Dolny rząd: Naprzód 100, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

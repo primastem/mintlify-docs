@@ -1,0 +1,291 @@
+---
+title: "Capitolo 4. Trovare gli errori passo dopo passo"
+description: "Libro 2. Attività 4.1 e 4.2."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/book-2.pdf)
+
+Compito del capitolo: un'officina di riparazione. Un disegno è venuto con un difetto. L'officina trova la coppia che l'ha rovinato e cambia una tessera.
+
+Nel Libro 1 i bambini cercavano un comando sbagliato, mancante o in più. Qui ci sono tre nuovi tipi di errore: numero sbagliato, angolo sbagliato, lato sbagliato della rotazione.
+
+La [Scheda dei passi del debug](/it/book-2/card-protocol) resta sul tavolo di ogni gruppo fino alla fine del corso:
+1. Prevedi: disegna a matita cosa deve venire fuori.
+2. Avvia.
+3. Confronta il disegno del robot con la previsione.
+4. Trova la prima coppia dopo la quale il robot ha sbagliato strada.
+5. Cambia una tessera e avvia di nuovo.
+
+## Attività 4.1. La prima coppia sbagliata
+
+**Disegniamo.** La cifra 4 riparata.
+
+### Obiettivi
+
+**Il bambino sa.** Seguire i passi del debug e dire il numero della prima coppia sbagliata.
+
+**Novità.**
+- I cinque passi del debug.
+
+### Materiali
+
+Scheda dei passi del debug, foglio con griglia da 1 cm con cornice 100 × 100, un foglio A3 per il disegno difettoso e due fogli A4 per gruppo, matita, righello.
+
+Tessere: Avanti (3), Indietro (2, la seconda per "Trova l'errore"), Sinistra, Destra (2); numeri 100 (2), 40, 60. Per il compito personale le tessere della lettera del capitolo 1, per chi finisce prima Funzione, × 3, × 4.
+
+### Da stampare
+
+- [Scheda dei passi del debug](/it/book-2/card-protocol), una per gruppo.
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante mostra la cifra 4 della 1.3 e accanto il disegno difettoso: "Un cliente ci ha portato questo. Oggi lo ripariamo."
+2. Corpo, 3 min, facoltativo. L'insegnante fa il robot e percorre la 4 corretta seguendo il programma alla lavagna. Dopo la terza coppia la classe dice dove guarda.
+3. Prevedi, 7 min. Passo 1 del debug: disegnare la 4 corretta sul foglio con griglia. Ipotesi: a quale coppia il robot sbaglierà strada?
+4. Robot, 20 min. Passi 2–5 sul programma con un errore. Il Controllore segue la previsione con il dito e dice "stop", il Programmatore dice quale coppia lampeggia. Se resta tempo, compito personale: il gruppo cambia una tessera nella sua lettera del capitolo 1 (sostituisce Sinistra con Destra, un numero di lunghezza con un altro o una ripetizione con un'altra) e la dà ai vicini insieme al disegno della lettera corretta. I vicini la riparano seguendo i passi del debug.
+5. Mostra, 7 min. Nel quaderno: "Cerco la prima coppia sbagliata. Cambio una tessera." Le 4 riparate sul pavimento, poi a casa.
+
+### Programma con un errore
+
+Deve essere un 4. Partenza: angolo in alto a destra della cornice, il robot guarda in basso.
+
+Pulsantiera: riga in alto Avanti 100, Indietro 40, Sinistra, Avanti 100, Destra, Avanti 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Programma corretto
+
+Stessa partenza.
+
+Pulsantiera: riga in alto Avanti 100, Indietro 40, Destra, Avanti 100, Destra, Avanti 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+La prima coppia sbagliata è la terza: Sinistra al posto di Destra. Da sola non disegna niente, ma lì il robot gira dalla parte sbagliata, e si vede. La traversa è andata a destra dell'asta, la stanghetta è scesa in basso: è venuto fuori un uncino 100 × 120 mm. Dopo la riparazione la cifra è 100 × 100, il robot sta sull'estremità alta della stanghetta sinistra e guarda in alto.
+
+### Trova l'errore
+
+Petya ha visto che alla quarta coppia la traversa andava dalla parte sbagliata, e lì ha sostituito Avanti 100 con Indietro 100. Cosa è venuto fuori? (La traversa è andata a sinistra, come deve, ma la stanghetta è scesa in basso: il robot guarda ancora a destra, la rotazione è rimasta sbagliata. Bisogna riparare la prima coppia sbagliata, la terza.)
+
+Pulsantiera: riga in alto Avanti 100, Indietro 40, Sinistra, Indietro 100, Destra, Avanti 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Deve essere una C, ma è venuta fuori una O. Partenza: angolo in alto a destra della cornice, il robot guarda a sinistra. Quanti lati ci sono in più? Quale tessera ne è responsabile? (Un lato in più. È responsabile la ripetizione nella prima coppia: serve Funzione × 3. È un numero sbagliato, lo stesso tipo di errore che ripariamo nella 4.2.)
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 4.2. Officina di riparazione
+
+**Disegniamo.** Il riccio, la stella e la lettera L riparati.
+
+### Obiettivi
+
+**Il bambino sa.** Dire il tipo di errore (numero, angolo, lato) e ripararlo con una tessera.
+
+**Novità.**
+- Tre tipi di errore: numero, angolo, lato. Qui numero vuol dire quanto: quante volte ripetere o quanti millimetri percorrere.
+
+### Materiali
+
+Scheda dei passi del debug, due fogli A3 (riccio e stella) e un foglio A4 (L) per gruppo, foglio con griglia da 1 cm, matita, simulatore alla lavagna.
+
+Tessere: Funzione; × 4, × 8, × 6; Avanti (2), Indietro, Sinistra, Destra; numeri 100 (2), 45, 90, 135, 150.
+
+### Da stampare
+
+- [Scheda dei passi del debug](/it/book-2/card-protocol), una per gruppo.
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante apre nel simulatore tre ordini difettosi: mezzo riccio, un quadrato al posto della stella, una L specchiata. "L'officina è aperta. Ripariamo tutto entro la fine della lezione." Senza proiettore, mostri i tre disegni difettosi del libro.
+2. Corpo, 3 min, facoltativo. Tutti si alzano e fanno quattro ottavi di giro sul posto. Dove guardiamo? (All'indietro.) E dopo otto?
+3. Prevedi, 7 min. Passo 1 del debug per ogni ordine: quale disegno deve venire fuori? Trovare la prima coppia sbagliata e il tipo di errore. Ipotesi: quale dei tre ordini verrà riparato per primo?
+4. Robot, 20 min. Il gruppo mette sulla pulsantiera il programma dell'ordine, cambia una tessera e avvia. Il difetto il cliente l'ha già mostrato nel simulatore, quindi ogni ordine si avvia una sola volta, già riparato. Il Misuratore scrive sul retro del foglio: numero della coppia, tipo di errore, cosa è stato cambiato.
+5. Mostra, 7 min. Nel quaderno: "Tre tipi di errore: numero, angolo, lato." I tre disegni sul pavimento, poi a casa.
+
+### Programmi con un errore
+
+#### Deve essere un riccio
+
+Partenza: centro del foglio A3, il robot guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Deve essere una stella
+
+Partenza come nella 2.3: foglio A3, a 10 cm dal bordo sinistro e a 10 cm dal bordo superiore, il robot guarda a destra.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 150, Destra 90.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Deve essere una L
+
+Partenza: angolo in alto a sinistra della cornice, il robot guarda in basso.
+
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Programmi corretti
+
+#### Riccio
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stella
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 150, Destra 135.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Pulsantiera: riga in alto Avanti 100, Sinistra, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Riccio: prima coppia, × 4 al posto di × 8, numero sbagliato. Sono venuti fuori quattro raggi da una parte sola, 100 × 171 mm, dopo la riparazione 200 × 200. Stella: seconda coppia della riga in basso, 90 al posto di 135, angolo sbagliato. È venuto fuori un quadrato 150 × 150, il robot l'ha percorso due volte. L: seconda coppia, Destra al posto di Sinistra, lato sbagliato. È venuta fuori una L specchiata, con il tratto a sinistra dell'asta.
+
+### Trova l'errore
+
+Kirill riparava il riccio e ha sostituito Destra 45 con Destra 90, ma ha lasciato × 4. Cosa è venuto fuori? (Una croce di quattro raggi, 200 × 200 mm. Il disegno è intero, ma non è un riccio. La coppia sbagliata era la prima, e Kirill ne ha cambiata un'altra.)
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Indietro 100, Destra 90.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un ordine per i vicini. Prendete il programma del riccio, della stella o di un poligono dei capitoli 2–3 e cambiate una tessera: la ripetizione o il numero della rotazione. Disegnate su carta cosa deve venire fuori e date il foglio ai vicini. Esempio: il riccio con Funzione × 6 al posto di × 8. Vengono fuori sei raggi su otto, 171 × 200 mm.
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Prossima attività: [Verifica 1](/it/book-2/test-1).

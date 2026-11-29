@@ -1,0 +1,293 @@
+---
+title: "Capítulo 2. Giros"
+description: "Libro 2. Actividades 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
+
+La tarea del capítulo: la letra M, un erizo sol y una estrella para la ventana.
+
+Todavía no introduzca la palabra «grado». Diga «cuarto de vuelta», «media vuelta», «octavo de vuelta», «vuelta completa». Los números 90, 180, 45, 135 son nombres de giros. Si un niño pregunta qué son estos números, la respuesta es: son grados, una vuelta completa son 360, y el Libro 3 lo explica en detalle.
+
+Antes del capítulo, calibre los robots: de la calibración dependen 45 y 135 (introducción, «Antes de la primera clase»).
+
+## Actividad 2.1. Media vuelta: la letra M
+
+**Dibujamos.** La letra M con dos arcos.
+
+### Objetivos
+
+**El niño sabe.** Da la vuelta al robot con la pareja Izquierda 180 y dibuja la M con dos llamadas a la misma función.
+
+**Novedad.**
+- 180 es media vuelta: el robot mira hacia el lado contrario.
+- Una función se puede llamar dos veces.
+
+### Materiales
+
+Una hoja A4 por niño, una hoja cuadriculada de 1 cm con marco 100 × 100, lápiz, regla.
+
+Fichas: Función (2); Adelante (3), Derecha (2), Izquierda; números 100 (2), 50, 180.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Reparta hojas y kits. Muestre una M terminada: «Hoy dibujamos esto».
+2. Cuerpo, 3 min, opcional. Poneos de cara a la pizarra. Media vuelta a la derecha: ¿hacia dónde miráis? Otra vez de cara a la pizarra. Media vuelta a la izquierda: ¿hacia dónde miráis ahora? (Hacia el mismo lado, de espaldas a la pizarra.)
+3. Predice, 7 min. En la hoja cuadriculada, dibuje el calentamiento y un arco de la función: 10 cuadros hacia arriba, 5 a la derecha, 10 hacia abajo. Apuesta: ¿hacia dónde mira el robot después del calentamiento? ¿Cuántos palitos tendrá la M?
+4. Robot, 20 min. El calentamiento en el reverso de la hoja, luego la M en el anverso. Tarea propia: cada niño dibuja su M en su hoja, los roles van rotando.
+5. Muestra, 7 min. Regla para el cuaderno: «Media vuelta es 180. Una función se puede llamar dos veces». Ponga las letras en el suelo. Cada niño se lleva su M: M de mamá, Mom o Mum.
+
+### Programas
+
+#### Calentamiento
+
+Salida: centro del borde inferior de la hoja, mira hacia arriba.
+
+Tablero: fila superior Adelante 100, Izquierda 180, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Salida: esquina inferior izquierda del marco, mira hacia arriba. En la M coloque Izquierda 180, no Derecha 180: en la función hay Derecha sin número, y con Derecha 180 la M no sale (el porqué lo descubren los niños en el capítulo 6).
+
+Tablero: fila superior Función, Izquierda 180, Función. Fila inferior: Adelante 100, Derecha, Adelante 50, Derecha, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Calentamiento: una línea de 100 mm, el robot ha vuelto a la salida y mira hacia abajo. M de 100 × 100 mm con tres palitos: la función dibuja un arco de 50 de ancho, Izquierda 180 gira el robot hacia arriba, la segunda llamada dibuja el segundo arco. El robot recorre dos veces el palito del medio. Meta en la esquina inferior derecha, el robot mira hacia abajo.
+
+### Encuentra el error
+
+Misha quitó la pareja Izquierda 180: en la fila superior, Función, Función. ¿Qué salió? (Un rectángulo alto de 50 × 200 mm, como una puerta. La segunda llamada fue hacia abajo, por debajo del primer arco. El robot ha vuelto a la salida y mira hacia arriba.)
+
+Tablero: fila superior Función, Función. Fila inferior: Adelante 100, Derecha, Adelante 50, Derecha, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+¿Cuántos milímetros recorrió el robot al dibujar la M, y cuánta línea quedó en la hoja? (Recorrió 500 mm, hay 400 mm de línea: el palito del medio lo recorrió dos veces.)
+
+## Actividad 2.2. Octavo de vuelta: el erizo sol
+
+**Dibujamos.** Un erizo sol con una foto o un dibujo de la familia en el centro.
+
+### Objetivos
+
+**El niño sabe.** Llama a 45 octavo de vuelta y busca la repetición con la que el erizo se cierra.
+
+**Novedad.**
+- 45 es un octavo de vuelta, la mitad de un cuarto de vuelta.
+- La repetición se ajusta hasta que la figura se cierra.
+
+### Materiales
+
+Una hoja A3 (A2 para los que terminan antes), hoja cuadriculada de 1 cm, regla, transportador para comparar (no leemos la escala), foto o dibujo de la familia, pegamento.
+
+Fichas: Función; × 8, × 4 y la repetición de la apuesta (en el kit hay × 2–× 12); Adelante, Atrás, Derecha; números 100 (2), 45, 90, 150.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Reparta hojas y kits, marque la cruz de salida en el centro de la hoja. Muestre un erizo terminado.
+2. Cuerpo, 3 min, opcional. Girad un cuarto de vuelta y luego medio cuarto. ¿Cuántos octavos de vuelta hacen falta para volver a mirar a la pizarra?
+3. Predice, 7 min. La función dibuja un rayo y gira un octavo de vuelta. En la hoja cuadriculada, dibuje con la regla los dos primeros rayos de 10 cm. Apuesta: ¿cuántas veces hay que repetir para que el erizo se cierre?
+4. Robot, 20 min. El erizo con la repetición de la apuesta. Si la apuesta no es 8, ejecútelo otra vez con × 8. Cuenten los rayos. Quienes acertaron 8 a la primera pasan a la tarea propia y a «Para los que terminan antes». Tarea propia: un erizo de cuatro rayos.
+5. Muestra, 7 min. Regla para el cuaderno: «8 octavos de vuelta son 4 cuartos de vuelta, son una vuelta completa». En el centro del erizo, pegue una foto o dibuje a la familia; se puede hacer en casa.
+
+### Programas
+
+#### Erizo
+
+Salida: centro de la hoja, mira hacia arriba.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tarea propia
+
+Salida: centro de la hoja, mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Atrás 100, Derecha 90.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+8 repeticiones, 8 rayos de 100 mm, un erizo de 200 × 200 mm. El robot está en el centro y mira hacia arriba. Cuatro rayos: una cruz de 200 × 200 mm, Derecha 90 gira un cuarto de vuelta.
+
+### Encuentra el error
+
+En la fila superior, Función × 6. ¿Qué salió? (Seis rayos: faltan el rayo hacia la izquierda y el rayo hacia arriba a la izquierda. El robot está en el centro y mira a la izquierda.)
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un erizo con rayos de 150 mm en una hoja A2. Atrás sin número retrocede 150. Antes de ejecutar, apague y encienda el tablero. Erizo de 300 × 300 mm.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Atrás, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 2.3. Estrella
+
+**Dibujamos.** Una estrella de ocho puntas de 15 cm para la ventana o para el abeto.
+
+### Objetivos
+
+**El niño sabe.** Suma un cuarto y un octavo de vuelta en un giro de 135 y dibuja una estrella.
+
+**Novedad.**
+- 135 es un cuarto y un octavo de vuelta: 90 + 45.
+
+### Materiales
+
+Una hoja A3 por niño, hoja cuadriculada de 1 cm, regla, tijeras e hilo (en «Muestra» o en casa).
+
+Fichas: Función; × 8, × 4; Adelante, Derecha; números 150, 135, 100.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Reparta hojas y kits. Muestre una estrella terminada en la ventana.
+2. Cuerpo, 3 min, opcional. Un cuarto de vuelta a la derecha y luego un octavo. Los niños muestran con la mano hacia dónde miraban al principio y hacia dónde miran ahora: eso es 135.
+3. Predice, 7 min. En la hoja cuadriculada, dibuje con la regla las dos primeras líneas: 15 cm a la derecha, un giro de un cuarto y un octavo, otros 15 cm. Apuesta: ¿cuántas puntas tendrá la estrella?
+4. Robot, 20 min. La estrella. Cada niño dibuja su estrella, los roles van rotando. Si falta tiempo, los demás dibujan la estrella de 100 de «Para los que terminan antes».
+5. Muestra, 7 min. Regla para el cuaderno: «135 son 90 y 45». Recorte la estrella por el borde exterior y pase un hilo. Se puede hacer en casa.
+
+### Programa
+
+Salida: a 10 cm del borde izquierdo y a 10 cm del borde superior de la hoja, mira a la derecha.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Una estrella de 8 puntas, 150 × 150 mm. El robot ha vuelto a la salida y mira a la derecha.
+
+### Encuentra el error
+
+En la fila superior, Función × 4. ¿Qué salió? (Media estrella: cuatro líneas, las puntas no se cierran. El robot mira a la izquierda.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 150, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una estrella más pequeña, para el abeto. Estrella de 100 × 100 mm.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

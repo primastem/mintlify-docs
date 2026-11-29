@@ -1,0 +1,80 @@
+---
+title: "Antwoorden bij toets 2"
+description: "Boek 2, antwoorden voor de leraar."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/test-2-key.pdf)
+
+Voor de leraar. De afbeeldingen komen uit de simulator: het programma op de bediening en wat de robot tekent. De link start hetzelfde programma.
+
+### Opdracht 1
+
+Bediening: bovenste rij Vooruit 60, Rechts 120, Functie × 2. Onderste rij: Vooruit, Rechts. Vooruit zonder getal rijdt 60, Rechts zonder getal draait 120. Driehoek met zijde 60 mm, tekening 52 × 60 mm. De robot staat op de start en kijkt naar boven.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 2
+
+Vóór de aanroep: aan het begin van de tand, kijkt naar rechts. Na de aanroep: 40 mm lager dan vóór de aanroep, kijkt naar rechts. Na de derde aanroep staat de robot 120 mm onder de start, kijkt naar rechts. Kam met drie tanden, 100 × 120 mm.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 3
+
+Bediening: bovenste rij Vooruit 100, Links, Vooruit 100, Links, Vooruit 50. Start: linkerbovenhoek van het kader, de robot kijkt naar beneden. Alle Rechts zijn Links geworden, de start is naar een andere hoek gegaan.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 4
+
+Het eerste foute dubbele vakje is nummer 2: er ligt Links, het moet Rechts zijn. Foute kant van de draai. De dwarsbalk ging 100 mm naar links uit het kader, de tweede stijl steekt 20 mm boven het kader uit. De verbeterde H eindigt op de rechterstijl, de robot kijkt naar boven.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Beoordeling
+
+Beoordeel elke opdracht op drie niveaus, zoals in de tabel "Het kind kan" in [Bijlage. Overzicht van de cursus en materiaal](/nl/book-2/appendix):
+
+- **zelf**: goed opgelost zonder hint;
+- **met een hint**: goed opgelost na één vraag van de leraar;
+- **met hulp**: samen met de leraar opgelost.
+
+Tel ook een ander programma mee als het goed is. Controleer het in de simulator.

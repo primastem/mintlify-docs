@@ -1,0 +1,261 @@
+---
+title: "Capítulo 0. Puente: el robot coge un rotulador"
+description: "Libro 2. Actividades 0.0, 0.1 y 0.2."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
+
+La tarea del capítulo para los niños: enseñar al robot a dibujar un marco del tamaño necesario.
+
+## Actividad 0.0. Para una clase sin el Libro 1 (opcional, 20 minutos)
+
+**Dibujamos.** Todavía nada: el robot se mueve por el mapa sin rotulador.
+
+### Objetivos
+
+**El niño sabe.** Coloca fichas en las parejas, pone en marcha el robot y dice dónde se parará.
+
+### Materiales
+
+Un mapa con casillas de 15 cm del Libro 1; si no hay mapa, marque casillas de 15 cm en el suelo con cinta de pintor (Libro 1, «Qué mapas sirven»).
+
+Fichas:
+- Adelante (2), Derecha, Izquierda.
+
+### Desarrollo de la actividad
+
+1. 5 min. El profesor muestra el tablero: la fila superior tiene 6 parejas, la ficha se coloca en una pareja y el tablero dice su nombre. ▶ pone en marcha el programa, una segunda pulsación de ▶ detiene el robot.
+2. 10 min. El robot está en una esquina del mapa. El programa es Adelante, Derecha, Adelante. Por turnos, cada niño cambia una ficha y predice dónde se parará el robot.
+3. 5 min. Roles en el grupo: Programador, Revisor, Operador, Medidor. Una ejecución de prueba con cambio de roles.
+
+### Programa
+
+Salida: una esquina del mapa, el robot mira a lo largo del borde.
+
+Tablero: fila superior Adelante, Derecha, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-0-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Camino del robot">
+    <img src="../../images/book-2/lessons/b2-0-0-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+El robot avanza una casilla, gira a la derecha y avanza otra casilla.
+
+Para una clase que ya hizo el Libro 1, estos 20 minutos sirven de calentamiento antes de la 0.1.
+
+## Actividad 0.1. El robot dibuja
+
+**Dibujamos.** Una ventanita: un cuadrado de 15 cm; dentro, el niño se dibuja a sí mismo.
+
+### Objetivos
+
+**El niño sabe.** Coloca el robot con el rotulador sobre el centro de la cruz y la nariz en la dirección de la flecha; mide la línea del robot: 150 mm = 15 cm.
+
+**Novedad.**
+- Sobre el centro de la cruz va el rotulador, no una rueda.
+- Adelante sin número avanza 150 mm.
+
+### Materiales
+
+Una hoja A3 por grupo, una hoja cuadriculada de 1 cm por niño, rotulador, lápiz, regla, cinta adhesiva.
+
+Fichas:
+- las coloca el profesor: Función, × 4;
+- las colocan los niños: Adelante (2), Derecha;
+- para los que terminan antes: Izquierda.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+- [Tarjeta de roles](/es/book-2/card-roles), una por grupo.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre una ventanita terminada: «El robot dibujará la ventanita y vosotros os dibujaréis dentro». Pegue las hojas por las esquinas con cinta adhesiva.
+2. Cuerpo, 3 min. Un niño hace de robot y recorre un cuadrado: «Adelante, Derecha» cuatro veces. La clase cuenta los giros.
+3. Predice, 7 min. En la hoja cuadriculada, marque la cruz de salida a 3 cm del borde izquierdo y a 6 cm del inferior, con la flecha hacia arriba. Dibuje a lápiz la esquina: 15 cuadros hacia arriba, 15 hacia la derecha. Apuesta: ¿qué longitud tendrá la línea?
+4. Robot, 20 min. El profesor muestra la primera ejecución con un solo kit. El grupo ejecuta la línea y luego la esquina en la hoja A3 desde la misma salida: la esquina cae sobre la línea. Después cada niño ejecuta la ventanita en su hoja cuadriculada: el cuadrado pasa por la esquina dibujada.
+5. Muestra, 7 min. Mida la línea. Regla para el cuaderno: «Adelante sin número avanza 150 mm». Dentro de la ventanita, cada niño se dibuja a sí mismo y se lleva la ventanita a casa.
+
+### Programas
+
+Hoja A3 con el lado largo hacia el niño. Salida: centro de la hoja, a 6 cm del borde inferior, el robot mira hacia arriba.
+#### Línea
+
+Tablero: fila superior Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Esquina
+
+Tablero: fila superior Adelante, Derecha, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ventanita, en la hoja cuadriculada
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Línea de 150 mm hacia arriba. Esquina: 150 hacia arriba y 150 hacia la derecha. Ventanita: un cuadrado de 150 × 150, el robot ha vuelto a la salida y mira hacia arriba.
+
+### Encuentra el error
+
+A los vecinos les salió la ventanita sin el lado de abajo. ¿Qué hay en la repetición? (× 3: la función se ejecutó tres veces, no cuatro.)
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+En la fila inferior, Adelante, Izquierda en lugar de Adelante, Derecha. ¿Dónde saldrá la ventanita? (A la izquierda de la salida. La cruz se marca a 3 cm del borde derecho de la hoja cuadriculada.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,clef&s=l1047402&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 0.2. Un número en el tablero
+
+**Dibujamos.** Una puerta o un teléfono; el niño añade a mano el pomo o la pantalla.
+
+### Objetivos
+
+**El niño sabe.** Coloca un número en la misma pareja que Adelante y mide los lados del marco en mm y en cm.
+
+**Novedad.**
+- El número en la pareja con un comando son milímetros: 100 mm = 10 cm.
+
+### Materiales
+
+Una hoja cuadriculada de 1 cm por niño, rotulador, lápiz, regla, cinta adhesiva.
+
+Fichas:
+- las coloca el profesor: Función, × 2;
+- las colocan los niños: Adelante (2), Derecha (2);
+- números: 150, 100 (dos), 60, 50, 15.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre una puerta de 10 × 15 cm y un teléfono terminados. «El robot dibuja el marco, el pomo o la pantalla los dibujáis vosotros».
+2. Cuerpo, 3 min. Cada niño muestra 10 cm con los dedos y el compañero lo comprueba con la regla.
+3. Predice, 7 min. Cada niño elige la altura (150 o 100) y el ancho (100, 60 o 50) y dibuja el marco a lápiz en la hoja cuadriculada, 10 mm por cuadro. Apuesta: ¿qué lado es más largo y por cuántos centímetros?
+4. Robot, 20 min. Cada niño coloca sus números en la fila inferior y ejecuta su marco en su hoja cuadriculada. El número va en la misma pareja que Adelante: si un número está solo en una pareja vacía, el tablero lo indica con una luz roja.
+5. Muestra, 7 min. Mida los lados. Regla: «El número junto a Adelante son milímetros. 100 mm son 10 cm». Dibuje el pomo o la pantalla.
+
+### Programa
+
+Puerta. Salida: cruz a 3 cm del borde izquierdo de la hoja cuadriculada y a 6 cm del inferior, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 150, Derecha, Adelante 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n150,crig,cfor.n100,crig&s=l1047402&r=250-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Puerta de 100 × 150 mm (ancho × alto): la función dibuja dos lados y se ejecuta dos veces. El robot ha vuelto a la salida y mira hacia arriba.
+
+### Encuentra el error
+
+Misha quería una puerta de 15 cm de alto y colocó Adelante 15. ¿Qué salió? (Una tira de 1,5 cm por 10 cm: 15 son milímetros.)
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 15, Derecha, Adelante 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n015,crig,cfor.n100,crig&s=l1047402&r=250-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Intercambia 150 y 100. ¿Qué saldrá? (La misma puerta tumbada: 150 mm de ancho, 100 de alto.)
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Derecha, Adelante 150, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n150,crig&s=l1047402&r=225-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>

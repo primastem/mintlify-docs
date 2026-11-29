@@ -1,0 +1,291 @@
+---
+title: "Capítulo 4. Buscar el error paso a paso"
+description: "Libro 2. Actividades 4.1 y 4.2."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
+
+Tarea del capítulo: un taller de reparaciones. Un dibujo salió defectuoso. El taller encuentra la pareja que lo estropeó y cambia una ficha.
+
+En el Libro 1 los niños buscaban un comando incorrecto, que faltaba o que sobraba. Aquí hay tres tipos nuevos de errores: número incorrecto, ángulo incorrecto, lado incorrecto del giro.
+
+La [Tarjeta de pasos para buscar el error](/es/book-2/card-protocol) está en la mesa de cada grupo hasta el final del curso:
+1. Predice: dibuja a lápiz lo que debe salir.
+2. Ejecuta.
+3. Compara el dibujo del robot con la predicción.
+4. Encuentra la primera pareja a partir de la cual el robot fue mal.
+5. Cambia una ficha y ejecuta de nuevo.
+
+## Actividad 4.1. La primera pareja incorrecta
+
+**Dibujamos.** El 4 corregido.
+
+### Objetivos
+
+**El niño sabe.** Sigue los pasos para buscar el error y dice el número de la primera pareja incorrecta.
+
+**Novedad.**
+- Los cinco pasos para buscar el error.
+
+### Materiales
+
+Tarjeta de pasos para buscar el error, hoja cuadriculada de 1 cm con marco 100 × 100, una hoja A3 para el dibujo defectuoso y dos hojas A4 por grupo, lápiz, regla.
+
+Fichas: Adelante (3), Atrás (2, la segunda para «Encuentra el error»), Izquierda, Derecha (2); números 100 (2), 40, 60. Para la tarea propia, las fichas de una letra del capítulo 1; para los que terminan antes, Función, × 3, × 4.
+
+### Para imprimir
+
+- [Tarjeta de pasos para buscar el error](/es/book-2/card-protocol), una por grupo.
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra el 4 de 1.3 y al lado el dibujo defectuoso: «Un cliente nos trajo esto. Hoy lo arreglamos».
+2. Cuerpo, 3 min, opcional. El profesor hace de robot y recorre el 4 correcto según el programa de la pizarra. Después de la tercera pareja, la clase dice hacia dónde mira.
+3. Predice, 7 min. Paso 1 de la tarjeta: dibujar el 4 correcto en la hoja cuadriculada. Apuesta: ¿en qué pareja irá mal el robot?
+4. Robot, 20 min. Pasos 2–5 con el programa con un error. El Revisor sigue la predicción con el dedo y dice «alto», el Programador nombra la pareja que parpadea. Si queda tiempo, tarea propia: el grupo cambia una ficha en su letra del capítulo 1 (Izquierda por Derecha, un número de longitud por otro o una repetición por otra) y la da a los vecinos junto con el dibujo de la letra correcta. Los vecinos la arreglan con los pasos para buscar el error.
+5. Muestra, 7 min. En el cuaderno: «Busco la primera pareja incorrecta. Cambio una ficha». Los 4 corregidos van al suelo y luego a casa.
+
+### Programa con un error
+
+Debe salir un 4. Salida: esquina superior derecha del marco, el robot mira hacia abajo.
+
+Tablero: fila superior Adelante 100, Atrás 40, Izquierda, Adelante 100, Derecha, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Programa corregido
+
+La misma salida.
+
+Tablero: fila superior Adelante 100, Atrás 40, Derecha, Adelante 100, Derecha, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La primera pareja incorrecta es la tercera: Izquierda en lugar de Derecha. Ella sola no dibuja nada, pero en ella el robot gira hacia el lado equivocado, y eso se ve. El travesaño se fue a la derecha del palo vertical y el palito bajó: salió un gancho de 100 × 120 mm. Después de la reparación la cifra mide 100 × 100, el robot está en el extremo superior del palito izquierdo y mira hacia arriba.
+
+### Encuentra el error
+
+Petia vio que el travesaño se fue por mal camino en la cuarta pareja y cambió en ella Adelante 100 por Atrás 100. ¿Qué salió? (El travesaño quedó a la izquierda, como debe, pero el palito bajó: el robot sigue mirando a la derecha, el giro sigue mal. Hay que arreglar la primera pareja incorrecta, la tercera.)
+
+Tablero: fila superior Adelante 100, Atrás 40, Izquierda, Atrás 100, Derecha, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Debía salir una C y salió una O. Salida: esquina superior derecha del marco, el robot mira a la izquierda. ¿Cuántos lados sobran? ¿Qué ficha es la responsable? (Sobra un lado. La responsable es la repetición de la primera pareja: hace falta Función × 3. Es un número incorrecto, el mismo error de número que arreglamos en 4.2.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 4.2. Taller de reparaciones
+
+**Dibujamos.** El erizo, la estrella y la letra L arreglados.
+
+### Objetivos
+
+**El niño sabe.** Dice el tipo de error (número, ángulo, lado) y lo arregla con una ficha.
+
+**Novedad.**
+- Tres tipos de errores: número, ángulo, lado. Aquí número significa cuánto: cuántas veces repetir o cuántos milímetros avanzar.
+
+### Materiales
+
+Tarjeta de pasos para buscar el error, dos hojas A3 (erizo y estrella) y una hoja A4 (L) por grupo, hoja cuadriculada de 1 cm, lápiz, el simulador en la pizarra.
+
+Fichas: Función; × 4, × 8, × 6; Adelante (2), Atrás, Izquierda, Derecha; números 100 (2), 45, 90, 135, 150.
+
+### Para imprimir
+
+- [Tarjeta de pasos para buscar el error](/es/book-2/card-protocol), una por grupo.
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor abre en el simulador tres encargos defectuosos: medio erizo, un cuadrado en lugar de una estrella, una L reflejada. «El taller está abierto. Lo arreglamos todo antes de que acabe la clase». Sin proyector, muestre los tres dibujos defectuosos del libro.
+2. Cuerpo, 3 min, opcional. Todos se levantan y hacen cuatro octavos de vuelta en el sitio. ¿Hacia dónde miramos? (Hacia atrás.) ¿Y con ocho?
+3. Predice, 7 min. Paso 1 de la tarjeta para cada encargo: ¿qué dibujo debe salir? Encontrar la primera pareja incorrecta y el tipo de error. Apuesta: ¿qué encargo de los tres se arreglará antes?
+4. Robot, 20 min. El grupo coloca el programa del encargo, cambia una ficha y lo ejecuta. El cliente ya mostró el defecto en el simulador, por eso cada encargo se ejecuta una sola vez, ya arreglado. El Medidor escribe en el reverso de la hoja: número de pareja, tipo de error, qué se cambió.
+5. Muestra, 7 min. En el cuaderno: «Tres tipos de errores: número, ángulo, lado». Los tres dibujos van al suelo y luego a casa.
+
+### Programas con un error
+
+#### Debe ser un erizo
+
+Salida: centro de la hoja A3, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Debe ser una estrella
+
+Salida como en 2.3: hoja A3, a 10 cm del borde izquierdo y a 10 cm del borde superior, el robot mira a la derecha.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Derecha 90.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Debe ser una L
+
+Salida: esquina superior izquierda del marco, el robot mira hacia abajo.
+
+Tablero: fila superior Adelante 100, Derecha, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Programas corregidos
+
+#### Erizo
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Estrella
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Tablero: fila superior Adelante 100, Izquierda, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Erizo: primera pareja, × 4 en lugar de × 8, número incorrecto. Salieron cuatro rayos hacia un lado, 100 × 171 mm, y después de la reparación 200 × 200. Estrella: segunda pareja de la fila inferior, 90 en lugar de 135, ángulo incorrecto. Salió un cuadrado de 150 × 150 y el robot lo recorrió dos veces. L: segunda pareja, Derecha en lugar de Izquierda, lado incorrecto. Salió una L reflejada, con la barra a la izquierda del palo vertical.
+
+### Encuentra el error
+
+Kirill arreglaba el erizo y cambió Derecha 45 por Derecha 90, pero dejó × 4. ¿Qué salió? (Una cruz de cuatro rayos, 200 × 200 mm. El dibujo está completo, pero no es un erizo. La pareja incorrecta era la primera, y Kirill cambió otra.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Atrás 100, Derecha 90.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un encargo para los vecinos. Tomen el programa del erizo, de la estrella o de un polígono de los capítulos 2–3 y cambien una ficha: la repetición o el número del giro. Dibujen en papel lo que debe salir y dénselo a los vecinos. Ejemplo: el erizo con Función × 6 en lugar de × 8. Saldrán seis rayos de ocho, 171 × 200 mm.
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Siguiente actividad: [Prueba 1](/es/book-2/test-1).

@@ -1,0 +1,80 @@
+---
+title: "Facit till prov 1"
+description: "Bok 2, svar för läraren."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-1-key.pdf)
+
+För läraren. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+
+### Uppgift 1
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 50, Höger, Framåt 100. Det blir en båge på 50 × 100 mm, som halva M: uppåt 100, åt höger 50, nedåt 100. Målet ligger 50 mm till höger om starten, roboten tittar nedåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 2
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 50, Bakåt 100. Start i mitten av nederkanten, roboten tittar uppåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 3
+
+Första felaktiga dubbelcellen är 4: där ligger Vänster, det ska vara Höger. Det är fel håll. Rättat program: övre raden Framåt 100, Höger, Framåt 100, Höger, Framåt 50. Målet ligger på bokstavens vänstra sida, roboten tittar uppåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 4
+
+Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 50, Höger 60. Bara 3 dubbelceller i stället för 12. Sexhörning på 87 × 100 mm, som i 3.3.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Så bedömer du
+
+Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-2/appendix):
+
+- **själv**: löste rätt utan ledtråd;
+- **med ledtråd**: löste rätt efter en fråga från läraren;
+- **med hjälp**: löste tillsammans med läraren.
+
+Räkna också ett annat program som rätt, om det är rätt. Kontrollera det i simulatorn.

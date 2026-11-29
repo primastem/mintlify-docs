@@ -1,0 +1,70 @@
+---
+title: "テスト2"
+description: "ブック2、コースの最後。20分、ロボットなし。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-2/files/test-2.pdf)
+
+コースの最後。20分、ロボットなし。シートの1マスは1 cm。
+
+名前 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ グループ \_\_\_\_\_\_ クラス \_\_\_\_\_\_ 日付 \_\_\_\_\_\_\_\_\_\_
+
+### 問題1. 図形を予測する
+
+コントローラー:上段 前進60、右120、関数 × 2。下段:前進、右。スタート：緑の点、ロボットは上を向く。数値のないチップごとに、その上に、どの数を取るか書いてください。ロボットが描く図形をシートに描き、ゴールを矢印で示してください。
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ここに描く">
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="10 × 10マスの枠で、スタートは下にあるシート" />
+  </Frame>
+</Columns>
+
+### 問題2. 関数の取り決め
+
+コントローラー:上段 関数 × 3。下段:前進100、後退100、右、前進40、左。スタート：枠の左上の角、ロボットは右を向く。取り決めを埋めてください：関数を呼び出す前と後で、ロボットはどこにいて、どちらを向きますか。3回目の呼び出しのあと、ロボットはどこにいますか。
+
+![コントローラー上のプログラム](../../images/book-2/tests/test2-comb-board.svg)
+
+| | ロボットの位置 | 向き |
+|---|---|---|
+| 呼び出しの前 | | |
+| 呼び出しのあと | | |
+| 3回目の呼び出しのあと | | |
+
+### 問題3. 鏡
+
+コントローラー:上段 前進100、右、前進100、右、前進50。ロボットはJを描きました。スタート：右上の角、ロボットは下を向く。鏡に映したJのプログラムを書いてください。空のコントローラーにチップを書き入れます。各ペアは、上にコマンド、その下に数です。空の枠に、鏡に映したJのスタートと矢印を描いてください。
+
+<Columns cols={2}>
+  <Frame caption="ロボットが描いた図形">
+    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="スタートのある枠の中の文字J" />
+  </Frame>
+  <Frame caption="鏡のJのスタートを描く">
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="10 × 10マスの空の枠" />
+  </Frame>
+</Columns>
+
+![空のコントローラー：上段6ペア、下段5ペア](../../images/book-1/attachment4-empty-board.svg)
+
+### 問題4. 最初のまちがったペアを見つける
+
+描きたかったのは文字H。コントローラー:上段 関数、左、前進100、左、関数。下段:前進40、後退100、前進60。スタート：枠の左辺、下から60 mm、ロボットは上を向く。ロボットは別の図形を描きました。最初のまちがったペアはどれですか。代わりに何を置きますか。
+
+<Columns cols={3}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="描きたかった図形">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描いた図形">
+    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![答えを書く行](../../images/book-2/tests/lines-2.svg)

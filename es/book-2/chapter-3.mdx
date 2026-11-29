@@ -1,0 +1,437 @@
+---
+title: "Capítulo 3. Repetición"
+description: "Libro 2. Actividades 3.1–3.4."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
+
+Tarea del capítulo: un sello y un patrón para una postal, polígonos, una peonza y un abeto.
+
+En los capítulos 0–2 la función la daba el libro. Aquí los niños la escriben ellos mismos: pliegan la tira plegable y ponen en la Función la parte que se repite.
+
+Los giros nuevos de 3.3 se nombran igual que en el capítulo 2: 120 es un tercio de vuelta, 60 es un sexto de vuelta.
+
+## Actividad 3.1. El cuadrado no cabe
+
+**Dibujamos.** Un sello para la postal: un cuadrado de 10 cm y dentro, dibujado a mano, un erizo o una estrella del capítulo 2.
+
+### Objetivos
+
+**El niño sabe.** Pliega la tira plegable, pone la parte que se repite en la Función y calcula el perímetro del cuadrado: 4 × 100 = 400 mm.
+
+**Novedad.**
+- La parte que se repite va a la Función. La repetición dice cuántas veces.
+- El perímetro son todos los lados de la figura sumados.
+
+### Materiales
+
+Una hoja A4 por niño, una tira plegable por grupo y una grande para la pizarra (hoja de trabajo), regla, lápices de colores.
+
+Fichas: Función; × 4, × 3; Adelante, Derecha, Izquierda; número 100.
+
+### Para imprimir
+
+- [Tira plegable](/es/book-2/sheet-strip), una por grupo y una grande para la pizarra.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. Muestre el sello terminado.
+2. Cuerpo, 3 min, opcional. Un niño recorre el cuadrado junto a la pizarra. La clase dice a coro «paso, giro» cuatro veces.
+3. Predice, 7 min. En la tira está el cuadrado sin repetición: Adelante 100, Derecha cuatro veces, 8 parejas. La fila superior tiene 6, no cabe. Plegar la tira en acordeón para que las partes iguales queden una sobre otra. Arriba queda Adelante 100, Derecha, y hay cuatro capas: esto es Función × 4.
+4. Robot, 20 min. El Programador coloca la función según la tira, sin ayuda. El Medidor mide los lados. Cada uno dibuja su sello, los roles van rotando.
+5. Muestra, 7 min. Regla para el cuaderno: «La parte que se repite la pongo en la Función. El perímetro son todos los lados juntos». Dibujar dentro del sello un erizo o una estrella, también se puede en casa. Guarde el sello para la postal (7.4).
+
+### Programa
+
+Salida: esquina inferior izquierda del cuadrado, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Un cuadrado de 100 × 100 mm. El robot volvió a la salida y mira hacia arriba. El perímetro es 4 × 100 = 400 mm, es decir, 40 cm.
+
+### Encuentra el error
+
+En la fila superior está Función × 3. ¿Qué salió? (Tres lados, falta el de abajo. El robot está en la esquina inferior derecha y mira a la izquierda.)
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un cuadrado que el robot recorre hacia la izquierda. Salida en la esquina inferior derecha, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 3.2. Un patrón para el marco de la postal
+
+**Dibujamos.** Una escalera para el marco de la postal. Los que terminan antes, un zigzag.
+
+### Objetivos
+
+**El niño sabe.** Encuentra en el patrón la parte que se repite y comprueba que al final de esa parte el robot mira igual que al principio.
+
+**Novedad.**
+- La parte que se repite termina igual que empieza.
+
+### Materiales
+
+Una hoja A3 por grupo, hoja cuadriculada de 1 cm, hoja con flecha de salida en diagonal (para los que terminan antes), lápices de colores.
+
+Fichas: Función; × 4, × 2; Adelante (2), Derecha, Izquierda; números 40, 50, 100 (2).
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+- [Hoja con flecha de salida en diagonal](/es/book-2/sheet-diagonal), para los que terminan antes, A3.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. Muestre la escalera terminada.
+2. Cuerpo, 3 min, opcional. Recorrer en el suelo dos escalones: paso, giro a la derecha, paso, giro a la izquierda. ¿Hacia dónde miran después de un escalón? (Hacia el mismo lado que al principio.)
+3. Predice, 7 min. En la hoja cuadriculada, un escalón: 4 casillas hacia arriba, 5 hacia la derecha. Apuesta: ¿qué altura y qué anchura tendrá una escalera de cuatro escalones? Calcularlo en la hoja: 4 × 40 y 4 × 50.
+4. Robot, 20 min. La escalera, medir la altura y la anchura. Tarea propia: intercambiar 40 y 50. Apuesta: ¿qué altura tendrá ahora?
+5. Muestra, 7 min. Regla para el cuaderno: «La parte que se repite termina igual que empieza». Hay una escalera por grupo y va a la exposición. En 7.4 el robot dibujará la misma escalera en la postal.
+
+### Programas
+
+#### Escalera
+
+Salida: a 6 cm del borde izquierdo y a 6 cm del borde inferior de la hoja, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 40, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n040,crig,cfor.n050,clef&s=l1047402&r=200-380-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tarea propia
+
+La misma salida.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 50, Derecha, Adelante 40, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig,cfor.n040,clef&s=l1047402&r=220-400-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Cuatro escalones, 4 × 50 = 200 mm de ancho y 4 × 40 = 160 mm de alto. El robot está arriba a la derecha y mira hacia arriba, como en la salida. Tarea propia: 160 mm de ancho y 200 mm de alto.
+
+### Encuentra el error
+
+Quitamos la última pareja, Izquierda. ¿Qué salió? (Un cuadrado de 90 × 90 mm, el robot volvió a la salida. Al final de la parte el robot mira a la derecha y no hacia arriba, y cada parte dobla la esquina.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 40, Derecha, Adelante 50.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n040,crig,cfor.n050&s=l1047402&r=255-295-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Zigzag: la misma escalera, de dos escalones de 100, con el robot en diagonal. Salida: sobre la flecha en diagonal de la hoja (la flecha está girada un octavo de vuelta), hoja A3 con el lado largo hacia usted. Un zigzag de dos dientes, 283 × 71 mm.
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Derecha, Adelante 100, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n100,clef&s=l1047402&r=159-335-45&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 3.3. Polígonos
+
+**Dibujamos.** Un octágono, un triángulo y un hexágono.
+
+### Objetivos
+
+**El niño sabe.** Elige el número de repeticiones con el que la figura se cierra y dice que el robot dio una vuelta completa.
+
+**Novedad.**
+- El polígono se cerró: el robot giró una vuelta completa.
+
+Para el profesor: la regla de una vuelta vale para un polígono. La estrella de 2.3 también se cerró, pero el robot giró tres veces: 8 × 135 = 1080. Si los niños preguntan por la estrella, diga: «En la estrella las líneas se cruzan, el robot da más vueltas».
+
+### Materiales
+
+Tres hojas A4 por grupo, hoja cuadriculada de 1 cm, regla, transportador para comparar ángulos.
+
+Fichas: Función; × 8, × 3, × 6, × 5; Adelante, Derecha; números 60, 45, 100, 120, 50.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. Muestre las tres figuras terminadas.
+2. Cuerpo, 3 min, opcional. Ocho octavos de vuelta en el sitio. ¿Vuelven a mirar a la pizarra?
+3. Predice, 7 min. En la hoja cuadriculada, con regla, los dos primeros lados del octágono: 6 cm hacia arriba, un giro de un octavo de vuelta, otros 6 cm. Mostrar con una flecha hacia dónde girará el robot después. Apuesta: ¿cuántas veces hay que repetir Adelante 60, Derecha 45 para que la figura se cierre?
+4. Robot, 20 min. El octágono. Tarea propia: un triángulo con Derecha 120 y un hexágono con Derecha 60. ¿Cuántas repeticiones necesita cada uno? Cada figura en su propia hoja.
+5. Muestra, 7 min. Regla para el cuaderno: «El robot recorrió la figura y dio exactamente una vuelta completa». Las tres figuras en fila en el suelo.
+
+### Programas
+
+Hoja A4 con el lado corto hacia usted. La misma salida para todas: a 4 cm del borde izquierdo y a 7 cm del borde inferior, el robot mira hacia arriba. La figura va hacia la derecha.
+#### Octágono
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 60, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triángulo
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hexágono
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 50, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+8 × 45, 3 × 120, 6 × 60: cada vez una vuelta completa. El octágono mide 145 × 145 mm; el triángulo y el hexágono, 87 × 100 mm cada uno. El triángulo está tumbado, con el vértice a la derecha: el primer lado va hacia arriba. Cada vez el robot volvió a la salida y mira hacia arriba.
+
+### Encuentra el error
+
+En el hexágono, la fila superior tiene Función × 5. ¿Qué salió? (Cinco lados, la figura no se cerró: el robot no giró una vuelta completa.)
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 50, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Calcular el perímetro de cada figura. ¿En cuál es más largo el camino del robot? (Octágono 8 × 60 = 480 mm. Triángulo 3 × 100 = 300 mm, hexágono 6 × 50 = 300 mm: iguales.)
+
+## Actividad 3.4. Manualidades: peonza y abeto
+
+**Dibujamos.** Una peonza hecha con un octágono sobre un lápiz y un abeto de tres triángulos.
+
+### Objetivos
+
+**El niño sabe.** Cambia un número de longitud en la función para que la figura sea más grande o más pequeña.
+
+**Novedad.**
+- Un número de longitud cambia el tamaño de toda la figura. Los giros siguen iguales.
+
+### Materiales
+
+Cinco hojas A4 por grupo, cartulina fina, pegamento, tijeras, un lápiz como eje de la peonza. Se recorta en la «Muestra» o en casa.
+
+Fichas: Función; × 8, × 3, × 2; Adelante, Derecha; números 50, 45, 150, 100, 120, 135.
+
+### Para imprimir
+
+- [Plantillas de peonza y abeto](/es/book-2/sheet-templates), una por grupo.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. Muestre la peonza y el abeto terminados.
+2. Cuerpo, 3 min, opcional. Un niño hace de robot y recorre un triángulo con pasos grandes y luego con pasos pequeños. ¿Cambiaron los giros?
+3. Predice, 7 min. El octágono de 3.3 con lado 60 midió 145 mm. Apuesta: ¿la peonza con lado 50 saldrá más grande o más pequeña? ¿Qué número cambiamos en los tres triángulos del abeto?
+4. Robot, 20 min. La peonza y luego tres triángulos: 150, 100, 50. Cada figura en su propia hoja, los roles van rotando.
+5. Muestra, 7 min. Regla para el cuaderno: «Cambio la longitud y la figura crece o se hace más pequeña. Los giros no los toco». Pegar la peonza en cartulina, recortarla y atravesar el centro con un lápiz. Recortar los triángulos y pegarlos en forma de abeto, con el vértice hacia arriba. Se puede hacer en casa. Sale una peonza y un abeto por grupo: la peonza se queda en clase y el abeto va a la exposición.
+
+### Programas
+
+Hoja A4 con el lado corto hacia usted. La misma salida para todas: a 4 cm del borde izquierdo y a 7 cm del borde inferior, el robot mira hacia arriba.
+#### Peonza
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 50, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n050,crig.n045&s=l1047402&r=240-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triángulo grande
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 150, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triángulo mediano
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triángulo pequeño
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 50, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La peonza mide 121 × 121 mm, es más pequeña que el octágono de 3.3. Los triángulos miden 130 × 150, 87 × 100 y 43 × 50 mm. En los programas solo cambia el número después de Adelante.
+
+### Encuentra el error
+
+Petia quería un triángulo más pequeño y puso Función × 2 en lugar de × 3. ¿Qué salió? (Una esquina de dos lados. La repetición no cambia el tamaño, cambia el número de lados.)
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una estrellita para la punta del abeto: la estrella de 2.3 con lado 50. Salida: la quinta hoja A4, a 5 cm del borde izquierdo y a 5 cm del borde superior, el robot mira a la derecha. La estrellita mide 50 × 50 mm, se recorta y se pega en la punta.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 50, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n050,crig.n135&s=l1047402&r=275-290-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-3-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-3-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>

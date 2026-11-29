@@ -1,0 +1,456 @@
+---
+title: "Capítulo 5. Tu propia palabra: la función"
+description: "Libro 2. Actividades 5.1–5.4."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
+
+Objetivo del capítulo: la fuente del taller. Las letras se montan con una pieza ya hecha.
+
+Los niños conocen la función desde 0.1 y escriben la suya desde 3.1. Lo nuevo aquí es el acuerdo de la función: dónde está el robot y hacia dónde mira antes de la llamada y después.
+
+La [Tarjeta del acuerdo de la función](/es/book-2/card-contract) está en la mesa durante todo el capítulo: «Antes: dónde está, hacia dónde mira. Después: dónde está, hacia dónde mira».
+
+## Actividad 5.1. Acuerdo de la función: peine y F
+
+**Dibujamos.** La letra F y un peine.
+
+### Objetivos
+
+**El niño sabe.** Rellena el acuerdo de la función y antes de ejecutar dice dónde estará el robot después de cada llamada.
+
+**Novedad.**
+- Acuerdo de la función: dónde está el robot antes de la llamada y después.
+
+### Materiales
+
+Tarjeta del acuerdo, hoja cuadriculada de 1 cm con marco 100 × 100, dos hojas A4 por grupo, lápiz, regla.
+
+Fichas: Función; × 2, × 3 (× 5 para los que terminan antes); Adelante (2), Atrás, Izquierda, Derecha; números 100 (2), 50.
+
+### Para imprimir
+
+- [Tarjeta del acuerdo de la función](/es/book-2/card-contract), una por grupo.
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra la F y el peine: «Las dos las dibuja una sola pieza, el diente».
+2. Cuerpo, 3 min, opcional. «Brazo a la derecha, volver, paso hacia abajo», dos veces. ¿Dónde estamos? ¿Hacia dónde miramos?
+3. Predice, 7 min. Dibujar en la hoja un diente según la fila inferior. Rellenar el acuerdo del diente. Apuesta: ¿dónde estará el robot después de dos llamadas?
+4. Robot, 20 min. F. Después el peine: el Programador cambia solo × 2 por × 3. Mientras el robot avanza, el Programador cuenta las llamadas en voz alta. Tarea propia: «Encuentra el error» más abajo, primero en papel, después con el robot.
+5. Muestra, 7 min. En el cuaderno: «Después del diente, el robot está 50 mm más abajo y mira a la derecha, como al principio. Por eso el diente se puede repetir». La F y el peine van a casa o a la exposición.
+
+### Programas
+
+Salida: esquina superior izquierda del marco, el robot mira a la derecha.
+#### F
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Peine
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Acuerdo del diente. Antes: al principio del palo, mira a la derecha. Después: 50 mm más abajo en el palo, mira a la derecha. La F mide 100 × 100 mm, el robot termina abajo del palo y mira a la derecha. El peine mide 100 × 150: tres dientes, y la última llamada añade 50 mm más de palo, que es el mango.
+
+### Encuentra el error
+
+En la función de la F se olvidó la última pareja, Izquierda. ¿Qué salió? (Después del primer diente el robot mira hacia abajo, no a la derecha: el acuerdo no se cumple. La segunda llamada alarga el palo hacia abajo hasta 150 mm y saca un palito de 50 mm hacia la izquierda. El dibujo mide 150 × 150 mm.)
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un peine de cinco dientes en una hoja A3: en la fila superior Función × 5. Antes de ejecutar, diga dónde se parará el robot. (250 mm más abajo de la salida, mira a la derecha.)
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-175-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 5.2. La función en dos lugares: H
+
+**Dibujamos.** La letra H.
+
+### Objetivos
+
+**El niño sabe.** Llama a la función en dos lugares del programa y lleva al robot de una llamada a otra.
+
+**Novedad.**
+- El paso de una llamada a otra.
+
+### Materiales
+
+Tarjeta del acuerdo, hoja cuadriculada de 1 cm con marco 100 × 100, dos hojas A4 por grupo, lápiz, regla.
+
+Fichas: Función (2); Adelante (3), Atrás, Izquierda, Derecha; números 40, 60, 100 (2); 150 para los que terminan antes.
+
+### Para imprimir
+
+- [Tarjeta del acuerdo de la función](/es/book-2/card-contract), una por grupo.
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra la H: «Dos palos iguales. Una pieza, dos llamadas».
+2. Cuerpo, 3 min, opcional. Un niño recorre la H por el suelo: palo, paso, palo. La clase dice hacia dónde debe mirar antes del segundo palo.
+3. Predice, 7 min. ¿Qué dibuja la función? ¿Dónde está el robot después de ella? Rellenar el acuerdo del palo. Apuesta: ¿cuántas parejas ocuparía la H sin función?
+4. Robot, 20 min. H. Tarea propia: la salida está en el palo derecho, el robot mira hacia arriba. ¿Qué hay que cambiar en la fila superior para que salga la misma H?
+5. Muestra, 7 min. En el cuaderno: «La función se puede llamar en cualquier lugar. Entre una llamada y otra, el robot pasa al principio de la pieza nueva». La H va a casa o a la exposición.
+
+### Programa
+
+Salida: en el lado izquierdo del marco, a 60 mm de abajo, el robot mira hacia arriba.
+
+Tablero: fila superior Función, Derecha, Adelante 100, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La función dibuja un palo: arriba 40, abajo 100, arriba 60. Acuerdo: antes y después, el robot está a la altura del travesaño y mira hacia arriba. El paso Derecha, Adelante 100, Izquierda dibuja el travesaño. La H mide 100 × 100 mm, el robot termina en el palo derecho, a 60 mm de abajo, y mira hacia arriba. Sin función, la H ocuparía 9 parejas, y en la fila superior solo hay 6 lugares. Con función, hay 5 parejas en la fila superior y 3 en la inferior. Tarea propia: Izquierda y Derecha del paso cambian de lugar.
+
+Tablero: fila superior Función, Izquierda, Adelante 100, Derecha, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,clef,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=350-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Encuentra el error
+
+En el paso se olvidó Izquierda: en la fila superior Función, Derecha, Adelante 100, Función. ¿Qué salió? (No hay palo derecho, a la derecha del travesaño sobresale una cola de 40 mm. El robot miraba a la derecha, y la función dibujó el palo acostado, sobre el travesaño. El dibujo mide 140 × 100 mm.)
+
+Tablero: fila superior Función, Derecha, Adelante 100, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=230-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una H ancha: en el paso, Adelante 150 en lugar de Adelante 100. ¿Qué cambia? (Solo el travesaño, la H mide 150 × 100 mm. La pieza es la misma.)
+
+Tablero: fila superior Función, Derecha, Adelante 150, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig,cfor.n150,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=225-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 5.3. La pieza y lo que la rodea: P, 8, G
+
+**Dibujamos.** P, 8 (que también es B), G. La cifra 8 para los que tienen 8 años.
+
+### Objetivos
+
+**El niño sabe.** Toma una pieza ya hecha y cambia solo las parejas que la rodean.
+
+**Novedad.**
+- La pieza es la misma, cambian las parejas de alrededor.
+
+### Materiales
+
+Tarjeta del acuerdo, hoja cuadriculada de 1 cm con marcos 100 × 100 y 50 × 100, tres hojas A4 por grupo, lápiz, regla.
+
+Fichas: Función (2); × 3, × 4; Adelante (3), Izquierda (2), Derecha (2); números 100, 50, 40.
+
+### Para imprimir
+
+- [Tarjeta del acuerdo de la función](/es/book-2/card-contract), una por grupo.
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra la P y el 8 juntos: «Los dos salen del mismo cuadradito. ¿En qué se diferencian?»
+2. Cuerpo, 3 min, opcional. Un niño recorre un cuadradito: paso, giro, cuatro veces. ¿Dónde está después de tres lados?
+3. Predice, 7 min. Dibujar la P en la hoja. ¿Qué hay que añadir al principio para que salga el 8? Apuesta: ¿dónde terminará el robot en el 8?
+4. Robot, 20 min. P. Después el 8: no tocar la fila inferior, poner Función × 4 al principio de la superior. Tarea propia: la G, que se monta con la pieza de la C de 1.2.
+5. Muestra, 7 min. En el cuaderno: «Tomo una pieza ya hecha y cambio solo lo que la rodea». Las letras van a casa o a la exposición.
+
+### Programas
+
+#### P
+
+Salida: esquina inferior izquierda del marco 50 × 100, el robot mira hacia arriba.
+
+Tablero: fila superior Adelante 100, Derecha, Función × 3. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 y B
+
+La fila inferior y la salida son como en la P.
+
+Tablero: fila superior Función × 4, Adelante 100, Derecha, Función × 3. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### G
+
+La fila inferior es como en la C. Salida: esquina superior derecha del marco 100 × 100, el robot mira a la izquierda.
+
+Tablero: fila superior Función × 3, Adelante 40, Izquierda, Adelante 50. Fila inferior: Adelante 100, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003,cfor.n040,clef,cfor.n050&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La P y el 8 tienen la misma pieza: Adelante 50, Derecha, un lado del cuadradito y un giro. La P es un palo de 100 con un cuadradito arriba, 50 × 100 mm. El 8 es la misma P, pero antes el robot recorre entero el cuadradito de abajo; 50 × 100 mm, el robot termina en el centro del lado izquierdo y mira hacia arriba. La G es la C con tres parejas más: arriba 40 y un travesaño de 50 hacia dentro. La G mide 100 × 100 mm.
+
+### Encuentra el error
+
+En el 8, en la fila superior, se puso Izquierda en lugar de Derecha. ¿Qué salió? (El cuadradito de arriba se fue a la izquierda y hacia arriba del palo y quedó abierto. El dibujo mide 100 × 150 mm. Lado incorrecto.)
+
+Tablero: fila superior Función × 4, Adelante 100, Izquierda, Función × 3. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,clef,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una b minúscula con dos parejas en la fila superior: Función × 4, Adelante 100. La fila inferior es como en la P. Es el principio del 8.
+
+Tablero: fila superior Función × 4, Adelante 100. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004,cfor.n100&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 5.4. Girar la hoja y el espejo
+
+**Dibujamos.** El 6 y el 9 con un solo programa (el 9 para los que tienen 9 años); una F de espejo que se lee en un espejito.
+
+### Objetivos
+
+**El niño sabe.** Obtiene una figura girada cambiando la salida y una figura de espejo cambiando Izquierda por Derecha.
+
+**Novedad.**
+- Otra salida gira la figura.
+- Izquierda y Derecha cambiadas de lugar dan un espejo.
+
+### Materiales
+
+Tarjeta del acuerdo, hoja cuadriculada de 1 cm con marcos 50 × 100 y 100 × 100, tres hojas A4 por grupo, un espejito de al menos 10 cm de alto, lápiz.
+
+Fichas: Función; × 2, × 3; Adelante (3), Atrás, Izquierda (3), Derecha; números 40, 50, 100 (2).
+
+### Para imprimir
+
+- [Tarjeta del acuerdo de la función](/es/book-2/card-contract), una por grupo.
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra el 6 y después gira la hoja media vuelta: sale un 9. «Hoy un solo programa dibuja dos cifras».
+2. Cuerpo, 3 min, opcional. En parejas, uno hace un movimiento y el otro lo refleja, como en un espejo.
+3. Predice, 7 min. Dibujar el 6 en la hoja. ¿Dónde poner la salida para que el mismo programa dibuje el 9? Apuesta: ¿qué saldrá de la F si en ella se cambian de lugar Izquierda y Derecha?
+4. Robot, 20 min. 6. Después el 9: no tocar las fichas, el Operador pone el robot en la salida del 9. Después la F de espejo. Poner el espejito de pie junto al borde del dibujo: en él se ve una F normal.
+5. Muestra, 7 min. En el cuaderno: «Otra salida, el mismo programa: la figura giró. Izquierda y Derecha cambiadas de lugar: la figura se reflejó». Los dibujos van a casa o a la exposición.
+
+### Programas
+
+#### 6
+
+Salida: en la línea superior del marco 50 × 100, a 10 mm de la esquina derecha, el robot mira a la izquierda.
+
+Tablero: fila superior Adelante 40, Izquierda, Adelante 100, Izquierda, Función × 3. Fila inferior: Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=315-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 9
+
+El mismo programa, otra salida: en la línea inferior del marco, a 10 mm de la esquina izquierda, el robot mira a la derecha.
+
+Tablero: fila superior Adelante 40, Izquierda, Adelante 100, Izquierda, Función × 3. Fila inferior: Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=285-350-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### F de espejo
+
+Salida: esquina superior derecha del marco 100 × 100, el robot mira a la izquierda.
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Izquierda, Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,crig&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+El 6 y el 9 miden 50 × 100 mm cada uno. La salida del 9 es la salida del 6 llevada a la esquina opuesta y dada la vuelta: la figura giró media vuelta. La F de espejo mide 100 × 100: los dientes miran a la izquierda, el palo está a la derecha, el robot termina abajo del palo y mira a la izquierda. La salida también se refleja: la esquina derecha en lugar de la izquierda. Respuesta a la apuesta: desde la salida anterior, el mismo programa dibuja la F boca abajo, y el palo sale hacia arriba fuera del marco. Por eso movemos la salida.
+
+### Encuentra el error
+
+En la F de espejo solo se cambió el primer giro: en la fila inferior Adelante 100, Atrás 100, Izquierda, Adelante 50, Izquierda. ¿Qué salió? (El diente de arriba hacia la izquierda, el segundo hacia la derecha, un palo de 50 mm. El dibujo mide 200 × 50 mm. El espejo cambia todos los giros, no solo uno.)
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Izquierda, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,clef&s=l1047402&r=300-275-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una P de espejo. El programa de la P de 5.3: en la fila superior Adelante 100, Derecha, Función × 3, en la inferior Adelante 50, Derecha, salida en la esquina inferior izquierda del marco 50 × 100, el robot mira hacia arriba. Cambie todas las Derecha por Izquierda y ponga la salida en la esquina inferior derecha del marco 50 × 100. Compruébelo con el espejito.
+
+Tablero: fila superior Adelante 100, Izquierda, Función × 3. Fila inferior: Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=325-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-5-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-5-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>

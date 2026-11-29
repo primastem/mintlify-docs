@@ -1,0 +1,80 @@
+---
+title: "Corrigé du contrôle 2"
+description: "Livre 2, réponses pour l'enseignant."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-2-key.pdf)
+
+Pour l'enseignant. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+
+### Exercice 1
+
+Tableau de contrôle : rangée supérieure Avancer 60, Droite 120, Fonction × 2. Rangée inférieure : Avancer, Droite. Avancer sans nombre avance de 60, Droite sans nombre tourne de 120. On obtient un triangle de côté 60 mm, dessin de 52 × 60 mm. Le robot est au départ, il regarde vers le haut.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Exercice 2
+
+Avant l'appel : au début de la dent, il regarde vers la droite. Après l'appel : 40 mm plus bas qu'avant l'appel, il regarde vers la droite. Après le troisième appel, le robot est 120 mm sous le départ, il regarde vers la droite. On obtient un peigne de trois dents, 100 × 120 mm.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Exercice 3
+
+Tableau de contrôle : rangée supérieure Avancer 100, Gauche, Avancer 100, Gauche, Avancer 50. Départ : le coin supérieur gauche du cadre, le robot regarde vers le bas. Tous les Droite sont devenus Gauche, le départ est passé dans l'autre coin.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Exercice 4
+
+La première paire fausse est la paire 2 : il y a Gauche, il faut Droite. Le côté du virage est faux. La barre est partie vers la gauche, hors du cadre, de 100 mm, et le deuxième montant dépasse du cadre de 20 mm. Le H corrigé finit sur le montant droit, le robot regarde vers le haut.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Comment noter
+
+Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-2/appendix) :
+
+- **seul** : réussi sans indice ;
+- **avec un indice** : réussi après une question de l'enseignant ;
+- **avec de l'aide** : fait avec l'enseignant.
+
+Comptez aussi un autre programme, s'il est juste. Vérifiez-le dans le simulateur.

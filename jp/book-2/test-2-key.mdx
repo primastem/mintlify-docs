@@ -1,0 +1,80 @@
+---
+title: "テスト2の解答"
+description: "ブック2、先生用の答え。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-2/files/test-2-key.pdf)
+
+先生用。画像はシミュレーターで撮ったものです。コントローラー上のプログラムと、ロボットが描く図形です。リンクを開くと、同じプログラムが動きます。
+
+### 問題1
+
+コントローラー:上段 前進60、右120、関数 × 2。下段:前進、右。数のない「前進」は60進み、数のない「右」は120回ります。一辺60 mmの三角形で、図形は52 × 60 mmです。ロボットはスタートにいて、上を向きます。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題2
+
+呼び出す前：歯の始まりにいて、右を向く。呼び出したあと：呼び出す前より40 mm下にいて、右を向く。3回目の呼び出しのあと、ロボットはスタートの120 mm下にいて、右を向く。3本の歯のくしで、100 × 120 mmです。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題3
+
+コントローラー:上段 前進100、左、前進100、左、前進50。スタート：枠の左上の角、ロボットは下を向く。すべての「右」が「左」になり、スタートは別の角に移りました。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題4
+
+最初のまちがったペアはペア2：左が置かれていますが、右が必要です。向きのまちがいです。横棒は枠の左へ100 mmはみ出し、2本目の縦棒は枠の上に20 mmはみ出します。修正したHは右の縦棒で終わり、ロボットは上を向きます。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 評価のしかた
+
+各問題を3段階で評価します。[付録. コースマップと教材](/jp/book-2/appendix)の「子どもができること」の表と同じです。
+
+- **自分で**：ヒントなしで正しく解けた。
+- **ヒントありで**：先生の質問を1つしたあとで正しく解けた。
+- **手伝ってもらって**：先生と一緒に解いた。
+
+別のプログラムでも、正しければ正解にしてください。シミュレーターで確認してください。

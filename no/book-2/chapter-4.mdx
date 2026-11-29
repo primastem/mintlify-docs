@@ -1,0 +1,291 @@
+---
+title: "Kapittel 4. Feilsøking trinn for trinn"
+description: "Bok 2. Aktivitetene 4.1 og 4.2."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/book-2.pdf)
+
+Kapittelets oppgave: et reparasjonsverksted. En tegning ble feil. Verkstedet finner paret som ødela den, og bytter én brikke.
+
+I Bok 1 lette barna etter en feil, manglende eller ekstra kommando. Her kommer tre nye typer feil: feil tall, feil vinkel, feil retning på svingen.
+
+[Kort for feilsøkingstrinn](/no/book-2/card-protocol) ligger på bordet til hver gruppe til kurset er slutt:
+1. Forutsi: tegn med blyant det som skal komme ut.
+2. Kjør.
+3. Sammenlign robotens tegning med det du forutså.
+4. Finn det første paret der roboten gikk feil.
+5. Bytt én brikke og kjør på nytt.
+
+## Aktivitet 4.1. Det første feile paret
+
+**Vi tegner.** Et rettet tall 4.
+
+### Mål
+
+**Barnet kan.** Gå gjennom feilsøkingstrinnene og si nummeret på det første feile paret.
+
+**Nytt.**
+- Fem feilsøkingstrinn.
+
+### Materialer
+
+Kort for feilsøkingstrinn, rutenett 1 cm med ramme 100 × 100, ett A3-ark til feiltegningen og to A4-ark per gruppe, blyant, linjal.
+
+Brikker: Fremover (3), Bakover (2, den andre til «Finn feilen»), Venstre, Høyre (2); tallene 100 (2), 40, 60. Til egen oppgave brikkene til en bokstav fra kapittel 1, til de som blir raskt ferdige Funksjon, × 3, × 4.
+
+### For utskrift
+
+- [Kort for feilsøkingstrinn](/no/book-2/card-protocol), ett per gruppe.
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser tallet 4 fra 1.3 og feiltegningen ved siden av: «En kunde kom med dette. I dag reparerer vi det».
+2. Kropp, 3 min, valgfritt. Læreren er robot og går det riktige 4-tallet etter programmet på tavlen. Etter det tredje paret sier klassen hvor læreren ser.
+3. Forutsi, 7 min. Feilsøkingstrinn 1: tegn det riktige 4-tallet på rutenettet. Gjetning: på hvilket par går roboten feil?
+4. Robot, 20 min. Trinn 2–5 på programmet med feil. Kontrolløren følger det forutsagte med fingeren og sier «stopp», Programmereren sier hvilket par som blinker. Hvis det er tid igjen, egen oppgave: gruppen bytter én brikke i sin bokstav fra kapittel 1 (Venstre til Høyre, ett lengdetall til et annet eller én gjentakelse til en annen) og gir den til naboene sammen med en tegning av den riktige bokstaven. Naboene reparerer med feilsøkingstrinnene.
+5. Vis, 7 min. I skriveboken: «Jeg leter etter det første feile paret. Jeg bytter én brikke». De rettede 4-tallene på gulvet, deretter hjem.
+
+### Program med feil
+
+Det skal bli en 4. Start: øvre høyre hjørne av rammen, roboten ser nedover.
+
+Kontrollpanel: øverste rad Fremover 100, Bakover 40, Venstre, Fremover 100, Høyre, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Rettet program
+
+Samme start.
+
+Kontrollpanel: øverste rad Fremover 100, Bakover 40, Høyre, Fremover 100, Høyre, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Det første feile paret er det tredje: Venstre i stedet for Høyre. Selv tegner det ingenting, men på det svinger roboten feil vei, og det ser man. Tverrstreken gikk til høyre for stolpen, og pinnen gikk nedover: det ble en krok på 100 × 120 mm. Etter reparasjonen er tallet 100 × 100, roboten står på den øvre enden av den venstre pinnen og ser oppover.
+
+### Finn feilen
+
+Petja så at tverrstreken gikk feil vei på det fjerde paret, og byttet Fremover 100 i det til Bakover 100. Hva ble det? (Tverrstreken la seg til venstre, som den skal, men pinnen gikk nedover: roboten ser fortsatt til høyre, svingen er fortsatt feil. Det første feile paret må repareres, det tredje.)
+
+Kontrollpanel: øverste rad Fremover 100, Bakover 40, Venstre, Bakover 100, Høyre, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Det skulle bli en C, men det ble en O. Start: øvre høyre hjørne av rammen, roboten ser til venstre. Hvor mange sider er for mye? Hvilken brikke står bak det? (Én side for mye. Det er gjentakelsen i det første paret: det trengs Funksjon × 3. Dette er feil tall, og den samme typen feil tall reparerer vi i 4.2.)
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 4.2. Reparasjonsverkstedet
+
+**Vi tegner.** Et reparert pinnsvin, en stjerne og bokstaven L.
+
+### Mål
+
+**Barnet kan.** Si hvilken type feil det er (tall, vinkel, retning), og rette den med én brikke.
+
+**Nytt.**
+- Tre typer feil: tall, vinkel, retning. Tall betyr her hvor mye: hvor mange ganger noe skal gjentas, eller hvor mange millimeter roboten skal kjøre.
+
+### Materialer
+
+Kort for feilsøkingstrinn, to A3-ark (pinnsvin og stjerne) og ett A4-ark (L) per gruppe, rutenett 1 cm, blyant, simulatoren på tavlen.
+
+Brikker: Funksjon; × 4, × 8, × 6; Fremover (2), Bakover, Venstre, Høyre; tallene 100 (2), 45, 90, 135, 150.
+
+### For utskrift
+
+- [Kort for feilsøkingstrinn](/no/book-2/card-protocol), ett per gruppe.
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren åpner tre feilslåtte bestillinger i simulatoren: et halvt pinnsvin, et kvadrat i stedet for en stjerne, en speilvendt L. «Verkstedet er åpent. Vi reparerer alt før timen er slutt». Uten projektor viser du de tre feiltegningene fra boken.
+2. Kropp, 3 min, valgfritt. Alle reiser seg og tar fire åttedels omdreininger på stedet. Hvor ser vi? (Bakover.) Og etter åtte?
+3. Forutsi, 7 min. Feilsøkingstrinn 1 for hver bestilling: hvilken tegning skal det bli? Finn det første feile paret og typen feil. Gjetning: hvilken av de tre bestillingene blir reparert først?
+4. Robot, 20 min. Gruppen legger programmet til en bestilling, bytter én brikke og kjører. Kunden har allerede vist feiltegningen i simulatoren, så hver bestilling kjøres bare én gang, ferdig reparert. Måleren skriver på baksiden av arket: nummeret på paret, typen feil, hva som ble byttet.
+5. Vis, 7 min. I skriveboken: «Tre typer feil: tall, vinkel, retning». De tre tegningene på gulvet, deretter hjem.
+
+### Programmer med feil
+
+#### Det skal bli et pinnsvin
+
+Start: midt på A3-arket, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Det skal bli en stjerne
+
+Start som i 2.3: A3-ark, 10 cm fra venstre kant og 10 cm fra øverste kant, roboten ser til høyre.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 150, Høyre 90.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Det skal bli en L
+
+Start: øvre venstre hjørne av rammen, roboten ser nedover.
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Rettede programmer
+
+#### Pinnsvin
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stjerne
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 150, Høyre 135.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Pinnsvin: det første paret, × 4 i stedet for × 8, feil tall. Det ble fire stråler på den ene siden, 100 × 171 mm, etter reparasjonen 200 × 200. Stjerne: det andre paret på nederste rad, 90 i stedet for 135, feil vinkel. Det ble et kvadrat på 150 × 150, og roboten gikk rundt det to ganger. L: det andre paret, Høyre i stedet for Venstre, feil retning. Det ble en speilvendt L, med streken til venstre for stolpen.
+
+### Finn feilen
+
+Kirill reparerte pinnsvinet og byttet Høyre 45 til Høyre 90, men lot × 4 stå. Hva ble det? (Et kors med fire stråler, 200 × 200 mm. Tegningen er hel, men det er ikke et pinnsvin. Det var det første paret som var feil, og Kirill byttet et annet.)
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Bakover 100, Høyre 90.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En bestilling til naboene. Ta programmet til et pinnsvin, en stjerne eller en mangekant fra kapittel 2–3 og bytt én brikke: gjentakelsen eller tallet for svingen. Tegn på papir hva som skal komme ut, og gi det til naboene. Eksempel: et pinnsvin med Funksjon × 6 i stedet for × 8. Det blir seks stråler av åtte, 171 × 200 mm.
+
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Neste aktivitet: [Prøve 1](/no/book-2/test-1).

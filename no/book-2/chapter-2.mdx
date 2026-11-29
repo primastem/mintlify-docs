@@ -1,0 +1,293 @@
+---
+title: "Kapittel 2. Svinger"
+description: "Bok 2. Aktivitetene 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/book-2.pdf)
+
+Kapitlets oppgave: bokstaven M, en pinnsvinsol og en stjerne til vinduet.
+
+Ordet «grad» innfører vi ikke ennå. Vi sier «kvart omdreining», «halv omdreining», «åttedels omdreining», «hel omdreining». Tallene 90, 180, 45, 135 er navn på svinger. Hvis et barn spør hva disse tallene er, er svaret: det er grader, en hel omdreining er 360, mer om det i Bok 3.
+
+Kalibrer robotene før kapitlet: 45 og 135 avhenger av kalibreringen (innledningen, «Før den første timen»).
+
+## Aktivitet 2.1. Halv omdreining: bokstaven M
+
+**Vi tegner.** Bokstaven M av to buer.
+
+### Mål
+
+**Barnet kan.** Snu roboten med paret Venstre 180 og tegne M med to kall av én funksjon.
+
+**Nytt.**
+- 180 er en halv omdreining: roboten ser motsatt vei.
+- En funksjon kan kalles to ganger.
+
+### Materialer
+
+Ett A4-ark per barn, rutenett 1 cm med ramme 100 × 100, blyant, linjal.
+
+Brikker: Funksjon (2); Fremover (3), Høyre (2), Venstre; tall 100 (2), 50, 180.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Vis en ferdig M: «I dag tegner vi dette».
+2. Kropp, 3 min, valgfritt. Stå med ansiktet mot tavlen. En halv omdreining til høyre: hvor ser dere? Igjen med ansiktet mot tavlen. En halv omdreining til venstre: hvor ser dere nå? (Samme vei, med ryggen mot tavlen.)
+3. Forutsi, 7 min. Tegn oppvarmingen og én bue av funksjonen på rutenettet: 10 ruter opp, 5 til høyre, 10 ned. Gjetning: hvor ser roboten etter oppvarmingen? Hvor mange streker får M?
+4. Robot, 20 min. Oppvarmingen på baksiden av arket, så M på forsiden. Egen oppgave: hvert barn tegner sin egen M på sitt eget ark, rollene går på omgang.
+5. Vis, 7 min. Regel i skriveboken: «En halv omdreining er 180. En funksjon kan kalles to ganger». Bokstavene på gulvet. Hvert barn tar med seg M hjem: M som i mamma, Mom eller Mum.
+
+### Programmer
+
+#### Oppvarming
+
+Start: midt på nederste kant av arket, ser oppover.
+
+Kontrollpanel: øverste rad Fremover 100, Venstre 180, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Start: nedre venstre hjørne av rammen, ser oppover. I M legger dere Venstre 180, ikke Høyre 180: i funksjonen ligger Høyre uten tall, og med Høyre 180 blir det ikke M (hvorfor, får barna vite i kapittel 6).
+
+Kontrollpanel: øverste rad Funksjon, Venstre 180, Funksjon. Nederste rad: Fremover 100, Høyre, Fremover 50, Høyre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Oppvarming: en linje på 100 mm, roboten er tilbake på start og ser nedover. M er 100 × 100 mm og har tre streker: funksjonen tegner en bue som er 50 bred, Venstre 180 snur roboten oppover, det andre kallet tegner den andre buen. Den midterste streken kjører roboten over to ganger. Mål i nedre høyre hjørne, roboten ser nedover.
+
+### Finn feilen
+
+Misja tok bort paret Venstre 180: i øverste rad ligger Funksjon, Funksjon. Hva ble det? (Et høyt rektangel på 50 × 200 mm, som en dør. Det andre kallet kjørte nedover, under den første buen. Roboten er tilbake på start og ser oppover.)
+
+Kontrollpanel: øverste rad Funksjon, Funksjon. Nederste rad: Fremover 100, Høyre, Fremover 50, Høyre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Hvor mange millimeter kjørte roboten mens den tegnet M, og hvor mye linje ble det på arket? (Den kjørte 500 mm, linjen er 400 mm: den midterste streken kjørte den over to ganger.)
+
+## Aktivitet 2.2. Åttedels omdreining: pinnsvinsol
+
+**Vi tegner.** En pinnsvinsol med et bilde eller en tegning av familien i midten.
+
+### Mål
+
+**Barnet kan.** Kalle 45 en åttedels omdreining og finne gjentakelsen som lukker pinnsvinet.
+
+**Nytt.**
+- 45 er en åttedels omdreining, halvparten av en kvart.
+- Gjentakelsen prøver vi oss frem til, til figuren lukker seg.
+
+### Materialer
+
+Et A3-ark (A2 for de som blir raskt ferdige), rutenett 1 cm, linjal, gradskive til å sammenligne (vi leser ikke skalaen), bilde eller tegning av familien, lim.
+
+Brikker: Funksjon; × 8, × 4 og gjentakelsen fra gjetningen (settet har × 2–× 12); Fremover, Bakover, Høyre; tall 100 (2), 45, 90, 150.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett, startkors midt på arket. Vis et ferdig pinnsvin.
+2. Kropp, 3 min, valgfritt. Snu deg en kvart omdreining, så en halv kvart. Hvor mange åttedeler trengs for å se mot tavlen igjen?
+3. Forutsi, 7 min. Funksjonen tegner én stråle og svinger en åttedels omdreining. Tegn de to første strålene på 10 cm med linjal på rutenettet. Gjetning: hvor mange ganger må vi gjenta for at pinnsvinet skal lukke seg?
+4. Robot, 20 min. Pinnsvinet med gjentakelsen fra gjetningen. Var gjetningen ikke 8: kjør en gang til med × 8. Tell strålene. Gjettet dere 8 med en gang: gå videre til egen oppgave og «For de som blir raskt ferdige». Egen oppgave: et pinnsvin med fire stråler.
+5. Vis, 7 min. Regel i skriveboken: «8 åttedeler er 4 kvarte, det er en hel omdreining». Lim et bilde midt i pinnsvinet eller tegn familien, gjerne hjemme.
+
+### Programmer
+
+#### Pinnsvin
+
+Start: midt på arket, ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen oppgave
+
+Start: midt på arket, ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Bakover 100, Høyre 90.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+8 gjentakelser, 8 stråler på 100 mm, pinnsvinet er 200 × 200 mm. Roboten står i midten og ser oppover. Fire stråler: et kors på 200 × 200 mm, Høyre 90 svinger en kvart omdreining.
+
+### Finn feilen
+
+I øverste rad ligger Funksjon × 6. Hva ble det? (Seks stråler: strålen til venstre og strålen opp mot venstre mangler. Roboten står i midten og ser til venstre.)
+
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Et pinnsvin med stråler på 150 mm på et A2-ark. Bakover uten tall kjører 150. Slå kontrollpanelet av og på før kjøringen. Pinnsvinet er 300 × 300 mm.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 150, Bakover, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 2.3. Stjerne
+
+**Vi tegner.** En åttetakket stjerne på 15 cm til vinduet eller juletreet.
+
+### Mål
+
+**Barnet kan.** Legge sammen en kvart og en åttedel til svingen 135 og tegne en stjerne.
+
+**Nytt.**
+- 135 er en kvart og en åttedel: 90 + 45.
+
+### Materialer
+
+Ett A3-ark per barn, rutenett 1 cm, linjal, saks og tråd (i «Vis» eller hjemme).
+
+Brikker: Funksjon; × 8, × 4; Fremover, Høyre; tall 150, 135, 100.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Vis en ferdig stjerne i vinduet.
+2. Kropp, 3 min, valgfritt. En kvart omdreining til høyre, så en åttedel. Vis med hånden hvor dere så i begynnelsen og hvor dere ser nå: det er 135.
+3. Forutsi, 7 min. Tegn de to første linjene med linjal på rutenettet: 15 cm til høyre, en sving på en kvart og en åttedel, 15 cm til. Gjetning: hvor mange spisser får stjernen?
+4. Robot, 20 min. Stjernen. Hvert barn tegner sin egen stjerne, rollene går på omgang. Er det ikke nok tid: de andre tegner stjernen på 100 fra «For de som blir raskt ferdige».
+5. Vis, 7 min. Regel i skriveboken: «135 er 90 og 45». Klipp ut stjernen langs ytterkanten og træ en tråd gjennom den. Det kan gjøres hjemme.
+
+### Program
+
+Start: 10 cm fra venstre og 10 cm fra øverste kant av arket, ser til høyre.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 150, Høyre 135.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+En stjerne med 8 spisser, 150 × 150 mm. Roboten er tilbake på start og ser til høyre.
+
+### Finn feilen
+
+I øverste rad ligger Funksjon × 4. Hva ble det? (En halv stjerne: fire linjer, endene møttes ikke. Roboten ser til venstre.)
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 150, Høyre 135.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En mindre stjerne til juletreet. Stjernen er 100 × 100 mm.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Høyre 135.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

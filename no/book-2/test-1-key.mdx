@@ -1,0 +1,80 @@
+---
+title: "Fasit til prøve 1"
+description: "Bok 2, svar til læreren."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-1-key.pdf)
+
+Til læreren. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+
+### Oppgave 1
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 50, Høyre, Fremover 100. Resultatet er en bue på 50 × 100 mm, som halvparten av M: opp 100, til høyre 50, ned 100. Målet er 50 mm til høyre for start, roboten ser nedover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 2
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 50, Bakover 100. Start midt nederst, roboten ser oppover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 3
+
+Det første feile paret er 4: der ligger Venstre, det skal være Høyre. Feilen er i retningen på svingen. Rettet program: øverste rad Fremover 100, Høyre, Fremover 100, Høyre, Fremover 50. Målet er på venstre side av bokstaven, roboten ser oppover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 4
+
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Høyre 60. Til sammen 3 par i stedet for 12. Sekskanten er 87 × 100 mm, som i 3.3.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Slik vurderer du
+
+Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-2/appendix):
+
+- **selv**: løste riktig uten hint;
+- **med et hint**: løste riktig etter ett spørsmål fra læreren;
+- **med hjelp**: løste sammen med læreren.
+
+Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.

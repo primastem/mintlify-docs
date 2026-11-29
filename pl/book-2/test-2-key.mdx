@@ -1,0 +1,80 @@
+---
+title: "Odpowiedzi do sprawdzianu 2"
+description: "Książka 2, odpowiedzi dla nauczyciela."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-2-key.pdf)
+
+Dla nauczyciela. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+
+### Zadanie 1
+
+Pilot: górny rząd Naprzód 60, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód, Prawo. Naprzód bez liczby jedzie 60, Prawo bez liczby obraca o 120. Trójkąt o boku 60 mm, rysunek 52 × 60 mm. Robot jest na starcie, patrzy w górę.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadanie 2
+
+Przed wywołaniem: na początku zęba, patrzy w prawo. Po wywołaniu: 40 mm niżej niż przed wywołaniem, patrzy w prawo. Po trzecim wywołaniu robot jest 120 mm niżej niż start, patrzy w prawo. Grzebień z trzech zębów, 100 × 120 mm.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadanie 3
+
+Pilot: górny rząd Naprzód 100, Lewo, Naprzód 100, Lewo, Naprzód 50. Start: lewy górny róg ramki, robot patrzy w dół. Wszystkie Prawo zamieniły się w Lewo, start przeszedł do drugiego rogu.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadanie 4
+
+Pierwsza błędna para to 2: leży Lewo, powinno być Prawo. Błąd dotyczy strony obrotu. Poprzeczka wyszła w lewo poza ramkę o 100 mm, drugi słupek wystaje nad ramką o 20 mm. Poprawione H kończy się na prawym słupku, robot patrzy w górę.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Jak oceniać
+
+Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-2/appendix):
+
+- **samodzielnie**: rozwiązało poprawnie bez podpowiedzi;
+- **z podpowiedzią**: rozwiązało poprawnie po jednym pytaniu nauczyciela;
+- **z pomocą**: rozwiązywaliśmy razem z nauczycielem.
+
+Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.

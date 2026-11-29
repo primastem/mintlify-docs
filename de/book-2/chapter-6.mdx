@@ -1,0 +1,353 @@
+---
+title: "Kapitel 6. Der Roboter merkt sich etwas"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 2. Aktivitäten 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/book-2.pdf)
+
+Ziel des Kapitels: Eine Zahl ändert die ganze Figur. Ein Token ohne Zahl wiederholt die letzte Zahl seines Befehls. In diesem Kapitel nutzen die Kinder das mit Absicht.
+
+## Aktivität 6.1. Was sich der Roboter merkt: Matrjoschka aus Quadraten
+
+**Wir zeichnen.** Eine Matrjoschka aus drei Quadraten mit 5, 10 und 15 cm und einer gemeinsamen Ecke.
+
+### Ziele
+
+**Das Kind kann.** Eine Zahl im ersten Paar ändern und vor dem Start die Seite des Quadrats nennen; erklären, warum man das Steuerboard vor einem neuen Programm ausschaltet.
+
+**Neu.**
+- Ein Befehl ohne Zahl wiederholt die letzte Zahl dieses Befehls. Die Zahl im ersten Paar bestimmt die ganze Figur.
+- Das Steuerboard merkt sich die Zahlen, solange es eingeschaltet ist. Nach dem Ausschalten fährt Vorwärts wieder 150 mm, und eine Drehung ist wieder ein Viertel (90).
+
+### Material
+
+Ein A4-Blatt pro Gruppe, Rasterblatt 1 cm, Lineal.
+
+Tokens:
+- Vorwärts (3), Rechts (2), Rückwärts, Links;
+- Funktion, × 3, × 2;
+- Zahlen 100 (2), 150, 50, 60 (für Schnelle).
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm](/de/book-2/sheet-blank-1cm), eins pro Kind.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie die fertige Matrjoschka. „Alle drei Quadrate zeichnet ein Programm. Wir ändern nur eine Zahl.“
+2. Körper, 3 Min. Roboter-Papagei. Die Lehrkraft sagt „Schritt 3“, dann „Schritt“, „Schritt“: Der Papagei macht jedes Mal 3 Schritte. Die Lehrkraft sagt „ausgeschaltet“: Der Papagei hat alles vergessen, der nächste „Schritt“ ist ein normaler.
+3. Vorhersage, 7 Min. Im aufgeschriebenen Programm über jeden Token Vorwärts schreiben, wie weit er fährt. Tipp: Welche Seite hat das Quadrat? Und wenn im ersten Paar 150 steht? Und wenn 50?
+4. Roboter, 20 Min. Quadrat 100. Dann ändert die Gruppe nur die erste Zahl: 150, dann 50. Ein Start für alle drei. Warten Sie vor einem neuen Quadrat, bis die Linien trocken sind: Das rechte Rad steht dann auf der unteren Seite des vorigen Quadrats. Der Messer misst die Seite und vergleicht sie mit dem Tipp. Die restliche Zeit ist für „Finde den Fehler“.
+5. Vorführung, 7 Min. Ins Heft: „Ohne Zahl nimmt der Roboter die letzte Zahl. Ausschalten löscht das Gedächtnis.“ Frage an die Klasse: Nach dem Quadrat 50 wurde das Steuerboard nicht ausgeschaltet, und die nächste Gruppe legt das Quadrat aus 0.1. Welches Quadrat kommt heraus? Es gibt eine Matrjoschka pro Gruppe, sie kommt in die Ausstellung.
+
+### Programm
+
+Start: untere linke Ecke, schaut nach oben.
+#### Quadrat 100
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts, Funktion × 3. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Quadrat 150
+
+Steuerboard: obere Reihe Vorwärts 150, Rechts, Funktion × 3. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Quadrat 50
+
+Steuerboard: obere Reihe Vorwärts 50, Rechts, Funktion × 3. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Vorwärts 100 zeichnet die erste Seite und merkt sich 100. Die Funktion fährt dreimal 100 und dreht sich. Quadrate 100 × 100, 150 × 150 und 50 × 50 mm, alle enden am Start, der Roboter schaut nach oben. Die Funktion läuft 3-mal, nicht 4-mal: Die erste Seite liegt schon in der oberen Reihe. Frage an die Klasse: Es kommt ein Quadrat mit 5 cm heraus, nicht mit 15. Das Steuerboard hat sich 50 gemerkt.
+
+### Finde den Fehler
+
+Petja hat an F aus 5.1 am Ende Vorwärts ohne Zahl angehängt, damit ein unterer Strich entsteht. Er hat gesagt: „Ohne Zahl sind das 150, der Strich geht aus dem Rahmen.“ Herausgekommen ist ein Strich von 5 cm. Warum? (Das letzte Vorwärts in der Funktion war Vorwärts 50. Vorwärts ohne Zahl hat 50 wiederholt.) Start: obere linke Ecke, schaut nach rechts.
+
+Steuerboard: obere Reihe Funktion × 2, Vorwärts. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 50, Links.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Quadrat mit dem Umfang 240 mm. Welche Zahl kommt ins erste Paar? (60: 240 ÷ 4.) Zeichnen und mit dem Lineal prüfen.
+
+Steuerboard: obere Reihe Vorwärts 60, Rechts, Funktion × 3. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 6.2. Eine Funktion, viele Figuren
+
+**Wir zeichnen.** Ein Achteck und ein Dreieck mit derselben Funktion, die die Matrjoschka gezeichnet hat. Wer schon fertig ist, zeichnet mit derselben Funktion einen Stern fürs Fenster.
+
+### Ziele
+
+**Das Kind kann.** Die Zahlen in den ersten zwei Paaren ändern und eine andere Figur bekommen, ohne die Funktion anzufassen.
+
+**Neu.**
+- Auch eine Drehung merkt sich die Zahl: Rechts ohne Zahl wiederholt die letzte Drehung nach rechts.
+
+### Material
+
+Zwei A4-Blätter pro Gruppe, Rasterblatt 1 cm; für Schnelle noch ein A4-Blatt für das Sechseck und ein A3-Blatt für den Stern.
+
+Tokens:
+- Vorwärts und Rechts, je zwei;
+- Funktion, × 7, × 2, × 5;
+- Zahlen 60, 45, 100, 120; für Schnelle 50, 150, 135.
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm](/de/book-2/sheet-blank-1cm), eins pro Kind.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie das Achteck und das Dreieck aus 3.3. „Heute zeichnet sie die Funktion der Matrjoschka: Vorwärts, Rechts.“
+2. Körper, 3 Min. Papagei mit Drehung. Die Lehrkraft sagt „dreh dich um ein Achtel“, dann „dreh dich“, „dreh dich“: Der Papagei dreht sich jedes Mal um ein Achtel.
+3. Vorhersage, 7 Min. Über jeden Token ohne Zahl seine Zahl schreiben. Tipp: Wie viele Seiten zeichnet der Roboter? Warum steht beim Achteck Funktion × 7 und nicht × 8?
+4. Roboter, 20 Min. Achteck. Dann drei Tokens tauschen: 60 gegen 100, 45 gegen 120, × 7 gegen × 2. Es kommt ein Dreieck heraus. Dann „Finde den Fehler“.
+5. Vorführung, 7 Min. Ins Heft: „Die ersten Paare bestimmen Länge und Drehung. Die Funktion wiederholt sie.“ Die Blätter auf den Boden legen: Alle Gruppen haben eine Funktion, aber verschiedene Figuren. Dann kommen die Blätter in die Ausstellung, den Stern nehmen die Schnellen mit nach Hause.
+
+### Programm
+
+Jede Figur auf einem eigenen A4-Blatt, das Blatt liegt mit der kurzen Seite zum Kind. Start wie in 3.3: 4 cm vom linken und 7 cm vom unteren Rand, schaut nach oben.
+#### Achteck
+
+Steuerboard: obere Reihe Vorwärts 60, Rechts 45, Funktion × 7. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dreieck
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Achteck mit der Seite 60 mm, 145 × 145 mm. Die erste Seite und die erste Drehung zeichnet die obere Reihe, die Funktion fährt noch 7-mal 60 und dreht sich um 45. Dreieck mit der Seite 100 mm, 87 × 100 mm: die obere Reihe und noch 2 Aufrufe. Beide Figuren enden am Start, der Roboter schaut nach oben.
+
+### Finde den Fehler
+
+Olja hat die Zahl 45 vergessen. Schalten Sie das Steuerboard vor dem Start aus und wieder ein. Herausgekommen ist ein Quadrat 6 × 6 cm, der Roboter hat es zweimal umfahren. Warum? (Vor diesem Paar gab es im Programm kein Rechts mit Zahl. Rechts ohne Zahl hat sich um ein Viertel (90) gedreht, wie nach dem Einschalten.)
+
+Steuerboard: obere Reihe Vorwärts 60, Rechts, Funktion × 7. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Sechseck mit der Seite 50 mit derselben Funktion. Welche Zahlen und welche Wiederholung? (Vorwärts 50, Rechts 60, Funktion × 5, 87 × 100 mm.)
+
+Steuerboard: obere Reihe Vorwärts 50, Rechts 60, Funktion × 5. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Der Stern aus 2.3 mit derselben Funktion. Start wie in 2.3: A3-Blatt, 10 cm vom linken und 10 cm vom oberen Rand, schaut nach rechts. Stern 150 × 150 mm, er kommt mit nach Hause.
+
+Steuerboard: obere Reihe Vorwärts 150, Rechts 135, Funktion × 7. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 6.3. Ziffern mit Gedächtnis: 5 und 2
+
+**Wir zeichnen.** Die Ziffern 5 (das ist auch der Buchstabe S) und 2, schmal, 5 × 10 cm. Jede auf einem eigenen Blatt.
+
+### Ziele
+
+**Das Kind kann.** Zeigen, woher ein Token ohne Zahl in der oberen Reihe seine Zahl nimmt; aus 5 eine 2 machen, indem es alle Links und Rechts tauscht.
+
+**Neu.**
+- Ein Token ohne Zahl in der oberen Reihe nimmt die Zahl, die die Funktion hinterlassen hat.
+
+### Material
+
+Rasterblatt 1 cm pro Kind (die Ziffer wird im schmalen Rahmen 50 × 100 gezeichnet), ein kleiner Spiegel, mindestens 10 cm.
+
+Tokens:
+- Vorwärts (4), Rechts (2), Links (2);
+- Funktion, × 2;
+- Zahl 50.
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm](/de/book-2/sheet-blank-1cm), eins pro Kind.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie 5 und 2 nebeneinander und den kleinen Spiegel. „Ein Programm zeichnet 5. Wir tauschen die Drehungen, dann kommt 2 heraus.“
+2. Körper, 3 Min. Spiegel zu zweit: Einer macht eine Bewegung, der andere wiederholt sie als Spiegelbild.
+3. Vorhersage, 7 Min. 5 auf das Rasterblatt zeichnen. Hinweis in einer Zeile: „Vorwärts merkt sich 50.“ Tipp: Wie lang ist der mittlere Strich?
+4. Roboter, 20 Min. 5. Dann alle Links und Rechts tauschen, Start in der oberen linken Ecke: 2. Jedes Kind zeichnet 5 oder 2 auf seinem Rasterblatt, die Rollen wechseln reihum. Dann „Finde den Fehler“.
+5. Vorführung, 7 Min. Den kleinen Spiegel aufrecht an den rechten Rand der 5 stellen: Darin sieht man eine 2. Ins Heft: „Ohne Zahl nimmt Vorwärts die Zahl, die die Funktion hinterlassen hat.“
+
+### Programm
+
+#### 5
+
+Start: obere rechte Ecke der Ziffer, schaut nach links.
+
+Steuerboard: obere Reihe Funktion × 2, Vorwärts, Rechts, Vorwärts, Rechts, Vorwärts. Untere Reihe: Vorwärts 50, Links.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Start: obere linke Ecke der Ziffer, schaut nach rechts.
+
+Steuerboard: obere Reihe Funktion × 2, Vorwärts, Links, Vorwärts, Links, Vorwärts. Untere Reihe: Vorwärts 50, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Die Funktion zeichnet zweimal 50 und dreht sich: den oberen Strich und das obere Stäbchen der 5. Die drei Vorwärts ohne Zahl in der oberen Reihe fahren je 50: mittlerer Strich, unteres Stäbchen, unterer Strich. Ziffer 50 × 100 mm. 5 endet in der unteren linken Ecke, der Roboter schaut nach links. 2 endet in der unteren rechten Ecke, der Roboter schaut nach rechts. Der mittlere Strich ist 5 cm lang.
+
+### Finde den Fehler
+
+Wanja wollte 2 machen und hat Links und Rechts nur in der unteren Reihe getauscht. Herausgekommen ist ein Quadrat 5 × 5 cm. Was hat er vergessen? (Die Drehungen auch in der oberen Reihe zu tauschen.) Start wie bei 2.
+
+Steuerboard: obere Reihe Funktion × 2, Vorwärts, Rechts, Vorwärts, Rechts, Vorwärts. Untere Reihe: Vorwärts 50, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein großes S: in der Funktion Vorwärts 100 statt Vorwärts 50. Tipp: Wie groß wird es? (10 × 20 cm, doppelt so groß. Eine Zahl hat die ganze Ziffer verändert.) A4-Blatt.
+
+Steuerboard: obere Reihe Funktion × 2, Vorwärts, Rechts, Vorwärts, Rechts, Vorwärts. Untere Reihe: Vorwärts 100, Links.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -63,18 +63,18 @@
                   {
                     "group": "Worksheets",
                     "pages": [
-                    "en/book-2/sheet-blank-1cm",
-                    "en/book-2/sheet-orientation",
-                    "en/book-2/sheet-diagonal",
-                    "en/book-2/sheet-strip",
-                    "en/book-2/sheet-templates",
-                    "en/book-2/card-roles",
-                    "en/book-2/card-protocol",
-                    "en/book-2/card-contract",
-                    "en/book-2/sheet-plan",
-                    "en/book-2/cards-font",
-                    "en/book-2/sheet-paper-board",
-                    "en/book-2/passport"
+                      "en/book-2/sheet-blank-1cm",
+                      "en/book-2/sheet-orientation",
+                      "en/book-2/sheet-diagonal",
+                      "en/book-2/sheet-strip",
+                      "en/book-2/sheet-templates",
+                      "en/book-2/card-roles",
+                      "en/book-2/card-protocol",
+                      "en/book-2/card-contract",
+                      "en/book-2/sheet-plan",
+                      "en/book-2/cards-font",
+                      "en/book-2/sheet-paper-board",
+                      "en/book-2/passport"
                     ]
                   }
                 ]
@@ -133,6 +133,43 @@
                   "fr/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "Livre 2",
+                "icon": "book",
+                "root": "fr/book-2/book-2",
+                "pages": [
+                  "fr/book-2/chapter-0",
+                  "fr/book-2/chapter-1",
+                  "fr/book-2/chapter-2",
+                  "fr/book-2/chapter-3",
+                  "fr/book-2/chapter-4",
+                  "fr/book-2/test-1",
+                  "fr/book-2/test-1-key",
+                  "fr/book-2/chapter-5",
+                  "fr/book-2/chapter-6",
+                  "fr/book-2/chapter-7",
+                  "fr/book-2/test-2",
+                  "fr/book-2/test-2-key",
+                  "fr/book-2/appendix",
+                  {
+                    "group": "Fiches de travail",
+                    "pages": [
+                      "fr/book-2/sheet-blank-1cm",
+                      "fr/book-2/sheet-orientation",
+                      "fr/book-2/sheet-diagonal",
+                      "fr/book-2/sheet-strip",
+                      "fr/book-2/sheet-templates",
+                      "fr/book-2/card-roles",
+                      "fr/book-2/card-protocol",
+                      "fr/book-2/card-contract",
+                      "fr/book-2/sheet-plan",
+                      "fr/book-2/cards-font",
+                      "fr/book-2/sheet-paper-board",
+                      "fr/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "fr/mathdrawings",
               "fr/cognitive",
               "fr/resources"
@@ -185,6 +222,43 @@
                   "de/book-1/attachment-2",
                   "de/book-1/attachment-3",
                   "de/book-1/attachment-4"
+                ]
+              },
+              {
+                "group": "Buch 2",
+                "icon": "book",
+                "root": "de/book-2/book-2",
+                "pages": [
+                  "de/book-2/chapter-0",
+                  "de/book-2/chapter-1",
+                  "de/book-2/chapter-2",
+                  "de/book-2/chapter-3",
+                  "de/book-2/chapter-4",
+                  "de/book-2/test-1",
+                  "de/book-2/test-1-key",
+                  "de/book-2/chapter-5",
+                  "de/book-2/chapter-6",
+                  "de/book-2/chapter-7",
+                  "de/book-2/test-2",
+                  "de/book-2/test-2-key",
+                  "de/book-2/appendix",
+                  {
+                    "group": "Arbeitsblätter",
+                    "pages": [
+                      "de/book-2/sheet-blank-1cm",
+                      "de/book-2/sheet-orientation",
+                      "de/book-2/sheet-diagonal",
+                      "de/book-2/sheet-strip",
+                      "de/book-2/sheet-templates",
+                      "de/book-2/card-roles",
+                      "de/book-2/card-protocol",
+                      "de/book-2/card-contract",
+                      "de/book-2/sheet-plan",
+                      "de/book-2/cards-font",
+                      "de/book-2/sheet-paper-board",
+                      "de/book-2/passport"
+                    ]
+                  }
                 ]
               },
               "de/mathdrawings",
@@ -241,6 +315,43 @@
                   "es/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "Libro 2",
+                "icon": "book",
+                "root": "es/book-2/book-2",
+                "pages": [
+                  "es/book-2/chapter-0",
+                  "es/book-2/chapter-1",
+                  "es/book-2/chapter-2",
+                  "es/book-2/chapter-3",
+                  "es/book-2/chapter-4",
+                  "es/book-2/test-1",
+                  "es/book-2/test-1-key",
+                  "es/book-2/chapter-5",
+                  "es/book-2/chapter-6",
+                  "es/book-2/chapter-7",
+                  "es/book-2/test-2",
+                  "es/book-2/test-2-key",
+                  "es/book-2/appendix",
+                  {
+                    "group": "Hojas de trabajo",
+                    "pages": [
+                      "es/book-2/sheet-blank-1cm",
+                      "es/book-2/sheet-orientation",
+                      "es/book-2/sheet-diagonal",
+                      "es/book-2/sheet-strip",
+                      "es/book-2/sheet-templates",
+                      "es/book-2/card-roles",
+                      "es/book-2/card-protocol",
+                      "es/book-2/card-contract",
+                      "es/book-2/sheet-plan",
+                      "es/book-2/cards-font",
+                      "es/book-2/sheet-paper-board",
+                      "es/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "es/mathdrawings",
               "es/cognitive",
               "es/resources"
@@ -293,6 +404,43 @@
                   "nl/book-1/attachment-2",
                   "nl/book-1/attachment-3",
                   "nl/book-1/attachment-4"
+                ]
+              },
+              {
+                "group": "Boek 2",
+                "icon": "book",
+                "root": "nl/book-2/book-2",
+                "pages": [
+                  "nl/book-2/chapter-0",
+                  "nl/book-2/chapter-1",
+                  "nl/book-2/chapter-2",
+                  "nl/book-2/chapter-3",
+                  "nl/book-2/chapter-4",
+                  "nl/book-2/test-1",
+                  "nl/book-2/test-1-key",
+                  "nl/book-2/chapter-5",
+                  "nl/book-2/chapter-6",
+                  "nl/book-2/chapter-7",
+                  "nl/book-2/test-2",
+                  "nl/book-2/test-2-key",
+                  "nl/book-2/appendix",
+                  {
+                    "group": "Werkbladen",
+                    "pages": [
+                      "nl/book-2/sheet-blank-1cm",
+                      "nl/book-2/sheet-orientation",
+                      "nl/book-2/sheet-diagonal",
+                      "nl/book-2/sheet-strip",
+                      "nl/book-2/sheet-templates",
+                      "nl/book-2/card-roles",
+                      "nl/book-2/card-protocol",
+                      "nl/book-2/card-contract",
+                      "nl/book-2/sheet-plan",
+                      "nl/book-2/cards-font",
+                      "nl/book-2/sheet-paper-board",
+                      "nl/book-2/passport"
+                    ]
+                  }
                 ]
               },
               "nl/mathdrawings",
@@ -349,6 +497,43 @@
                   "it/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "Libro 2",
+                "icon": "book",
+                "root": "it/book-2/book-2",
+                "pages": [
+                  "it/book-2/chapter-0",
+                  "it/book-2/chapter-1",
+                  "it/book-2/chapter-2",
+                  "it/book-2/chapter-3",
+                  "it/book-2/chapter-4",
+                  "it/book-2/test-1",
+                  "it/book-2/test-1-key",
+                  "it/book-2/chapter-5",
+                  "it/book-2/chapter-6",
+                  "it/book-2/chapter-7",
+                  "it/book-2/test-2",
+                  "it/book-2/test-2-key",
+                  "it/book-2/appendix",
+                  {
+                    "group": "Schede di lavoro",
+                    "pages": [
+                      "it/book-2/sheet-blank-1cm",
+                      "it/book-2/sheet-orientation",
+                      "it/book-2/sheet-diagonal",
+                      "it/book-2/sheet-strip",
+                      "it/book-2/sheet-templates",
+                      "it/book-2/card-roles",
+                      "it/book-2/card-protocol",
+                      "it/book-2/card-contract",
+                      "it/book-2/sheet-plan",
+                      "it/book-2/cards-font",
+                      "it/book-2/sheet-paper-board",
+                      "it/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "it/mathdrawings",
               "it/cognitive",
               "it/resources"
@@ -401,6 +586,43 @@
                   "no/book-1/attachment-2",
                   "no/book-1/attachment-3",
                   "no/book-1/attachment-4"
+                ]
+              },
+              {
+                "group": "Bok 2",
+                "icon": "book",
+                "root": "no/book-2/book-2",
+                "pages": [
+                  "no/book-2/chapter-0",
+                  "no/book-2/chapter-1",
+                  "no/book-2/chapter-2",
+                  "no/book-2/chapter-3",
+                  "no/book-2/chapter-4",
+                  "no/book-2/test-1",
+                  "no/book-2/test-1-key",
+                  "no/book-2/chapter-5",
+                  "no/book-2/chapter-6",
+                  "no/book-2/chapter-7",
+                  "no/book-2/test-2",
+                  "no/book-2/test-2-key",
+                  "no/book-2/appendix",
+                  {
+                    "group": "Arbeidsark",
+                    "pages": [
+                      "no/book-2/sheet-blank-1cm",
+                      "no/book-2/sheet-orientation",
+                      "no/book-2/sheet-diagonal",
+                      "no/book-2/sheet-strip",
+                      "no/book-2/sheet-templates",
+                      "no/book-2/card-roles",
+                      "no/book-2/card-protocol",
+                      "no/book-2/card-contract",
+                      "no/book-2/sheet-plan",
+                      "no/book-2/cards-font",
+                      "no/book-2/sheet-paper-board",
+                      "no/book-2/passport"
+                    ]
+                  }
                 ]
               },
               "no/mathdrawings",
@@ -457,6 +679,43 @@
                   "sv/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "Bok 2",
+                "icon": "book",
+                "root": "sv/book-2/book-2",
+                "pages": [
+                  "sv/book-2/chapter-0",
+                  "sv/book-2/chapter-1",
+                  "sv/book-2/chapter-2",
+                  "sv/book-2/chapter-3",
+                  "sv/book-2/chapter-4",
+                  "sv/book-2/test-1",
+                  "sv/book-2/test-1-key",
+                  "sv/book-2/chapter-5",
+                  "sv/book-2/chapter-6",
+                  "sv/book-2/chapter-7",
+                  "sv/book-2/test-2",
+                  "sv/book-2/test-2-key",
+                  "sv/book-2/appendix",
+                  {
+                    "group": "Arbetsblad",
+                    "pages": [
+                      "sv/book-2/sheet-blank-1cm",
+                      "sv/book-2/sheet-orientation",
+                      "sv/book-2/sheet-diagonal",
+                      "sv/book-2/sheet-strip",
+                      "sv/book-2/sheet-templates",
+                      "sv/book-2/card-roles",
+                      "sv/book-2/card-protocol",
+                      "sv/book-2/card-contract",
+                      "sv/book-2/sheet-plan",
+                      "sv/book-2/cards-font",
+                      "sv/book-2/sheet-paper-board",
+                      "sv/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "sv/mathdrawings",
               "sv/cognitive",
               "sv/resources"
@@ -509,6 +768,43 @@
                   "pl/book-1/attachment-2",
                   "pl/book-1/attachment-3",
                   "pl/book-1/attachment-4"
+                ]
+              },
+              {
+                "group": "Książka 2",
+                "icon": "book",
+                "root": "pl/book-2/book-2",
+                "pages": [
+                  "pl/book-2/chapter-0",
+                  "pl/book-2/chapter-1",
+                  "pl/book-2/chapter-2",
+                  "pl/book-2/chapter-3",
+                  "pl/book-2/chapter-4",
+                  "pl/book-2/test-1",
+                  "pl/book-2/test-1-key",
+                  "pl/book-2/chapter-5",
+                  "pl/book-2/chapter-6",
+                  "pl/book-2/chapter-7",
+                  "pl/book-2/test-2",
+                  "pl/book-2/test-2-key",
+                  "pl/book-2/appendix",
+                  {
+                    "group": "Karty pracy",
+                    "pages": [
+                      "pl/book-2/sheet-blank-1cm",
+                      "pl/book-2/sheet-orientation",
+                      "pl/book-2/sheet-diagonal",
+                      "pl/book-2/sheet-strip",
+                      "pl/book-2/sheet-templates",
+                      "pl/book-2/card-roles",
+                      "pl/book-2/card-protocol",
+                      "pl/book-2/card-contract",
+                      "pl/book-2/sheet-plan",
+                      "pl/book-2/cards-font",
+                      "pl/book-2/sheet-paper-board",
+                      "pl/book-2/passport"
+                    ]
+                  }
                 ]
               },
               "pl/mathdrawings",
@@ -586,18 +882,18 @@
                   {
                     "group": "Radni listovi",
                     "pages": [
-                    "en-hr/book-2/sheet-blank-1cm",
-                    "en-hr/book-2/sheet-orientation",
-                    "en-hr/book-2/sheet-diagonal",
-                    "en-hr/book-2/sheet-strip",
-                    "en-hr/book-2/sheet-templates",
-                    "en-hr/book-2/card-roles",
-                    "en-hr/book-2/card-protocol",
-                    "en-hr/book-2/card-contract",
-                    "en-hr/book-2/sheet-plan",
-                    "en-hr/book-2/cards-font",
-                    "en-hr/book-2/sheet-paper-board",
-                    "en-hr/book-2/passport"
+                      "en-hr/book-2/sheet-blank-1cm",
+                      "en-hr/book-2/sheet-orientation",
+                      "en-hr/book-2/sheet-diagonal",
+                      "en-hr/book-2/sheet-strip",
+                      "en-hr/book-2/sheet-templates",
+                      "en-hr/book-2/card-roles",
+                      "en-hr/book-2/card-protocol",
+                      "en-hr/book-2/card-contract",
+                      "en-hr/book-2/sheet-plan",
+                      "en-hr/book-2/cards-font",
+                      "en-hr/book-2/sheet-paper-board",
+                      "en-hr/book-2/passport"
                     ]
                   }
                 ]
@@ -656,6 +952,43 @@
                   "en-lt/book-1/attachment-4"
                 ]
               },
+              {
+                "group": "2 knyga",
+                "icon": "book",
+                "root": "en-lt/book-2/book-2",
+                "pages": [
+                  "en-lt/book-2/chapter-0",
+                  "en-lt/book-2/chapter-1",
+                  "en-lt/book-2/chapter-2",
+                  "en-lt/book-2/chapter-3",
+                  "en-lt/book-2/chapter-4",
+                  "en-lt/book-2/test-1",
+                  "en-lt/book-2/test-1-key",
+                  "en-lt/book-2/chapter-5",
+                  "en-lt/book-2/chapter-6",
+                  "en-lt/book-2/chapter-7",
+                  "en-lt/book-2/test-2",
+                  "en-lt/book-2/test-2-key",
+                  "en-lt/book-2/appendix",
+                  {
+                    "group": "Darbo lapai",
+                    "pages": [
+                      "en-lt/book-2/sheet-blank-1cm",
+                      "en-lt/book-2/sheet-orientation",
+                      "en-lt/book-2/sheet-diagonal",
+                      "en-lt/book-2/sheet-strip",
+                      "en-lt/book-2/sheet-templates",
+                      "en-lt/book-2/card-roles",
+                      "en-lt/book-2/card-protocol",
+                      "en-lt/book-2/card-contract",
+                      "en-lt/book-2/sheet-plan",
+                      "en-lt/book-2/cards-font",
+                      "en-lt/book-2/sheet-paper-board",
+                      "en-lt/book-2/passport"
+                    ]
+                  }
+                ]
+              },
               "en-lt/mathdrawings",
               "en-lt/cognitive",
               "en-lt/resources"
@@ -708,6 +1041,43 @@
                   "jp/book-1/attachment-2",
                   "jp/book-1/attachment-3",
                   "jp/book-1/attachment-4"
+                ]
+              },
+              {
+                "group": "ブック2",
+                "icon": "book",
+                "root": "jp/book-2/book-2",
+                "pages": [
+                  "jp/book-2/chapter-0",
+                  "jp/book-2/chapter-1",
+                  "jp/book-2/chapter-2",
+                  "jp/book-2/chapter-3",
+                  "jp/book-2/chapter-4",
+                  "jp/book-2/test-1",
+                  "jp/book-2/test-1-key",
+                  "jp/book-2/chapter-5",
+                  "jp/book-2/chapter-6",
+                  "jp/book-2/chapter-7",
+                  "jp/book-2/test-2",
+                  "jp/book-2/test-2-key",
+                  "jp/book-2/appendix",
+                  {
+                    "group": "ワークシート",
+                    "pages": [
+                      "jp/book-2/sheet-blank-1cm",
+                      "jp/book-2/sheet-orientation",
+                      "jp/book-2/sheet-diagonal",
+                      "jp/book-2/sheet-strip",
+                      "jp/book-2/sheet-templates",
+                      "jp/book-2/card-roles",
+                      "jp/book-2/card-protocol",
+                      "jp/book-2/card-contract",
+                      "jp/book-2/sheet-plan",
+                      "jp/book-2/cards-font",
+                      "jp/book-2/sheet-paper-board",
+                      "jp/book-2/passport"
+                    ]
+                  }
                 ]
               },
               "jp/mathdrawings",
@@ -785,18 +1155,18 @@
                   {
                     "group": "Рабочие листы",
                     "pages": [
-                    "ru/book-2/sheet-blank-1cm",
-                    "ru/book-2/sheet-orientation",
-                    "ru/book-2/sheet-diagonal",
-                    "ru/book-2/sheet-strip",
-                    "ru/book-2/sheet-templates",
-                    "ru/book-2/card-roles",
-                    "ru/book-2/card-protocol",
-                    "ru/book-2/card-contract",
-                    "ru/book-2/sheet-plan",
-                    "ru/book-2/cards-font",
-                    "ru/book-2/sheet-paper-board",
-                    "ru/book-2/passport"
+                      "ru/book-2/sheet-blank-1cm",
+                      "ru/book-2/sheet-orientation",
+                      "ru/book-2/sheet-diagonal",
+                      "ru/book-2/sheet-strip",
+                      "ru/book-2/sheet-templates",
+                      "ru/book-2/card-roles",
+                      "ru/book-2/card-protocol",
+                      "ru/book-2/card-contract",
+                      "ru/book-2/sheet-plan",
+                      "ru/book-2/cards-font",
+                      "ru/book-2/sheet-paper-board",
+                      "ru/book-2/passport"
                     ]
                   }
                 ]

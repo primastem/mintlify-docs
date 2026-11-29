@@ -1,0 +1,456 @@
+---
+title: "Kapitel 5. Ditt eget ord: funktionen"
+description: "Bok 2. Aktiviteterna 5.1–5.4."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/book-2.pdf)
+
+Kapitlets mål: verkstadens typsnitt. Bokstäverna byggs av en färdig del.
+
+Barnen känner till funktionen sedan 0.1 och skriver egna sedan 3.1. Nytt här är funktionsavtalet: var roboten står och åt vilket håll den tittar före anropet och efter.
+
+[Kort för funktionsavtal](/sv/book-2/card-contract) ligger på bordet under hela kapitlet: ”Före: var den står, åt vilket håll den tittar. Efter: var den står, åt vilket håll den tittar”.
+
+## Aktivitet 5.1. Funktionsavtal: kam och F
+
+**Vi ritar.** Bokstaven F och en kam.
+
+### Mål
+
+**Barnet kan.** Fyller i funktionsavtalet och säger före körningen var roboten är efter varje anrop.
+
+**Nytt.**
+- Funktionsavtal: var roboten är före anropet och efter.
+
+### Material
+
+Kort för funktionsavtal, rutnät 1 cm med ram 100 × 100, två A4-ark per grupp, blyertspenna, linjal.
+
+Brickor: Funktion; × 2, × 3 (× 5 för dem som blir klara snabbt); Framåt (2), Bakåt, Vänster, Höger; tal 100 (2), 50.
+
+### För utskrift
+
+- [Kort för funktionsavtal](/sv/book-2/card-contract), ett per grupp.
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar F och kammen: ”Båda ritas av samma del, tanden”.
+2. Kropp, 3 min, valfritt. ”Armen åt höger, tillbaka, ett steg nedåt”, två gånger. Var står vi? Åt vilket håll tittar vi?
+3. Förutse, 7 min. Rita en tand på rutnätet enligt nedre raden. Fyll i tandens avtal. Gissning: var är roboten efter två anrop?
+4. Roboten, 20 min. F. Sedan kammen: Programmeraren ändrar bara × 2 till × 3. Medan roboten kör räknar Programmeraren anropen högt. Egen uppgift: ”Hitta felet” nedan, först på papper, sedan med roboten.
+5. Visa, 7 min. I skrivboken: ”Efter tanden är roboten 50 mm längre ner och tittar åt höger, som i början. Därför kan tanden upprepas”. F och kammen hem eller till utställningen.
+
+### Program
+
+Start: ramens övre vänstra hörn, roboten tittar åt höger.
+#### F
+
+Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kam
+
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Tandens avtal. Före: i början av stapeln, tittar åt höger. Efter: 50 mm längre ner på stapeln, tittar åt höger. F är 100 × 100 mm, roboten slutar längst ner på stapeln och tittar åt höger. Kammen är 100 × 150: tre tänder, och det sista anropet ritar ytterligare 50 mm stapel, det är skaftet.
+
+### Hitta felet
+
+I funktionen F glömde någon den sista dubbelcellen Vänster. Vad blev det? (Efter den första tanden tittar roboten nedåt, inte åt höger: avtalet bryts. Det andra anropet förlänger stapeln nedåt till 150 mm och sätter ut en pinne på 50 mm åt vänster. Ritningen är 150 × 150 mm.)
+
+Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En kam med fem tänder på ett A3-ark: i övre raden Funktion × 5. Säg före körningen var roboten stannar. (250 mm under starten, tittar åt höger.)
+
+Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-175-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.2. Funktion på två ställen: H
+
+**Vi ritar.** Bokstaven H.
+
+### Mål
+
+**Barnet kan.** Anropar funktionen på två ställen i programmet och flyttar roboten mellan anropen.
+
+**Nytt.**
+- Förflyttning mellan anropen.
+
+### Material
+
+Kort för funktionsavtal, rutnät 1 cm med ram 100 × 100, två A4-ark per grupp, blyertspenna, linjal.
+
+Brickor: Funktion (2); Framåt (3), Bakåt, Vänster, Höger; tal 40, 60, 100 (2); 150 för dem som blir klara snabbt.
+
+### För utskrift
+
+- [Kort för funktionsavtal](/sv/book-2/card-contract), ett per grupp.
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar H: ”Två likadana staplar. En del, två anrop”.
+2. Kropp, 3 min, valfritt. Ett barn går H på golvet: stapel, förflyttning, stapel. Klassen säger åt vilket håll barnet ska titta före den andra stapeln.
+3. Förutse, 7 min. Vad ritar funktionen? Var är roboten efter den? Fyll i stapelns avtal. Gissning: hur många dubbelceller skulle H ta utan funktion?
+4. Roboten, 20 min. H. Egen uppgift: start på den högra stapeln, roboten tittar uppåt. Vad ska du ändra i övre raden för att få samma H?
+5. Visa, 7 min. I skrivboken: ”Funktionen kan anropas var som helst. Mellan anropen flyttar sig roboten till början av nästa del”. H hem eller till utställningen.
+
+### Program
+
+Start: på ramens vänstra sida, 60 mm från nederkanten, roboten tittar uppåt.
+
+Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Funktionen ritar en stapel: upp 40, ner 100, upp 60. Avtal: före och efter står roboten där tvärstrecket ska vara och tittar uppåt. Förflyttningen Höger, Framåt 100, Vänster ritar tvärstrecket. H är 100 × 100 mm, roboten slutar på den högra stapeln, 60 mm från nederkanten, och tittar uppåt. Utan funktion skulle H ta 9 dubbelceller, men övre raden har bara 6 platser. Med funktion tar övre raden 5 dubbelceller och nedre raden 3. Egen uppgift: byt plats på Vänster och Höger i förflyttningen.
+
+Kontrollpanel: övre raden Funktion, Vänster, Framåt 100, Höger, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,clef,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=350-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Hitta felet
+
+I förflyttningen glömde någon Vänster: i övre raden Funktion, Höger, Framåt 100, Funktion. Vad blev det? (Den högra stapeln saknas, till höger om tvärstrecket sticker en svans på 40 mm ut. Roboten tittade åt höger, och funktionen ritade stapeln liggande, längs tvärstrecket. Ritningen är 140 × 100 mm.)
+
+Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=230-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Ett brett H: i förflyttningen Framåt 150 i stället för Framåt 100. Vad ändras? (Bara tvärstrecket, H blir 150 × 100 mm. Delen är densamma.)
+
+Kontrollpanel: övre raden Funktion, Höger, Framåt 150, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,crig,cfor.n150,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=225-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.3. Delen och det som finns runt den: P, 8, G
+
+**Vi ritar.** P, 8 (som också är B), G. Siffran 8 för den som är 8 år.
+
+### Mål
+
+**Barnet kan.** Tar en färdig del och ändrar bara dubbelcellerna runt den.
+
+**Nytt.**
+- Delen är densamma, dubbelcellerna runt den ändras.
+
+### Material
+
+Kort för funktionsavtal, rutnät 1 cm med ramarna 100 × 100 och 50 × 100, tre A4-ark per grupp, blyertspenna, linjal.
+
+Brickor: Funktion (2); × 3, × 4; Framåt (3), Vänster (2), Höger (2); tal 100, 50, 40.
+
+### För utskrift
+
+- [Kort för funktionsavtal](/sv/book-2/card-contract), ett per grupp.
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar P och 8 bredvid varandra: ”Båda är byggda av samma lilla kvadrat. Vad skiljer dem åt?”
+2. Kropp, 3 min, valfritt. Ett barn går en liten kvadrat: steg, sväng, fyra gånger. Var står barnet efter tre sidor?
+3. Förutse, 7 min. Rita P på rutnätet. Vad ska läggas till i början för att det ska bli 8? Gissning: var slutar roboten i 8?
+4. Roboten, 20 min. P. Sedan 8: rör inte nedre raden, lägg Funktion × 4 i början av övre raden. Egen uppgift: G, den är byggd av delen C från 1.2.
+5. Visa, 7 min. I skrivboken: ”Jag tar en färdig del och ändrar bara det som finns runt den”. Bokstäverna hem eller till utställningen.
+
+### Program
+
+#### P
+
+Start: nedre vänstra hörnet av ramen 50 × 100, roboten tittar uppåt.
+
+Kontrollpanel: övre raden Framåt 100, Höger, Funktion × 3. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 och B
+
+Nedre raden och starten som för P.
+
+Kontrollpanel: övre raden Funktion × 4, Framåt 100, Höger, Funktion × 3. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### G
+
+Nedre raden som i C. Start: övre högra hörnet av ramen 100 × 100, roboten tittar åt vänster.
+
+Kontrollpanel: övre raden Funktion × 3, Framåt 40, Vänster, Framåt 50. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003,cfor.n040,clef,cfor.n050&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+P och 8 har samma del: Framåt 50, Höger, en sida av den lilla kvadraten och en sväng. P är en stapel på 100 och en liten kvadrat upptill, 50 × 100 mm. 8 är samma P, men först går roboten runt hela den nedre lilla kvadraten; 50 × 100 mm, roboten slutar mitt på den vänstra sidan och tittar uppåt. G är C och tre dubbelceller till: upp 40 och ett tvärstreck på 50 inåt. G är 100 × 100 mm.
+
+### Hitta felet
+
+I 8 lade någon Vänster i stället för Höger i övre raden. Vad blev det? (Den övre lilla kvadraten hamnade till vänster om och ovanför stapeln och blev öppen. Ritningen är 100 × 150 mm. Fel håll.)
+
+Kontrollpanel: övre raden Funktion × 4, Framåt 100, Vänster, Funktion × 3. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,clef,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Ett litet b med två dubbelceller i övre raden: Funktion × 4, Framåt 100. Nedre raden som för P. Det är början på 8.
+
+Kontrollpanel: övre raden Funktion × 4, Framåt 100. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004,cfor.n100&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.4. Vridet blad och spegel
+
+**Vi ritar.** 6 och 9 med ett och samma program (9 för den som är 9 år); ett spegelvänt F som man läser i en liten spegel.
+
+### Mål
+
+**Barnet kan.** Får en vriden figur genom att byta start och en spegelvänd figur genom att byta Vänster mot Höger.
+
+**Nytt.**
+- En annan start vrider figuren.
+- Vänster och Höger byter plats och ger en spegelbild.
+
+### Material
+
+Kort för funktionsavtal, rutnät 1 cm med ramarna 50 × 100 och 100 × 100, tre A4-ark per grupp, en liten spegel som är minst 10 cm hög, blyertspenna.
+
+Brickor: Funktion; × 2, × 3; Framåt (3), Bakåt, Vänster (3), Höger; tal 40, 50, 100 (2).
+
+### För utskrift
+
+- [Kort för funktionsavtal](/sv/book-2/card-contract), ett per grupp.
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar 6 och vrider sedan bladet ett halvt varv: det blev 9. ”I dag ritar ett program två siffror”.
+2. Kropp, 3 min, valfritt. Barnen arbetar i par: den ena gör en rörelse, den andra speglar den.
+3. Förutse, 7 min. Rita 6 på rutnätet. Var ska starten vara för att samma program ska rita 9? Gissning: vad blir det av F om Vänster och Höger byter plats i det?
+4. Roboten, 20 min. 6. Sedan 9: rör inte brickorna, Operatören ställer roboten på starten för 9. Sedan det spegelvända F. Ställ den lilla spegeln upprätt vid kanten av ritningen: i den syns ett vanligt F.
+5. Visa, 7 min. I skrivboken: ”Annan start, samma program: figuren vreds. Vänster och Höger byter plats: figuren speglades”. Ritningarna hem eller till utställningen.
+
+### Program
+
+#### 6
+
+Start: på den övre linjen av ramen 50 × 100, 10 mm från det högra hörnet, roboten tittar åt vänster.
+
+Kontrollpanel: övre raden Framåt 40, Vänster, Framåt 100, Vänster, Funktion × 3. Nedre raden: Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=315-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 9
+
+Samma program, annan start: på den nedre linjen av ramen, 10 mm från det vänstra hörnet, roboten tittar åt höger.
+
+Kontrollpanel: övre raden Framåt 40, Vänster, Framåt 100, Vänster, Funktion × 3. Nedre raden: Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=285-350-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Spegelvänt F
+
+Start: övre högra hörnet av ramen 100 × 100, roboten tittar åt vänster.
+
+Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, Vänster, Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,crig&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+6 och 9 är 50 × 100 mm var. Starten för 9 är starten för 6, flyttad till det motsatta hörnet och vänd: figuren vreds ett halvt varv. Det spegelvända F är 100 × 100: tänderna pekar åt vänster, stapeln står till höger, roboten slutar längst ner på stapeln och tittar åt vänster. Starten är också spegelvänd: höger hörn i stället för vänster. Svar på gissningen: från den gamla starten ritar samma program F upp och ner, och stapeln går uppåt utanför ramen. Därför flyttar vi starten.
+
+### Hitta felet
+
+I det spegelvända F bytte någon bara den första svängen: i nedre raden Framåt 100, Bakåt 100, Vänster, Framåt 50, Vänster. Vad blev det? (Den övre tanden åt vänster, den andra åt höger, stapeln 50 mm. Ritningen är 200 × 50 mm. Spegeln byter alla svängar, inte bara en.)
+
+Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, Vänster, Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,clef&s=l1047402&r=300-275-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Spegelvänt P. Programmet för P från 5.3: i övre raden Framåt 100, Höger, Funktion × 3, i nedre Framåt 50, Höger, start i nedre vänstra hörnet av ramen 50 × 100, roboten tittar uppåt. Byt alla Höger mot Vänster och ställ starten i nedre högra hörnet av ramen 50 × 100. Kontrollera med den lilla spegeln.
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Funktion × 3. Nedre raden: Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=325-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-5-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-5-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>

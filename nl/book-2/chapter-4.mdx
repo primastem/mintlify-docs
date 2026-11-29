@@ -1,0 +1,291 @@
+---
+title: "Hoofdstuk 4. Fouten zoeken stap voor stap"
+description: "Boek 2. Activiteiten 4.1 en 4.2."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/book-2.pdf)
+
+De opdracht van het hoofdstuk: een reparatiewerkplaats. Een tekening is mislukt. De werkplaats zoekt het dubbele vakje dat de tekening bedierf en vervangt één kaartje.
+
+In Boek 1 zochten de kinderen een fout, ontbrekend of overbodig commando. Hier zijn er drie nieuwe soorten fouten: fout getal, fout in de hoek, foute kant van de draai.
+
+De [Kaart met stappen om de fout te zoeken](/nl/book-2/card-protocol) ligt tot het einde van de cursus op de tafel van elke groep:
+1. Voorspel: teken met potlood wat eruit moet komen.
+2. Start.
+3. Vergelijk de tekening van de robot met de voorspelling.
+4. Zoek het eerste dubbele vakje waarna de robot verkeerd ging.
+5. Vervang één kaartje en start opnieuw.
+
+## Activiteit 4.1. Het eerste foute dubbele vakje
+
+**We tekenen.** Een verbeterd cijfer 4.
+
+### Doelen
+
+**Het kind kan.** De stappen om de fout te zoeken doorlopen en het nummer van het eerste foute dubbele vakje noemen.
+
+**Nieuw.**
+- Vijf stappen om de fout te zoeken.
+
+### Materiaal
+
+Kaart met stappen om de fout te zoeken, blad met raster van 1 cm met een kader 100 × 100, één vel A3 voor de mislukte tekening en twee vellen A4 per groep, een potlood, een liniaal.
+
+Kaartjes: Vooruit (3), Achteruit (2, de tweede voor "Zoek de fout"), Links, Rechts (2); getallen 100 (2), 40, 60. Voor de eigen opdracht de kaartjes van een letter uit hoofdstuk 1, voor snelle kinderen Functie, × 3, × 4.
+
+### Om te printen
+
+- [Kaart met stappen om de fout te zoeken](/nl/book-2/card-protocol), één per groep.
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat het cijfer 4 uit 1.3 zien en ernaast de mislukte tekening: "Een klant bracht ons dit. Vandaag repareren we het."
+2. Lichaam, 3 min, naar keuze. De leraar speelt robot en loopt de juiste 4 volgens het programma op het bord. Na het derde dubbele vakje zegt de klas waar de leraar naar kijkt.
+3. Voorspel, 7 min. Stap 1 van de kaart: teken de juiste 4 op het blad. Gok: bij welk dubbel vakje gaat de robot verkeerd?
+4. Robot, 20 min. Stappen 2–5 met het programma met een fout. De Controleur volgt met een vinger de voorspelling en zegt "stop", de Programmeur noemt het dubbele vakje dat knippert. Is er nog tijd, dan volgt de eigen opdracht: de groep vervangt één kaartje in de eigen letter uit hoofdstuk 1 (Links door Rechts, een lengtegetal door een ander of een herhaling door een andere) en geeft die aan de buren, samen met een tekening van de juiste letter. De buren repareren de letter met de stappen om de fout te zoeken.
+5. Laat zien, 7 min. In het schrift: "Ik zoek het eerste foute dubbele vakje. Ik vervang één kaartje." De verbeterde 4'en op de vloer, daarna mee naar huis.
+
+### Programma met een fout
+
+Het moet een 4 worden. Start: de rechterbovenhoek van het kader, de robot kijkt naar beneden.
+
+Bediening: bovenste rij Vooruit 100, Achteruit 40, Links, Vooruit 100, Rechts, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Verbeterd programma
+
+Dezelfde start.
+
+Bediening: bovenste rij Vooruit 100, Achteruit 40, Rechts, Vooruit 100, Rechts, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Het eerste foute dubbele vakje is het derde: Links in plaats van Rechts. Het tekent zelf niets, maar de robot draait daar de verkeerde kant op, en dat is te zien. De dwarsstreep ging rechts van de staander, het stokje ging naar beneden: er kwam een haak van 100 × 120 mm uit. Na de reparatie is het cijfer 100 × 100, de robot staat op het bovenste eind van het linkerstokje en kijkt naar boven.
+
+### Zoek de fout
+
+Petja zag dat de dwarsstreep bij het vierde dubbele vakje de verkeerde kant op ging, en verving daar Vooruit 100 door Achteruit 100. Wat komt eruit? (De dwarsstreep ligt links, zoals het moet, maar het stokje gaat naar beneden: de robot kijkt nog steeds naar rechts, de draai is nog fout. Repareer het eerste foute dubbele vakje, het derde.)
+
+Bediening: bovenste rij Vooruit 100, Achteruit 40, Links, Achteruit 100, Rechts, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Het moet een C worden, maar er kwam een O uit. Start: de rechterbovenhoek van het kader, de robot kijkt naar links. Hoeveel zijden zijn er te veel? Welk kaartje veroorzaakt dat? (Eén zijde te veel. De herhaling in het eerste dubbele vakje veroorzaakt het: er moet Functie × 3 liggen. Dat is een fout getal, zo'n fout getal repareren we ook in 4.2.)
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 4.2. Reparatiewerkplaats
+
+**We tekenen.** Een gerepareerde egel, ster en letter L.
+
+### Doelen
+
+**Het kind kan.** Het soort fout noemen (getal, hoek, kant) en de fout met één kaartje repareren.
+
+**Nieuw.**
+- Drie soorten fouten: getal, hoek, kant. Getal betekent hier hoeveel: hoe vaak herhalen of hoeveel millimeter rijden.
+
+### Materiaal
+
+Kaart met stappen om de fout te zoeken, twee vellen A3 (egel en ster) en één vel A4 (L) per groep, blad met raster van 1 cm, een potlood, de simulator op het bord.
+
+Kaartjes: Functie; × 4, × 8, × 6; Vooruit (2), Achteruit, Links, Rechts; getallen 100 (2), 45, 90, 135, 150.
+
+### Om te printen
+
+- [Kaart met stappen om de fout te zoeken](/nl/book-2/card-protocol), één per groep.
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. De leraar opent in de simulator drie mislukte bestellingen: een halve egel, een vierkant in plaats van een ster, een gespiegelde L. "De werkplaats is open. Aan het einde van de les is alles gerepareerd." Zonder projector laat u de drie mislukte tekeningen uit het boek zien.
+2. Lichaam, 3 min, naar keuze. Iedereen staat op en maakt vier achtste draaien op de plek. Waar kijken we naar? (Naar achteren.) En na acht?
+3. Voorspel, 7 min. Stap 1 van de kaart voor elke bestelling: welke tekening moet eruit komen? Zoek het eerste foute dubbele vakje en het soort fout. Gok: welke van de drie bestellingen is het snelst gerepareerd?
+4. Robot, 20 min. De groep legt het programma van een bestelling, vervangt één kaartje en start. De klant heeft de mislukte tekening al in de simulator laten zien, daarom start de groep elke bestelling maar één keer, al gerepareerd. De Meter schrijft op de achterkant van het vel: het nummer van het dubbele vakje, het soort fout, wat er vervangen is.
+5. Laat zien, 7 min. In het schrift: "Drie soorten fouten: getal, hoek, kant." De drie tekeningen op de vloer, daarna mee naar huis.
+
+### Programma's met een fout
+
+#### Moet een egel worden
+
+Start: het midden van het vel A3, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Achteruit 100, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Moet een ster worden
+
+Start zoals in 2.3: vel A3, 10 cm van de linkerrand en 10 cm van de bovenrand, de robot kijkt naar rechts.
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 150, Rechts 90.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Moet een L worden
+
+Start: de linkerbovenhoek van het kader, de robot kijkt naar beneden.
+
+Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 100.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Gerepareerde programma's
+
+#### Egel
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 100, Achteruit 100, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ster
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 150, Rechts 135.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Bediening: bovenste rij Vooruit 100, Links, Vooruit 100.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Egel: het eerste dubbele vakje, × 4 in plaats van × 8, fout getal. Er kwamen vier stralen aan één kant uit, 100 × 171 mm, na de reparatie 200 × 200. Ster: het tweede dubbele vakje van de onderste rij, 90 in plaats van 135, fout in de hoek. Er kwam een vierkant van 150 × 150 uit, de robot ging er twee keer omheen. L: het tweede dubbele vakje, Rechts in plaats van Links, foute kant. Er kwam een gespiegelde L uit, met het streepje links van de staander.
+
+### Zoek de fout
+
+Kirill repareerde de egel en verving Rechts 45 door Rechts 90, maar liet × 4 staan. Wat komt eruit? (Een kruis van vier stralen, 200 × 200 mm. De tekening is heel, maar het is geen egel. Het eerste dubbele vakje was fout, en Kirill heeft een ander vervangen.)
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Achteruit 100, Rechts 90.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een bestelling voor de buren. Neem het programma van een egel, een ster of een veelhoek uit de hoofdstukken 2–3 en vervang één kaartje: de herhaling of het getal van de draai. Teken op papier wat eruit moet komen en geef het aan de buren. Voorbeeld: een egel met Functie × 6 in plaats van × 8. Er komen zes van de acht stralen uit, 171 × 200 mm.
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 100, Achteruit 100, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Volgende activiteit: [Toets 1](/nl/book-2/test-1).

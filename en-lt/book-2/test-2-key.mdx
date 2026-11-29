@@ -1,0 +1,80 @@
+---
+title: "2 patikros darbo atsakymai"
+description: "2 knyga, atsakymai mokytojui."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-2/files/test-2-key.pdf)
+
+Mokytojui. Paveikslėliai padaryti simuliatoriuje: programa pulte ir tai, ką nupieš robotas. Nuoroda paleidžia tą pačią programą.
+
+### 1 uždavinys
+
+Pultas: viršutinė eilė Pirmyn 60, Dešinėn 120, Funkcija × 2. Apatinė eilė: Pirmyn, Dešinėn. Pirmyn be skaičiaus važiuoja 60, Dešinėn be skaičiaus pasisuka 120. Trikampis, kurio kraštinė 60 mm, piešinys 52 × 60 mm. Robotas starte, žiūri aukštyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 2 uždavinys
+
+Prieš iškvietimą: danties pradžioje, žiūri į dešinę. Po iškvietimo: 40 mm žemiau nei prieš iškvietimą, žiūri į dešinę. Po trečio iškvietimo robotas 120 mm žemiau starto, žiūri į dešinę. Šukos iš trijų dantų, 100 × 120 mm.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 3 uždavinys
+
+Pultas: viršutinė eilė Pirmyn 100, Kairėn, Pirmyn 100, Kairėn, Pirmyn 50. Startas: viršutinis kairysis rėmelio kampas, robotas žiūri žemyn. Visi Dešinėn tapo Kairėn, startas persikėlė į kitą kampą.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 4 uždavinys
+
+Pirma neteisinga pora yra 2: padėta Kairėn, reikia Dešinėn. Neteisinga pasukimo pusė. Skersinis išėjo iš rėmelio į kairę 100 mm, antras statramstis kyšo virš rėmelio 20 mm. Ištaisyta H baigiasi ties dešiniuoju statramsčiu, robotas žiūri aukštyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Kaip vertinti
+
+Įvertinkite kiekvieną uždavinį trimis lygiais, kaip lentelėje „Vaikas moka“ puslapyje [Priedas. Kurso žemėlapis ir priemonės](/en-lt/book-2/appendix):
+
+- **pats**: išsprendė teisingai be užuominos;
+- **su užuomina**: išsprendė teisingai po vieno mokytojo klausimo;
+- **su pagalba**: sprendė kartu su mokytoju.
+
+Kitą programą taip pat įskaitykite, jei ji teisinga. Patikrinkite ją simuliatoriuje.

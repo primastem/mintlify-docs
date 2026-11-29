@@ -1,0 +1,293 @@
+---
+title: "Chapitre 2. Les virages"
+description: "Livre 2. Activités 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/book-2.pdf)
+
+La tâche du chapitre : la lettre M, le hérisson soleil et une étoile pour la fenêtre.
+
+N'introduisez pas encore le mot « degré ». Dites « quart de tour », « demi-tour », « huitième de tour », « tour complet ». Les nombres 90, 180, 45, 135 sont les noms des virages. Si un enfant demande ce que sont ces nombres, la réponse est : ce sont des degrés, un tour complet fait 360, la suite est dans le Livre 3.
+
+Avant ce chapitre, calibrez les robots : 45 et 135 dépendent de la calibration (introduction, « Avant la première séance »).
+
+## Activité 2.1. Demi-tour : la lettre M
+
+**Nous dessinons.** La lettre M faite de deux arches.
+
+### Objectifs
+
+**L'enfant sait.** Faire faire demi-tour au robot avec la paire Gauche 180 et dessiner un M avec deux appels de la même fonction.
+
+**Nouveau.**
+- 180, c'est un demi-tour : le robot regarde dans le sens opposé.
+- On peut appeler une fonction deux fois.
+
+### Matériel
+
+Une feuille A4 par enfant, une feuille quadrillée 1 cm avec un cadre 100 × 100, un crayon, une règle.
+
+Jetons : Fonction (2) ; Avancer (3), Droite (2), Gauche ; nombres 100 (2), 50, 180.
+
+### À imprimer
+
+- [Feuille quadrillée 1 cm](/fr/book-2/sheet-blank-1cm), une par enfant.
+
+### Déroulement
+
+1. Début, 5 min. Distribuez les feuilles et les kits. Montrez un M déjà fait : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min, au choix. Mettez-vous face au tableau. Un demi-tour à droite : où regardez-vous ? De nouveau face au tableau. Un demi-tour à gauche : où regardez-vous maintenant ? (Du même côté, dos au tableau.)
+3. Prévois, 7 min. Sur la feuille quadrillée, dessiner l'échauffement et une arche de la fonction : 10 cases vers le haut, 5 vers la droite, 10 vers le bas. Pari : où regarde le robot après l'échauffement ? Combien de traits aura le M ?
+4. Robot, 20 min. L'échauffement au dos de la feuille, puis le M au recto. Sa propre tâche : chacun dessine son M sur sa propre feuille, les rôles tournent.
+5. Présentation, 7 min. Règle pour le cahier : « Un demi-tour, c'est 180. On peut appeler une fonction deux fois. » Les lettres au sol. Chacun emporte son M : M comme maman, Mom ou Mum.
+
+### Programmes
+
+#### Échauffement
+
+Départ : le milieu du bas de la feuille, regarde vers le haut.
+
+Tableau de contrôle : rangée supérieure Avancer 100, Gauche 180, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Départ : le coin inférieur gauche du cadre, regarde vers le haut. Dans le M, posez Gauche 180 et pas Droite 180 : la fonction contient Droite sans nombre, et avec Droite 180 le M ne sort pas (les enfants verront pourquoi au chapitre 6).
+
+Tableau de contrôle : rangée supérieure Fonction, Gauche 180, Fonction. Rangée inférieure : Avancer 100, Droite, Avancer 50, Droite, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+L'échauffement : une ligne de 100 mm, le robot est revenu au départ et regarde vers le bas. Le M fait 100 × 100 mm et a trois traits : la fonction dessine une arche de 50 de large, Gauche 180 tourne le robot vers le haut, le deuxième appel dessine la deuxième arche. Le robot parcourt deux fois le trait du milieu. Arrivée dans le coin inférieur droit, le robot regarde vers le bas.
+
+### Trouve l'erreur
+
+Micha a enlevé la paire Gauche 180 : dans la rangée supérieure, il y a Fonction, Fonction. Qu'est-ce qui est sorti ? (Un haut rectangle de 50 × 200 mm, comme une porte. Le deuxième appel est parti vers le bas, sous la première arche. Le robot est revenu au départ et regarde vers le haut.)
+
+Tableau de contrôle : rangée supérieure Fonction, Fonction. Rangée inférieure : Avancer 100, Droite, Avancer 50, Droite, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Combien de millimètres le robot a-t-il parcourus pour dessiner le M, et combien de ligne reste-t-il sur la feuille ? (Il a parcouru 500 mm, il y a 400 mm de ligne : il a parcouru deux fois le trait du milieu.)
+
+## Activité 2.2. Huitième de tour : le hérisson soleil
+
+**Nous dessinons.** Le hérisson soleil, avec au centre une photo ou un dessin de la famille.
+
+### Objectifs
+
+**L'enfant sait.** Appeler 45 un huitième de tour et trouver la répétition qui ferme le hérisson.
+
+**Nouveau.**
+- 45, c'est un huitième de tour, la moitié d'un quart.
+- On cherche la répétition jusqu'à ce que la figure se ferme.
+
+### Matériel
+
+Une feuille A3 (A2 pour ceux qui finissent vite), une feuille quadrillée 1 cm, une règle, un rapporteur pour comparer (on ne lit pas la graduation), une photo ou un dessin de la famille, de la colle.
+
+Jetons : Fonction ; × 8, × 4 et la répétition du pari (le kit a × 2–× 12) ; Avancer, Reculer, Droite ; nombres 100 (2), 45, 90, 150.
+
+### À imprimer
+
+- [Feuille quadrillée 1 cm](/fr/book-2/sheet-blank-1cm), une par enfant.
+
+### Déroulement
+
+1. Début, 5 min. Distribuez les feuilles et les kits, la croix de départ au centre de la feuille. Montrez un hérisson déjà fait.
+2. Corps, 3 min, au choix. Tourner d'un quart, puis d'un demi-quart. Combien de huitièmes faut-il pour regarder de nouveau le tableau ?
+3. Prévois, 7 min. La fonction dessine un rayon et tourne d'un huitième de tour. Sur la feuille quadrillée, tracer à la règle les deux premiers rayons de 10 cm. Pari : combien de fois répéter pour que le hérisson se ferme ?
+4. Robot, 20 min. Le hérisson avec la répétition du pari. Le pari n'est pas 8 : relancer avec × 8. Compter les rayons. Ceux qui ont trouvé 8 tout de suite passent à leur propre tâche et à « Pour ceux qui finissent vite ». Sa propre tâche : un hérisson à quatre rayons.
+5. Présentation, 7 min. Règle pour le cahier : « 8 huitièmes, c'est 4 quarts, c'est un tour complet. » Au centre du hérisson, coller la photo ou dessiner la famille, on peut le faire à la maison.
+
+### Programmes
+
+#### Hérisson
+
+Départ : le centre de la feuille, regarde vers le haut.
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Reculer 100, Droite 45.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sa propre tâche
+
+Départ : le centre de la feuille, regarde vers le haut.
+
+Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Reculer 100, Droite 90.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+8 répétitions, 8 rayons de 100 mm, un hérisson de 200 × 200 mm. Le robot est au centre et regarde vers le haut. Quatre rayons : une croix de 200 × 200 mm, Droite 90 tourne d'un quart de tour.
+
+### Trouve l'erreur
+
+Dans la rangée supérieure, il y a Fonction × 6. Qu'est-ce qui est sorti ? (Six rayons : il manque le rayon vers la gauche et le rayon vers le haut à gauche. Le robot est au centre et regarde vers la gauche.)
+
+Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Reculer 100, Droite 45.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Un hérisson avec des rayons de 150 mm sur une feuille A2. Reculer sans nombre parcourt 150. Avant le lancement, éteignez et rallumez le tableau de contrôle. Le hérisson fait 300 × 300 mm.
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 150, Reculer, Droite 45.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activité 2.3. L'étoile
+
+**Nous dessinons.** Une étoile à huit branches de 15 cm pour la fenêtre ou le sapin.
+
+### Objectifs
+
+**L'enfant sait.** Ajouter un quart et un huitième de tour pour faire un virage de 135 et dessiner l'étoile.
+
+**Nouveau.**
+- 135, c'est un quart et un huitième : 90 + 45.
+
+### Matériel
+
+Une feuille A3 par enfant, une feuille quadrillée 1 cm, une règle, des ciseaux et du fil (pendant la « Présentation » ou à la maison).
+
+Jetons : Fonction ; × 8, × 4 ; Avancer, Droite ; nombres 150, 135, 100.
+
+### À imprimer
+
+- [Feuille quadrillée 1 cm](/fr/book-2/sheet-blank-1cm), une par enfant.
+
+### Déroulement
+
+1. Début, 5 min. Distribuez les feuilles et les kits. Montrez une étoile déjà faite sur la fenêtre.
+2. Corps, 3 min, au choix. Un quart de tour à droite, puis un huitième. Montrer avec la main où on regardait au début et où on regarde maintenant : c'est 135.
+3. Prévois, 7 min. Sur la feuille quadrillée, tracer à la règle les deux premières lignes : 15 cm vers la droite, un virage d'un quart et d'un huitième, encore 15 cm. Pari : combien de branches aura l'étoile ?
+4. Robot, 20 min. L'étoile. Chacun dessine son étoile, les rôles tournent. Pas assez de temps : les autres dessinent l'étoile 100 de « Pour ceux qui finissent vite ».
+5. Présentation, 7 min. Règle pour le cahier : « 135, c'est 90 et 45. » Découper l'étoile le long du bord extérieur, passer un fil. On peut le faire à la maison.
+
+### Programme
+
+Départ : à 10 cm du bord gauche et à 10 cm du bord supérieur de la feuille, regarde vers la droite.
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 150, Droite 135.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+Une étoile à 8 branches, 150 × 150 mm. Le robot est revenu au départ et regarde vers la droite.
+
+### Trouve l'erreur
+
+Dans la rangée supérieure, il y a Fonction × 4. Qu'est-ce qui est sorti ? (La moitié de l'étoile : quatre lignes, les bouts ne se rejoignent pas. Le robot regarde vers la gauche.)
+
+Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 150, Droite 135.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Une étoile plus petite, pour le sapin. L'étoile fait 100 × 100 mm.
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Droite 135.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

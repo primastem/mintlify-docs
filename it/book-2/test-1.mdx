@@ -1,0 +1,62 @@
+---
+title: "Verifica 1"
+description: "Libro 2, dopo il capitolo 4. 20 minuti, senza robot."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-1.pdf)
+
+Dopo il capitolo 4. 20 minuti, senza robot. Il quadretto del foglio è 1 cm.
+
+Nome \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppo \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
+
+### Esercizio 1. Prevedi il disegno
+
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 50, Destra, Avanti 100. Partenza: angolo in basso a sinistra della cornice, il robot guarda in alto. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Disegna qui">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Foglio di 12 × 12 quadretti con cornice e partenza" />
+  </Frame>
+</Columns>
+
+### Esercizio 2. Scrivi il programma dal disegno
+
+Il robot ha disegnato la lettera T nella cornice. Partenza: punto verde a metà del lato in basso, il robot guarda in alto. Scrivi il programma sulla pulsantiera vuota: in ogni coppia il comando sta sopra, il numero sotto.
+
+<Columns cols={2}>
+  <Frame caption="Cosa ha disegnato il robot">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Lettera T nella cornice" />
+  </Frame>
+  <Frame caption="Scrivi il programma">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie" />
+  </Frame>
+</Columns>
+
+### Esercizio 3. Trova la prima coppia sbagliata
+
+Volevamo la lettera J. Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Sinistra, Avanti 50. Partenza: angolo in alto a destra della lettera, il robot guarda in basso. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto?
+
+<Columns cols={3}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa volevamo">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa ha disegnato il robot">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
+
+### Esercizio 4. Riduci in una funzione
+
+L'esagono è scritto in modo lungo: Avanti 50, Destra 60 per sei volte, sono 12 coppie. La riga in alto della pulsantiera ha solo 6 coppie, il programma non ci sta. Scrivilo più corto: metti le tessere sulla pulsantiera vuota. In ogni coppia il comando sta sopra, il numero sotto. La riga in basso della pulsantiera è la funzione.
+
+![Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie](../../images/book-1/attachment4-empty-board.svg)

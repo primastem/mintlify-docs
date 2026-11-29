@@ -1,0 +1,80 @@
+---
+title: "Antwoorden bij toets 1"
+description: "Boek 2, antwoorden voor de leraar."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/test-1-key.pdf)
+
+Voor de leraar. De afbeeldingen komen uit de simulator: het programma op de bediening en wat de robot tekent. De link start hetzelfde programma.
+
+### Opdracht 1
+
+Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 50, Rechts, Vooruit 100. Het wordt een boog van 50 × 100 mm, als de helft van de M: omhoog 100, naar rechts 50, omlaag 100. Finish 50 mm rechts van de start, de robot kijkt naar beneden.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 2
+
+Bediening: bovenste rij Vooruit 100, Links, Vooruit 50, Achteruit 100. Start in het midden van de onderkant, de robot kijkt naar boven.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 3
+
+Het eerste foute dubbele vakje is nummer 4: er ligt Links, het moet Rechts zijn. Foute kant van de draai. Verbeterd programma: bovenste rij Vooruit 100, Rechts, Vooruit 100, Rechts, Vooruit 50. Finish aan de linkerkant van de letter, de robot kijkt naar boven.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 4
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 50, Rechts 60. In totaal 3 dubbele vakjes in plaats van 12. Zeshoek van 87 × 100 mm, zoals in 3.3.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Beoordeling
+
+Beoordeel elke opdracht op drie niveaus, zoals in de tabel "Het kind kan" in [Bijlage. Overzicht van de cursus en materiaal](/nl/book-2/appendix):
+
+- **zelf**: goed opgelost zonder hint;
+- **met een hint**: goed opgelost na één vraag van de leraar;
+- **met hulp**: samen met de leraar opgelost.
+
+Tel ook een ander programma mee als het goed is. Controleer het in de simulator.

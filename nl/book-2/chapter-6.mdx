@@ -1,0 +1,353 @@
+---
+title: "Hoofdstuk 6. De robot onthoudt"
+description: "Boek 2. Activiteiten 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/book-2.pdf)
+
+Doel van het hoofdstuk: één getal verandert de hele figuur. Een kaartje zonder getal herhaalt het vorige getal van zijn commando. In dit hoofdstuk gebruiken de kinderen dat met opzet.
+
+## Activiteit 6.1. Wat de robot onthoudt: matroesjka van vierkanten
+
+**We tekenen.** Een matroesjka van drie vierkanten van 5, 10 en 15 cm met een gemeenschappelijke hoek.
+
+### Doelen
+
+**Het kind kan.** Verandert één getal in het eerste dubbele vakje en noemt voor de start de zijde van het vierkant; legt uit waarom je de bediening uitzet voor een nieuw programma.
+
+**Nieuw.**
+- Een commando zonder getal herhaalt het vorige getal van dat commando. Het getal in het eerste dubbele vakje bepaalt de hele figuur.
+- De bediening onthoudt de getallen zolang hij aan staat. Na het uitzetten rijdt Vooruit weer 150 mm, en een draai is weer een kwart (90).
+
+### Materiaal
+
+Een A4-vel per groep, blad met raster van 1 cm, liniaal.
+
+Kaartjes:
+- Vooruit (3), Rechts (2), Achteruit, Links;
+- Functie, × 3, × 2;
+- getallen 100 (2), 150, 50, 60 (voor snelle kinderen).
+
+### Om te printen
+
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. Laat een afgemaakte matroesjka zien. "Eén programma tekent alle drie de vierkanten. We veranderen maar één getal".
+2. Lichaam, 3 min. De papegaai-robot. De leraar zegt "stap 3", dan "stap", "stap": de papegaai zet elke keer 3 stappen. De leraar zegt "uitgezet": de papegaai is alles vergeten, de volgende "stap" is een gewone stap.
+3. Voorspel, 7 min. Schrijf in het opgeschreven programma boven elk kaartje Vooruit hoe ver het rijdt. Gok: hoe lang is de zijde van het vierkant? En als er 150 in het eerste dubbele vakje ligt? En als er 50 ligt?
+4. Robot, 20 min. Vierkant 100. Daarna verandert de groep alleen het eerste getal: 150, daarna 50. Eén start voor alle drie. Wacht voor een nieuw vierkant tot de lijnen droog zijn: het rechterwiel rijdt over de onderste zijde van het vorige vierkant. De Meter meet de zijde en vergelijkt die met de gok. De rest van de tijd is voor "Zoek de fout".
+5. Laat zien, 7 min. In het schrift: "Zonder getal neemt de robot het vorige getal. Uitzetten wist het geheugen". Vraag aan de klas: na het vierkant 50 is de bediening niet uitgezet, en de volgende groep legt het vierkant uit 0.1. Welk vierkant komt eruit? Er is één matroesjka per groep, die gaat naar de tentoonstelling.
+
+### Programma
+
+Start: de linkeronderhoek, de robot kijkt naar boven.
+#### Vierkant 100
+
+Bediening: bovenste rij Vooruit 100, Rechts, Functie × 3. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vierkant 150
+
+Bediening: bovenste rij Vooruit 150, Rechts, Functie × 3. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vierkant 50
+
+Bediening: bovenste rij Vooruit 50, Rechts, Functie × 3. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Vooruit 100 tekent de eerste zijde en onthoudt 100. De functie rijdt drie keer 100 en draait. De vierkanten zijn 100 × 100, 150 × 150 en 50 × 50 mm, ze eindigen allemaal op de start, en de robot kijkt naar boven. De functie gaat 3 keer, niet 4: de eerste zijde staat al in de bovenste rij. Vraag aan de klas: er komt een vierkant van 5 cm uit, niet van 15. De bediening onthield 50.
+
+### Zoek de fout
+
+Petja zette achter de F uit 5.1 nog een Vooruit zonder getal, voor een streep onderaan. Hij zei: "Zonder getal is dat 150, de streep komt buiten het kader". Er kwam een streep van 5 cm. Waarom? (De laatste Vooruit in de functie was Vooruit 50. Vooruit zonder getal herhaalde 50.) Start: de linkerbovenhoek, de robot kijkt naar rechts.
+
+Bediening: bovenste rij Functie × 2, Vooruit. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een vierkant met een omtrek van 240 mm. Welk getal leg je in het eerste dubbele vakje? (60: 240 ÷ 4.) Teken het en controleer met de liniaal.
+
+Bediening: bovenste rij Vooruit 60, Rechts, Functie × 3. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 6.2. Eén functie, veel figuren
+
+**We tekenen.** Een achthoek en een driehoek met dezelfde functie die de matroesjka tekende. Wie klaar is, tekent met dezelfde functie een ster voor het raam.
+
+### Doelen
+
+**Het kind kan.** Verandert de getallen in de eerste twee dubbele vakjes en krijgt een andere figuur, de functie blijft hetzelfde.
+
+**Nieuw.**
+- Ook een draai onthoudt het getal: Rechts zonder getal herhaalt de vorige draai naar rechts.
+
+### Materiaal
+
+Twee A4-vellen per groep, blad met raster van 1 cm; voor snelle kinderen nog een A4-vel voor de zeshoek en een A3-vel voor de ster.
+
+Kaartjes:
+- Vooruit en Rechts, twee van elk;
+- Functie, × 7, × 2, × 5;
+- getallen 60, 45, 100, 120; voor snelle kinderen 50, 150, 135.
+
+### Om te printen
+
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. Laat de achthoek en de driehoek uit 3.3 zien. "Vandaag tekent de functie van de matroesjka ze: Vooruit, Rechts".
+2. Lichaam, 3 min. Papegaai met een draai. De leraar zegt "draai een achtste draai", dan "draai", "draai": de papegaai draait elke keer een achtste draai.
+3. Voorspel, 7 min. Schrijf boven elk kaartje zonder getal het getal ervan. Gok: hoeveel zijden tekent de robot? Waarom staat er in de achthoek Functie × 7 en niet × 8?
+4. Robot, 20 min. Achthoek. Verander daarna drie kaartjes: 60 in 100, 45 in 120, × 7 in × 2. Er komt een driehoek uit. Daarna "Zoek de fout".
+5. Laat zien, 7 min. In het schrift: "De eerste dubbele vakjes bepalen de lengte en de draai. De functie herhaalt ze". Leg de vellen op de vloer: alle groepen hebben dezelfde functie, maar de figuren zijn verschillend. Daarna gaan de vellen naar de tentoonstelling, de snelle kinderen nemen de ster mee naar huis.
+
+### Programma
+
+Elke figuur op een eigen A4-vel, het vel met de korte kant naar je toe. Start zoals in 3.3: 4 cm van de linkerrand en 7 cm van de onderrand, de robot kijkt naar boven.
+#### Achthoek
+
+Bediening: bovenste rij Vooruit 60, Rechts 45, Functie × 7. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Driehoek
+
+Bediening: bovenste rij Vooruit 100, Rechts 120, Functie × 2. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Een achthoek met een zijde van 60 mm, 145 × 145 mm. De bovenste rij tekent de eerste zijde en de eerste draai, de functie rijdt nog 7 keer 60 en draait 45. Een driehoek met een zijde van 100 mm, 87 × 100 mm: de bovenste rij en nog 2 aanroepen. Beide figuren eindigen op de start, de robot kijkt naar boven.
+
+### Zoek de fout
+
+Olja vergat het getal 45. Zet de bediening voor de start uit en weer aan. Er kwam een vierkant van 6 × 6 cm uit, de robot ging er twee keer omheen. Waarom? (Voor dit dubbele vakje stond er in het programma geen Rechts met een getal. Rechts zonder getal draaide een kwart (90), zoals na het aanzetten.)
+
+Bediening: bovenste rij Vooruit 60, Rechts, Functie × 7. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een zeshoek met een zijde van 50 met dezelfde functie. Welke getallen en welke herhaling? (Vooruit 50, Rechts 60, Functie × 5, 87 × 100 mm.)
+
+Bediening: bovenste rij Vooruit 50, Rechts 60, Functie × 5. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+De ster uit 2.3 met dezelfde functie. Start zoals in 2.3: A3-vel, 10 cm van de linkerrand en 10 cm van de bovenrand, de robot kijkt naar rechts. De ster is 150 × 150 mm, de kinderen nemen hem mee naar huis.
+
+Bediening: bovenste rij Vooruit 150, Rechts 135, Functie × 7. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 6.3. Cijfers van het geheugen: 5 en 2
+
+**We tekenen.** De cijfers 5 (dat is ook de letter S) en 2, smal, 5 × 10 cm. Elk op een eigen vel.
+
+### Doelen
+
+**Het kind kan.** Laat zien waar een kaartje zonder getal in de bovenste rij zijn getal vandaan haalt; maakt een 2 van een 5 door alle Links en Rechts om te wisselen.
+
+**Nieuw.**
+- Een kaartje zonder getal in de bovenste rij neemt het getal dat de functie heeft achtergelaten.
+
+### Materiaal
+
+Blad met raster van 1 cm, één per kind (het cijfer wordt getekend in een smal kader 50 × 100), een spiegeltje van minstens 10 cm.
+
+Kaartjes:
+- Vooruit (4), Rechts (2), Links (2);
+- Functie, × 2;
+- getal 50.
+
+### Om te printen
+
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. Laat de 5 en de 2 naast elkaar zien, en het spiegeltje. "Eén programma tekent een 5. We wisselen de draaien om, en er komt een 2 uit".
+2. Lichaam, 3 min. Spiegel in tweetallen: het ene kind doet een beweging, het andere doet die na als een spiegelbeeld.
+3. Voorspel, 7 min. Teken de 5 op het blad. Hint in één regel: "Vooruit onthoudt 50". Gok: hoe lang is de middelste streep?
+4. Robot, 20 min. 5. Wissel daarna alle Links en Rechts om, start in de linkerbovenhoek: 2. Iedereen tekent een 5 of een 2 op het eigen blad, de rollen gaan rond. Daarna "Zoek de fout".
+5. Laat zien, 7 min. Zet het spiegeltje rechtop aan de rechterrand van de 5: daarin zie je een 2. In het schrift: "Zonder getal neemt Vooruit het getal dat de functie heeft achtergelaten".
+
+### Programma
+
+#### 5
+
+Start: de rechterbovenhoek van het cijfer, de robot kijkt naar links.
+
+Bediening: bovenste rij Functie × 2, Vooruit, Rechts, Vooruit, Rechts, Vooruit. Onderste rij: Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Start: de linkerbovenhoek van het cijfer, de robot kijkt naar rechts.
+
+Bediening: bovenste rij Functie × 2, Vooruit, Links, Vooruit, Links, Vooruit. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+De functie tekent twee keer 50 en draait: de bovenste streep en het bovenste streepje van de 5. De drie keer Vooruit zonder getal in de bovenste rij rijden elk 50: de middelste streep, het onderste streepje, de onderste streep. Het cijfer is 50 × 100 mm. De 5 eindigt in de linkeronderhoek, de robot kijkt naar links. De 2 eindigt in de rechteronderhoek, de robot kijkt naar rechts. De middelste streep is 5 cm.
+
+### Zoek de fout
+
+Vanja maakte de 2 en wisselde Links en Rechts alleen in de onderste rij om. Er kwam een vierkant van 5 × 5 cm uit. Wat is hij vergeten? (Ook in de bovenste rij de draaien omwisselen.) Start zoals bij de 2.
+
+Bediening: bovenste rij Functie × 2, Vooruit, Rechts, Vooruit, Rechts, Vooruit. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een grote S: in de functie Vooruit 100 in plaats van Vooruit 50. Gok: hoe groot wordt hij? (10 × 20 cm, twee keer zo groot. Eén getal veranderde het hele cijfer.) A4-vel.
+
+Bediening: bovenste rij Functie × 2, Vooruit, Rechts, Vooruit, Rechts, Vooruit. Onderste rij: Vooruit 100, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

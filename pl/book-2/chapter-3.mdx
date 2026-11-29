@@ -1,0 +1,437 @@
+---
+title: "Rozdział 3. Powtórzenia"
+description: "Książka 2. Ćwiczenia 3.1–3.4."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/book-2.pdf)
+
+Zadanie rozdziału: znaczek i wzór na kartkę z życzeniami, wielokąty, bąk i choinka.
+
+W rozdziałach 0–2 funkcję dawała książka. Tutaj dzieci piszą ją same: składają pasek-harmonijkę i wkładają do Funkcji fragment, który się powtarza.
+
+Nowe obroty w 3.3 nazywamy tak samo jak w rozdziale 2: 120 to trzecia część obrotu, 60 to szósta część obrotu.
+
+## Ćwiczenie 3.1. Kwadrat się nie mieści
+
+**Rysujemy.** Znaczek na kartkę z życzeniami: kwadrat 10 cm, w środku odręcznie jeżyk albo gwiazda z rozdziału 2.
+
+### Cele
+
+**Dziecko potrafi.** Składa pasek-harmonijkę, wkłada powtarzający się fragment do Funkcji i liczy obwód kwadratu: 4 × 100 = 400 mm.
+
+**Nowe.**
+- Fragment, który się powtarza, trafia do Funkcji. Powtórzenie mówi, ile razy.
+- Obwód to wszystkie boki figury dodane do siebie.
+
+### Materiały
+
+Arkusz A4 jeden na dziecko, pasek-harmonijka jeden na grupę i duży na tablicę (karta pracy), linijka, kredki.
+
+Żetony: Funkcja; × 4, × 3; Naprzód, Prawo, Lewo; liczba 100.
+
+### Do wydruku
+
+- [Pasek-harmonijka](/pl/book-2/sheet-strip), jeden na grupę i duży na tablicę.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Pokazać gotowy znaczek.
+2. Ciało, 3 min, nieobowiązkowo. Jedno dziecko przechodzi kwadrat przy tablicy, klasa chórem woła „krok, obrót” cztery razy.
+3. Przewidywanie, 7 min. Na pasku kwadrat bez powtórzenia: Naprzód 100, Prawo cztery razy, 8 par. Górny rząd mieści 6 par, więc kwadrat się nie mieści. Złożyć pasek w harmonijkę, żeby takie same fragmenty leżały jeden na drugim. Na wierzchu zostało Naprzód 100, Prawo, warstwy są cztery: to Funkcja × 4.
+4. Robot, 20 min. Programista sam układa funkcję według paska. Mierzący mierzy boki. Każde dziecko rysuje swój znaczek, role po kolei.
+5. Pokaz, 7 min. Zasada do zeszytu: „Fragment, który się powtarza, wkładam do Funkcji. Obwód to wszystkie boki razem”. W środku znaczka narysować jeżyka albo gwiazdę, można w domu. Znaczek zachować na kartkę z życzeniami (7.4).
+
+### Program
+
+Start: lewy dolny róg kwadratu, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Kwadrat 100 × 100 mm. Robot wrócił na start i patrzy w górę. Obwód 4 × 100 = 400 mm, to 40 cm.
+
+### Znajdź błąd
+
+W górnym rzędzie Funkcja × 3. Co wyszło? (Trzy boki, nie ma dołu. Robot w prawym dolnym rogu patrzy w lewo.)
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Kwadrat, który robot obchodzi w lewo. Start w prawym dolnym rogu, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 3.2. Wzór na ramkę kartki
+
+**Rysujemy.** Schodki na ramkę kartki z życzeniami; dla szybszych zygzak.
+
+### Cele
+
+**Dziecko potrafi.** Znajduje we wzorze powtarzający się fragment i sprawdza, że na końcu fragmentu robot patrzy tak samo jak na początku.
+
+**Nowe.**
+- Fragment do powtórzenia kończy się tak samo, jak się zaczyna.
+
+### Materiały
+
+Arkusz A3 jeden na grupę, arkusz w kratkę 1 cm, arkusz ze strzałką startu po przekątnej (dla szybszych), kredki.
+
+Żetony: Funkcja; × 4, × 2; Naprzód (2), Prawo, Lewo; liczby 40, 50, 100 (2).
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+- [Arkusz ze strzałką startu po przekątnej](/pl/book-2/sheet-diagonal), dla szybszych, A3.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Pokazać gotowe schodki.
+2. Ciało, 3 min, nieobowiązkowo. Przejść po podłodze dwa stopnie: krok, obrót w prawo, krok, obrót w lewo. Dokąd patrzycie po stopniu? (Tam, gdzie na początku.)
+3. Przewidywanie, 7 min. Na arkuszu jeden stopień: 4 kratki w górę, 5 w prawo. Zakład: jak wysokie i jak szerokie będą schodki z czterech stopni? Policzyć na arkuszu: 4 × 40 i 4 × 50.
+4. Robot, 20 min. Schodki, zmierzyć wysokość i szerokość. Własne zadanie: zamienić miejscami 40 i 50. Zakład: jaka będzie teraz wysokość?
+5. Pokaz, 7 min. Zasada do zeszytu: „Fragment do powtórzenia kończy się tak samo, jak się zaczyna”. Schodki są jedne na grupę, idą na wystawę. W 7.4 robot narysuje takie same schodki na kartce z życzeniami.
+
+### Programy
+
+#### Schodki
+
+Start: 6 cm od lewej i 6 cm od dolnej krawędzi arkusza, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 40, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n040,crig,cfor.n050,clef&s=l1047402&r=200-380-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Własne zadanie
+
+Start ten sam.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 50, Prawo, Naprzód 40, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig,cfor.n040,clef&s=l1047402&r=220-400-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Cztery stopnie, 4 × 50 = 200 mm szerokości i 4 × 40 = 160 mm wysokości. Robot jest na górze po prawej i patrzy w górę, jak na starcie. Własne zadanie: 160 mm szerokości i 200 mm wysokości.
+
+### Znajdź błąd
+
+Usunęliśmy ostatnią parę Lewo. Co wyszło? (Kwadrat 90 × 90 mm, robot wrócił na start. Na końcu fragmentu robot patrzy w prawo, a nie w górę, więc każdy fragment zakręca.)
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 40, Prawo, Naprzód 50.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n040,crig,cfor.n050&s=l1047402&r=255-295-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Zygzak: te same schodki z dwóch stopni po 100, robot stoi po przekątnej. Start: na strzałce po przekątnej na arkuszu (strzałka jest obrócona o ósmą część obrotu), arkusz A3 dłuższym bokiem do siebie. Zygzak z dwóch ząbków, 283 × 71 mm.
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Prawo, Naprzód 100, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n100,clef&s=l1047402&r=159-335-45&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 3.3. Wielokąty
+
+**Rysujemy.** Ośmiokąt, trójkąt i sześciokąt.
+
+### Cele
+
+**Dziecko potrafi.** Dobiera liczbę powtórzeń, przy której figura się zamyka, i mówi, że robot zrobił pełny obrót.
+
+**Nowe.**
+- Wielokąt się zamknął: robot obrócił się o jeden pełny obrót.
+
+Dla prowadzącego: zasada o jednym obrocie jest prawdziwa dla wielokąta. Gwiazda z 2.3 też się zamknęła, ale robot obrócił się trzy razy: 8 × 135 = 1080. Jeśli dzieci zapytają o gwiazdę, prosimy powiedzieć: „Linie gwiazdy się przecinają, robot krąży dłużej”.
+
+### Materiały
+
+Trzy arkusze A4 na grupę, arkusz w kratkę 1 cm, linijka, kątomierz do porównania kątów.
+
+Żetony: Funkcja; × 8, × 3, × 6, × 5; Naprzód, Prawo; liczby 60, 45, 100, 120, 50.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Pokazać trzy gotowe figury.
+2. Ciało, 3 min, nieobowiązkowo. Osiem ósmych części obrotu w miejscu. Znowu patrzycie na tablicę?
+3. Przewidywanie, 7 min. Na arkuszu w kratkę przy linijce dwa pierwsze boki ośmiokąta: 6 cm w górę, obrót o ósmą część obrotu, jeszcze 6 cm. Strzałką pokazać, dokąd robot skręci dalej. Zakład: ile razy powtórzyć Naprzód 60, Prawo 45, żeby figura się zamknęła?
+4. Robot, 20 min. Ośmiokąt. Własne zadanie: trójkąt z Prawo 120 i sześciokąt z Prawo 60. Ile powtórzeń potrzebuje każda figura? Każda figura na osobnym arkuszu.
+5. Pokaz, 7 min. Zasada do zeszytu: „Robot obszedł figurę i zrobił dokładnie jeden pełny obrót”. Trzy figury w rzędzie na podłodze.
+
+### Programy
+
+Arkusz A4 krótszym bokiem do siebie. Start dla wszystkich: 4 cm od lewej i 7 cm od dolnej krawędzi, robot patrzy w górę. Figura idzie w prawo.
+#### Ośmiokąt
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 60, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Trójkąt
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sześciokąt
+
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 50, Prawo 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+8 × 45, 3 × 120, 6 × 60: za każdym razem pełny obrót. Ośmiokąt 145 × 145 mm, trójkąt i sześciokąt po 87 × 100 mm. Trójkąt leży na boku, wierzchołkiem w prawo: pierwszy bok idzie w górę. Robot za każdym razem wrócił na start i patrzy w górę.
+
+### Znajdź błąd
+
+W sześciokącie w górnym rzędzie Funkcja × 5. Co wyszło? (Pięć boków, figura się nie zamknęła: robot nie obrócił się o pełny obrót.)
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 50, Prawo 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Policzyć obwód każdej figury. W której figurze trasa robota jest dłuższa? (Ośmiokąt 8 × 60 = 480 mm. Trójkąt 3 × 100 = 300 mm, sześciokąt 6 × 50 = 300 mm: po równo.)
+
+## Ćwiczenie 3.4. Prace plastyczne: bąk i choinka
+
+**Rysujemy.** Bąka z ośmiokąta na ołówku i choinkę z trzech trójkątów.
+
+### Cele
+
+**Dziecko potrafi.** Zmienia jedną liczbę długości w funkcji, żeby figura była większa albo mniejsza.
+
+**Nowe.**
+- Jedna liczba długości zmienia wielkość całej figury. Obroty zostają te same.
+
+### Materiały
+
+Pięć arkuszy A4 na grupę, cienki karton, klej, nożyczki, ołówek na oś bąka. Figury wycina się w czasie „Pokazu” albo w domu.
+
+Żetony: Funkcja; × 8, × 3, × 2; Naprzód, Prawo; liczby 50, 45, 150, 100, 120, 135.
+
+### Do wydruku
+
+- [Szablony bąka i choinki](/pl/book-2/sheet-templates), jeden na grupę.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Pokazać gotowego bąka i choinkę.
+2. Ciało, 3 min, nieobowiązkowo. Dziecko-robot przechodzi trójkąt dużymi krokami, potem małymi. Czy obroty się zmieniły?
+3. Przewidywanie, 7 min. Ośmiokąt z 3.3 o boku 60 miał 145 mm. Zakład: bąk o boku 50 wyjdzie większy czy mniejszy? Którą liczbę zmieniamy w trzech trójkątach choinki?
+4. Robot, 20 min. Bąk, potem trzy trójkąty: 150, 100, 50. Każda figura na osobnym arkuszu, role po kolei.
+5. Pokaz, 7 min. Zasada do zeszytu: „Zmieniam długość, figura rośnie albo maleje. Obrotów nie ruszam”. Bąka nakleić na karton, wyciąć, przebić środek ołówkiem. Trójkąty wyciąć i skleić w choinkę, wierzchołkiem do góry. Można w domu. Bąk i choinka są jedne na grupę: bąk zostaje w klasie, choinka idzie na wystawę.
+
+### Programy
+
+Arkusz A4 krótszym bokiem do siebie. Start dla wszystkich: 4 cm od lewej i 7 cm od dolnej krawędzi, robot patrzy w górę.
+#### Bąk
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 50, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n050,crig.n045&s=l1047402&r=240-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Duży trójkąt
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 150, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Średni trójkąt
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Mały trójkąt
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 50, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Bąk 121 × 121 mm, mniejszy od ośmiokąta z 3.3. Trójkąty 130 × 150, 87 × 100 i 43 × 50 mm. W programach zmienia się tylko liczba po Naprzód.
+
+### Znajdź błąd
+
+Petia chciał mniejszy trójkąt i położył Funkcja × 2 zamiast × 3. Co wyszło? (Narożnik z dwóch boków. Powtórzenie nie zmienia wielkości, zmienia liczbę boków.)
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Gwiazdka na czubek choinki: gwiazda z 2.3 o boku 50. Start: piąty arkusz A4, 5 cm od lewej i 5 cm od górnej krawędzi, robot patrzy w prawo. Gwiazdka 50 × 50 mm, wycina się ją i przykleja na czubek.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 50, Prawo 135.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n050,crig.n135&s=l1047402&r=275-290-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-3-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-3-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>

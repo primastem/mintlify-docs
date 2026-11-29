@@ -1,0 +1,80 @@
+---
+title: "Facit till prov 2"
+description: "Bok 2, svar för läraren."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-2-key.pdf)
+
+För läraren. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+
+### Uppgift 1
+
+Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger. Framåt utan tal kör 60, Höger utan tal svänger 120. Triangel med sidan 60 mm, ritningen är 52 × 60 mm. Roboten står på starten och tittar uppåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 2
+
+Före anropet: i början av tanden, tittar åt höger. Efter anropet: 40 mm lägre än före anropet, tittar åt höger. Efter tredje anropet står roboten 120 mm under starten och tittar åt höger. En kam med tre tänder, 100 × 120 mm.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 3
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 100, Vänster, Framåt 50. Start: ramens övre vänstra hörn, roboten tittar nedåt. Alla Höger blev Vänster, starten flyttade till ett annat hörn.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 4
+
+Första felaktiga dubbelcellen är 2: där ligger Vänster, det ska vara Höger. Det är fel håll. Tvärstrecket gick 100 mm ut åt vänster ur ramen, och den andra stolpen sticker upp 20 mm över ramen. Det rättade H:et slutar på den högra stolpen, roboten tittar uppåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Så bedömer du
+
+Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-2/appendix):
+
+- **själv**: löste rätt utan ledtråd;
+- **med ledtråd**: löste rätt efter en fråga från läraren;
+- **med hjälp**: löste tillsammans med läraren.
+
+Räkna också ett annat program som rätt, om det är rätt. Kontrollera det i simulatorn.

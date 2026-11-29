@@ -1,0 +1,293 @@
+---
+title: "Rozdział 2. Obroty"
+description: "Książka 2. Ćwiczenia 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/book-2.pdf)
+
+Zadanie rozdziału: litera M, jeżyk-słoneczko i gwiazda na okno.
+
+Słowa „stopień” na razie nie wprowadzamy. Mówimy „ćwierć obrotu”, „pół obrotu”, „ósma część obrotu”, „pełny obrót”. Liczby 90, 180, 45, 135 to nazwy obrotów. Jeśli dziecko zapyta, co to za liczby, odpowiedź brzmi: to stopnie, pełny obrót to 360, więcej w Książce 3.
+
+Przed rozdziałem prosimy skalibrować roboty: od kalibracji zależą 45 i 135 (wprowadzenie, „Przed pierwszymi zajęciami”).
+
+## Ćwiczenie 2.1. Pół obrotu: litera M
+
+**Rysujemy.** Literę M z dwóch łuków.
+
+### Cele
+
+**Dziecko potrafi.** Zawraca robota parą Lewo 180 i rysuje M dwoma wywołaniami jednej funkcji.
+
+**Nowe.**
+- 180 to pół obrotu: robot patrzy w przeciwną stronę.
+- Funkcję można wywołać dwa razy.
+
+### Materiały
+
+Arkusz A4 jeden na dziecko, arkusz w kratkę 1 cm z ramką 100 × 100, ołówek, linijka.
+
+Żetony: Funkcja (2); Naprzód (3), Prawo (2), Lewo; liczby 100 (2), 50, 180.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Pokazać gotowe M: „Dziś rysujemy to”.
+2. Ciało, 3 min, nieobowiązkowo. Stańcie twarzą do tablicy. Pół obrotu w prawo: dokąd patrzycie? Znowu twarzą do tablicy. Pół obrotu w lewo: dokąd patrzycie teraz? (W tę samą stronę, plecami do tablicy.)
+3. Przewidywanie, 7 min. Na arkuszu narysować rozgrzewkę i jeden łuk funkcji: 10 kratek w górę, 5 w prawo, 10 w dół. Zakład: dokąd patrzy robot po rozgrzewce? Ile kresek będzie miało M?
+4. Robot, 20 min. Rozgrzewka na odwrocie arkusza, potem M na przedniej stronie. Własne zadanie: każdy rysuje swoje M na swoim arkuszu, role po kolei.
+5. Pokaz, 7 min. Zasada do zeszytu: „Pół obrotu to 180. Funkcję można wywołać dwa razy”. Litery położyć na podłodze. Każdy zabiera swoje M: M jak mama, Mom albo Mum.
+
+### Programy
+
+#### Rozgrzewka
+
+Start: środek dołu arkusza, patrzy w górę.
+
+Pilot: górny rząd Naprzód 100, Lewo 180, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Start: lewy dolny róg ramki, patrzy w górę. W M prosimy kłaść Lewo 180, a nie Prawo 180: w funkcji leży Prawo bez liczby i z Prawo 180 M nie wyjdzie (dlaczego, dzieci dowiedzą się w rozdziale 6).
+
+Pilot: górny rząd Funkcja, Lewo 180, Funkcja. Dolny rząd: Naprzód 100, Prawo, Naprzód 50, Prawo, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Rozgrzewka: linia 100 mm, robot wrócił na start i patrzy w dół. M 100 × 100 mm, ma trzy kreski: funkcja rysuje łuk o szerokości 50, Lewo 180 zawraca robota w górę, drugie wywołanie rysuje drugi łuk. Środkową kreskę robot przejeżdża dwa razy. Meta w prawym dolnym rogu, robot patrzy w dół.
+
+### Znajdź błąd
+
+Misza zabrał parę Lewo 180: w górnym rzędzie Funkcja, Funkcja. Co wyszło? (Wysoki prostokąt 50 × 200 mm, jak drzwi. Drugie wywołanie pojechało w dół, pod pierwszy łuk. Robot wrócił na start i patrzy w górę.)
+
+Pilot: górny rząd Funkcja, Funkcja. Dolny rząd: Naprzód 100, Prawo, Naprzód 50, Prawo, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Ile milimetrów przejechał robot, gdy rysował M, i ile linii zostało na arkuszu? (Przejechał 500 mm, linii jest 400 mm: środkową kreskę przejechał dwa razy.)
+
+## Ćwiczenie 2.2. Ósma część obrotu: jeżyk-słoneczko
+
+**Rysujemy.** Jeżyka-słoneczko, w środku zdjęcie albo rysunek rodziny.
+
+### Cele
+
+**Dziecko potrafi.** Nazywa 45 ósmą częścią obrotu i dobiera powtórzenie, przy którym jeżyk się zamknął.
+
+**Nowe.**
+- 45 to ósma część obrotu, połowa ćwierci.
+- Powtórzenie dobieramy, aż figura się zamknie.
+
+### Materiały
+
+Arkusz A3 (dla tych, którzy skończą szybciej, A2), arkusz w kratkę 1 cm, linijka, kątomierz do porównania (skali nie czytamy), zdjęcie albo rysunek rodziny, klej.
+
+Żetony: Funkcja; × 8, × 4 i powtórzenie z zakładu (w zestawie są × 2–× 12); Naprzód, Wstecz, Prawo; liczby 100 (2), 45, 90, 150.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy, krzyżyk startu na środku arkusza. Pokazać gotowego jeżyka.
+2. Ciało, 3 min, nieobowiązkowo. Obrócić się o ćwierć obrotu, potem o pół ćwierci. Ile ósmych części obrotu trzeba, żeby znowu patrzeć na tablicę?
+3. Przewidywanie, 7 min. Funkcja rysuje jeden promień i obraca o ósmą część obrotu. Narysować na arkuszu przy linijce dwa pierwsze promienie po 10 cm. Zakład: ile razy powtórzyć, żeby jeżyk się zamknął?
+4. Robot, 20 min. Jeżyk z powtórzeniem z zakładu. Zakład inny niż 8: uruchomić jeszcze raz z × 8. Policzyć promienie. Zgadli 8 od razu: przechodzą do własnego zadania i „Dla tych, którzy skończą szybciej”. Własne zadanie: jeżyk z czterech promieni.
+5. Pokaz, 7 min. Zasada do zeszytu: „8 ósmych części obrotu to 4 ćwierci, to pełny obrót”. Na środku jeżyka przykleić zdjęcie albo narysować rodzinę, można w domu.
+
+### Programy
+
+#### Jeżyk
+
+Start: środek arkusza, patrzy w górę.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Własne zadanie
+
+Start: środek arkusza, patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 90.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+8 powtórzeń, 8 promieni po 100 mm, jeżyk 200 × 200 mm. Robot na środku i patrzy w górę. Cztery promienie: krzyż 200 × 200 mm, Prawo 90 obraca o ćwierć obrotu.
+
+### Znajdź błąd
+
+W górnym rzędzie Funkcja × 6. Co wyszło? (Sześć promieni: brak promienia w lewo i promienia ukośnie w lewo w górę. Robot na środku patrzy w lewo.)
+
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Jeżyk z promieniami 150 mm na arkuszu A2. Wstecz bez liczby jedzie 150. Przed uruchomieniem wyłączyć i włączyć pilot. Jeżyk 300 × 300 mm.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 150, Wstecz, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 2.3. Gwiazda
+
+**Rysujemy.** Ośmioramienną gwiazdę 15 cm na okno albo na choinkę.
+
+### Cele
+
+**Dziecko potrafi.** Składa ćwierć i ósmą część obrotu w obrót 135 i rysuje gwiazdę.
+
+**Nowe.**
+- 135 to ćwierć i ósma część obrotu: 90 + 45.
+
+### Materiały
+
+Arkusz A3 jeden na dziecko, arkusz w kratkę 1 cm, linijka, nożyczki i nitka (w „Pokazie” albo w domu).
+
+Żetony: Funkcja; × 8, × 4; Naprzód, Prawo; liczby 150, 135, 100.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Pokazać gotową gwiazdę na oknie.
+2. Ciało, 3 min, nieobowiązkowo. Ćwierć obrotu w prawo, potem ósma część obrotu. Pokazać ręką, dokąd patrzyliśmy na początku i dokąd patrzymy teraz: to 135.
+3. Przewidywanie, 7 min. Na arkuszu przy linijce dwie pierwsze linie: 15 cm w prawo, obrót o ćwierć i ósmą część obrotu, jeszcze 15 cm. Zakład: ile ramion będzie miała gwiazda?
+4. Robot, 20 min. Gwiazda. Każdy rysuje swoją gwiazdę, role po kolei. Brakuje czasu: pozostali rysują gwiazdę 100 z „Dla tych, którzy skończą szybciej”.
+5. Pokaz, 7 min. Zasada do zeszytu: „135 to 90 i 45”. Wyciąć gwiazdę po zewnętrznej krawędzi, przewlec nitkę. Można w domu.
+
+### Program
+
+Start: 10 cm od lewej i 10 cm od górnej krawędzi arkusza, patrzy w prawo.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 150, Prawo 135.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Gwiazda z 8 ramionami, 150 × 150 mm. Robot wrócił na start i patrzy w prawo.
+
+### Znajdź błąd
+
+W górnym rzędzie Funkcja × 4. Co wyszło? (Pół gwiazdy: cztery linie, końce się nie zeszły. Robot patrzy w lewo.)
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 150, Prawo 135.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Mniejsza gwiazda, na choinkę. Gwiazda 100 × 100 mm.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Prawo 135.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

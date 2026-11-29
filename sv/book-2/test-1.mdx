@@ -1,0 +1,62 @@
+---
+title: "Prov 1"
+description: "Bok 2, efter kapitel 4. 20 minuter, utan robot."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-1.pdf)
+
+Efter kapitel 4. 20 minuter, utan robot. Rutnätets ruta är 1 cm.
+
+Namn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupp \_\_\_\_\_\_ Klass \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
+
+### Uppgift 1. Förutse ritningen
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 50, Höger, Framåt 100. Start: ramens nedre vänstra hörn, roboten tittar uppåt. Rita på rutnätet vad som blir och markera målet med en pil.
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Rita här">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Rutnät 12 × 12 rutor med ram och start" />
+  </Frame>
+</Columns>
+
+### Uppgift 2. Skriv programmet efter ritningen
+
+Roboten ritade bokstaven T i en ram. Start: den gröna pricken i mitten av nederkanten, roboten tittar uppåt. Skriv programmet på den tomma kontrollpanelen: i varje dubbelcell står kommandot överst och talet under.
+
+<Columns cols={2}>
+  <Frame caption="Det roboten ritade">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Bokstaven T i en ram" />
+  </Frame>
+  <Frame caption="Skriv programmet">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tom kontrollpanel: övre raden 6 dubbelceller, nedre raden 5 dubbelceller" />
+  </Frame>
+</Columns>
+
+### Uppgift 3. Hitta den första felaktiga dubbelcellen
+
+Vi ville ha bokstaven J. Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Vänster, Framåt 50. Start: bokstavens övre högra hörn, roboten tittar nedåt. Roboten ritade fel. Vilken dubbelcell är den första felaktiga? Vad ska ligga där i stället?
+
+<Columns cols={3}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det vi ville ha">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritade">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Rader för svaret](../../images/book-2/tests/lines-2.svg)
+
+### Uppgift 4. Gör en funktion av det
+
+Sexhörningen är skriven långt: Framåt 50, Höger 60 sex gånger, det blir 12 dubbelceller. Övre raden på kontrollpanelen har bara 6 dubbelceller, så programmet ryms inte. Skriv det kortare: skriv brickorna på den tomma kontrollpanelen. I varje dubbelcell står kommandot överst och talet under. Kontrollpanelens nedre rad är funktionen.
+
+![Tom kontrollpanel: övre raden 6 dubbelceller, nedre raden 5 dubbelceller](../../images/book-1/attachment4-empty-board.svg)

@@ -1,0 +1,70 @@
+---
+title: "Contrôle 2"
+description: "Livre 2, à la fin du cours. 20 minutes, sans robot."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-2.pdf)
+
+À la fin du cours. 20 minutes, sans robot. Carreau de la feuille : 1 cm.
+
+Prénom \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Groupe \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
+
+### Exercice 1. Prévois le dessin
+
+Tableau de contrôle : rangée supérieure Avancer 60, Droite 120, Fonction × 2. Rangée inférieure : Avancer, Droite. Départ : le point vert, le robot regarde vers le haut. Au-dessus de chaque jeton sans nombre, écris quel nombre il prend. Dessine sur la feuille ce que le robot va tracer et marque l'arrivée avec une flèche.
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dessine ici">
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Feuille de 10 × 10 carreaux avec le départ en bas" />
+  </Frame>
+</Columns>
+
+### Exercice 2. Contrat de la fonction
+
+Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 100, Reculer 100, Droite, Avancer 40, Gauche. Départ : le coin supérieur gauche du cadre, le robot regarde vers la droite. Remplis le contrat : où est le robot et vers où il regarde avant l'appel de la fonction et après. Où est le robot après le troisième appel ?
+
+![Programme sur le tableau de contrôle](../../images/book-2/tests/test2-comb-board.svg)
+
+| | Où est le robot | Vers où il regarde |
+|---|---|---|
+| Avant l'appel | | |
+| Après l'appel | | |
+| Après le troisième appel | | |
+
+### Exercice 3. Miroir
+
+Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 100, Droite, Avancer 50. Le robot a dessiné un J. Départ : le coin supérieur droit, le robot regarde vers le bas. Écris le programme du J en miroir : place les jetons sur le tableau de contrôle vide, dans chaque paire la commande est en haut, le nombre en dessous. Dans le cadre vide, marque le départ du J en miroir et la flèche.
+
+<Columns cols={2}>
+  <Frame caption="Ce que le robot a dessiné">
+    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Lettre J dans le cadre avec le départ" />
+  </Frame>
+  <Frame caption="Dessine le départ du J en miroir">
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Cadre vide de 10 × 10 carreaux" />
+  </Frame>
+</Columns>
+
+![Tableau de contrôle vide : 6 paires en haut, 5 paires en bas](../../images/book-1/attachment4-empty-board.svg)
+
+### Exercice 4. Trouve la première paire fausse
+
+Nous voulions la lettre H. Tableau de contrôle : rangée supérieure Fonction, Gauche, Avancer 100, Gauche, Fonction. Rangée inférieure : Avancer 40, Reculer 100, Avancer 60. Départ : le côté gauche du cadre, à 60 mm du bas, le robot regarde vers le haut. Le robot n'a pas dessiné ce qu'il fallait. Quelle est la première paire fausse ? Que faut-il mettre à sa place ?
+
+<Columns cols={3}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que nous voulions">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot a dessiné">
+    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Lignes pour la réponse](../../images/book-2/tests/lines-2.svg)

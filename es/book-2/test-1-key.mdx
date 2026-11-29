@@ -1,0 +1,80 @@
+---
+title: "Respuestas de la prueba 1"
+description: "Libro 2, respuestas para el docente."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/test-1-key.pdf)
+
+Para el docente. Las imágenes vienen del simulador: el programa en el tablero y lo que dibujará el robot. El enlace ejecuta el mismo programa.
+
+### Tarea 1
+
+Tablero: fila superior Adelante 100, Derecha, Adelante 50, Derecha, Adelante 100. Sale un arco de 50 × 100 mm, como media M: arriba 100, a la derecha 50, abajo 100. La meta queda 50 mm a la derecha de la salida, el robot mira hacia abajo.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 2
+
+Tablero: fila superior Adelante 100, Izquierda, Adelante 50, Atrás 100. Salida en el centro del borde inferior, el robot mira hacia arriba.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 3
+
+La primera pareja incorrecta es la 4: hay Izquierda y hace falta Derecha. El error está en el lado del giro. Programa corregido: fila superior Adelante 100, Derecha, Adelante 100, Derecha, Adelante 50. La meta queda en el lado izquierdo de la letra, el robot mira hacia arriba.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 4
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 50, Derecha 60. Son 3 parejas en vez de 12. Hexágono de 87 × 100 mm, como en 3.3.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Cómo evaluar
+
+Evalúe cada tarea en tres niveles, como en la tabla «El niño sabe» del [Anexo. Mapa del curso y materiales](/es/book-2/appendix):
+
+- **solo**: resolvió bien sin ayuda;
+- **con una pista**: resolvió bien después de una pregunta del docente;
+- **con ayuda**: resolvieron juntos con el docente.
+
+Cuente también otro programa, si es correcto. Compruébelo en el simulador.

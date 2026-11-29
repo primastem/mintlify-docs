@@ -1,0 +1,80 @@
+---
+title: "Lösungen zu Test 1"
+description: "Buch 2, Antworten für die Lehrkraft."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/test-1-key.pdf)
+
+Für die Lehrkraft. Die Bilder stammen aus dem Simulator: das Programm auf dem Steuerboard und das, was der Roboter zeichnet. Der Link startet dasselbe Programm.
+
+### Aufgabe 1
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 50, Rechts, Vorwärts 100. Es entsteht ein Bogen von 50 × 100 mm, wie die Hälfte eines M: 100 hoch, 50 nach rechts, 100 nach unten. Das Ziel liegt 50 mm rechts vom Start, der Roboter schaut nach unten.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Aufgabe 2
+
+Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 50, Rückwärts 100. Start in der Mitte unten, der Roboter schaut nach oben.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Aufgabe 3
+
+Das erste falsche Paar ist Paar 4: Dort liegt Links, richtig ist Rechts. Falsche Richtung der Drehung. Korrigiertes Programm: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Rechts, Vorwärts 50. Das Ziel liegt an der linken Seite des Buchstabens, der Roboter schaut nach oben.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Aufgabe 4
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 50, Rechts 60. Insgesamt 3 Paare statt 12. Ein Sechseck von 87 × 100 mm, wie in 3.3.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### So bewerten Sie
+
+Bewerten Sie jede Aufgabe auf drei Stufen, wie in der Tabelle „Das Kind kann“ im [Anhang. Kursübersicht und Materialien](/de/book-2/appendix):
+
+- **allein**: richtig gelöst ohne Hinweis;
+- **mit Hinweis**: richtig gelöst nach einer Frage der Lehrkraft;
+- **mit Hilfe**: gemeinsam mit der Lehrkraft gelöst.
+
+Zählen Sie auch ein anderes Programm, wenn es richtig ist. Prüfen Sie es im Simulator.

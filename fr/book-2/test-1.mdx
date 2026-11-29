@@ -1,0 +1,62 @@
+---
+title: "Contrôle 1"
+description: "Livre 2, après le chapitre 4. 20 minutes, sans robot."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-1.pdf)
+
+Après le chapitre 4. 20 minutes, sans robot. Carreau de la feuille : 1 cm.
+
+Prénom \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Groupe \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
+
+### Exercice 1. Prévois le dessin
+
+Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 50, Droite, Avancer 100. Départ : le coin inférieur gauche du cadre, le robot regarde vers le haut. Dessine sur la feuille ce que le robot va tracer et marque l'arrivée avec une flèche.
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dessine ici">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Feuille de 12 × 12 carreaux avec un cadre et le départ" />
+  </Frame>
+</Columns>
+
+### Exercice 2. Écris le programme d'après le dessin
+
+Le robot a dessiné la lettre T dans le cadre. Départ : le point vert au milieu du bas, le robot regarde vers le haut. Écris le programme sur le tableau de contrôle vide : dans chaque paire, la commande est en haut, le nombre en dessous.
+
+<Columns cols={2}>
+  <Frame caption="Ce que le robot a dessiné">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Lettre T dans le cadre" />
+  </Frame>
+  <Frame caption="Écris le programme">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tableau de contrôle vide : 6 paires en haut, 5 paires en bas" />
+  </Frame>
+</Columns>
+
+### Exercice 3. Trouve la première paire fausse
+
+Nous voulions la lettre J. Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 100, Gauche, Avancer 50. Départ : le coin supérieur droit de la lettre, le robot regarde vers le bas. Le robot n'a pas dessiné ce qu'il fallait. Quelle est la première paire fausse ? Que faut-il mettre à sa place ?
+
+<Columns cols={3}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que nous voulions">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot a dessiné">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Lignes pour la réponse](../../images/book-2/tests/lines-2.svg)
+
+### Exercice 4. Range dans une fonction
+
+L'hexagone est écrit en long : Avancer 50, Droite 60, six fois, soit 12 paires. La rangée supérieure du tableau de contrôle n'a que 6 paires, le programme n'y tient pas. Écris-le plus court : place les jetons sur le tableau de contrôle vide. Dans chaque paire, la commande est en haut, le nombre en dessous. La rangée inférieure du tableau de contrôle est la fonction.
+
+![Tableau de contrôle vide : 6 paires en haut, 5 paires en bas](../../images/book-1/attachment4-empty-board.svg)

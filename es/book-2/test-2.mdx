@@ -1,0 +1,70 @@
+---
+title: "Prueba 2"
+description: "Libro 2, al final del curso. 20 minutos, sin robot."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/test-2.pdf)
+
+Al final del curso. 20 minutos, sin robot. La celda de la hoja es de 1 cm.
+
+Nombre \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupo \_\_\_\_\_\_ Curso \_\_\_\_\_\_ Fecha \_\_\_\_\_\_\_\_\_\_
+
+### Tarea 1. Predice el dibujo
+
+Tablero: fila superior Adelante 60, Derecha 120, Función × 2. Fila inferior: Adelante, Derecha. Salida: punto verde, el robot mira hacia arriba. Encima de cada ficha sin número escribe qué número tomará. Dibuja en la hoja lo que saldrá y marca la meta con una flecha.
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dibuja aquí">
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Hoja de 10 × 10 celdas con la salida abajo" />
+  </Frame>
+</Columns>
+
+### Tarea 2. Acuerdo de la función
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 40, Izquierda. Salida: esquina superior izquierda del marco, el robot mira a la derecha. Rellena el acuerdo: dónde está el robot y hacia dónde mira antes de la llamada a la función y después. ¿Dónde está el robot después de la tercera llamada?
+
+![Programa en el tablero](../../images/book-2/tests/test2-comb-board.svg)
+
+| | Dónde está el robot | Hacia dónde mira |
+|---|---|---|
+| Antes de la llamada | | |
+| Después de la llamada | | |
+| Después de la tercera llamada | | |
+
+### Tarea 3. Espejo
+
+Tablero: fila superior Adelante 100, Derecha, Adelante 100, Derecha, Adelante 50. El robot dibujó una J. Salida: esquina superior derecha, el robot mira hacia abajo. Escribe el programa de la J en espejo: coloca las fichas en el tablero vacío, en cada pareja el comando arriba y el número debajo. En el marco vacío marca la salida de la J en espejo y una flecha.
+
+<Columns cols={2}>
+  <Frame caption="Lo que dibujó el robot">
+    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Letra J en el marco con la salida" />
+  </Frame>
+  <Frame caption="Dibuja la salida de la J en espejo">
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Marco vacío de 10 × 10 celdas" />
+  </Frame>
+</Columns>
+
+![Tablero vacío: fila superior 6 parejas, fila inferior 5 parejas](../../images/book-1/attachment4-empty-board.svg)
+
+### Tarea 4. Encuentra la primera pareja incorrecta
+
+Queríamos la letra H. Tablero: fila superior Función, Izquierda, Adelante 100, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60. Salida: lado izquierdo del marco, a 60 mm del borde inferior, el robot mira hacia arriba. El robot dibujó otra cosa. ¿Qué pareja es la primera incorrecta? ¿Qué ficha va en su lugar?
+
+<Columns cols={3}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que queríamos">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujó el robot">
+    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Líneas para la respuesta](../../images/book-2/tests/lines-2.svg)

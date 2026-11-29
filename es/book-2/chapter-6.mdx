@@ -1,0 +1,353 @@
+---
+title: "Capítulo 6. El robot recuerda"
+description: "Libro 2. Actividades 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
+
+Objetivo del capítulo: un solo número cambia toda la figura. Una ficha sin número repite el número anterior de su comando. En este capítulo los niños lo usan a propósito.
+
+## Actividad 6.1. Lo que recuerda el robot: matrioska de cuadrados
+
+**Dibujamos.** Una matrioska de tres cuadrados de 5, 10 y 15 cm con una esquina común.
+
+### Objetivos
+
+**El niño sabe.** Cambia un número en la primera pareja y antes de ejecutar dice el lado del cuadrado; explica por qué se apaga el tablero antes de un programa nuevo.
+
+**Novedad.**
+- Un comando sin número repite el número anterior de ese comando. El número de la primera pareja define toda la figura.
+- El tablero recuerda los números mientras está encendido. Después de apagarlo, Adelante vuelve a avanzar 150 mm y el giro vuelve a ser un cuarto (90).
+
+### Materiales
+
+Una hoja A4 por grupo, hoja cuadriculada de 1 cm, regla.
+
+Fichas:
+- Adelante (3), Derecha (2), Atrás, Izquierda;
+- Función, × 3, × 2;
+- números 100 (2), 150, 50, 60 (para los que terminan antes).
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre una matrioska ya hecha. «Los tres cuadrados los dibuja un solo programa. Solo cambiamos un número».
+2. Cuerpo, 3 min. El robot loro. El profesor dice «paso 3», después «paso», «paso»: el loro da 3 pasos cada vez. El profesor dice «apagado»: el loro lo ha olvidado todo, el siguiente «paso» es normal.
+3. Predice, 7 min. Encima de cada ficha Adelante del programa escrito, anotar cuánto avanzará. Apuesta: ¿qué lado tiene el cuadrado? ¿Y si en la primera pareja hay 150? ¿Y si hay 50?
+4. Robot, 20 min. Cuadrado de 100. Después el grupo cambia solo el primer número: 150, después 50. La salida es la misma para los tres. Antes de un cuadrado nuevo, espere a que se sequen las líneas: la rueda derecha pasará por el lado inferior del cuadrado anterior. El Medidor mide el lado y lo compara con la apuesta. El tiempo que quede, para «Encuentra el error».
+5. Muestra, 7 min. En el cuaderno: «Sin número, el robot toma el número anterior. Apagar borra la memoria». Pregunta a la clase: después del cuadrado de 50 no se apagó el tablero, y el grupo siguiente coloca el cuadrado de 0.1. ¿Qué cuadrado saldrá? Hay una matrioska por grupo, y va a la exposición.
+
+### Programa
+
+Salida: esquina inferior izquierda, mira hacia arriba.
+#### Cuadrado de 100
+
+Tablero: fila superior Adelante 100, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Cuadrado de 150
+
+Tablero: fila superior Adelante 150, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Cuadrado de 50
+
+Tablero: fila superior Adelante 50, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Adelante 100 dibuja el primer lado y recuerda 100. La función avanza tres veces 100 y gira. Los cuadrados miden 100 × 100, 150 × 150 y 50 × 50 mm, todos terminan en la salida, el robot mira hacia arriba. La función se repite 3 veces, no 4: el primer lado ya está en la fila superior. Pregunta a la clase: saldrá un cuadrado de 5 cm, no de 15. El tablero recordaba 50.
+
+### Encuentra el error
+
+Petia añadió al final de la F de 5.1 un Adelante sin número para que saliera la raya de abajo. Dijo: «Sin número es 150, la raya se saldrá del marco». Salió una raya de 5 cm. ¿Por qué? (El último Adelante de la función era Adelante 50. Adelante sin número repitió 50.) Salida: esquina superior izquierda, mira a la derecha.
+
+Tablero: fila superior Función × 2, Adelante. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un cuadrado con un perímetro de 240 mm. ¿Qué número hay que poner en la primera pareja? (60: 240 ÷ 4.) Dibujarlo y comprobarlo con la regla.
+
+Tablero: fila superior Adelante 60, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 6.2. Una función, muchas figuras
+
+**Dibujamos.** Un octógono y un triángulo con la misma función que dibujó la matrioska. Quien termine antes, una estrella para la ventana con la misma función.
+
+### Objetivos
+
+**El niño sabe.** Cambia los números de las dos primeras parejas y obtiene otra figura sin tocar la función.
+
+**Novedad.**
+- El giro también recuerda el número: Derecha sin número repite el giro anterior a la derecha.
+
+### Materiales
+
+Dos hojas A4 por grupo, hoja cuadriculada de 1 cm; para los que terminan antes, una hoja A4 más para el hexágono y una hoja A3 para la estrella.
+
+Fichas:
+- Adelante y Derecha, dos de cada;
+- Función, × 7, × 2, × 5;
+- números 60, 45, 100, 120; para los que terminan antes 50, 150, 135.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre el octógono y el triángulo de 3.3. «Hoy los dibuja la función de la matrioska: Adelante, Derecha».
+2. Cuerpo, 3 min. El loro con giro. El profesor dice «gira un octavo de vuelta», después «gira», «gira»: el loro gira un octavo de vuelta cada vez.
+3. Predice, 7 min. Encima de cada ficha sin número, anotar su número. Apuesta: ¿cuántos lados dibujará el robot? ¿Por qué en el octógono hay Función × 7 y no × 8?
+4. Robot, 20 min. Octógono. Después cambiar tres fichas: 60 por 100, 45 por 120, × 7 por × 2. Sale un triángulo. Después «Encuentra el error».
+5. Muestra, 7 min. En el cuaderno: «Las primeras parejas definen la longitud y el giro. La función los repite». Las hojas al suelo: todos los grupos tienen la misma función, pero las figuras son distintas. Después las hojas van a la exposición, y los que terminan antes se llevan la estrella a casa.
+
+### Programa
+
+Cada figura en su propia hoja A4, con el lado corto de la hoja hacia uno mismo. La salida es como en 3.3: a 4 cm del borde izquierdo y a 7 cm del borde inferior, mira hacia arriba.
+#### Octógono
+
+Tablero: fila superior Adelante 60, Derecha 45, Función × 7. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triángulo
+
+Tablero: fila superior Adelante 100, Derecha 120, Función × 2. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Un octógono de 60 mm de lado, 145 × 145 mm. El primer lado y el primer giro los dibuja la fila superior, la función avanza 7 veces más 60 y gira 45. Un triángulo de 100 mm de lado, 87 × 100 mm: la fila superior y 2 llamadas más. Las dos figuras terminan en la salida, el robot mira hacia arriba.
+
+### Encuentra el error
+
+Olia olvidó el número 45. Antes de ejecutar, apague y encienda el tablero. Salió un cuadrado de 6 × 6 cm, y el robot lo recorrió dos veces. ¿Por qué? (Antes de esta pareja, el programa no tenía ningún Derecha con número. Derecha sin número giró un cuarto (90), como después de encender.)
+
+Tablero: fila superior Adelante 60, Derecha, Función × 7. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un hexágono de 50 de lado con la misma función. ¿Qué números y qué repetición? (Adelante 50, Derecha 60, Función × 5, 87 × 100 mm.)
+
+Tablero: fila superior Adelante 50, Derecha 60, Función × 5. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+La estrella de 2.3 con la misma función. La salida es como en 2.3: hoja A3, a 10 cm del borde izquierdo y a 10 cm del borde superior, mira a la derecha. La estrella mide 150 × 150 mm, y se la llevan a casa.
+
+Tablero: fila superior Adelante 150, Derecha 135, Función × 7. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 6.3. Cifras de la memoria: 5 y 2
+
+**Dibujamos.** Las cifras 5 (que también es la letra S) y 2, estrechas, de 5 × 10 cm. Cada una en su propia hoja.
+
+### Objetivos
+
+**El niño sabe.** Muestra de dónde toma el número una ficha sin número de la fila superior; obtiene el 2 a partir del 5 cambiando de lugar todas las Izquierda y Derecha.
+
+**Novedad.**
+- Una ficha sin número de la fila superior toma el número que dejó la función.
+
+### Materiales
+
+Una hoja cuadriculada de 1 cm por niño (la cifra se dibuja en un marco estrecho de 50 × 100), un espejito de al menos 10 cm.
+
+Fichas:
+- Adelante (4), Derecha (2), Izquierda (2);
+- Función, × 2;
+- número 50.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), una por niño.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre el 5 y el 2 juntos y el espejito. «Un programa dibuja el 5. Cambiamos los giros y sale el 2».
+2. Cuerpo, 3 min. El espejo en parejas: uno hace un movimiento y el otro lo repite como un reflejo.
+3. Predice, 7 min. Dibujar el 5 en la hoja. Pista en una línea: «Adelante recuerda 50». Apuesta: ¿qué longitud tiene la raya del medio?
+4. Robot, 20 min. 5. Después cambiar de lugar todas las Izquierda y Derecha, salida en la esquina superior izquierda: 2. Cada uno dibuja el 5 o el 2 en su propia hoja, los roles van rotando. Después «Encuentra el error».
+5. Muestra, 7 min. El espejito de pie junto al borde derecho del 5: en él se ve un 2. En el cuaderno: «Sin número, Adelante toma el número que dejó la función».
+
+### Programa
+
+#### 5
+
+Salida: esquina superior derecha de la cifra, mira a la izquierda.
+
+Tablero: fila superior Función × 2, Adelante, Derecha, Adelante, Derecha, Adelante. Fila inferior: Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Salida: esquina superior izquierda de la cifra, mira a la derecha.
+
+Tablero: fila superior Función × 2, Adelante, Izquierda, Adelante, Izquierda, Adelante. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La función dibuja dos veces 50 y gira: la raya de arriba y el palito de arriba del 5. Los tres Adelante sin número de la fila superior avanzan 50 cada uno: la raya del medio, el palito de abajo, la raya de abajo. La cifra mide 50 × 100 mm. El 5 termina en la esquina inferior izquierda, el robot mira a la izquierda. El 2 termina en la esquina inferior derecha, el robot mira a la derecha. La raya del medio mide 5 cm.
+
+### Encuentra el error
+
+Vania hacía el 2 y cambió Izquierda y Derecha solo en la fila inferior. Salió un cuadrado de 5 × 5 cm. ¿Qué olvidó? (Cambiar los giros también en la fila superior.) La salida es como en el 2.
+
+Tablero: fila superior Función × 2, Adelante, Derecha, Adelante, Derecha, Adelante. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una S grande: en la función, Adelante 100 en lugar de Adelante 50. Apuesta: ¿de qué tamaño saldrá? (10 × 20 cm, el doble. Un solo número cambió toda la cifra.) Hoja A4.
+
+Tablero: fila superior Función × 2, Adelante, Derecha, Adelante, Derecha, Adelante. Fila inferior: Adelante 100, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

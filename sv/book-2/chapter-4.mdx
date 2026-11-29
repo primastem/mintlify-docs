@@ -1,0 +1,291 @@
+---
+title: "Kapitel 4. Felsökning steg för steg"
+description: "Bok 2. Aktiviteterna 4.1 och 4.2."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/book-2.pdf)
+
+Kapitlets uppgift: en reparationsverkstad. En ritning blev felaktig. Verkstaden hittar dubbelcellen som förstörde den och byter en bricka.
+
+I Bok 1 letade barnen efter ett felaktigt, ett saknat eller ett extra kommando. Här finns tre nya typer av fel: fel tal, fel vinkel, fel håll för svängen.
+
+[Kort med felsökningssteg](/sv/book-2/card-protocol) ligger på varje grupps bord till kursens slut:
+1. Förutse: rita med blyerts det som ska bli.
+2. Kör.
+3. Jämför robotens ritning med förutsägelsen.
+4. Hitta den första dubbelcellen där roboten går fel.
+5. Byt en bricka och kör igen.
+
+## Aktivitet 4.1. Den första felaktiga dubbelcellen
+
+**Vi ritar.** En rättad siffra 4.
+
+### Mål
+
+**Barnet kan.** Går igenom felsökningsstegen och säger numret på den första felaktiga dubbelcellen.
+
+**Nytt.**
+- Fem felsökningssteg.
+
+### Material
+
+Kort med felsökningssteg, rutnät 1 cm med ram 100 × 100, ett A3-ark för den felaktiga ritningen och två A4-ark per grupp, blyertspenna, linjal.
+
+Brickor: Framåt (3), Bakåt (2, den andra för ”Hitta felet”), Vänster, Höger (2); talen 100 (2), 40, 60. För den egna uppgiften brickorna till en bokstav från kapitel 1, för dem som blir klara snabbt Funktion, × 3, × 4.
+
+### För utskrift
+
+- [Kort med felsökningssteg](/sv/book-2/card-protocol), ett per grupp.
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar siffran 4 från 1.3 och bredvid den den felaktiga ritningen: ”En kund kom med det här. I dag lagar vi det.”
+2. Kropp, 3 min, valfritt. Läraren är robot och går den rätta 4:an enligt programmet på tavlan. Efter den tredje dubbelcellen säger klassen åt vilket håll läraren tittar.
+3. Förutse, 7 min. Felsökningssteg 1: rita den rätta 4:an på rutnätet. Gissning: vid vilken dubbelcell går roboten fel?
+4. Roboten, 20 min. Steg 2–5 på programmet med fel. Kontrollanten följer förutsägelsen med fingret och säger ”stopp”, Programmeraren säger vilken dubbelcell som blinkar. Om det finns tid kvar, egen uppgift: gruppen byter en bricka i sin bokstav från kapitel 1 (Vänster mot Höger, ett längdtal mot ett annat eller en upprepning mot en annan) och ger den till grannarna tillsammans med en ritning av den rätta bokstaven. Grannarna lagar den med felsökningsstegen.
+5. Visa, 7 min. I skrivboken: ”Jag letar efter den första felaktiga dubbelcellen. Jag byter en bricka.” De rättade 4:orna läggs på golvet och tas sedan hem.
+
+### Program med fel
+
+Det ska bli en 4. Start: ramens övre högra hörn, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Framåt 100, Bakåt 40, Vänster, Framåt 100, Höger, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Rättat program
+
+Samma start.
+
+Kontrollpanel: övre raden Framåt 100, Bakåt 40, Höger, Framåt 100, Höger, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Den första felaktiga dubbelcellen är den tredje: Vänster i stället för Höger. Den ritar ingenting själv, men på den svänger roboten åt fel håll, och det syns. Tvärstrecket hamnade till höger om stapeln, pinnen gick nedåt: det blev en krok 100 × 120 mm. Efter lagningen är siffran 100 × 100, roboten står på den vänstra pinnens övre ände och tittar uppåt.
+
+### Hitta felet
+
+Petja såg att tvärstrecket gick åt fel håll vid den fjärde dubbelcellen och bytte där Framåt 100 mot Bakåt 100. Vad blev det? (Tvärstrecket hamnade till vänster, som det ska, men pinnen gick nedåt: roboten tittar fortfarande åt höger, svängen är fortfarande fel. Det är den första felaktiga dubbelcellen, den tredje, som ska lagas.)
+
+Kontrollpanel: övre raden Framåt 100, Bakåt 40, Vänster, Bakåt 100, Höger, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Det ska bli ett C, men det blev ett O. Start: ramens övre högra hörn, roboten tittar åt vänster. Hur många sidor är för många? Vilken bricka orsakar det? (En sida för mycket. Det är upprepningen i den första dubbelcellen: det behövs Funktion × 3. Det är fel tal, och samma slags fel tal lagar vi i 4.2.)
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 4.2. Reparationsverkstad
+
+**Vi ritar.** En lagad igelkott, stjärna och bokstaven L.
+
+### Mål
+
+**Barnet kan.** Säger vilken typ av fel det är (tal, vinkel, håll) och lagar det med en bricka.
+
+**Nytt.**
+- Tre typer av fel: tal, vinkel, håll. Tal betyder här hur många: hur många gånger det ska upprepas eller hur många millimeter roboten ska köra.
+
+### Material
+
+Kort med felsökningssteg, två A3-ark (igelkott och stjärna) och ett A4-ark (L) per grupp, rutnät 1 cm, blyertspenna, simulatorn på tavlan.
+
+Brickor: Funktion; × 4, × 8, × 6; Framåt (2), Bakåt, Vänster, Höger; talen 100 (2), 45, 90, 135, 150.
+
+### För utskrift
+
+- [Kort med felsökningssteg](/sv/book-2/card-protocol), ett per grupp.
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren öppnar tre felaktiga beställningar i simulatorn: en halv igelkott, en kvadrat i stället för en stjärna, ett spegelvänt L. ”Verkstaden är öppen. Vi lagar allt före lektionens slut.” Utan projektor visar du de tre felaktiga ritningarna i boken.
+2. Kropp, 3 min, valfritt. Alla ställer sig upp och gör fyra åttondels varv på stället. Åt vilket håll tittar vi? (Bakåt.) Och efter åtta?
+3. Förutse, 7 min. Felsökningssteg 1 för varje beställning: vilken ritning ska det bli? Hitta den första felaktiga dubbelcellen och typen av fel. Gissning: vilken av de tre beställningarna blir lagad först?
+4. Roboten, 20 min. Gruppen lägger beställningens program, byter en bricka och kör. Kunden har redan visat den felaktiga ritningen i simulatorn, så varje beställning körs bara en gång, redan lagad. Mätaren skriver på arkets baksida: dubbelcellens nummer, typen av fel, vad som byttes.
+5. Visa, 7 min. I skrivboken: ”Tre typer av fel: tal, vinkel, håll.” De tre ritningarna läggs på golvet och tas sedan hem.
+
+### Program med fel
+
+#### Det ska bli en igelkott
+
+Start: mitten av A3-arket, roboten tittar uppåt.
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Det ska bli en stjärna
+
+Start som i 2.3: A3-ark, 10 cm från vänsterkanten och 10 cm från överkanten, roboten tittar åt höger.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 150, Höger 90.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Det ska bli ett L
+
+Start: ramens övre vänstra hörn, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Lagade program
+
+#### Igelkott
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stjärna
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 150, Höger 135.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Igelkott: den första dubbelcellen, × 4 i stället för × 8, fel tal. Det blev fyra strålar åt ena sidan, 100 × 171 mm, efter lagningen 200 × 200. Stjärna: den andra dubbelcellen i nedre raden, 90 i stället för 135, fel vinkel. Det blev en kvadrat 150 × 150, roboten gick runt den två gånger. L: den andra dubbelcellen, Höger i stället för Vänster, fel håll. Det blev ett spegelvänt L, med det korta strecket till vänster om stapeln.
+
+### Hitta felet
+
+Kirill lagade igelkotten och bytte Höger 45 mot Höger 90, men lät × 4 vara kvar. Vad blev det? (Ett kors av fyra strålar, 200 × 200 mm. Ritningen är hel, men det är ingen igelkott. Det var den första dubbelcellen som var fel, men Kirill bytte en annan.)
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Bakåt 100, Höger 90.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En beställning till grannarna. Ta programmet för en igelkott, en stjärna eller en polygon från kapitel 2–3 och byt en bricka: upprepningen eller svängens tal. Rita på papper det som ska bli och ge det till grannarna. Exempel: en igelkott med Funktion × 6 i stället för × 8. Det blir sex strålar av åtta, 171 × 200 mm.
+
+Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Nästa aktivitet: [Prov 1](/sv/book-2/test-1).

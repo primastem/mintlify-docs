@@ -1,0 +1,291 @@
+---
+title: "Rozdział 4. Szukanie błędu krok po kroku"
+description: "Książka 2. Ćwiczenia 4.1 i 4.2."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/book-2.pdf)
+
+Zadanie rozdziału: warsztat naprawczy. Rysunek wyszedł wadliwy. Warsztat znajduje parę, która go zepsuła, i zmienia jeden żeton.
+
+W Książce 1 dzieci szukały błędnego, pominiętego albo zbędnego polecenia. Tutaj są trzy nowe rodzaje błędów: błędna liczba, błędny kąt, błędna strona obrotu.
+
+[Karta szukania błędu](/pl/book-2/card-protocol) leży na stole każdej grupy do końca kursu:
+1. Przewiduj: narysuj ołówkiem, co powinno wyjść.
+2. Uruchom.
+3. Porównaj rysunek robota z przewidywaniem.
+4. Znajdź pierwszą parę, po której robot pojechał źle.
+5. Zmień jeden żeton i uruchom ponownie.
+
+## Ćwiczenie 4.1. Pierwsza błędna para
+
+**Rysujemy.** Poprawioną cyfrę 4.
+
+### Cele
+
+**Dziecko potrafi.** Przechodzi kroki szukania błędu i podaje numer pierwszej błędnej pary.
+
+**Nowe.**
+- Pięć kroków szukania błędu.
+
+### Materiały
+
+Karta szukania błędu, arkusz w kratkę 1 cm z ramką 100 × 100, arkusz A3 na wadliwy rysunek i dwa arkusze A4 na grupę, ołówek, linijka.
+
+Żetony: Naprzód (3), Wstecz (2, drugi do „Znajdź błąd”), Lewo, Prawo (2); liczby 100 (2), 40, 60. Do własnego zadania żetony litery z rozdziału 1, dla szybszych Funkcja, × 3, × 4.
+
+### Do wydruku
+
+- [Karta szukania błędu](/pl/book-2/card-protocol), jedna na grupę.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje cyfrę 4 z 1.3, a obok wadliwy rysunek: „Klient przyniósł to. Dzisiaj naprawiamy”.
+2. Ciało, 3 min, nieobowiązkowo. Nauczyciel-robot idzie poprawną 4 według programu na tablicy. Po trzeciej parze klasa mówi, dokąd on patrzy.
+3. Przewidywanie, 7 min. Krok 1 z karty: narysować poprawną 4 na arkuszu. Zakład: na której parze robot pojedzie źle?
+4. Robot, 20 min. Kroki 2–5 na programie z błędem. Kontroler prowadzi palcem po przewidywaniu i mówi „stop”, Programista podaje parę, która miga. Jeśli zostanie czas, własne zadanie: grupa zmienia jeden żeton w swojej literze z rozdziału 1 (Lewo na Prawo, jedną liczbę długości na inną albo jedno powtórzenie na inne) i oddaje sąsiadom razem z rysunkiem poprawnej litery. Sąsiedzi naprawiają według kroków z karty.
+5. Pokaz, 7 min. Do zeszytu: „Szukam pierwszej błędnej pary. Zmieniam jeden żeton”. Poprawione 4 na podłogę, potem do domu.
+
+### Program z błędem
+
+Ma być 4. Start: prawy górny róg ramki, robot patrzy w dół.
+
+Pilot: górny rząd Naprzód 100, Wstecz 40, Lewo, Naprzód 100, Prawo, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Poprawiony program
+
+Start ten sam.
+
+Pilot: górny rząd Naprzód 100, Wstecz 40, Prawo, Naprzód 100, Prawo, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Pierwsza błędna para to trzecia: Lewo zamiast Prawo. Sama nic nie rysuje, ale robot obraca się na niej w złą stronę i to widać. Poprzeczka poszła w prawo od słupka, kreska poszła w dół: wyszedł haczyk 100 × 120 mm. Po naprawie cyfra ma 100 × 100, robot stoi na górnym końcu lewej kreski i patrzy w górę.
+
+### Znajdź błąd
+
+Petia zobaczył, że poprzeczka pojechała w złą stronę na czwartej parze, i zmienił w niej Naprzód 100 na Wstecz 100. Co wyszło? (Poprzeczka poszła w lewo, tak jak trzeba, ale kreska poszła w dół: robot nadal patrzy w prawo, obrót został błędny. Naprawić trzeba pierwszą błędną parę, trzecią.)
+
+Pilot: górny rząd Naprzód 100, Wstecz 40, Lewo, Wstecz 100, Prawo, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Ma być C, a wyszło O. Start: prawy górny róg ramki, robot patrzy w lewo. Ile boków jest za dużo? Który żeton za to odpowiada? (Jeden bok za dużo. Odpowiada powtórzenie w pierwszej parze: potrzebna jest Funkcja × 3. To błędna liczba, taki sam błąd liczby naprawiamy w 4.2.)
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 4.2. Warsztat naprawczy
+
+**Rysujemy.** Naprawionego jeżyka, gwiazdę i literę L.
+
+### Cele
+
+**Dziecko potrafi.** Nazywa rodzaj błędu (liczba, kąt, strona) i naprawia go jednym żetonem.
+
+**Nowe.**
+- Trzy rodzaje błędów: liczba, kąt, strona. Liczba oznacza tu „ile”: ile razy powtórzyć albo ile milimetrów przejechać.
+
+### Materiały
+
+Karta szukania błędu, dwa arkusze A3 (jeżyk i gwiazda) i arkusz A4 (L) na grupę, arkusz w kratkę 1 cm, ołówek, symulator na tablicy.
+
+Żetony: Funkcja; × 4, × 8, × 6; Naprzód (2), Wstecz, Lewo, Prawo; liczby 100 (2), 45, 90, 135, 150.
+
+### Do wydruku
+
+- [Karta szukania błędu](/pl/book-2/card-protocol), jedna na grupę.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel otwiera w symulatorze trzy wadliwe zamówienia: pół jeżyka, kwadrat zamiast gwiazdy, lustrzane L. „Warsztat otwarty. Naprawiamy wszystko do końca lekcji”. Bez projektora prosimy pokazać trzy wadliwe rysunki z książki.
+2. Ciało, 3 min, nieobowiązkowo. Wszyscy wstają i robią cztery ósme części obrotu w miejscu. Dokąd patrzymy? (Do tyłu.) A po ośmiu?
+3. Przewidywanie, 7 min. Krok 1 z karty dla każdego zamówienia: jaki rysunek ma wyjść? Znaleźć pierwszą błędną parę i rodzaj błędu. Zakład: które z trzech zamówień zostanie naprawione najszybciej?
+4. Robot, 20 min. Grupa układa program zamówienia, zmienia jeden żeton i uruchamia. Wadliwy rysunek klient już pokazał w symulatorze, dlatego każde zamówienie uruchamia się raz, już naprawione. Mierzący zapisuje na odwrocie arkusza: numer pary, rodzaj błędu, co zmieniono.
+5. Pokaz, 7 min. Do zeszytu: „Trzy rodzaje błędów: liczba, kąt, strona”. Trzy rysunki na podłogę, potem do domu.
+
+### Programy z błędem
+
+#### Ma być jeżyk
+
+Start: środek arkusza A3, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ma być gwiazda
+
+Start jak w 2.3: arkusz A3, 10 cm od lewej i 10 cm od górnej krawędzi, robot patrzy w prawo.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 150, Prawo 90.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ma być L
+
+Start: lewy górny róg ramki, robot patrzy w dół.
+
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Naprawione
+
+#### Jeżyk
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Gwiazda
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 150, Prawo 135.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### L
+
+Pilot: górny rząd Naprzód 100, Lewo, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Jeżyk: pierwsza para, × 4 zamiast × 8, błędna liczba. Wyszły cztery promienie z jednej strony, 100 × 171 mm, po naprawie 200 × 200. Gwiazda: druga para dolnego rzędu, 90 zamiast 135, błędny kąt. Wyszedł kwadrat 150 × 150, robot obszedł go dwa razy. L: druga para, Prawo zamiast Lewo, błędna strona. Wyszło lustrzane L, kreską w lewo od słupka.
+
+### Znajdź błąd
+
+Kirył naprawiał jeżyka i zmienił Prawo 45 na Prawo 90, a × 4 zostawił. Co wyszło? (Krzyż z czterech promieni, 200 × 200 mm. Rysunek jest cały, ale to nie jest jeżyk. Błędna była pierwsza para, a Kirył zmienił inną.)
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 90.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Zamówienie dla sąsiadów. Weźcie program jeżyka, gwiazdy albo wielokąta z rozdziałów 2–3 i zmieńcie jeden żeton: powtórzenie albo liczbę obrotu. Narysujcie na papierze, co ma wyjść, i oddajcie sąsiadom. Przykład: jeżyk z Funkcja × 6 zamiast × 8. Wyjdzie sześć promieni z ośmiu, 171 × 200 mm.
+
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Następne ćwiczenie: [Sprawdzian 1](/pl/book-2/test-1).

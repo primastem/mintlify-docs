@@ -1,0 +1,80 @@
+---
+title: "Respuestas de la prueba 2"
+description: "Libro 2, respuestas para el docente."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/test-2-key.pdf)
+
+Para el docente. Las imágenes vienen del simulador: el programa en el tablero y lo que dibujará el robot. El enlace ejecuta el mismo programa.
+
+### Tarea 1
+
+Tablero: fila superior Adelante 60, Derecha 120, Función × 2. Fila inferior: Adelante, Derecha. Adelante sin número avanza 60, Derecha sin número gira 120. Triángulo de lado 60 mm, dibujo de 52 × 60 mm. El robot queda en la salida, mira hacia arriba.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 2
+
+Antes de la llamada: al inicio del diente, mira a la derecha. Después de la llamada: 40 mm más abajo que antes de la llamada, mira a la derecha. Después de la tercera llamada el robot está 120 mm por debajo de la salida, mira a la derecha. Peine de tres dientes, 100 × 120 mm.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 3
+
+Tablero: fila superior Adelante 100, Izquierda, Adelante 100, Izquierda, Adelante 50. Salida: esquina superior izquierda del marco, el robot mira hacia abajo. Todos los Derecha pasan a Izquierda y la salida cambia de esquina.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 4
+
+La primera pareja incorrecta es la 2: hay Izquierda y hace falta Derecha. El error está en el lado del giro. El travesaño se fue a la izquierda, fuera del marco, 100 mm, y el segundo palo sobresale 20 mm por encima del marco. La H corregida termina en el palo derecho, el robot mira hacia arriba.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Cómo evaluar
+
+Evalúe cada tarea en tres niveles, como en la tabla «El niño sabe» del [Anexo. Mapa del curso y materiales](/es/book-2/appendix):
+
+- **solo**: resolvió bien sin ayuda;
+- **con una pista**: resolvió bien después de una pregunta del docente;
+- **con ayuda**: resolvieron juntos con el docente.
+
+Cuente también otro programa, si es correcto. Compruébelo en el simulador.

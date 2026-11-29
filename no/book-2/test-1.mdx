@@ -1,0 +1,62 @@
+---
+title: "Prøve 1"
+description: "Bok 2, etter kapittel 4. 20 minutter, uten robot."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-1.pdf)
+
+Etter kapittel 4. 20 minutter, uten robot. Rutene på arket er 1 cm.
+
+Navn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppe \_\_\_\_\_\_ Klasse \_\_\_\_\_\_ Dato \_\_\_\_\_\_\_\_\_\_
+
+### Oppgave 1. Forutsi tegningen
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 50, Høyre, Fremover 100. Start: nedre venstre hjørne av rammen, roboten ser oppover. Tegn på arket det som blir resultatet, og marker målet med en pil.
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Tegn her">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Rutenett på 12 × 12 ruter med ramme og start" />
+  </Frame>
+</Columns>
+
+### Oppgave 2. Skriv programmet etter tegningen
+
+Roboten tegnet bokstaven T i rammen. Start: den grønne prikken midt nederst, roboten ser oppover. Skriv programmet inn på det tomme kontrollpanelet: i hvert par står kommandoen øverst og tallet under.
+
+<Columns cols={2}>
+  <Frame caption="Hva roboten tegnet">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Bokstaven T i rammen" />
+  </Frame>
+  <Frame caption="Skriv programmet">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tomt kontrollpanel: øverste rad 6 par, nederste rad 5 par" />
+  </Frame>
+</Columns>
+
+### Oppgave 3. Finn det første feile paret
+
+Vi ville ha bokstaven J. Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100, Venstre, Fremover 50. Start: øvre høyre hjørne av bokstaven, roboten ser nedover. Roboten tegnet noe annet. Hvilket par er det første feile? Hva skal ligge der i stedet?
+
+<Columns cols={3}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dette ville vi ha">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegnet">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Linjer til svaret](../../images/book-2/tests/lines-2.svg)
+
+### Oppgave 4. Pakk det inn i en funksjon
+
+Sekskanten er skrevet lang: Fremover 50, Høyre 60 seks ganger, det er 12 par. Øverste rad på kontrollpanelet har bare 6 par, så programmet får ikke plass. Skriv det kortere: skriv brikkene inn på det tomme kontrollpanelet. I hvert par står kommandoen øverst og tallet under. Nederste rad på kontrollpanelet er funksjonen.
+
+![Tomt kontrollpanel: øverste rad 6 par, nederste rad 5 par](../../images/book-1/attachment4-empty-board.svg)

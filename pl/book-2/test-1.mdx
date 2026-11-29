@@ -1,0 +1,62 @@
+---
+title: "Sprawdzian 1"
+description: "Książka 2, po rozdziale 4. 20 minut, bez robota."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-1.pdf)
+
+Po rozdziale 4. 20 minut, bez robota. Kratka arkusza 1 cm.
+
+Imię \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupa \_\_\_\_\_\_ Klasa \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
+
+### Zadanie 1. Przewidź rysunek
+
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 50, Prawo, Naprzód 100. Start: lewy dolny róg ramki, robot patrzy w górę. Narysuj na arkuszu, co wyjdzie, i zaznacz metę strzałką.
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Narysuj tutaj">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Arkusz 12 × 12 kratek z ramką i startem" />
+  </Frame>
+</Columns>
+
+### Zadanie 2. Napisz program do rysunku
+
+Robot narysował literę T w ramce. Start: zielona kropka w środku dołu, robot patrzy w górę. Wpisz program do pustego pilota: w każdej parze polecenie jest na górze, liczba pod nim.
+
+<Columns cols={2}>
+  <Frame caption="Co narysował robot">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Litera T w ramce" />
+  </Frame>
+  <Frame caption="Wpisz program">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Pusty pilot: górny rząd 6 par, dolny rząd 5 par" />
+  </Frame>
+</Columns>
+
+### Zadanie 3. Znajdź pierwszą błędną parę
+
+Chcieliśmy literę J. Pilot: górny rząd Naprzód 100, Prawo, Naprzód 100, Lewo, Naprzód 50. Start: prawy górny róg litery, robot patrzy w dół. Robot narysował coś innego. Która para jest pierwsza błędna? Co położyć zamiast niej?
+
+<Columns cols={3}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co chcieliśmy">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysował robot">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Linie na odpowiedź](../../images/book-2/tests/lines-2.svg)
+
+### Zadanie 4. Zwiń w funkcję
+
+Sześciokąt jest zapisany długo: Naprzód 50, Prawo 60 sześć razy, to 12 par. W górnym rzędzie pilota jest tylko 6 par, program się nie mieści. Zapisz go krócej: wpisz żetony do pustego pilota. W każdej parze polecenie jest na górze, liczba pod nim. Dolny rząd pilota to funkcja.
+
+![Pusty pilot: górny rząd 6 par, dolny rząd 5 par](../../images/book-1/attachment4-empty-board.svg)

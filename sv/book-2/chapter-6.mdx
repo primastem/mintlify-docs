@@ -1,0 +1,353 @@
+---
+title: "Kapitel 6. Roboten minns"
+description: "Bok 2. Aktiviteterna 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/book-2.pdf)
+
+Kapitlets mål: ett tal ändrar hela figuren. En bricka utan tal upprepar det förra talet för sitt kommando. I det här kapitlet använder barnen det med flit.
+
+## Aktivitet 6.1. Vad roboten minns: matrjosjka av kvadrater
+
+**Vi ritar.** En matrjosjka av tre kvadrater på 5, 10 och 15 cm med ett gemensamt hörn.
+
+### Mål
+
+**Barnet kan.** Ändrar ett tal i den första dubbelcellen och säger kvadratens sida före körningen; förklarar varför man stänger av kontrollpanelen före ett nytt program.
+
+**Nytt.**
+- Ett kommando utan tal upprepar det förra talet för samma kommando. Talet i den första dubbelcellen bestämmer hela figuren.
+- Kontrollpanelen minns talen så länge den är påslagen. Efter avstängning kör Framåt 150 mm igen, och svängen är ett kvarts varv (90) igen.
+
+### Material
+
+Ett A4-ark per grupp, rutnät 1 cm, linjal.
+
+Brickor:
+- Framåt (3), Höger (2), Bakåt, Vänster;
+- Funktion, × 3, × 2;
+- tal 100 (2), 150, 50, 60 (för dem som blir klara snabbt).
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa en färdig matrjosjka. ”Alla tre kvadraterna ritas av ett program. Vi ändrar bara ett tal”.
+2. Kropp, 3 min. Papegojroboten. Läraren säger ”steg 3”, sedan ”steg”, ”steg”: papegojan tar 3 steg varje gång. Läraren säger ”avstängd”: papegojan har glömt allt, nästa ”steg” är vanligt.
+3. Förutse, 7 min. Skriv över varje Framåt-bricka i programmet hur långt den kör. Gissning: hur lång är kvadratens sida? Och om den första dubbelcellen har 150? Och om den har 50?
+4. Roboten, 20 min. Kvadrat 100. Sedan ändrar gruppen bara det första talet: 150, sedan 50. Samma start för alla tre. Vänta före varje ny kvadrat tills linjerna har torkat: det högra hjulet hamnar på den förra kvadratens nedre sida. Mätaren mäter sidan och jämför med gissningen. Resten av tiden går till ”Hitta felet”.
+5. Visa, 7 min. I skrivboken: ”Utan tal tar roboten det förra talet. Avstängning raderar minnet”. Fråga till klassen: efter kvadrat 50 stängde ingen av kontrollpanelen, och nästa grupp lägger kvadraten från 0.1. Vilken kvadrat blir det? Gruppen har en matrjosjka, den går till utställningen.
+
+### Program
+
+Start: nedre vänstra hörnet, tittar uppåt.
+#### Kvadrat 100
+
+Kontrollpanel: övre raden Framåt 100, Höger, Funktion × 3. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat 150
+
+Kontrollpanel: övre raden Framåt 150, Höger, Funktion × 3. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat 50
+
+Kontrollpanel: övre raden Framåt 50, Höger, Funktion × 3. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Framåt 100 ritar den första sidan och sparar 100. Funktionen kör 100 och svänger, tre gånger. Kvadraterna är 100 × 100, 150 × 150 och 50 × 50 mm, alla slutar vid starten, roboten tittar uppåt. Funktionen körs 3 gånger, inte 4: den första sidan finns redan i övre raden. Frågan till klassen: det blir en kvadrat på 5 cm, inte 15. Kontrollpanelen mindes 50.
+
+### Hitta felet
+
+Petja lade till Framåt utan tal i slutet av F från 5.1, för att få ett nedre streck. Han sa: ”Utan tal är det 150, strecket sticker ut ur ramen”. Strecket blev 5 cm. Varför? (Den sista Framåt i funktionen var Framåt 50. Framåt utan tal upprepade 50.) Start: övre vänstra hörnet, tittar åt höger.
+
+Kontrollpanel: övre raden Funktion × 2, Framåt. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En kvadrat med omkretsen 240 mm. Vilket tal ska ligga i den första dubbelcellen? (60: 240 ÷ 4.) Rita och kontrollera med linjal.
+
+Kontrollpanel: övre raden Framåt 60, Höger, Funktion × 3. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 6.2. En funktion, många figurer
+
+**Vi ritar.** En åttahörning och en triangel med samma funktion som ritade matrjosjkan. Den som hinner ritar en stjärna till fönstret med samma funktion.
+
+### Mål
+
+**Barnet kan.** Ändrar talen i de två första dubbelcellerna och får en annan figur, utan att röra funktionen.
+
+**Nytt.**
+- Svängen minns också talet: Höger utan tal upprepar den förra svängen åt höger.
+
+### Material
+
+Två A4-ark per grupp, rutnät 1 cm; för dem som blir klara snabbt också ett A4-ark för sexhörningen och ett A3-ark för stjärnan.
+
+Brickor:
+- Framåt och Höger, två av varje;
+- Funktion, × 7, × 2, × 5;
+- tal 60, 45, 100, 120; för dem som blir klara snabbt 50, 150, 135.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa åttahörningen och triangeln från 3.3. ”I dag ritas de av matrjosjkans funktion: Framåt, Höger”.
+2. Kropp, 3 min. Papegojan med sväng. Läraren säger ”vrid dig ett åttondels varv”, sedan ”vrid dig”, ”vrid dig”: papegojan vrider sig ett åttondels varv varje gång.
+3. Förutse, 7 min. Skriv över varje bricka utan tal vilket tal den har. Gissning: hur många sidor ritar roboten? Varför har åttahörningen Funktion × 7 och inte × 8?
+4. Roboten, 20 min. Åttahörningen. Byt sedan tre brickor: 60 mot 100, 45 mot 120, × 7 mot × 2. Det blev en triangel. Sedan ”Hitta felet”.
+5. Visa, 7 min. I skrivboken: ”De första dubbelcellerna bestämmer längden och svängen. Funktionen upprepar dem”. Lägg bladen på golvet: alla grupper har samma funktion, men figurerna är olika. Sedan går bladen till utställningen, och de som blev klara snabbt tar hem stjärnan.
+
+### Program
+
+Varje figur på ett eget A4-ark, med kortsidan mot dig. Start som i 3.3: 4 cm från vänsterkanten och 7 cm från nederkanten, tittar uppåt.
+#### Åttahörning
+
+Kontrollpanel: övre raden Framåt 60, Höger 45, Funktion × 7. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triangel
+
+Kontrollpanel: övre raden Framåt 100, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+En åttahörning med sidan 60 mm, 145 × 145 mm. Övre raden ritar den första sidan och den första svängen, och funktionen kör 60 och svänger 45 sju gånger till. En triangel med sidan 100 mm, 87 × 100 mm: övre raden och 2 anrop till. Båda figurerna slutar vid starten, roboten tittar uppåt.
+
+### Hitta felet
+
+Olja glömde talet 45. Stäng av och slå på kontrollpanelen före körningen. Det blev en kvadrat på 6 × 6 cm, och roboten gick runt den två gånger. Varför? (Före den här dubbelcellen fanns ingen Höger med tal i programmet. Höger utan tal svängde ett kvarts varv (90), som efter påslagning.)
+
+Kontrollpanel: övre raden Framåt 60, Höger, Funktion × 7. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En sexhörning med sidan 50 med samma funktion. Vilka tal och vilken upprepning? (Framåt 50, Höger 60, Funktion × 5, 87 × 100 mm.)
+
+Kontrollpanel: övre raden Framåt 50, Höger 60, Funktion × 5. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Stjärnan från 2.3 med samma funktion. Start som i 2.3: A3-ark, 10 cm från vänsterkanten och 10 cm från överkanten, tittar åt höger. Stjärnan är 150 × 150 mm, barnen tar hem den.
+
+Kontrollpanel: övre raden Framåt 150, Höger 135, Funktion × 7. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 6.3. Minnets siffror: 5 och 2
+
+**Vi ritar.** Siffrorna 5 (som också är bokstaven S) och 2, smala, 5 × 10 cm. Var och en på ett eget blad.
+
+### Mål
+
+**Barnet kan.** Visar var en bricka utan tal i övre raden får sitt tal ifrån; får 2 av 5 genom att byta plats på alla Vänster och Höger.
+
+**Nytt.**
+- En bricka utan tal i övre raden tar talet som funktionen lämnade kvar.
+
+### Material
+
+Rutnät 1 cm, ett per barn (siffran ritas i en smal ram 50 × 100), en liten spegel på minst 10 cm.
+
+Brickor:
+- Framåt (4), Höger (2), Vänster (2);
+- Funktion, × 2;
+- talet 50.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa 5 och 2 bredvid varandra och den lilla spegeln. ”Ett program ritar 5. Vi byter svängarna, och det blir 2”.
+2. Kropp, 3 min. Spegeln i par: den ena gör en rörelse, den andra gör den som en spegelbild.
+3. Förutse, 7 min. Rita 5 på rutnätet. Ledtråd på en rad: ”Framåt minns 50”. Gissning: hur långt är mittstrecket?
+4. Roboten, 20 min. 5. Byt sedan plats på alla Vänster och Höger, start i övre vänstra hörnet: 2. Alla ritar 5 eller 2 på sitt eget rutnät, rollerna går runt. Sedan ”Hitta felet”.
+5. Visa, 7 min. Ställ den lilla spegeln upprätt vid den högra kanten av 5: i den syns 2. I skrivboken: ”Utan tal tar Framåt talet som funktionen lämnade kvar”.
+
+### Program
+
+#### 5
+
+Start: siffrans övre högra hörn, tittar åt vänster.
+
+Kontrollpanel: övre raden Funktion × 2, Framåt, Höger, Framåt, Höger, Framåt. Nedre raden: Framåt 50, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Start: siffrans övre vänstra hörn, tittar åt höger.
+
+Kontrollpanel: övre raden Funktion × 2, Framåt, Vänster, Framåt, Vänster, Framåt. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Funktionen ritar 50 och svänger, två gånger: det övre strecket och den övre pinnen i 5. Tre Framåt utan tal i övre raden kör 50 var: mittstrecket, den nedre pinnen, det nedre strecket. Siffran är 50 × 100 mm. 5 slutar i det nedre vänstra hörnet, roboten tittar åt vänster. 2 slutar i det nedre högra hörnet, roboten tittar åt höger. Mittstrecket är 5 cm.
+
+### Hitta felet
+
+Vanja gjorde 2 och bytte Vänster och Höger bara i nedre raden. Det blev en kvadrat på 5 × 5 cm. Vad glömde han? (Att byta svängarna i övre raden också.) Start som för 2.
+
+Kontrollpanel: övre raden Funktion × 2, Framåt, Höger, Framåt, Höger, Framåt. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Ett stort S: i funktionen Framåt 100 i stället för Framåt 50. Gissning: hur stort blir det? (10 × 20 cm, dubbelt så stort. Ett tal ändrade hela siffran.) A4-ark.
+
+Kontrollpanel: övre raden Funktion × 2, Framåt, Höger, Framåt, Höger, Framåt. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

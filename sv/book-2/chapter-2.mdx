@@ -1,0 +1,293 @@
+---
+title: "Kapitel 2. Svängar"
+description: "Bok 2. Aktiviteterna 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/book-2.pdf)
+
+Kapitlets uppgift: bokstaven M, en igelkottssol och en stjärna till fönstret.
+
+Inför inte ordet ”grad” än. Säg ”kvarts varv”, ”halvt varv”, ”åttondels varv”, ”helt varv”. Talen 90, 180, 45, 135 är namn på svängar. Om ett barn frågar vad talen är, svara så här: det är grader, ett helt varv är 360, mer om det i Bok 3.
+
+Kalibrera robotarna före kapitlet: 45 och 135 beror på kalibreringen (inledningen, ”Före första lektionen”).
+
+## Aktivitet 2.1. Halvt varv: bokstaven M
+
+**Vi ritar.** Bokstaven M av två bågar.
+
+### Mål
+
+**Barnet kan.** Vända roboten med dubbelcellen Vänster 180 och rita M med två anrop av samma funktion.
+
+**Nytt.**
+- 180 är ett halvt varv: roboten tittar åt motsatt håll.
+- Du kan anropa en funktion två gånger.
+
+### Material
+
+Ett A4-ark per barn, ett rutnät 1 cm med ram 100 × 100, blyertspenna, linjal.
+
+Brickor: Funktion (2); Framåt (3), Höger (2), Vänster; tal 100 (2), 50, 180.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set. Visa ett färdigt M: ”I dag ritar vi det här.”
+2. Kropp, 3 min, valfritt. Ställ er vända mot tavlan. Ett halvt varv åt höger: åt vilket håll tittar ni? Vänd er mot tavlan igen. Ett halvt varv åt vänster: åt vilket håll tittar ni nu? (Åt samma håll, med ryggen mot tavlan.)
+3. Förutse, 7 min. Rita uppvärmningen och en båge av funktionen på rutnätet: 10 rutor uppåt, 5 åt höger, 10 nedåt. Gissning: åt vilket håll tittar roboten efter uppvärmningen? Hur många streck får M?
+4. Roboten, 20 min. Uppvärmningen på arkets baksida, sedan M på framsidan. Egen uppgift: var och en ritar sitt eget M på sitt eget ark, rollerna går runt.
+5. Visa, 7 min. Regel i skrivboken: ”Ett halvt varv är 180. Du kan anropa en funktion två gånger.” Lägg bokstäverna på golvet. Var och en tar hem sitt M: M som i mamma, Mom eller Mum.
+
+### Program
+
+#### Uppvärmning
+
+Start: mitten av arkets nederkant, tittar uppåt.
+
+Kontrollpanel: övre raden Framåt 100, Vänster 180, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Start: ramens nedre vänstra hörn, tittar uppåt. Lägg Vänster 180 i M, inte Höger 180: i funktionen ligger Höger utan tal, och med Höger 180 blir det inget M (varför får barnen veta i kapitel 6).
+
+Kontrollpanel: övre raden Funktion, Vänster 180, Funktion. Nedre raden: Framåt 100, Höger, Framåt 50, Höger, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Uppvärmningen: en linje på 100 mm, roboten är tillbaka vid starten och tittar nedåt. M är 100 × 100 mm och har tre streck: funktionen ritar en båge som är 50 bred, Vänster 180 vänder roboten uppåt, det andra anropet ritar den andra bågen. Det mittersta strecket kör roboten två gånger. Mål i nedre högra hörnet, roboten tittar nedåt.
+
+### Hitta felet
+
+Misja tog bort dubbelcellen Vänster 180: i övre raden ligger Funktion, Funktion. Vad blev det? (En hög rektangel på 50 × 200 mm, som en dörr. Det andra anropet körde nedåt, under den första bågen. Roboten är tillbaka vid starten och tittar uppåt.)
+
+Kontrollpanel: övre raden Funktion, Funktion. Nedre raden: Framåt 100, Höger, Framåt 50, Höger, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Hur många millimeter körde roboten medan den ritade M, och hur mycket linje blev kvar på arket? (Den körde 500 mm, linjen är 400 mm: det mittersta strecket körde den två gånger.)
+
+## Aktivitet 2.2. Åttondels varv: igelkottssolen
+
+**Vi ritar.** En igelkottssol, i mitten ett foto eller en teckning av familjen.
+
+### Mål
+
+**Barnet kan.** Kalla 45 för ett åttondels varv och hitta den upprepning som får igelkotten att sluta sig.
+
+**Nytt.**
+- 45 är ett åttondels varv, hälften av ett kvarts varv.
+- Vi provar upprepningar tills figuren sluter sig.
+
+### Material
+
+Ett A3-ark (för dem som blir klara snabbt A2), ett rutnät 1 cm, linjal, gradskiva att jämföra med (vi läser inte skalan), ett foto eller en teckning av familjen, lim.
+
+Brickor: Funktion; × 8, × 4 och upprepningen från gissningen (i setet finns × 2–× 12); Framåt, Bakåt, Höger; tal 100 (2), 45, 90, 150.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set, startkorset mitt på arket. Visa en färdig igelkott.
+2. Kropp, 3 min, valfritt. Vänd er ett kvarts varv, sedan ett halvt kvarts varv. Hur många åttondels varv behövs för att titta mot tavlan igen?
+3. Förutse, 7 min. Funktionen ritar en stråle och svänger ett åttondels varv. Rita de två första strålarna på 10 cm med linjal på rutnätet. Gissning: hur många gånger ska funktionen upprepas för att igelkotten ska sluta sig?
+4. Roboten, 20 min. Igelkotten med upprepningen från gissningen. Var gissningen inte 8: kör en gång till med × 8. Räkna strålarna. De som gissade 8 direkt går vidare till egen uppgift och ”För dem som blir klara snabbt”. Egen uppgift: en igelkott med fyra strålar.
+5. Visa, 7 min. Regel i skrivboken: ”8 åttondels varv är 4 kvarts varv, det är ett helt varv.” Klistra in ett foto eller rita familjen i igelkottens mitt, det går att göra hemma.
+
+### Program
+
+#### Igelkott
+
+Start: mitt på arket, tittar uppåt.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen uppgift
+
+Start: mitt på arket, tittar uppåt.
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Bakåt 100, Höger 90.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+8 upprepningar, 8 strålar på 100 mm, igelkotten är 200 × 200 mm. Roboten står i mitten och tittar uppåt. Fyra strålar: ett kors 200 × 200 mm, Höger 90 svänger ett kvarts varv.
+
+### Hitta felet
+
+I övre raden ligger Funktion × 6. Vad blev det? (Sex strålar: strålen åt vänster och strålen snett uppåt vänster saknas. Roboten står i mitten och tittar åt vänster.)
+
+Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En igelkott med strålar på 150 mm på ett A2-ark. Bakåt utan tal kör 150. Stäng av och slå på kontrollpanelen före körningen. Igelkotten blir 300 × 300 mm.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 150, Bakåt, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 2.3. Stjärna
+
+**Vi ritar.** En åttauddig stjärna på 15 cm till fönstret eller julgranen.
+
+### Mål
+
+**Barnet kan.** Lägga ihop ett kvarts varv och ett åttondels varv till svängen 135 och rita en stjärna.
+
+**Nytt.**
+- 135 är ett kvarts varv och ett åttondels varv: 90 + 45.
+
+### Material
+
+Ett A3-ark per barn, ett rutnät 1 cm, linjal, sax och tråd (under ”Visa” eller hemma).
+
+Brickor: Funktion; × 8, × 4; Framåt, Höger; tal 150, 135, 100.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set. Visa en färdig stjärna i fönstret.
+2. Kropp, 3 min, valfritt. Ett kvarts varv åt höger, sedan ett åttondels varv. Visa med handen åt vilket håll ni tittade från början och åt vilket håll ni tittar nu: det är 135.
+3. Förutse, 7 min. Rita de två första linjerna med linjal på rutnätet: 15 cm åt höger, en sväng på ett kvarts varv och ett åttondels varv, 15 cm till. Gissning: hur många uddar får stjärnan?
+4. Roboten, 20 min. Stjärnan. Var och en ritar sin egen stjärna, rollerna går runt. Räcker inte tiden: de andra ritar stjärnan 100 från ”För dem som blir klara snabbt”.
+5. Visa, 7 min. Regel i skrivboken: ”135 är 90 och 45.” Klipp ut stjärnan längs ytterkanten och trä en tråd genom den. Det går att göra hemma.
+
+### Program
+
+Start: 10 cm från arkets vänsterkant och 10 cm från överkanten, tittar åt höger.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 150, Höger 135.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+En stjärna med 8 uddar, 150 × 150 mm. Roboten är tillbaka vid starten och tittar åt höger.
+
+### Hitta felet
+
+I övre raden ligger Funktion × 4. Vad blev det? (En halv stjärna: fyra linjer, ändarna möts inte. Roboten tittar åt vänster.)
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 150, Höger 135.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En mindre stjärna, till julgranen. Stjärnan är 100 × 100 mm.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Höger 135.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

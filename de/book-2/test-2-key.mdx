@@ -1,0 +1,80 @@
+---
+title: "Lösungen zu Test 2"
+description: "Buch 2, Antworten für die Lehrkraft."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/test-2-key.pdf)
+
+Für die Lehrkraft. Die Bilder stammen aus dem Simulator: das Programm auf dem Steuerboard und das, was der Roboter zeichnet. Der Link startet dasselbe Programm.
+
+### Aufgabe 1
+
+Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts. Vorwärts ohne Zahl fährt 60, Rechts ohne Zahl dreht um 120. Ein Dreieck mit der Seite 60 mm, die Zeichnung misst 52 × 60 mm. Der Roboter steht am Start und schaut nach oben.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Aufgabe 2
+
+Vor dem Aufruf: am Anfang eines Zinkens, schaut nach rechts. Nach dem Aufruf: 40 mm tiefer als vor dem Aufruf, schaut nach rechts. Nach dem dritten Aufruf steht der Roboter 120 mm unter dem Start und schaut nach rechts. Ein Kamm mit drei Zinken, 100 × 120 mm.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Aufgabe 3
+
+Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 100, Links, Vorwärts 50. Start: obere linke Ecke des Rahmens, der Roboter schaut nach unten. Alle Rechts sind zu Links geworden, der Start ist in die andere Ecke gewandert.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Aufgabe 4
+
+Das erste falsche Paar ist Paar 2: Dort liegt Links, richtig ist Rechts. Falsche Richtung der Drehung. Der Querstrich ist 100 mm nach links aus dem Rahmen gelaufen, der zweite Pfosten ragt 20 mm über den Rahmen hinaus. Das korrigierte H endet am rechten Pfosten, der Roboter schaut nach oben.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### So bewerten Sie
+
+Bewerten Sie jede Aufgabe auf drei Stufen, wie in der Tabelle „Das Kind kann“ im [Anhang. Kursübersicht und Materialien](/de/book-2/appendix):
+
+- **allein**: richtig gelöst ohne Hinweis;
+- **mit Hinweis**: richtig gelöst nach einer Frage der Lehrkraft;
+- **mit Hilfe**: gemeinsam mit der Lehrkraft gelöst.
+
+Zählen Sie auch ein anderes Programm, wenn es richtig ist. Prüfen Sie es im Simulator.

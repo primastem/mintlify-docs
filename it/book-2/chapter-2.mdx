@@ -1,0 +1,293 @@
+---
+title: "Capitolo 2. Rotazioni"
+description: "Libro 2. Attività 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/book-2.pdf)
+
+Il compito del capitolo: la lettera M, il riccio-sole e la stella per la finestra.
+
+Per ora non introduciamo la parola "grado". Diciamo "quarto di giro", "mezzo giro", "ottavo di giro", "giro completo". I numeri 90, 180, 45, 135 sono i nomi delle rotazioni. Se un bambino chiede che numeri sono, la risposta è questa: sono gradi, il giro completo è 360, i dettagli sono nel Libro 3.
+
+Prima del capitolo calibri i robot: 45 e 135 dipendono dalla calibrazione (introduzione, "Prima della prima lezione").
+
+## Attività 2.1. Mezzo giro: la lettera M
+
+**Disegniamo.** La lettera M fatta di due archi.
+
+### Obiettivi
+
+**Il bambino sa.** Girare il robot nella direzione opposta con la coppia Sinistra 180 e disegnare la M con due chiamate della stessa funzione.
+
+**Novità.**
+- 180 è mezzo giro: il robot guarda dalla parte opposta.
+- Una funzione si può chiamare due volte.
+
+### Materiali
+
+Un foglio A4 per bambino, foglio con griglia da 1 cm con cornice 100 × 100, matita, righello.
+
+Tessere: Funzione (2); Avanti (3), Destra (2), Sinistra; numeri 100 (2), 50, 180.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. Mostri la M già pronta: "Oggi disegniamo questo".
+2. Corpo, 3 min, facoltativo. Mettetevi di fronte alla lavagna. Mezzo giro a destra: dove guardate? Di nuovo di fronte alla lavagna. Mezzo giro a sinistra: dove guardate adesso? (Dalla stessa parte, con la schiena alla lavagna.)
+3. Prevedi, 7 min. Sul foglio con griglia disegni il riscaldamento e un arco della funzione: 10 quadretti in alto, 5 a destra, 10 in basso. Ipotesi: dove guarda il robot dopo il riscaldamento? Quante aste avrà la M?
+4. Robot, 20 min. Il riscaldamento sul retro del foglio, poi la M sul davanti. Compito personale: ognuno disegna la propria M sul proprio foglio, i ruoli a turno.
+5. Mostra, 7 min. Regola sul quaderno: "Mezzo giro è 180. Una funzione si può chiamare due volte". Lettere sul pavimento. Ognuno porta a casa la propria M: M come mamma, Mom o Mum.
+
+### Programmi
+
+#### Riscaldamento
+
+Partenza: metà del lato inferiore del foglio, guarda in alto.
+
+Pulsantiera: riga in alto Avanti 100, Sinistra 180, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Partenza: angolo in basso a sinistra della cornice, guarda in alto. Nella M metta Sinistra 180, non Destra 180: nella funzione c'è Destra senza numero, e con Destra 180 la M non viene (il perché i bambini lo scoprono nel capitolo 6).
+
+Pulsantiera: riga in alto Funzione, Sinistra 180, Funzione. Riga in basso: Avanti 100, Destra, Avanti 50, Destra, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Riscaldamento: linea di 100 mm, il robot è tornato alla partenza e guarda in basso. M 100 × 100 mm, con tre aste: la funzione disegna un arco largo 50, Sinistra 180 gira il robot verso l'alto, la seconda chiamata disegna il secondo arco. Il robot percorre due volte l'asta centrale. Arrivo nell'angolo in basso a destra, il robot guarda in basso.
+
+### Trova l'errore
+
+Misha ha tolto la coppia Sinistra 180: nella riga in alto Funzione, Funzione. Cosa è venuto fuori? (Un rettangolo alto 50 × 200 mm, come una porta. La seconda chiamata è andata in basso, sotto il primo arco. Il robot è tornato alla partenza e guarda in alto.)
+
+Pulsantiera: riga in alto Funzione, Funzione. Riga in basso: Avanti 100, Destra, Avanti 50, Destra, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Quanti millimetri ha percorso il robot mentre disegnava la M, e quanta linea è rimasta sul foglio? (Ha percorso 500 mm, linea 400 mm: l'asta centrale l'ha percorsa due volte.)
+
+## Attività 2.2. Ottavo di giro: il riccio-sole
+
+**Disegniamo.** Il riccio-sole, al centro una foto o un disegno della famiglia.
+
+### Obiettivi
+
+**Il bambino sa.** Chiamare 45 ottavo di giro e trovare la ripetizione con cui il riccio si chiude.
+
+**Novità.**
+- 45 è un ottavo di giro, metà di un quarto.
+- La ripetizione si cerca finché la figura non si chiude.
+
+### Materiali
+
+Un foglio A3 (A2 per chi finisce prima), foglio con griglia da 1 cm, righello, goniometro per il confronto (la scala non si legge), foto o disegno della famiglia, colla.
+
+Tessere: Funzione; × 8, × 4 e la ripetizione dell'ipotesi (nel kit ci sono × 2–× 12); Avanti, Indietro, Destra; numeri 100 (2), 45, 90, 150.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit, croce di partenza al centro del foglio. Mostri un riccio già pronto.
+2. Corpo, 3 min, facoltativo. Giratevi di un quarto, poi di mezzo quarto. Quanti ottavi servono per guardare di nuovo la lavagna?
+3. Prevedi, 7 min. La funzione disegna un raggio e gira di un ottavo. Sul foglio con griglia disegni con il righello i primi due raggi da 10 cm. Ipotesi: quante volte ripetere perché il riccio si chiuda?
+4. Robot, 20 min. Il riccio con la ripetizione dell'ipotesi. Se l'ipotesi non è 8, si avvia di nuovo con × 8. Si contano i raggi. Chi ha indovinato 8 subito passa al compito personale e a "Per chi finisce prima". Compito personale: un riccio con quattro raggi.
+5. Mostra, 7 min. Regola sul quaderno: "8 ottavi sono 4 quarti, cioè un giro completo". Al centro del riccio si incolla una foto o si disegna la famiglia, anche a casa.
+
+### Programmi
+
+#### Riccio
+
+Partenza: centro del foglio, guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Compito personale
+
+Partenza: centro del foglio, guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Indietro 100, Destra 90.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+8 ripetizioni, 8 raggi da 100 mm, riccio 200 × 200 mm. Il robot è al centro e guarda in alto. Quattro raggi: croce 200 × 200 mm, Destra 90 gira di un quarto.
+
+### Trova l'errore
+
+Nella riga in alto Funzione × 6. Cosa è venuto fuori? (Sei raggi: mancano il raggio a sinistra e il raggio in alto a sinistra. Il robot al centro guarda a sinistra.)
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un riccio con raggi da 150 mm su un foglio A2. Indietro senza numero percorre 150. Prima dell'avvio spenga e riaccenda la pulsantiera. Riccio 300 × 300 mm.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 150, Indietro, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 2.3. Stella
+
+**Disegniamo.** Una stella a otto punte da 15 cm per la finestra o per l'albero di Natale.
+
+### Obiettivi
+
+**Il bambino sa.** Sommare un quarto e un ottavo in una rotazione di 135 e disegnare la stella.
+
+**Novità.**
+- 135 è un quarto più un ottavo: 90 + 45.
+
+### Materiali
+
+Un foglio A3 per bambino, foglio con griglia da 1 cm, righello, forbici e filo (durante "Mostra" o a casa).
+
+Tessere: Funzione; × 8, × 4; Avanti, Destra; numeri 150, 135, 100.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. Mostri una stella già pronta sulla finestra.
+2. Corpo, 3 min, facoltativo. Un quarto di giro a destra, poi un ottavo. Mostrate con la mano dove guardavate all'inizio e dove guardate adesso: questo è 135.
+3. Prevedi, 7 min. Sul foglio con griglia le prime due linee con il righello: 15 cm a destra, rotazione di un quarto più un ottavo, altri 15 cm. Ipotesi: quante punte avrà la stella?
+4. Robot, 20 min. La stella. Ognuno disegna la propria stella, i ruoli a turno. Se manca il tempo, gli altri disegnano la stella 100 di "Per chi finisce prima".
+5. Mostra, 7 min. Regola sul quaderno: "135 è 90 e 45". Si ritaglia la stella lungo il bordo esterno e si infila il filo. Si può fare a casa.
+
+### Programma
+
+Partenza: a 10 cm dal bordo sinistro e a 10 cm da quello superiore del foglio, guarda a destra.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 150, Destra 135.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Stella a 8 punte, 150 × 150 mm. Il robot è tornato alla partenza e guarda a destra.
+
+### Trova l'errore
+
+Nella riga in alto Funzione × 4. Cosa è venuto fuori? (Metà stella: quattro linee, le estremità non si sono incontrate. Il robot guarda a sinistra.)
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 150, Destra 135.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Una stella più piccola, per l'albero di Natale. Stella 100 × 100 mm.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Destra 135.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

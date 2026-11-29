@@ -1,0 +1,437 @@
+---
+title: "Kapittel 3. Gjentakelse"
+description: "Bok 2. Aktivitetene 3.1–3.4."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/book-2.pdf)
+
+Kapittelets oppgave: et frimerke og et mønster til et postkort, mangekanter, en snurrebass og et juletre.
+
+I kapittel 0–2 ga boken funksjonen. Her skriver barna den selv: de bretter harmonikastrimmelen og legger delen som gjentas, i Funksjon.
+
+De nye svingene i 3.3 kaller vi på samme måte som i kapittel 2: 120 er en tredjedel av en omdreining, 60 er en sjettedel av en omdreining.
+
+## Aktivitet 3.1. Kvadratet får ikke plass
+
+**Vi tegner.** Et frimerke til postkortet: et kvadrat på 10 cm med et pinnsvin eller en stjerne fra kapittel 2 tegnet på frihånd inni.
+
+### Mål
+
+**Barnet kan.** Brette harmonikastrimmelen, legge delen som gjentas, i Funksjon og regne ut omkretsen av kvadratet: 4 × 100 = 400 mm.
+
+**Nytt.**
+- Delen som gjentas, går inn i Funksjon. Gjentakelsen sier hvor mange ganger.
+- Omkretsen er alle sidene i figuren lagt sammen.
+
+### Materialer
+
+Ett A4-ark per barn, én harmonikastrimmel per gruppe og en stor til tavlen (arbeidsark), linjal, fargeblyanter.
+
+Brikker: Funksjon; × 4, × 3; Fremover, Høyre, Venstre; tallet 100.
+
+### For utskrift
+
+- [Harmonikastrimmel](/no/book-2/sheet-strip), én per gruppe og en stor til tavlen.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Vis et ferdig frimerke.
+2. Kropp, 3 min, valgfritt. Ett barn går et kvadrat ved tavlen, og klassen roper i kor «steg, sving» fire ganger.
+3. Forutsi, 7 min. På strimmelen står kvadratet uten gjentakelse: Fremover 100, Høyre fire ganger, 8 par. Den øverste raden har plass til 6, det får ikke plass. Brett strimmelen som et trekkspill, slik at like deler legger seg oppå hverandre. Øverst står Fremover 100, Høyre, og det er fire lag: det er Funksjon × 4.
+4. Robot, 20 min. Programmereren legger funksjonen etter strimmelen selv. Måleren måler sidene. Hvert barn tegner sitt eget frimerke, rollene går på rundgang.
+5. Vis, 7 min. Regel i skriveboken: «Delen som gjentas, legger jeg i Funksjon. Omkretsen er alle sidene sammen». Tegn et pinnsvin eller en stjerne inni frimerket, gjerne hjemme. Ta vare på frimerket til postkortet (7.4).
+
+### Program
+
+Start: nedre venstre hjørne av kvadratet, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Et kvadrat på 100 × 100 mm. Roboten er tilbake ved start og ser oppover. Omkretsen er 4 × 100 = 400 mm, det er 40 cm.
+
+### Finn feilen
+
+På øverste rad står Funksjon × 3. Hva ble det? (Tre sider, bunnen mangler. Roboten står i nedre høyre hjørne og ser til venstre.)
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Et kvadrat som roboten går rundt mot venstre. Start i nedre høyre hjørne, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 3.2. Mønster til rammen på postkortet
+
+**Vi tegner.** En trapp til rammen på postkortet; de som blir raskt ferdige, tegner en sikksakk.
+
+### Mål
+
+**Barnet kan.** Finne delen som gjentas i et mønster, og sjekke at roboten ser samme vei på slutten av delen som i begynnelsen.
+
+**Nytt.**
+- En del som skal gjentas, slutter på samme måte som den begynner.
+
+### Materialer
+
+Ett A3-ark per gruppe, rutenett 1 cm, ark med skrå startpil (for de som blir raskt ferdige), fargeblyanter.
+
+Brikker: Funksjon; × 4, × 2; Fremover (2), Høyre, Venstre; tallene 40, 50, 100 (2).
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+- [Ark med skrå startpil](/no/book-2/sheet-diagonal), for de som blir raskt ferdige, A3.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Vis en ferdig trapp.
+2. Kropp, 3 min, valgfritt. Gå to trappetrinn på gulvet: steg, sving til høyre, steg, sving til venstre. Hvor ser dere etter et trinn? (Samme vei som i begynnelsen.)
+3. Forutsi, 7 min. På rutenettet står ett trinn: 4 ruter opp, 5 til høyre. Gjetning: hvor høy og hvor bred blir en trapp med fire trinn? Regn ut på rutenettet: 4 × 40 og 4 × 50.
+4. Robot, 20 min. Trappen, mål høyden og bredden. Egen oppgave: bytt om 40 og 50. Gjetning: hvor høy blir trappen nå?
+5. Vis, 7 min. Regel i skriveboken: «En del som skal gjentas, slutter på samme måte som den begynner». Det blir én trapp per gruppe, og den går til utstillingen. I 7.4 tegner roboten den samme trappen på postkortet.
+
+### Programmer
+
+#### Trapp
+
+Start: 6 cm fra venstre kant og 6 cm fra nederste kant av arket, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 40, Høyre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n040,crig,cfor.n050,clef&s=l1047402&r=200-380-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen oppgave
+
+Samme start.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 50, Høyre, Fremover 40, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig,cfor.n040,clef&s=l1047402&r=220-400-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Fire trinn, 4 × 50 = 200 mm bred og 4 × 40 = 160 mm høy. Roboten står øverst til høyre og ser oppover, som ved start. Egen oppgave: 160 mm bred og 200 mm høy.
+
+### Finn feilen
+
+Vi fjernet det siste paret, Venstre. Hva ble det? (Et kvadrat på 90 × 90 mm, roboten er tilbake ved start. På slutten av delen ser roboten til høyre, ikke oppover, og hver del svinger rundt.)
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 40, Høyre, Fremover 50.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n040,crig,cfor.n050&s=l1047402&r=255-295-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Sikksakk: den samme trappen med to trinn på 100, roboten står på skrå. Start: på den skrå pilen på arket (pilen er dreid en åttedels omdreining), A3-arket med langsiden mot deg. En sikksakk med to tagger, 283 × 71 mm.
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Høyre, Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n100,clef&s=l1047402&r=159-335-45&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 3.3. Mangekanter
+
+**Vi tegner.** En åttekant, en trekant og en sekskant.
+
+### Mål
+
+**Barnet kan.** Finne antallet gjentakelser som lukker figuren, og si at roboten tok en hel omdreining.
+
+**Nytt.**
+- Mangekanten er lukket: roboten har snudd seg én hel omdreining.
+
+For læreren: regelen om én omdreining gjelder for en mangekant. Stjernen fra 2.3 ble også lukket, men roboten snudde seg tre ganger: 8 × 135 = 1080. Hvis barna spør om stjernen, si: «Stjernens linjer krysser hverandre, roboten går rundt lenger».
+
+### Materialer
+
+Tre A4-ark per gruppe, rutenett 1 cm, linjal, gradskive til å sammenligne vinkler.
+
+Brikker: Funksjon; × 8, × 3, × 6, × 5; Fremover, Høyre; tallene 60, 45, 100, 120, 50.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Vis de tre ferdige figurene.
+2. Kropp, 3 min, valgfritt. Åtte åttedels omdreininger på stedet. Ser dere mot tavlen igjen?
+3. Forutsi, 7 min. Tegn de to første sidene av åttekanten med linjal på rutenettet: 6 cm opp, en åttedels omdreining, 6 cm til. Vis med en pil hvor roboten svinger videre. Gjetning: hvor mange ganger må Fremover 60, Høyre 45 gjentas for at figuren skal lukke seg?
+4. Robot, 20 min. Åttekanten. Egen oppgave: en trekant med Høyre 120 og en sekskant med Høyre 60. Hvor mange gjentakelser trenger hver av dem? Hver figur på sitt eget ark.
+5. Vis, 7 min. Regel i skriveboken: «Roboten gikk rundt figuren og tok nøyaktig én hel omdreining». De tre figurene på rad på gulvet.
+
+### Programmer
+
+A4-arket med kortsiden mot deg. Samme start for alle: 4 cm fra venstre kant og 7 cm fra nederste kant, roboten ser oppover. Figuren går mot høyre.
+#### Åttekant
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Trekant
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sekskant
+
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Høyre 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+8 × 45, 3 × 120, 6 × 60: hver gang en hel omdreining. Åttekanten er 145 × 145 mm, trekanten og sekskanten er 87 × 100 mm hver. Trekanten ligger på siden med spissen mot høyre: den første siden går oppover. Roboten er tilbake ved start hver gang og ser oppover.
+
+### Finn feilen
+
+I sekskanten står Funksjon × 5 på øverste rad. Hva ble det? (Fem sider, figuren ble ikke lukket: roboten snudde seg ikke en hel omdreining.)
+
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 50, Høyre 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Regn ut omkretsen av hver figur. Hvilken figur gir lengst vei for roboten? (Åttekanten 8 × 60 = 480 mm. Trekanten 3 × 100 = 300 mm, sekskanten 6 × 50 = 300 mm: like lange.)
+
+## Aktivitet 3.4. Formingsarbeid: snurrebass og juletre
+
+**Vi tegner.** En snurrebass av en åttekant på en blyant og et juletre av tre trekanter.
+
+### Mål
+
+**Barnet kan.** Endre ett lengdetall i funksjonen slik at figuren blir større eller mindre.
+
+**Nytt.**
+- Ett lengdetall endrer størrelsen på hele figuren. Svingene forblir de samme.
+
+### Materialer
+
+Fem A4-ark per gruppe, tynn kartong, lim, saks, en blyant som akse til snurrebassen. Barna klipper ut i «Vis» eller hjemme.
+
+Brikker: Funksjon; × 8, × 3, × 2; Fremover, Høyre; tallene 50, 45, 150, 100, 120, 135.
+
+### For utskrift
+
+- [Maler for snurrebass og juletre](/no/book-2/sheet-templates), én per gruppe.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Vis en ferdig snurrebass og et ferdig juletre.
+2. Kropp, 3 min, valgfritt. Et barn er robot og går en trekant med store steg, deretter med små. Ble svingene endret?
+3. Forutsi, 7 min. Åttekanten fra 3.3 med side 60 ble 145 mm. Gjetning: blir en snurrebass med side 50 større eller mindre? Hvilket tall endrer vi i de tre trekantene til juletreet?
+4. Robot, 20 min. Snurrebassen, deretter tre trekanter: 150, 100, 50. Hver figur på sitt eget ark, rollene går på rundgang.
+5. Vis, 7 min. Regel i skriveboken: «Jeg endrer lengden, og figuren blir større eller mindre. Svingene rører jeg ikke». Lim snurrebassen på kartong, klipp den ut og stikk en blyant gjennom midten. Klipp ut trekantene og lim dem sammen til et juletre, med spissen opp. Dette kan gjøres hjemme. Det blir én snurrebass og ett juletre per gruppe: snurrebassen blir i klasserommet, juletreet går til utstillingen.
+
+### Programmer
+
+A4-arket med kortsiden mot deg. Samme start for alle: 4 cm fra venstre kant og 7 cm fra nederste kant, roboten ser oppover.
+#### Snurrebass
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 50, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n050,crig.n045&s=l1047402&r=240-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stor trekant
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 150, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Middels trekant
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Liten trekant
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 50, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Snurrebassen er 121 × 121 mm, mindre enn åttekanten fra 3.3. Trekantene er 130 × 150, 87 × 100 og 43 × 50 mm. I programmene endres bare tallet etter Fremover.
+
+### Finn feilen
+
+Petja ville ha en mindre trekant og la Funksjon × 2 i stedet for × 3. Hva ble det? (Et hjørne med to sider. Gjentakelsen endrer ikke størrelsen, den endrer antallet sider.)
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig.n120&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En liten stjerne til toppen av juletreet: stjernen fra 2.3 med side 50. Start: det femte A4-arket, 5 cm fra venstre kant og 5 cm fra øverste kant, roboten ser til høyre. Den lille stjernen er 50 × 50 mm, den klippes ut og limes på toppen.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 50, Høyre 135.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n050,crig.n135&s=l1047402&r=275-290-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-3-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-3-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,430 @@
+---
+title: "Kapitel 1. Bokstäver"
+description: "Bok 2. Aktiviteterna 1.1–1.4."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/book-2.pdf)
+
+Kapitlets uppgift för barnen: rita bokstäver och sätta ihop dem till ett ord på klassrummets dörr.
+
+## Aktivitet 1.1. Bokstäverna L, 7, J
+
+**Vi ritar.** Första bokstaven i sitt namn, om den är L eller J. Den som inte har sin bokstav här än ritar siffran 7. Varje grupp måste rita ett L: det behövs i 1.2.
+
+### Mål
+
+**Barnet kan.** Sätta starten i slutet av en linje och rita en pil åt det håll roboten tittar.
+
+**Nytt.**
+- Vi börjar bokstaven i slutet av en linje.
+- Ram 100 × 100 mm: alla bokstäver och siffror i boken får plats i den.
+
+### Material
+
+Ett rutnät 1 cm med ram 100 × 100 per barn, bilden ”Hur bladet ligger och åt vilket håll roboten tittar”, tuschpenna, blyertspenna, linjal, tejp.
+
+Brickor:
+- Framåt (3), Vänster, Höger (2);
+- tal: 100 (två), 50.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+- [Hur bladet ligger och åt vilket håll roboten tittar](/sv/book-2/sheet-orientation), ett per grupp.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa färdiga L, 7 och J. Rutnätet ligger med kortsidan mot barnet, bokstavens överdel vid den bortre kanten (bilden ”Hur bladet ligger”).
+2. Kropp, 3 min. Ett barn spelar roboten, står vänt mot klassen och gör ”Vänster”. Åt vilket håll svängde barnet, sett från klassen? (Åt höger.) En robot som tittar nedåt på arket svänger på samma sätt.
+3. Förutse, 7 min. Sätt ett startkors i ett hörn av ramen på rutnätet och rita en pil. Rita bokstaven med blyerts enligt programmet. Gissning: var slutar roboten och åt vilket håll tittar den?
+4. Roboten, 20 min. Var och en kör sin bokstav på sitt eget rutnät, rollerna går runt. Den som är klar tar uppgiften ”För dem som blir klara snabbt”.
+5. Visa, 7 min. Regel: ”Jag börjar bokstaven i slutet av en linje. Pilen visar åt vilket håll roboten tittar.” Lägg bokstäverna på golvet och hitta dem som är lika.
+
+### Program
+
+Starten är i ett hörn av ramen.
+#### L
+
+Start: övre vänstra hörnet, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 7
+
+Start: övre vänstra hörnet, roboten tittar åt höger.
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### J
+
+Start: övre högra hörnet, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Höger, Framåt 50.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+L: nedåt 100, åt höger 100, roboten står i nedre högra hörnet och tittar åt höger. 7: åt höger 100, nedåt 100, roboten står i nedre högra hörnet och tittar nedåt. J: nedåt 100, åt vänster 100, uppåt 50, roboten står på ramens vänstra sida och tittar uppåt.
+
+### Hitta felet
+
+För 7 ställde någon roboten med nosen nedåt, inte åt höger. Vad blev det? (Ett streck nedåt och sedan ett streck åt vänster, utanför ramen: ett bakvänt L.)
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Rita L från andra änden: start i nedre högra hörnet, roboten tittar åt vänster. Vilket program behövs? (Framåt 100, Höger, Framåt 100, som för 7.)
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-350-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 1.2. U, C, O: en och samma del
+
+**Vi ritar.** U, C eller O, en bokstav per barn. Tillsammans med L från 1.1 sätter gruppen ihop ordet LOU eller COOL.
+
+### Mål
+
+**Barnet kan.** Hitta den start där en och samma funktion ritar rätt bokstav.
+
+**Nytt.**
+- En funktion ritar olika bokstäver.
+- Starten väljer bokstaven.
+
+### Material
+
+Ett rutnät 1 cm med ram per barn, L från 1.1, tuschpenna, blyertspenna, linjal, tejp.
+
+Brickor:
+- Funktion, × 3, × 4;
+- Framåt, Vänster, 100.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa U, C och O: ”Alla tre ritas av en och samma del.”
+2. Kropp, 3 min. Ett barn spelar roboten och gör ”Framåt, Vänster” tre gånger från ett hörn av klassrummet. Vilken bokstav blev det?
+3. Förutse, 7 min. Gruppen bestämmer vem som ritar vilken bokstav. Var och en sätter starten med en pil på sitt rutnät och ritar sin bokstav med blyerts. Gissning: i vilket hörn slutar roboten?
+4. Roboten, 20 min. Den nedre raden läggs en gång. Sedan byter barnen bara starten och upprepningen. Var och en kör sin bokstav.
+5. Visa, 7 min. Regel: ”En och samma del ritar olika bokstäver. Starten väljer bokstaven.” Lägg ordet på golvet.
+
+### Program
+
+#### U
+
+Start: övre vänstra hörnet, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### C
+
+Start: övre högra hörnet, roboten tittar åt vänster.
+
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### O
+
+Start som för C.
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+U: nedåt, åt höger, uppåt; roboten står i övre högra hörnet och tittar åt vänster. C: åt vänster, nedåt, åt höger; roboten står i nedre högra hörnet och tittar uppåt. O: en kvadrat 100 × 100, roboten är tillbaka vid starten.
+
+### Hitta felet
+
+Vi ville ha C, men det blev U. Vad är fel? (Någon ställde roboten i övre vänstra hörnet med nosen nedåt: det är starten för U.)
+
+### För dem som blir klara snabbt
+
+Ställ roboten så att samma funktion med × 3 ritar ett upp och nedvänt U. (Nedre högra hörnet, roboten tittar uppåt.)
+
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 1.3. Bakåt: T, 4, 1
+
+**Vi ritar.** T, sedan siffran 4 eller 1 (den är också bokstaven I), barnet väljer. För dem som blir klara snabbt: A.
+
+### Mål
+
+**Barnet kan.** Köra tillbaka roboten längs den ritade linjen med brickan Bakåt.
+
+**Nytt.**
+- Bakåt kör längs sin egen linje, inget nytt spår blir kvar.
+- Räkning: på 4 sitter tvärstrecket 40 mm från nederkanten, det vänstra strecket är 100 − 40 = 60.
+
+### Material
+
+Två rutnät 1 cm med ram per barn, tuschpenna, blyertspenna, linjal, tejp.
+
+Brickor:
+- Framåt (3), Bakåt, Vänster (2), Höger (2);
+- tal: 100 (två), 60, 50, 40;
+- för A: Funktion, × 3.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), två per barn.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa T och 4: ”Hur ritar man T om tuschpennan inte går att lyfta?”
+2. Kropp, 3 min. Ett barn spelar roboten och går 3 steg framåt och 3 steg bakåt utan att vända sig. Var är barnet? (Vid starten, vänt åt samma håll.)
+3. Förutse, 7 min. Rita T med blyerts. Gissning: vilken bit kör roboten två gånger? För 4 räknar ni tillsammans: tvärstrecket sitter 40 mm från nederkanten, alltså är det vänstra strecket 100 − 40 = 60.
+4. Roboten, 20 min. Var och en ritar T på sitt rutnät och sedan 4 eller 1 på det andra.
+5. Visa, 7 min. Regel: ”Bakåt kör längs sin egen linje. Så kommer roboten tillbaka utan att rita något extra.”
+
+### Program
+
+#### T
+
+Start: mitten av ramens nederkant, roboten tittar uppåt.
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 50, Bakåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 4
+
+Start: övre högra hörnet, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Framåt 100, Bakåt 40, Höger, Framåt 100, Höger, Framåt 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 1 och I
+
+Start: mitten av ramens nederkant, roboten tittar uppåt.
+
+Kontrollpanel: övre raden Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### A, för dem som blir klara snabbt
+
+Nedre raden som för U. Start: nedre högra hörnet, roboten tittar uppåt.
+
+Kontrollpanel: övre raden Funktion × 3, Vänster, Framåt 50, Höger, Framåt 100. Nedre raden: Framåt 100, Vänster.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003,clef,cfor.n050,crig,cfor.n100&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+T: ett lodrätt streck 100 och ett tvärstreck 100. Den vänstra halvan av tvärstrecket kör roboten två gånger, och den slutar i övre högra hörnet med nosen åt vänster. 4: höger streck 100, tvärstrecket 40 mm från nederkanten, vänster streck 60 upp till ramens överkant; roboten står i övre vänstra hörnet och tittar uppåt. 1: en linje 100 uppåt. A: det upp och nedvända U:et från 1.2 och ett tvärstreck 50 mm från nederkanten.
+
+### Hitta felet
+
+I T lade någon Framåt 100 i stället för Bakåt 100. Vad blev det? (Strecket gick 150 mm åt vänster, utanför ramen: det blev en 7 med ett långt streck. Framåt kör vidare, Bakåt kör tillbaka.)
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 50, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cfor.n100&s=l1047402&r=375-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-2/lessons/b2-1-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-2/lessons/b2-1-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Bokstaven A (programmet ovan). Ledtråd: det är det upp och nedvända U:et från 1.2 med ett tvärstreck till.
+
+## Aktivitet 1.4. Ett ord på dörren
+
+**Vi ritar.** Ett kort ord av bokstäverna L U C O T A J I: CAT, COOL, TACO, LOLA. Ordet hänger på klassrummets dörr.
+
+### Mål
+
+**Barnet kan.** Göra en plan: bokstav, program, start, vem som ritar.
+
+**Nytt.**
+- En bokstav per ark.
+- En plan för starterna.
+
+### Material
+
+Ett rutnät 1 cm med ram per bokstav, ett planeringsblad, tuschpenna, blyertspenna, tejp för dörren.
+
+Brickor: som i 1.1–1.3.
+
+### För utskrift
+
+- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm), ett per bokstav.
+- [Planeringsblad](/sv/book-2/sheet-plan), ett per grupp.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Visa ordet CAT på tre ark. Varje grupp väljer sitt ord.
+2. Kropp, 3 min. Två barn ställer sig bredvid varandra med armarna utsträckta: två får knappt plats. På samma sätt skulle en robot som är 12 cm bred nudda bokstaven bredvid.
+3. Förutse, 7 min. Planen på ett papper: bokstaven, var dess program finns, start och pil, vem som ritar. Var och en sätter starten på sitt rutnät.
+4. Roboten, 20 min. Var och en ritar sin bokstav enligt planen. Blev bokstaven fel: hitta den felaktiga brickan och rita bokstaven på ett nytt rutnät.
+5. Visa, 7 min. Bokstäverna i rad, tejpa upp dem på dörren. Regel: ”En bokstav per ark.”
+
+### Var du hittar bokstaven
+
+| Bokstav | Aktivitet | Start i ramen | Roboten tittar |
+|---|---|---|---|
+| L | 1.1 | övre vänstra hörnet | nedåt |
+| 7 | 1.1 | övre vänstra hörnet | åt höger |
+| J | 1.1 | övre högra hörnet | nedåt |
+| U | 1.2 | övre vänstra hörnet | nedåt |
+| C, O | 1.2 | övre högra hörnet | åt vänster |
+| T | 1.3 | mitten av nederkanten | uppåt |
+| 4 | 1.3 | övre högra hörnet | nedåt |
+| 1, I | 1.3 | mitten av nederkanten | uppåt |
+| A | 1.3 | nedre högra hörnet | uppåt |
+
+### Svar
+
+CAT: tre ark och tre starter. C i övre högra hörnet med nosen åt vänster, A i nedre högra med nosen uppåt, T i mitten av nederkanten med nosen uppåt.
+
+### Hitta felet
+
+En grupp ritade C och O bredvid varandra på samma ark. Vad hände? (Roboten är 12 cm bred, den körde med hjulet över det nyritade C:et och smetade ut det.)
+
+### För dem som blir klara snabbt
+
+Ett namn av samma bokstäver: LUCA eller JULIA.

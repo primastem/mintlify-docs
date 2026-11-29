@@ -1,0 +1,293 @@
+---
+title: "Kapitel 2. Drehungen"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 2. Aktivitäten 2.1–2.3."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/book-2.pdf)
+
+Die Aufgabe des Kapitels: der Buchstabe M, die Igel-Sonne und ein Stern fürs Fenster.
+
+Das Wort „Grad“ führen wir noch nicht ein. Wir sagen „Viertel“, „halbe Drehung“, „Achtel“, „volle Drehung“. Die Zahlen 90, 180, 45, 135 sind Namen von Drehungen. Fragt ein Kind, was diese Zahlen sind, lautet die Antwort: Das sind Grad, eine volle Drehung hat 360, mehr dazu in Buch 3.
+
+Kalibrieren Sie die Roboter vor dem Kapitel: 45 und 135 hängen von der Kalibrierung ab (Einführung, „Vor der ersten Stunde“).
+
+## Aktivität 2.1. Halbe Drehung: der Buchstabe M
+
+**Wir zeichnen.** Den Buchstaben M aus zwei Bögen.
+
+### Ziele
+
+**Das Kind kann.** Dreht den Roboter mit dem Paar Links 180 um und zeichnet das M mit zwei Aufrufen einer Funktion.
+
+**Neu.**
+- 180 ist eine halbe Drehung: Der Roboter schaut in die Gegenrichtung.
+- Eine Funktion kann man zweimal aufrufen.
+
+### Material
+
+Ein Blatt A4 pro Kind, Rasterblatt 1 cm mit Rahmen 100 × 100, Bleistift, Lineal.
+
+Tokens: Funktion (2); Vorwärts (3), Rechts (2), Links; Zahlen 100 (2), 50, 180.
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm](/de/book-2/sheet-blank-1cm), eins pro Kind.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Zeigen Sie ein fertiges M: „Heute zeichnen wir das hier.“
+2. Körper, 3 Min., nach Wunsch. Stellt euch mit dem Gesicht zur Tafel. Eine halbe Drehung nach rechts: Wohin schaut ihr? Wieder mit dem Gesicht zur Tafel. Eine halbe Drehung nach links: Wohin schaut ihr jetzt? (In dieselbe Richtung, mit dem Rücken zur Tafel.)
+3. Vorhersage, 7 Min. Auf dem Rasterblatt das Aufwärmen und einen Bogen der Funktion zeichnen: 10 Kästchen nach oben, 5 nach rechts, 10 nach unten. Tipp: Wohin schaut der Roboter nach dem Aufwärmen? Wie viele Striche hat das M?
+4. Roboter, 20 Min. Das Aufwärmen auf der Rückseite des Blatts, dann das M auf der Vorderseite. Eigene Aufgabe: Jedes Kind zeichnet sein eigenes M auf sein Blatt, die Rollen wechseln reihum.
+5. Vorführung, 7 Min. Regel ins Heft: „Eine halbe Drehung ist 180. Eine Funktion kann man zweimal aufrufen.“ Die Buchstaben auf den Boden legen. Jedes Kind nimmt sein M mit: M wie Mama, Mom oder Mum.
+
+### Programme
+
+#### Aufwärmen
+
+Start: Mitte des unteren Blattrands, schaut nach oben.
+
+Steuerboard: obere Reihe Vorwärts 100, Links 180, Vorwärts 100.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,clef.n180,cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### M
+
+Start: untere linke Ecke des Rahmens, schaut nach oben. Legen Sie beim M Links 180, nicht Rechts 180: In der Funktion liegt Rechts ohne Zahl, und mit Rechts 180 kommt das M nicht heraus (warum, erfahren die Kinder in Kapitel 6).
+
+Steuerboard: obere Reihe Funktion, Links 180, Funktion. Untere Reihe: Vorwärts 100, Rechts, Vorwärts 50, Rechts, Vorwärts 100.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun,clef.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Aufwärmen: Linie 100 mm, der Roboter ist zurück am Start und schaut nach unten. M 100 × 100 mm, es hat drei Striche: Die Funktion zeichnet einen Bogen von 50 Breite, Links 180 dreht den Roboter nach oben, der zweite Aufruf zeichnet den zweiten Bogen. Den mittleren Strich fährt der Roboter zweimal. Ziel in der unteren rechten Ecke, der Roboter schaut nach unten.
+
+### Finde den Fehler
+
+Mischa hat das Paar Links 180 weggenommen: In der oberen Reihe liegt Funktion, Funktion. Was ist herausgekommen? (Ein hohes Rechteck 50 × 200 mm, wie eine Tür. Der zweite Aufruf fuhr nach unten, unter den ersten Bogen. Der Roboter ist zurück am Start und schaut nach oben.)
+
+Steuerboard: obere Reihe Funktion, Funktion. Untere Reihe: Vorwärts 100, Rechts, Vorwärts 50, Rechts, Vorwärts 100.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Wie viele Millimeter ist der Roboter gefahren, während er das M gezeichnet hat, und wie viel Linie ist auf dem Blatt? (Er ist 500 mm gefahren, die Linie ist 400 mm lang: Den mittleren Strich ist er zweimal gefahren.)
+
+## Aktivität 2.2. Achtel: die Igel-Sonne
+
+**Wir zeichnen.** Eine Igel-Sonne, in der Mitte ein Foto oder ein Bild der Familie.
+
+### Ziele
+
+**Das Kind kann.** Nennt 45 ein Achtel und findet die Wiederholung, bei der sich der Igel schließt.
+
+**Neu.**
+- 45 ist ein Achtel, die Hälfte eines Viertels.
+- Die Wiederholung probieren wir aus, bis sich die Figur schließt.
+
+### Material
+
+Ein Blatt A3 (für Schnelle A2), Rasterblatt 1 cm, Lineal, Winkelmesser zum Vergleichen (die Skala lesen wir nicht), Foto oder Bild der Familie, Kleber.
+
+Tokens: Funktion; × 8, × 4 und die Wiederholung aus dem Tipp (im Set gibt es × 2–× 12); Vorwärts, Rückwärts, Rechts; Zahlen 100 (2), 45, 90, 150.
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm](/de/book-2/sheet-blank-1cm), eins pro Kind.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets, Startkreuz in der Mitte des Blatts. Zeigen Sie einen fertigen Igel.
+2. Körper, 3 Min., nach Wunsch. Eine Vierteldrehung machen, dann ein halbes Viertel. Wie viele Achtel braucht man, um wieder zur Tafel zu schauen?
+3. Vorhersage, 7 Min. Die Funktion zeichnet einen Strahl und dreht um ein Achtel. Auf dem Rasterblatt mit dem Lineal die ersten zwei Strahlen zu je 10 cm zeichnen. Tipp: Wie oft muss man wiederholen, damit sich der Igel schließt?
+4. Roboter, 20 Min. Der Igel mit der Wiederholung aus dem Tipp. War der Tipp nicht 8: noch einmal mit × 8 starten. Die Strahlen zählen. Wer gleich 8 getippt hat, geht zur eigenen Aufgabe und zu „Für Schnelle“ über. Eigene Aufgabe: ein Igel mit vier Strahlen.
+5. Vorführung, 7 Min. Regel ins Heft: „8 Achtel sind 4 Viertel, das ist eine volle Drehung.“ In die Mitte des Igels ein Foto kleben oder die Familie zeichnen, auch zu Hause möglich.
+
+### Programme
+
+#### Igel
+
+Start: Mitte des Blatts, schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigene Aufgabe
+
+Start: Mitte des Blatts, schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 90.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+8 Wiederholungen, 8 Strahlen zu 100 mm, Igel 200 × 200 mm. Der Roboter ist in der Mitte und schaut nach oben. Vier Strahlen: Kreuz 200 × 200 mm, Rechts 90 dreht um ein Viertel.
+
+### Finde den Fehler
+
+In der oberen Reihe liegt Funktion × 6. Was ist herausgekommen? (Sechs Strahlen: Es fehlen der Strahl nach links und der Strahl nach oben links. Der Roboter ist in der Mitte und schaut nach links.)
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Igel mit Strahlen von 150 mm auf einem Blatt A2. Rückwärts ohne Zahl fährt 150. Schalten Sie das Steuerboard vor dem Start aus und wieder ein. Igel 300 × 300 mm.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 150, Rückwärts, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 2.3. Stern
+
+**Wir zeichnen.** Einen achtzackigen Stern von 15 cm fürs Fenster oder den Tannenbaum.
+
+### Ziele
+
+**Das Kind kann.** Setzt ein Viertel und ein Achtel zur Drehung 135 zusammen und zeichnet den Stern.
+
+**Neu.**
+- 135 ist ein Viertel und ein Achtel: 90 + 45.
+
+### Material
+
+Ein Blatt A3 pro Kind, Rasterblatt 1 cm, Lineal, Schere und Faden (in der „Vorführung“ oder zu Hause).
+
+Tokens: Funktion; × 8, × 4; Vorwärts, Rechts; Zahlen 150, 135, 100.
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm](/de/book-2/sheet-blank-1cm), eins pro Kind.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Zeigen Sie einen fertigen Stern am Fenster.
+2. Körper, 3 Min., nach Wunsch. Ein Viertel nach rechts, dann ein Achtel. Mit der Hand zeigen, wohin man am Anfang geschaut hat und wohin man jetzt schaut: Das ist 135.
+3. Vorhersage, 7 Min. Auf dem Rasterblatt mit dem Lineal die ersten zwei Linien zeichnen: 15 cm nach rechts, Drehung um ein Viertel und ein Achtel, noch einmal 15 cm. Tipp: Wie viele Zacken hat der Stern?
+4. Roboter, 20 Min. Der Stern. Jedes Kind zeichnet seinen eigenen Stern, die Rollen wechseln reihum. Reicht die Zeit nicht: Die anderen zeichnen den Stern 100 aus „Für Schnelle“.
+5. Vorführung, 7 Min. Regel ins Heft: „135 ist 90 und 45.“ Den Stern am äußeren Rand ausschneiden und einen Faden durchziehen. Auch zu Hause möglich.
+
+### Programm
+
+Start: 10 cm vom linken und 10 cm vom oberen Rand des Blatts, schaut nach rechts.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 150, Rechts 135.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Stern mit 8 Zacken, 150 × 150 mm. Der Roboter ist zurück am Start und schaut nach rechts.
+
+### Finde den Fehler
+
+In der oberen Reihe liegt Funktion × 4. Was ist herausgekommen? (Ein halber Stern: vier Linien, die Enden treffen sich nicht. Der Roboter schaut nach links.)
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 150, Rechts 135.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein kleinerer Stern für den Tannenbaum. Stern 100 × 100 mm.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rechts 135.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,crig.n135&s=l1047402&r=250-279-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

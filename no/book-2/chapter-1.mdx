@@ -1,0 +1,430 @@
+---
+title: "Kapittel 1. Bokstaver"
+description: "Bok 2. Aktivitetene 1.1–1.4."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/book-2.pdf)
+
+Kapitlets oppgave for barna: tegne bokstaver og sette sammen et ord av dem til døren i klasserommet.
+
+## Aktivitet 1.1. Bokstavene L, 7, J
+
+**Vi tegner.** Sin første bokstav, hvis det er L eller J. Den som ikke har en slik bokstav ennå, tegner sifferet 7. Hver gruppe må tegne én L: den trengs i 1.2.
+
+### Mål
+
+**Barnet kan.** Sette starten ved enden av en linje og tegne en pil for hvor roboten ser.
+
+**Nytt.**
+- Vi begynner bokstaven ved enden av en linje.
+- Ramme 100 × 100 mm: alle bokstavene og sifrene i boken får plass i den.
+
+### Materialer
+
+Ett rutenett 1 cm med ramme 100 × 100 per barn, bildet «Hvordan arket ligger og hvor roboten ser», tusj, blyant, linjal, tape.
+
+Brikker:
+- Fremover (3), Venstre, Høyre (2);
+- tall: 100 (to), 50.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+- [Hvordan arket ligger og hvor roboten ser](/no/book-2/sheet-orientation), ett per gruppe.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis ferdige L, 7 og J. Rutenettet ligger med kortsiden mot barnet, toppen av bokstaven ved den fjerne kanten (bildet «Hvordan arket ligger»).
+2. Kropp, 3 min. Et barn spiller robot, står med ansiktet mot klassen og gjør «Venstre». Hvilken vei snudde barnet, sett fra klassen? (Til høyre.) En robot som ser nedover på arket, svinger på samme måte.
+3. Forutsi, 7 min. Sett et startkors i et hjørne av rammen på rutenettet, og tegn pilen. Tegn bokstaven med blyant etter programmet. Gjetning: hvor slutter roboten, og hvor ser den?
+4. Robot, 20 min. Hvert barn kjører sin bokstav på sitt eget rutenett, rollene går på omgang. Den som er ferdig, tar oppgaven «For de som blir raskt ferdige».
+5. Vis, 7 min. Regel: «Jeg begynner bokstaven ved enden av en linje. Pilen viser hvor roboten ser». Legg bokstavene på gulvet og finn de som er like.
+
+### Programmer
+
+Start i et hjørne av rammen.
+#### L
+
+Start: øvre venstre hjørne, roboten ser nedover.
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 7
+
+Start: øvre venstre hjørne, roboten ser til høyre.
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### J
+
+Start: øvre høyre hjørne, roboten ser nedover.
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100, Høyre, Fremover 50.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+L: ned 100, til høyre 100, roboten står i nedre høyre hjørne og ser til høyre. 7: til høyre 100, ned 100, roboten står i nedre høyre hjørne og ser nedover. J: ned 100, til venstre 100, opp 50, roboten står på venstre side av rammen og ser oppover.
+
+### Finn feilen
+
+Til 7 ble roboten satt med nesen nedover, ikke til høyre. Hva ble det? (En loddrett strek ned, så en strek til venstre, ut av rammen: en speilvendt L.)
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Tegn L fra den andre enden: start i nedre høyre hjørne, roboten ser til venstre. Hvilket program trengs? (Fremover 100, Høyre, Fremover 100, som for 7.)
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-350-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 1.2. U, C, O: én del
+
+**Vi tegner.** U, C eller O, én bokstav per barn. Sammen med L fra 1.1 setter gruppen sammen ordet LOU eller COOL.
+
+### Mål
+
+**Barnet kan.** Finne starten der én funksjon tegner den bokstaven som trengs.
+
+**Nytt.**
+- Én funksjon tegner forskjellige bokstaver.
+- Starten bestemmer bokstaven.
+
+### Materialer
+
+Ett rutenett 1 cm med ramme per barn, L fra 1.1, tusj, blyant, linjal, tape.
+
+Brikker:
+- Funksjon, × 3, × 4;
+- Fremover, Venstre, 100.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis U, C og O: «Alle tre tegnes av én del».
+2. Kropp, 3 min. Et barn spiller robot og gjør «Fremover, Venstre» tre ganger fra et hjørne av klasserommet. Hvilken bokstav ble det?
+3. Forutsi, 7 min. Gruppen bestemmer hvem som tegner hvilken bokstav. Hver setter starten med pil på rutenettet og tegner bokstaven sin med blyant. Gjetning: i hvilket hjørne slutter roboten?
+4. Robot, 20 min. Den nederste raden settes sammen én gang. Etterpå bytter dere bare start og gjentakelse. Hvert barn kjører sin bokstav.
+5. Vis, 7 min. Regel: «Én del tegner forskjellige bokstaver. Starten bestemmer bokstaven». Sett sammen ordet på gulvet.
+
+### Programmer
+
+#### U
+
+Start: øvre venstre hjørne, roboten ser nedover.
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### C
+
+Start: øvre høyre hjørne, roboten ser til venstre.
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### O
+
+Start som for C.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+U: ned, til høyre, opp; roboten står i øvre høyre hjørne og ser til venstre. C: til venstre, ned, til høyre; roboten står i nedre høyre hjørne og ser oppover. O: kvadrat 100 × 100, roboten er tilbake på start.
+
+### Finn feilen
+
+Vi ville ha C, men det ble U. Hva er galt? (Roboten ble satt i øvre venstre hjørne med nesen nedover: det er starten for U.)
+
+### For de som blir raskt ferdige
+
+Sett roboten slik at den samme funksjonen med × 3 tegner en U opp ned. (Nedre høyre hjørne, roboten ser oppover.)
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 1.3. Bakover: T, 4, 1
+
+**Vi tegner.** T, og så sifferet 4 eller 1 (det er også bokstaven I), etter eget valg. For de som blir raskt ferdige: A.
+
+### Mål
+
+**Barnet kan.** Føre roboten tilbake langs en tegnet linje med brikken Bakover.
+
+**Nytt.**
+- Bakover kjører langs sin egen linje, det blir ikke noe nytt spor.
+- Regning: tverrstreken i 4 ligger 40 mm fra bunnen, den venstre streken er 100 − 40 = 60.
+
+### Materialer
+
+To rutenett 1 cm med ramme per barn, tusj, blyant, linjal, tape.
+
+Brikker:
+- Fremover (3), Bakover, Venstre (2), Høyre (2);
+- tall: 100 (to), 60, 50, 40;
+- for A: Funksjon, × 3.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), to per barn.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis T og 4: «Hvordan tegner vi T når tusjen ikke kan løftes?»
+2. Kropp, 3 min. Et barn spiller robot og tar 3 skritt frem og 3 skritt tilbake uten å snu seg. Hvor er barnet nå? (På start, med ansiktet samme vei.)
+3. Forutsi, 7 min. Tegn T med blyant. Gjetning: hvilken bit kjører roboten over to ganger? For 4 regner dere sammen: tverrstreken ligger 40 mm fra bunnen, altså er den venstre streken 100 − 40 = 60.
+4. Robot, 20 min. Hvert barn tegner T på sitt eget rutenett, og så 4 eller 1 på det andre.
+5. Vis, 7 min. Regel: «Bakover kjører langs sin egen linje. Slik kommer roboten tilbake uten å tegne noe ekstra».
+
+### Programmer
+
+#### T
+
+Start: midt på nederste side av rammen, roboten ser oppover.
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 50, Bakover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 4
+
+Start: øvre høyre hjørne, roboten ser nedover.
+
+Kontrollpanel: øverste rad Fremover 100, Bakover 40, Høyre, Fremover 100, Høyre, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 1 og I
+
+Start: midt på nederste side av rammen, roboten ser oppover.
+
+Kontrollpanel: øverste rad Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### A, for de som blir raskt ferdige
+
+Nederste rad som i U. Start: nedre høyre hjørne, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 3, Venstre, Fremover 50, Høyre, Fremover 100. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003,clef,cfor.n050,crig,cfor.n100&fn=cfor.n100,clef&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+T: en loddrett strek på 100 og en tverrstrek på 100. Den venstre halvdelen av tverrstreken kjører roboten over to ganger, og den slutter i øvre høyre hjørne med nesen mot venstre. 4: høyre loddrett strek 100, tverrstrek 40 mm fra bunnen, venstre strek 60 opp til toppen av rammen; roboten står i øvre venstre hjørne og ser oppover. 1: en linje på 100 oppover. A: U opp ned fra 1.2 og en tverrstrek 50 mm fra bunnen.
+
+### Finn feilen
+
+I T ble Fremover 100 lagt i stedet for Bakover 100. Hva ble det? (Streken gikk 150 mm til venstre, ut av rammen: det ble en 7 med lang strek. Fremover kjører videre, Bakover fører tilbake.)
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 50, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cfor.n100&s=l1047402&r=375-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-1-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-1-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Bokstaven A (programmet over). Hint: det er U opp ned fra 1.2 med en tverrstrek lagt til.
+
+## Aktivitet 1.4. Et ord til døren
+
+**Vi tegner.** Et kort ord av bokstavene L U C O T A J I: CAT, COOL, TACO, LOLA. Ordet henger på døren til klasserommet.
+
+### Mål
+
+**Barnet kan.** Lage en plan: bokstav, program, start, hvem som tegner.
+
+**Nytt.**
+- Én bokstav per ark.
+- En plan for startene.
+
+### Materialer
+
+Ett rutenett 1 cm med ramme per bokstav, planark, tusj, blyant, tape til døren.
+
+Brikker: som i 1.1–1.3.
+
+### For utskrift
+
+- [Rutenett 1 cm](/no/book-2/sheet-blank-1cm), ett per bokstav.
+- [Planark](/no/book-2/sheet-plan), ett per gruppe.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis ordet CAT på tre ark. Hver gruppe velger sitt eget ord.
+2. Kropp, 3 min. To barn stiller seg ved siden av hverandre med armene ut til siden: det blir trangt for to. På samme måte ville roboten, som er 12 cm bred, treffe nabobokstaven.
+3. Forutsi, 7 min. Plan på et ark: bokstaven, hvor programmet for den står, start og pil, hvem som tegner. Hver setter starten på sitt eget rutenett.
+4. Robot, 20 min. Hvert barn tegner sin bokstav etter planen. Ble ikke bokstaven riktig: finn den feile brikken og tegn bokstaven på et nytt rutenett.
+5. Vis, 7 min. Bokstavene på rad, tape dem på døren. Regel: «Én bokstav per ark».
+
+### Hvor du finner bokstaven
+
+| Bokstav | Aktivitet | Start i rammen | Roboten ser |
+|---|---|---|---|
+| L | 1.1 | øvre venstre hjørne | nedover |
+| 7 | 1.1 | øvre venstre hjørne | til høyre |
+| J | 1.1 | øvre høyre hjørne | nedover |
+| U | 1.2 | øvre venstre hjørne | nedover |
+| C, O | 1.2 | øvre høyre hjørne | til venstre |
+| T | 1.3 | midt på nederste side | oppover |
+| 4 | 1.3 | øvre høyre hjørne | nedover |
+| 1, I | 1.3 | midt på nederste side | oppover |
+| A | 1.3 | nedre høyre hjørne | oppover |
+
+### Svar
+
+CAT: tre ark og tre starter. C i øvre høyre hjørne med nesen mot venstre, A i nedre høyre med nesen oppover, T midt på nederste side med nesen oppover.
+
+### Finn feilen
+
+Gruppen tegnet C og O ved siden av hverandre på ett ark. Hva skjedde? (Roboten er 12 cm bred, den kjørte med hjulet over den ferske C-en og smurte den ut.)
+
+### For de som blir raskt ferdige
+
+Et navn av de samme bokstavene: LUCA eller JULIA.

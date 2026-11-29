@@ -1,0 +1,80 @@
+---
+title: "Soluzioni della verifica 1"
+description: "Libro 2, risposte per l'insegnante."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-1-key.pdf)
+
+Per l'insegnante. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
+
+### Esercizio 1
+
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 50, Destra, Avanti 100. Viene fuori un arco di 50 × 100 mm, come metà della M: in alto 100, a destra 50, in basso 100. L'arrivo è 50 mm a destra della partenza, il robot guarda in basso.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 2
+
+Pulsantiera: riga in alto Avanti 100, Sinistra, Avanti 50, Indietro 100. Partenza a metà del lato in basso, il robot guarda in alto.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 3
+
+La prima coppia sbagliata è la 4: c'è Sinistra, serve Destra. È un lato sbagliato nella rotazione. Programma corretto: riga in alto Avanti 100, Destra, Avanti 100, Destra, Avanti 50. L'arrivo è sul lato sinistro della lettera, il robot guarda in alto.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 4
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 50, Destra 60. In tutto 3 coppie invece di 12. L'esagono è di 87 × 100 mm, come in 3.3.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Come valutare
+
+Valuti ogni esercizio su tre livelli, come nella tabella "Il bambino sa" nell'[Appendice. Mappa del corso e materiali](/it/book-2/appendix):
+
+- **da solo**: ha risolto bene senza suggerimenti;
+- **con un suggerimento**: ha risolto bene dopo una domanda dell'insegnante;
+- **con aiuto**: hanno risolto insieme all'insegnante.
+
+Consideri valido anche un altro programma, se è giusto. Lo controlli nel simulatore.

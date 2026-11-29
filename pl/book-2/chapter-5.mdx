@@ -1,0 +1,456 @@
+---
+title: "Rozdział 5. Własne słowo: funkcja"
+description: "Książka 2. Ćwiczenia 5.1–5.4."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/book-2.pdf)
+
+Zadanie rozdziału: czcionka warsztatu. Litery składamy z gotowego elementu.
+
+Funkcję dzieci znają od 0.1, własną piszą od 3.1. Nowa jest tu umowa funkcji: gdzie stoi robot i dokąd patrzy przed wywołaniem i po nim.
+
+[Karta umowy funkcji](/pl/book-2/card-contract) leży na stole przez cały rozdział: „Przed: gdzie stoi, dokąd patrzy. Po: gdzie stoi, dokąd patrzy”.
+
+## Ćwiczenie 5.1. Umowa funkcji: grzebień i F
+
+**Rysujemy.** Litera F i grzebień.
+
+### Cele
+
+**Dziecko potrafi.** Wypełnia umowę funkcji i przed uruchomieniem mówi, gdzie będzie robot po każdym wywołaniu.
+
+**Nowe.**
+- Umowa funkcji: gdzie jest robot przed wywołaniem i po nim.
+
+### Materiały
+
+Karta umowy, arkusz w kratkę 1 cm z ramką 100 × 100, dwa arkusze A4 na grupę, ołówek, linijka.
+
+Żetony: Funkcja; × 2, × 3 (× 5 dla tych, którzy skończą szybciej); Naprzód (2), Wstecz, Lewo, Prawo; liczby 100 (2), 50.
+
+### Do wydruku
+
+- [Karta umowy funkcji](/pl/book-2/card-contract), jedna na grupę.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje F i grzebień: „Oba rysuje jeden element, ząbek”.
+2. Ciało, 3 min, nieobowiązkowo. „Ręka w prawo, z powrotem, krok w dół”, dwa razy. Gdzie stoimy? Dokąd patrzymy?
+3. Przewidywanie, 7 min. Narysować na arkuszu jeden ząbek według dolnego rzędu. Wypełnić umowę ząbka. Zakład: gdzie będzie robot po dwóch wywołaniach?
+4. Robot, 20 min. F. Potem grzebień: Programista zmienia tylko × 2 na × 3. Gdy robot jedzie, Programista liczy wywołania na głos. Własne zadanie: „Znajdź błąd” poniżej, najpierw na papierze, potem z robotem.
+5. Pokaz, 7 min. Do zeszytu: „Po ząbku robot jest 50 mm niżej i patrzy w prawo, jak na początku. Dlatego ząbek można powtórzyć”. F i grzebień do domu albo na wystawę.
+
+### Programy
+
+Start: lewy górny róg ramki, robot patrzy w prawo.
+#### F
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Grzebień
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Umowa ząbka. Przed: na początku pionowej kreski, patrzy w prawo. Po: 50 mm niżej na pionowej kresce, patrzy w prawo. F 100 × 100 mm, robot kończy na dole pionowej kreski i patrzy w prawo. Grzebień 100 × 150: trzy ząbki, a ostatnie wywołanie dorysowało jeszcze 50 mm pionowej kreski, to rączka.
+
+### Znajdź błąd
+
+W funkcji F zapomniano ostatniej pary Lewo. Co wyszło? (Po pierwszym ząbku robot patrzy w dół, a nie w prawo: umowa jest złamana. Drugie wywołanie przedłużyło pionową kreskę w dół do 150 mm i wysunęło kreskę 50 mm w lewo. Rysunek 150 × 150 mm.)
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Grzebień z pięciu ząbków na arkuszu A3: w górnym rzędzie Funkcja × 5. Przed uruchomieniem powiedz, gdzie zatrzyma się robot. (250 mm poniżej startu, patrzy w prawo.)
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-175-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 5.2. Funkcja w dwóch miejscach: H
+
+**Rysujemy.** Litera H.
+
+### Cele
+
+**Dziecko potrafi.** Wywołuje funkcję w dwóch miejscach programu i przeprowadza robota między wywołaniami.
+
+**Nowe.**
+- Przejście między wywołaniami.
+
+### Materiały
+
+Karta umowy, arkusz w kratkę 1 cm z ramką 100 × 100, dwa arkusze A4 na grupę, ołówek, linijka.
+
+Żetony: Funkcja (2); Naprzód (3), Wstecz, Lewo, Prawo; liczby 40, 60, 100 (2); 150 dla tych, którzy skończą szybciej.
+
+### Do wydruku
+
+- [Karta umowy funkcji](/pl/book-2/card-contract), jedna na grupę.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje H: „Dwie jednakowe pionowe kreski. Jeden element, dwa wywołania”.
+2. Ciało, 3 min, nieobowiązkowo. Dziecko przechodzi H po podłodze: pionowa kreska, przejście, pionowa kreska. Klasa mówi, dokąd ma patrzeć przed drugą pionową kreską.
+3. Przewidywanie, 7 min. Co rysuje funkcja? Gdzie jest robot po niej? Wypełnić umowę pionowej kreski. Zakład: ile par zajęłaby H bez funkcji?
+4. Robot, 20 min. H. Własne zadanie: start na prawej pionowej kresce, robot patrzy w górę. Co zmienić w górnym rzędzie, żeby wyszła ta sama H?
+5. Pokaz, 7 min. Do zeszytu: „Funkcję można wywołać w dowolnym miejscu. Między wywołaniami robot przechodzi do początku nowego elementu”. H do domu albo na wystawę.
+
+### Program
+
+Start: na lewym boku ramki, 60 mm od dołu, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 100, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Funkcja rysuje pionową kreskę: w górę 40, w dół 100, w górę 60. Umowa: przed i po robot jest w miejscu poprzeczki i patrzy w górę. Przejście Prawo, Naprzód 100, Lewo rysuje poprzeczkę. H 100 × 100 mm, robot kończy na prawej pionowej kresce, 60 mm od dołu, patrzy w górę. Bez funkcji H zajęłaby 9 par, a w górnym rzędzie jest tylko 6 miejsc. Z funkcją w górnym rzędzie jest 5 par, a w dolnym 3. Własne zadanie: zamienić miejscami Lewo i Prawo w przejściu.
+
+Pilot: górny rząd Funkcja, Lewo, Naprzód 100, Prawo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,clef,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=350-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Znajdź błąd
+
+W przejściu zapomniano Lewo: w górnym rzędzie Funkcja, Prawo, Naprzód 100, Funkcja. Co wyszło? (Prawej pionowej kreski nie ma, na prawo od poprzeczki sterczy ogonek 40 mm. Robot patrzył w prawo i funkcja narysowała pionową kreskę na leżąco, wzdłuż poprzeczki. Rysunek 140 × 100 mm.)
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 100, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=230-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Szeroka H: w przejściu Naprzód 150 zamiast Naprzód 100. Co się zmieni? (Tylko poprzeczka, H 150 × 100 mm. Element ten sam.)
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 150, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n150,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=225-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 5.3. Element i to, co wokół niego: P, 8, G
+
+**Rysujemy.** P, 8 (czyli też B), G. Cyfra 8 dla tych, którzy mają 8 lat.
+
+### Cele
+
+**Dziecko potrafi.** Bierze gotowy element i zmienia tylko pary wokół niego.
+
+**Nowe.**
+- Element ten sam, zmieniają się pary wokół niego.
+
+### Materiały
+
+Karta umowy, arkusz w kratkę 1 cm z ramkami 100 × 100 i 50 × 100, trzy arkusze A4 na grupę, ołówek, linijka.
+
+Żetony: Funkcja (2); × 3, × 4; Naprzód (3), Lewo (2), Prawo (2); liczby 100, 50, 40.
+
+### Do wydruku
+
+- [Karta umowy funkcji](/pl/book-2/card-contract), jedna na grupę.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje P i 8 obok siebie: „Obie są z jednego kwadracika. Czym się różnią?”
+2. Ciało, 3 min, nieobowiązkowo. Dziecko obchodzi kwadracik: krok, skręt, cztery razy. Gdzie stoi po trzech bokach?
+3. Przewidywanie, 7 min. Narysować P na arkuszu. Co dodać na początku, żeby wyszła 8? Zakład: gdzie skończy robot w 8?
+4. Robot, 20 min. P. Potem 8: dolnego rzędu nie ruszać, na początku górnego położyć Funkcja × 4. Własne zadanie: G, złożona z elementu C z 1.2.
+5. Pokaz, 7 min. Do zeszytu: „Biorę gotowy element i zmieniam tylko to, co wokół niego”. Litery do domu albo na wystawę.
+
+### Programy
+
+#### P
+
+Start: lewy dolny róg ramki 50 × 100, robot patrzy w górę.
+
+Pilot: górny rząd Naprzód 100, Prawo, Funkcja × 3. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 i B
+
+Dolny rząd i start jak w P.
+
+Pilot: górny rząd Funkcja × 4, Naprzód 100, Prawo, Funkcja × 3. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### G
+
+Dolny rząd jak w C. Start: prawy górny róg ramki 100 × 100, robot patrzy w lewo.
+
+Pilot: górny rząd Funkcja × 3, Naprzód 40, Lewo, Naprzód 50. Dolny rząd: Naprzód 100, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003,cfor.n040,clef,cfor.n050&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+P i 8 mają jeden element: Naprzód 50, Prawo, czyli bok kwadracika i skręt. P to pionowa kreska 100 i kwadracik na górze, 50 × 100 mm. 8 to ta sama P, przed którą robot obszedł cały dolny kwadracik; 50 × 100 mm, robot kończy na środku lewego boku i patrzy w górę. G to C i jeszcze trzy pary: w górę 40 i poprzeczka 50 do środka. G 100 × 100 mm.
+
+### Znajdź błąd
+
+W 8 zamiast Prawo w górnym rzędzie położono Lewo. Co wyszło? (Górny kwadracik przesunął się w lewo i w górę od pionowej kreski i został otwarty. Rysunek 100 × 150 mm. Błędna strona.)
+
+Pilot: górny rząd Funkcja × 4, Naprzód 100, Lewo, Funkcja × 3. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,clef,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Małe b z dwóch par w górnym rzędzie: Funkcja × 4, Naprzód 100. Dolny rząd jak w P. To początek 8.
+
+Pilot: górny rząd Funkcja × 4, Naprzód 100. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004,cfor.n100&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 5.4. Obrót arkusza i lustro
+
+**Rysujemy.** 6 i 9 jednym programem (9 dla tych, którzy mają 9 lat); lustrzana F, którą czyta się w lusterku.
+
+### Cele
+
+**Dziecko potrafi.** Otrzymuje obróconą figurę przez zmianę startu i lustrzaną figurę przez zamianę Lewo na Prawo.
+
+**Nowe.**
+- Inny start obraca figurę.
+- Lewo i Prawo zamienione miejscami dają lustro.
+
+### Materiały
+
+Karta umowy, arkusz w kratkę 1 cm z ramkami 50 × 100 i 100 × 100, trzy arkusze A4 na grupę, lusterko o wysokości co najmniej 10 cm, ołówek.
+
+Żetony: Funkcja; × 2, × 3; Naprzód (3), Wstecz, Lewo (3), Prawo; liczby 40, 50, 100 (2).
+
+### Do wydruku
+
+- [Karta umowy funkcji](/pl/book-2/card-contract), jedna na grupę.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje 6, potem obraca arkusz o pół obrotu: wyszła 9. „Dziś jeden program rysuje dwie cyfry”.
+2. Ciało, 3 min, nieobowiązkowo. W parze jedno dziecko robi ruch, drugie odbija go jak w lustrze.
+3. Przewidywanie, 7 min. Narysować 6 na arkuszu. Gdzie postawić start, żeby ten sam program narysował 9? Zakład: co wyjdzie z F, jeśli zamienić w niej miejscami Lewo i Prawo?
+4. Robot, 20 min. 6. Potem 9: żetonów nie ruszać, Operator stawia robota na starcie 9. Potem lustrzana F. Lusterko postawić pionowo przy krawędzi rysunku: widać w nim zwykłą F.
+5. Pokaz, 7 min. Do zeszytu: „Inny start, ten sam program: figura się obróciła. Lewo i Prawo zamienione miejscami: figura się odbiła”. Rysunki do domu albo na wystawę.
+
+### Programy
+
+#### 6
+
+Start: na górnej linii ramki 50 × 100, 10 mm od prawego rogu, robot patrzy w lewo.
+
+Pilot: górny rząd Naprzód 40, Lewo, Naprzód 100, Lewo, Funkcja × 3. Dolny rząd: Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=315-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 9
+
+Ten sam program, inny start: na dolnej linii ramki, 10 mm od lewego rogu, robot patrzy w prawo.
+
+Pilot: górny rząd Naprzód 40, Lewo, Naprzód 100, Lewo, Funkcja × 3. Dolny rząd: Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=285-350-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Lustrzana F
+
+Start: prawy górny róg ramki 100 × 100, robot patrzy w lewo.
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Wstecz 100, Lewo, Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,crig&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+6 i 9 mają po 50 × 100 mm. Start 9 to start 6 przeniesiony do przeciwległego rogu i obrócony: figura obróciła się o pół obrotu. Lustrzana F 100 × 100: ząbki patrzą w lewo, pionowa kreska jest po prawej, robot kończy na dole pionowej kreski i patrzy w lewo. Start też jest odbity: prawy róg zamiast lewego. Odpowiedź na zakład: z dawnego startu ten sam program rysuje F do góry nogami, pionowa kreska wychodzi w górę poza ramkę. Dlatego przenosimy start.
+
+### Znajdź błąd
+
+W lustrzanej F zmieniono tylko pierwszy skręt: w dolnym rzędzie Naprzód 100, Wstecz 100, Lewo, Naprzód 50, Lewo. Co wyszło? (Górny ząbek w lewo, drugi w prawo, pionowa kreska 50 mm. Rysunek 200 × 50 mm. Lustro zmienia wszystkie skręty, a nie jeden.)
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Wstecz 100, Lewo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,clef&s=l1047402&r=300-275-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Lustrzana P. Program P z 5.3: w górnym rzędzie Naprzód 100, Prawo, Funkcja × 3, w dolnym Naprzód 50, Prawo, start w lewym dolnym rogu ramki 50 × 100, robot patrzy w górę. Zamień wszystkie Prawo na Lewo i postaw start w prawym dolnym rogu ramki 50 × 100. Sprawdź lusterkiem.
+
+Pilot: górny rząd Naprzód 100, Lewo, Funkcja × 3. Dolny rząd: Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=325-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-5-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-5-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>

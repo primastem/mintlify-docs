@@ -1,0 +1,456 @@
+---
+title: "Hoofdstuk 5. Een eigen woord: de functie"
+description: "Boek 2. Activiteiten 5.1–5.4."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/book-2.pdf)
+
+Doel van het hoofdstuk: het lettertype van de werkplaats. De letters worden gemaakt van een kant-en-klaar onderdeel.
+
+De kinderen kennen de functie sinds 0.1 en schrijven hun eigen functie sinds 3.1. Nieuw is hier de afspraak van de functie: waar de robot staat en waar hij naar kijkt voor de aanroep en erna.
+
+De [Kaart met de afspraak van de functie](/nl/book-2/card-contract) ligt het hele hoofdstuk op tafel: "Voor: waar hij staat, waar hij naar kijkt. Na: waar hij staat, waar hij naar kijkt".
+
+## Activiteit 5.1. Afspraak van de functie: kam en F
+
+**We tekenen.** De letter F en een kam.
+
+### Doelen
+
+**Het kind kan.** Vult de afspraak van de functie in en zegt voor de start waar de robot na elke aanroep staat.
+
+**Nieuw.**
+- Afspraak van de functie: waar de robot is voor de aanroep en erna.
+
+### Materiaal
+
+Kaart met de afspraak, blad met raster van 1 cm met kader 100 × 100, twee A4-vellen per groep, potlood, liniaal.
+
+Kaartjes: Functie; × 2, × 3 (× 5 voor snelle kinderen); Vooruit (2), Achteruit, Links, Rechts; getallen 100 (2), 50.
+
+### Om te printen
+
+- [Kaart met de afspraak van de functie](/nl/book-2/card-contract), één per groep.
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat de F en de kam zien: "Eén onderdeel tekent ze allebei: de tand".
+2. Lichaam, 3 min, naar keuze. "Arm naar rechts, terug, stap naar beneden", twee keer. Waar staan we? Waar kijken we naar?
+3. Voorspel, 7 min. Teken op het blad één tand volgens de onderste rij. Vul de afspraak van de tand in. Gok: waar staat de robot na twee aanroepen?
+4. Robot, 20 min. F. Daarna de kam: de Programmeur verandert alleen × 2 in × 3. Terwijl de robot rijdt, telt de Programmeur de aanroepen hardop. Eigen opdracht: "Zoek de fout" hieronder, eerst op papier, dan met de robot.
+5. Laat zien, 7 min. In het schrift: "Na de tand staat de robot 50 mm lager en kijkt hij naar rechts, net als aan het begin. Daarom kun je de tand herhalen". De F en de kam gaan mee naar huis of naar de tentoonstelling.
+
+### Programma's
+
+Start: de linkerbovenhoek van het kader, de robot kijkt naar rechts.
+#### F
+
+Bediening: bovenste rij Functie × 2. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kam
+
+Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Afspraak van de tand. Voor: aan het begin van de stam, kijkt naar rechts. Na: 50 mm lager op de stam, kijkt naar rechts. De F is 100 × 100 mm, de robot eindigt onderaan de stam en kijkt naar rechts. De kam is 100 × 150: drie tanden, en de laatste aanroep tekent nog 50 mm stam, dat is het handvat.
+
+### Zoek de fout
+
+In de functie F is het laatste dubbele vakje Links vergeten. Wat komt eruit? (Na de eerste tand kijkt de robot naar beneden en niet naar rechts: de afspraak klopt niet meer. De tweede aanroep maakt de stam langer, tot 150 mm, en tekent een streep van 50 mm naar links. De tekening is 150 × 150 mm.)
+
+Bediening: bovenste rij Functie × 2. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een kam met vijf tanden op een A3-vel: in de bovenste rij Functie × 5. Zeg voor de start waar de robot stopt. (250 mm onder de start, hij kijkt naar rechts.)
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-175-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 5.2. Een functie op twee plaatsen: H
+
+**We tekenen.** De letter H.
+
+### Doelen
+
+**Het kind kan.** Roept de functie op twee plaatsen in het programma aan en brengt de robot tussen de aanroepen naar de volgende plek.
+
+**Nieuw.**
+- De overgang tussen de aanroepen.
+
+### Materiaal
+
+Kaart met de afspraak, blad met raster van 1 cm met kader 100 × 100, twee A4-vellen per groep, potlood, liniaal.
+
+Kaartjes: Functie (2); Vooruit (3), Achteruit, Links, Rechts; getallen 40, 60, 100 (2); 150 voor snelle kinderen.
+
+### Om te printen
+
+- [Kaart met de afspraak van de functie](/nl/book-2/card-contract), één per groep.
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat de H zien: "Twee gelijke stammen. Eén onderdeel, twee aanroepen".
+2. Lichaam, 3 min, naar keuze. Een kind loopt de H op de vloer: stam, overgang, stam. De klas zegt waar het kind naar moet kijken voor de tweede stam.
+3. Voorspel, 7 min. Wat tekent de functie? Waar staat de robot daarna? Vul de afspraak van de stam in. Gok: hoeveel dubbele vakjes zou de H zonder functie nodig hebben?
+4. Robot, 20 min. H. Eigen opdracht: start op de rechterstam, de robot kijkt naar boven. Wat verander je in de bovenste rij om dezelfde H te krijgen?
+5. Laat zien, 7 min. In het schrift: "Je kunt de functie op elke plaats aanroepen. Tussen de aanroepen gaat de robot naar het begin van het nieuwe onderdeel". De H gaat mee naar huis of naar de tentoonstelling.
+
+### Programma
+
+Start: op de linkerkant van het kader, 60 mm van de onderkant, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie, Rechts, Vooruit 100, Links, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+De functie tekent een stam: 40 omhoog, 100 omlaag, 60 omhoog. Afspraak: voor en na staat de robot op de plek van de dwarsstreep en kijkt hij naar boven. De overgang Rechts, Vooruit 100, Links tekent de dwarsstreep. De H is 100 × 100 mm, de robot eindigt op de rechterstam, 60 mm van de onderkant, en kijkt naar boven. Zonder functie zou de H 9 dubbele vakjes nodig hebben, en de bovenste rij heeft maar 6 plaatsen. Met de functie zijn er 5 dubbele vakjes in de bovenste rij en 3 in de onderste. Eigen opdracht: wissel Links en Rechts in de overgang om.
+
+Bediening: bovenste rij Functie, Links, Vooruit 100, Rechts, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,clef,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=350-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zoek de fout
+
+In de overgang is Links vergeten: in de bovenste rij Functie, Rechts, Vooruit 100, Functie. Wat komt eruit? (Er is geen rechterstam, rechts van de dwarsstreep steekt een staartje van 40 mm uit. De robot keek naar rechts, en de functie tekende de stam liggend, over de dwarsstreep. De tekening is 140 × 100 mm.)
+
+Bediening: bovenste rij Functie, Rechts, Vooruit 100, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=230-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een brede H: in de overgang Vooruit 150 in plaats van Vooruit 100. Wat verandert er? (Alleen de dwarsstreep, de H is 150 × 100 mm. Het onderdeel blijft hetzelfde.)
+
+Bediening: bovenste rij Functie, Rechts, Vooruit 150, Links, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n150,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=225-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 5.3. Het onderdeel en wat eromheen zit: P, 8, G
+
+**We tekenen.** P, 8 (dat is ook B), G. Het cijfer 8 is voor de kinderen van 8 jaar.
+
+### Doelen
+
+**Het kind kan.** Neemt een kant-en-klaar onderdeel en verandert alleen de dubbele vakjes eromheen.
+
+**Nieuw.**
+- Het onderdeel blijft hetzelfde, de dubbele vakjes eromheen veranderen.
+
+### Materiaal
+
+Kaart met de afspraak, blad met raster van 1 cm met kaders 100 × 100 en 50 × 100, drie A4-vellen per groep, potlood, liniaal.
+
+Kaartjes: Functie (2); × 3, × 4; Vooruit (3), Links (2), Rechts (2); getallen 100, 50, 40.
+
+### Om te printen
+
+- [Kaart met de afspraak van de functie](/nl/book-2/card-contract), één per groep.
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. De leraar legt de P en de 8 naast elkaar: "Allebei gemaakt van hetzelfde vierkantje. Wat is het verschil?"
+2. Lichaam, 3 min, naar keuze. Een kind loopt een vierkantje: stap, draai, vier keer. Waar staat het kind na drie zijden?
+3. Voorspel, 7 min. Teken de P op het blad. Wat moet je aan het begin toevoegen om een 8 te krijgen? Gok: waar eindigt de robot bij de 8?
+4. Robot, 20 min. P. Daarna de 8: laat de onderste rij zoals hij is en leg Functie × 4 aan het begin van de bovenste rij. Eigen opdracht: G, gemaakt van het onderdeel C uit 1.2.
+5. Laat zien, 7 min. In het schrift: "Ik neem een kant-en-klaar onderdeel en verander alleen wat eromheen zit". De letters gaan mee naar huis of naar de tentoonstelling.
+
+### Programma's
+
+#### P
+
+Start: de linkeronderhoek van het kader 50 × 100, de robot kijkt naar boven.
+
+Bediening: bovenste rij Vooruit 100, Rechts, Functie × 3. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 en B
+
+Onderste rij en start zoals bij de P.
+
+Bediening: bovenste rij Functie × 4, Vooruit 100, Rechts, Functie × 3. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,crig,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### G
+
+Onderste rij zoals bij de C. Start: de rechterbovenhoek van het kader 100 × 100, de robot kijkt naar links.
+
+Bediening: bovenste rij Functie × 3, Vooruit 40, Links, Vooruit 50. Onderste rij: Vooruit 100, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003,cfor.n040,clef,cfor.n050&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+De P en de 8 hebben hetzelfde onderdeel: Vooruit 50, Rechts, een zijde van het vierkantje en een draai. De P is een stam van 100 met een vierkantje erop, 50 × 100 mm. De 8 is dezelfde P, maar eerst gaat de robot helemaal om het onderste vierkantje heen; 50 × 100 mm, de robot eindigt in het midden van de linkerkant en kijkt naar boven. De G is de C met nog drie dubbele vakjes: 40 omhoog en een dwarsstreep van 50 naar binnen. De G is 100 × 100 mm.
+
+### Zoek de fout
+
+Bij de 8 ligt in de bovenste rij Links in plaats van Rechts. Wat komt eruit? (Het bovenste vierkantje schuift naar links en naar boven van de stam weg en blijft open. De tekening is 100 × 150 mm. Foute kant.)
+
+Bediening: bovenste rij Functie × 4, Vooruit 100, Links, Functie × 3. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004,cfor.n100,clef,cfun.r003&fn=cfor.n050,crig&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een kleine b met twee dubbele vakjes in de bovenste rij: Functie × 4, Vooruit 100. Onderste rij zoals bij de P. Dit is het begin van de 8.
+
+Bediening: bovenste rij Functie × 4, Vooruit 100. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004,cfor.n100&fn=cfor.n050,crig&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 5.4. Het blad draaien en de spiegel
+
+**We tekenen.** 6 en 9 met één programma (de 9 is voor de kinderen van 9 jaar); een gespiegelde F die je in een spiegeltje leest.
+
+### Doelen
+
+**Het kind kan.** Krijgt een gedraaide figuur door de start te veranderen en een gespiegelde figuur door Links en Rechts te verwisselen.
+
+**Nieuw.**
+- Een andere start draait de figuur.
+- Links en Rechts omwisselen geeft een spiegelbeeld.
+
+### Materiaal
+
+Kaart met de afspraak, blad met raster van 1 cm met kaders 50 × 100 en 100 × 100, drie A4-vellen per groep, een spiegeltje van minstens 10 cm hoog, potlood.
+
+Kaartjes: Functie; × 2, × 3; Vooruit (3), Achteruit, Links (3), Rechts; getallen 40, 50, 100 (2).
+
+### Om te printen
+
+- [Kaart met de afspraak van de functie](/nl/book-2/card-contract), één per groep.
+- [Blad met raster van 1 cm](/nl/book-2/sheet-blank-1cm), één per kind.
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat een 6 zien en draait het blad dan een halve draai: er staat een 9. "Vandaag tekent één programma twee cijfers".
+2. Lichaam, 3 min, naar keuze. In tweetallen doet het ene kind een beweging voor, het andere doet die na als een spiegelbeeld.
+3. Voorspel, 7 min. Teken de 6 op het blad. Waar zet je de start, zodat hetzelfde programma een 9 tekent? Gok: wat komt er uit de F als je Links en Rechts erin omwisselt?
+4. Robot, 20 min. 6. Daarna de 9: laat de kaartjes liggen, de Operator zet de robot op de start van de 9. Daarna de gespiegelde F. Zet het spiegeltje rechtop aan de rand van de tekening: daarin zie je een gewone F.
+5. Laat zien, 7 min. In het schrift: "Andere start, hetzelfde programma: de figuur is gedraaid. Links en Rechts omgewisseld: de figuur is gespiegeld". De tekeningen gaan mee naar huis of naar de tentoonstelling.
+
+### Programma's
+
+#### 6
+
+Start: op de bovenste lijn van het kader 50 × 100, 10 mm van de rechterhoek, de robot kijkt naar links.
+
+Bediening: bovenste rij Vooruit 40, Links, Vooruit 100, Links, Functie × 3. Onderste rij: Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=315-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 9
+
+Hetzelfde programma, een andere start: op de onderste lijn van het kader, 10 mm van de linkerhoek, de robot kijkt naar rechts.
+
+Bediening: bovenste rij Vooruit 40, Links, Vooruit 100, Links, Functie × 3. Onderste rij: Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n040,clef,cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=285-350-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Gespiegelde F
+
+Start: de rechterbovenhoek van het kader 100 × 100, de robot kijkt naar links.
+
+Bediening: bovenste rij Functie × 2. Onderste rij: Vooruit 100, Achteruit 100, Links, Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,crig&s=l1047402&r=350-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+De 6 en de 9 zijn elk 50 × 100 mm. De start van de 9 is de start van de 6, verplaatst naar de tegenoverliggende hoek en omgedraaid: de figuur is een halve draai gedraaid. De gespiegelde F is 100 × 100: de tanden wijzen naar links, de stam staat rechts, de robot eindigt onderaan de stam en kijkt naar links. Ook de start is gespiegeld: de rechterhoek in plaats van de linker. Antwoord op de gok: vanaf de oude start tekent hetzelfde programma een F op zijn kop, en de stam loopt naar boven buiten het kader. Daarom verplaatsen we de start.
+
+### Zoek de fout
+
+Bij de gespiegelde F is alleen de eerste draai veranderd: in de onderste rij Vooruit 100, Achteruit 100, Links, Vooruit 50, Links. Wat komt eruit? (De bovenste tand wijst naar links, de tweede naar rechts, de stam is 50 mm. De tekening is 200 × 50 mm. Een spiegel verandert alle draaien, niet maar één.)
+
+Bediening: bovenste rij Functie × 2. Onderste rij: Vooruit 100, Achteruit 100, Links, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,clef,cfor.n050,clef&s=l1047402&r=300-275-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Gespiegelde P. Het programma van de P uit 5.3: in de bovenste rij Vooruit 100, Rechts, Functie × 3, in de onderste Vooruit 50, Rechts, start in de linkeronderhoek van het kader 50 × 100, de robot kijkt naar boven. Verander elke Rechts in Links en zet de start in de rechteronderhoek van het kader 50 × 100. Controleer met het spiegeltje.
+
+Bediening: bovenste rij Vooruit 100, Links, Functie × 3. Onderste rij: Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfun.r003&fn=cfor.n050,clef&s=l1047402&r=325-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/lessons/b2-5-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-2/lessons/b2-5-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,353 @@
+---
+title: "Capitolo 6. Il robot ricorda"
+description: "Libro 2. Attività 6.1–6.3."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/book-2.pdf)
+
+Obiettivo del capitolo: un solo numero cambia tutta la figura. La tessera senza numero ripete l'ultimo numero del suo comando. In questo capitolo i bambini lo usano apposta.
+
+## Attività 6.1. Cosa ricorda il robot: matrioska di quadrati
+
+**Disegniamo.** Una matrioska di tre quadrati da 5, 10 e 15 cm con un angolo in comune.
+
+### Obiettivi
+
+**Il bambino sa.** Cambia un numero nella prima coppia e prima dell'avvio dice il lato del quadrato; spiega perché prima di un nuovo programma si spegne la pulsantiera.
+
+**Novità.**
+- Un comando senza numero ripete l'ultimo numero di quel comando. Il numero nella prima coppia decide tutta la figura.
+- La pulsantiera ricorda i numeri finché è accesa. Dopo lo spegnimento Avanti percorre di nuovo 150 mm e la rotazione è di nuovo un quarto di giro (90).
+
+### Materiali
+
+Un foglio A4 per gruppo, foglio con griglia da 1 cm, righello.
+
+Tessere:
+- Avanti (3), Destra (2), Indietro, Sinistra;
+- Funzione, × 3, × 2;
+- numeri 100 (2), 150, 50, 60 (per chi finisce prima).
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostri la matrioska finita. "Tutti e tre i quadrati li disegna un solo programma. Cambiamo un solo numero".
+2. Corpo, 3 min. Il robot pappagallo. L'insegnante dice "passo 3", poi "passo", "passo": ogni volta il pappagallo fa 3 passi. L'insegnante dice "spento": il pappagallo ha dimenticato tutto, il "passo" successivo è normale.
+3. Prevedi, 7 min. Sopra ogni tessera Avanti nel programma scritto, annotare quanto percorrerà. Ipotesi: che lato ha il quadrato? E se nella prima coppia c'è 150? E se c'è 50?
+4. Robot, 20 min. Quadrato 100. Poi il gruppo cambia solo il primo numero: 150, poi 50. La partenza è la stessa per tutti e tre. Prima di un nuovo quadrato aspetti che le linee si asciughino: la ruota destra passerà sul lato in basso del quadrato precedente. Il Misuratore misura il lato e lo confronta con l'ipotesi. Il tempo che resta è per "Trova l'errore".
+5. Mostra, 7 min. Nel quaderno: "Senza numero il robot prende l'ultimo numero. Lo spegnimento cancella la memoria". Domanda alla classe: dopo il quadrato 50 la pulsantiera non è stata spenta, e il gruppo successivo mette il quadrato della 0.1. Che quadrato verrà fuori? La matrioska è una per gruppo e va alla mostra.
+
+### Programma
+
+Partenza: angolo in basso a sinistra, guarda in alto.
+#### Quadrato 100
+
+Pulsantiera: riga in alto Avanti 100, Destra, Funzione × 3. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Quadrato 150
+
+Pulsantiera: riga in alto Avanti 150, Destra, Funzione × 3. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n150,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Quadrato 50
+
+Pulsantiera: riga in alto Avanti 50, Destra, Funzione × 3. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n050,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Avanti 100 disegna il primo lato e memorizza 100. La funzione per tre volte avanza di 100 e ruota. Quadrati 100 × 100, 150 × 150 e 50 × 50 mm, finiscono tutti sulla partenza, il robot guarda in alto. La funzione va 3 volte, non 4: il primo lato è già nella riga in alto. Domanda alla classe: verrà fuori un quadrato di 5 cm, non di 15. La pulsantiera ricordava 50.
+
+### Trova l'errore
+
+Petya ha aggiunto alla fine della F della 5.1 un Avanti senza numero, per fare il tratto in basso. Ha detto: "Senza numero è 150, il tratto uscirà dalla cornice". È venuto fuori un tratto di 5 cm. Perché? (L'ultimo Avanti nella funzione era Avanti 50. Avanti senza numero ha ripetuto 50.) Partenza: angolo in alto a sinistra, guarda a destra.
+
+Pulsantiera: riga in alto Funzione × 2, Avanti. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 50, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002,cfor&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un quadrato con perimetro di 240 mm. Che numero mettere nella prima coppia? (60: 240 ÷ 4.) Disegnarlo e controllarlo con il righello.
+
+Pulsantiera: riga in alto Avanti 60, Destra, Funzione × 3. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 6.2. Una funzione, tante figure
+
+**Disegniamo.** Un ottagono e un triangolo con la stessa funzione che ha disegnato la matrioska. Chi finisce prima disegna con la stessa funzione una stella per la finestra.
+
+### Obiettivi
+
+**Il bambino sa.** Cambia i numeri nelle prime due coppie e ottiene un'altra figura, senza toccare la funzione.
+
+**Novità.**
+- Anche la rotazione ricorda il numero: Destra senza numero ripete l'ultima rotazione a destra.
+
+### Materiali
+
+Due fogli A4 per gruppo, foglio con griglia da 1 cm; per chi finisce prima anche un foglio A4 per l'esagono e un foglio A3 per la stella.
+
+Tessere:
+- Avanti e Destra, due di ciascuna;
+- Funzione, × 7, × 2, × 5;
+- numeri 60, 45, 100, 120; per chi finisce prima 50, 150, 135.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostri l'ottagono e il triangolo della 3.3. "Oggi li disegna la funzione della matrioska: Avanti, Destra".
+2. Corpo, 3 min. Il pappagallo con la rotazione. L'insegnante dice "girati di un ottavo di giro", poi "girati", "girati": ogni volta il pappagallo si gira di un ottavo di giro.
+3. Prevedi, 7 min. Sopra ogni tessera senza numero annotare il suo numero. Ipotesi: quanti lati disegnerà il robot? Perché nell'ottagono c'è Funzione × 7 e non × 8?
+4. Robot, 20 min. Ottagono. Poi cambiare tre tessere: 60 con 100, 45 con 120, × 7 con × 2. È venuto fuori un triangolo. Poi "Trova l'errore".
+5. Mostra, 7 min. Nel quaderno: "Le prime coppie decidono la lunghezza e la rotazione. La funzione le ripete". Fogli sul pavimento: tutti i gruppi hanno la stessa funzione, ma le figure sono diverse. Poi i fogli vanno alla mostra, e chi finisce prima porta a casa la stella.
+
+### Programma
+
+Ogni figura sul suo foglio A4, il foglio con il lato corto verso di sé. Partenza come nella 3.3: a 4 cm dal bordo sinistro e a 7 cm dal bordo inferiore, guarda in alto.
+#### Ottagono
+
+Pulsantiera: riga in alto Avanti 60, Destra 45, Funzione × 7. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n060,crig.n045,cfun.r007&fn=cfor,crig&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triangolo
+
+Pulsantiera: riga in alto Avanti 100, Destra 120, Funzione × 2. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=257-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Ottagono con lato di 60 mm, 145 × 145 mm. Il primo lato e la prima rotazione li disegna la riga in alto, la funzione per altre 7 volte avanza di 60 e ruota di 45. Triangolo con lato di 100 mm, 87 × 100 mm: la riga in alto e altre 2 chiamate. Entrambe le figure finiscono sulla partenza, il robot guarda in alto.
+
+### Trova l'errore
+
+Olya ha dimenticato il numero 45. Prima dell'avvio spenga e riaccenda la pulsantiera. È venuto fuori un quadrato di 6 × 6 cm, il robot lo ha percorso due volte. Perché? (Prima di questa coppia nel programma non c'era un Destra con numero. Destra senza numero ha ruotato di un quarto di giro (90), come dopo l'accensione.)
+
+Pulsantiera: riga in alto Avanti 60, Destra, Funzione × 7. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n060,crig,cfun.r007&fn=cfor,crig&s=l1047402&r=270-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un esagono con lato di 50 con la stessa funzione. Quali numeri e quale ripetizione? (Avanti 50, Destra 60, Funzione × 5, 87 × 100 mm.)
+
+Pulsantiera: riga in alto Avanti 50, Destra 60, Funzione × 5. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n050,crig.n060,cfun.r005&fn=cfor,crig&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+La stella della 2.3 con la stessa funzione. Partenza come nella 2.3: foglio A3, a 10 cm dal bordo sinistro e a 10 cm dal bordo superiore, guarda a destra. Stella 150 × 150 mm, si porta a casa.
+
+Pulsantiera: riga in alto Avanti 150, Destra 135, Funzione × 7. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n150,crig.n135,cfun.r007&fn=cfor,crig&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 6.3. Le cifre della memoria: 5 e 2
+
+**Disegniamo.** Le cifre 5 (che è anche la lettera S) e 2, strette, 5 × 10 cm. Ognuna sul suo foglio.
+
+### Obiettivi
+
+**Il bambino sa.** Mostra da dove la tessera senza numero nella riga in alto prende il numero; ottiene il 2 dal 5 scambiando tutti i Sinistra e i Destra.
+
+**Novità.**
+- La tessera senza numero nella riga in alto prende il numero lasciato dalla funzione.
+
+### Materiali
+
+Foglio con griglia da 1 cm, uno per bambino (la cifra si disegna nella cornice stretta 50 × 100), specchietto di almeno 10 cm.
+
+Tessere:
+- Avanti (4), Destra (2), Sinistra (2);
+- Funzione, × 2;
+- numero 50.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostri il 5 e il 2 uno accanto all'altro e lo specchietto. "Un programma disegna il 5. Scambiamo le rotazioni e verrà fuori il 2".
+2. Corpo, 3 min. Specchio a due a due: uno fa un movimento, l'altro lo ripete come un riflesso.
+3. Prevedi, 7 min. Disegnare il 5 sul foglio. Suggerimento in una riga: "Avanti ricorda 50". Ipotesi: quanto è lungo il tratto centrale?
+4. Robot, 20 min. 5. Poi scambiare tutti i Sinistra e i Destra, partenza nell'angolo in alto a sinistra: 2. Ognuno disegna il 5 o il 2 sul suo foglio, i ruoli girano. Poi "Trova l'errore".
+5. Mostra, 7 min. Lo specchietto in piedi sul bordo destro del 5: dentro si vede il 2. Nel quaderno: "Senza numero Avanti prende il numero lasciato dalla funzione".
+
+### Programma
+
+#### 5
+
+Partenza: angolo in alto a destra della cifra, guarda a sinistra.
+
+Pulsantiera: riga in alto Funzione × 2, Avanti, Destra, Avanti, Destra, Avanti. Riga in basso: Avanti 50, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=325-250-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 2
+
+Partenza: angolo in alto a sinistra della cifra, guarda a destra.
+
+Pulsantiera: riga in alto Funzione × 2, Avanti, Sinistra, Avanti, Sinistra, Avanti. Riga in basso: Avanti 50, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002,cfor,clef,cfor,clef,cfor&fn=cfor.n050,crig&s=l1047402&r=275-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+La funzione per due volte disegna 50 e ruota: il tratto in alto e la stanghetta in alto del 5. I tre Avanti senza numero nella riga in alto avanzano di 50 ciascuno: il tratto centrale, la stanghetta in basso, il tratto in basso. Cifra 50 × 100 mm. Il 5 finisce nell'angolo in basso a sinistra, il robot guarda a sinistra. Il 2 finisce nell'angolo in basso a destra, il robot guarda a destra. Il tratto centrale è di 5 cm.
+
+### Trova l'errore
+
+Vanya faceva il 2 e ha scambiato Sinistra e Destra solo nella riga in basso. È venuto fuori un quadrato di 5 × 5 cm. Cosa ha dimenticato? (Di scambiare le rotazioni anche nella riga in alto.) Partenza come nel 2.
+
+Pulsantiera: riga in alto Funzione × 2, Avanti, Destra, Avanti, Destra, Avanti. Riga in basso: Avanti 50, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n050,crig&s=l1047402&r=275-275-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Una S grande: nella funzione Avanti 100 invece di Avanti 50. Ipotesi: quanto verrà grande? (10 × 20 cm, il doppio. Un solo numero ha cambiato tutta la cifra.) Foglio A4.
+
+Pulsantiera: riga in alto Funzione × 2, Avanti, Destra, Avanti, Destra, Avanti. Riga in basso: Avanti 100, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002,cfor,crig,cfor,crig,cfor&fn=cfor.n100,clef&s=l1047402&r=350-200-270&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-6-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-6-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

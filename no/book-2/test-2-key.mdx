@@ -1,0 +1,80 @@
+---
+title: "Fasit til prøve 2"
+description: "Bok 2, svar til læreren."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-2-key.pdf)
+
+Til læreren. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+
+### Oppgave 1
+
+Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre. Fremover uten tall kjører 60, Høyre uten tall svinger 120. Trekant med side 60 mm, tegningen er 52 × 60 mm. Roboten står ved start og ser oppover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 2
+
+Før kallet: i begynnelsen av tannen, ser til høyre. Etter kallet: 40 mm lavere enn før kallet, ser til høyre. Etter det tredje kallet er roboten 120 mm under start og ser til høyre. En kam med tre tenner, 100 × 120 mm.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 3
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 100, Venstre, Fremover 50. Start: øvre venstre hjørne av rammen, roboten ser nedover. Alle Høyre ble til Venstre, og starten flyttet seg til et annet hjørne.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 4
+
+Det første feile paret er 2: der ligger Venstre, det skal være Høyre. Feilen er i retningen på svingen. Tverrstreken gikk ut av rammen til venstre, 100 mm, og den andre stolpen stikker 20 mm over rammen. Den rettede H-en ender på den høyre stolpen, roboten ser oppover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Slik vurderer du
+
+Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-2/appendix):
+
+- **selv**: løste riktig uten hint;
+- **med et hint**: løste riktig etter ett spørsmål fra læreren;
+- **med hjelp**: løste sammen med læreren.
+
+Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.

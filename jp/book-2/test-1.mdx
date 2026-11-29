@@ -1,0 +1,62 @@
+---
+title: "テスト1"
+description: "ブック2、第4章のあと。20分、ロボットなし。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-2/files/test-1.pdf)
+
+第4章のあと。20分、ロボットなし。シートの1マスは1 cm。
+
+名前 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ グループ \_\_\_\_\_\_ クラス \_\_\_\_\_\_ 日付 \_\_\_\_\_\_\_\_\_\_
+
+### 問題1. 図形を予測する
+
+コントローラー:上段 前進100、右、前進50、右、前進100。スタート：枠の左下の角、ロボットは上を向く。ロボットが描く図形をシートに描き、ゴールを矢印で示してください。
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ここに描く">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="12 × 12マスの枠とスタートのあるシート" />
+  </Frame>
+</Columns>
+
+### 問題2. 図形からプログラムを書く
+
+ロボットは枠の中に文字Tを描きました。スタート：下の中央の緑の点、ロボットは上を向く。空のコントローラーにプログラムを書いてください。各ペアは、上にコマンド、その下に数を書きます。
+
+<Columns cols={2}>
+  <Frame caption="ロボットが描いた図形">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="枠の中の文字T" />
+  </Frame>
+  <Frame caption="プログラムを書く">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="空のコントローラー：上段6ペア、下段5ペア" />
+  </Frame>
+</Columns>
+
+### 問題3. 最初のまちがったペアを見つける
+
+描きたかったのは文字J。コントローラー:上段 前進100、右、前進100、左、前進50。スタート：文字の右上の角、ロボットは下を向く。ロボットは別の図形を描きました。最初のまちがったペアはどれですか。代わりに何を置きますか。
+
+<Columns cols={3}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="描きたかった図形">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描いた図形">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![答えを書く行](../../images/book-2/tests/lines-2.svg)
+
+### 問題4. 関数にまとめる
+
+六角形が長く書かれています。前進50、右60を6回で、12ペアです。コントローラーの上段は6ペアしかなく、プログラムが入りません。短く書いてください。空のコントローラーにチップを書き入れます。各ペアは、上にコマンド、その下に数です。コントローラーの下段は関数です。
+
+![空のコントローラー：上段6ペア、下段5ペア](../../images/book-1/attachment4-empty-board.svg)

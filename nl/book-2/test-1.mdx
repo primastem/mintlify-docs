@@ -1,0 +1,62 @@
+---
+title: "Toets 1"
+description: "Boek 2, na hoofdstuk 4. 20 minuten, zonder robot."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/test-1.pdf)
+
+Na hoofdstuk 4. 20 minuten, zonder robot. Een vakje van het blad is 1 cm.
+
+Naam \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Groep \_\_\_\_\_\_ Klas \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
+
+### Opdracht 1. Voorspel de tekening
+
+Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 50, Rechts, Vooruit 100. Start: linkeronderhoek van het kader, de robot kijkt naar boven. Teken op het blad wat er komt en markeer de finish met een pijl.
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Teken hier">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Blad van 12 × 12 vakjes met kader en start" />
+  </Frame>
+</Columns>
+
+### Opdracht 2. Schrijf het programma bij de tekening
+
+De robot heeft de letter T in het kader getekend. Start: groene stip in het midden van de onderkant, de robot kijkt naar boven. Schrijf het programma op de lege bediening: in elk dubbel vakje staat het commando boven en het getal eronder.
+
+<Columns cols={2}>
+  <Frame caption="Wat de robot heeft getekend">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Letter T in het kader" />
+  </Frame>
+  <Frame caption="Schrijf het programma">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Lege bediening: bovenste rij 6 dubbele vakjes, onderste rij 5 dubbele vakjes" />
+  </Frame>
+</Columns>
+
+### Opdracht 3. Zoek het eerste foute dubbele vakje
+
+We wilden de letter J. Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 100, Links, Vooruit 50. Start: rechterbovenhoek van de letter, de robot kijkt naar beneden. De robot tekende iets anders. Welk dubbel vakje is het eerste foute? Wat leg je in plaats daarvan?
+
+<Columns cols={3}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dit wilden we">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot heeft getekend">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Regels voor het antwoord](../../images/book-2/tests/lines-2.svg)
+
+### Opdracht 4. Maak er een functie van
+
+De zeshoek is lang opgeschreven: Vooruit 50, Rechts 60, zes keer, dat zijn 12 dubbele vakjes. De bovenste rij van de bediening heeft maar 6 dubbele vakjes, het programma past niet. Schrijf het korter op: schrijf de kaartjes op de lege bediening. In elk dubbel vakje staat het commando boven en het getal eronder. De onderste rij van de bediening is de functie.
+
+![Lege bediening: bovenste rij 6 dubbele vakjes, onderste rij 5 dubbele vakjes](../../images/book-1/attachment4-empty-board.svg)

@@ -1,0 +1,80 @@
+---
+title: "テスト1の解答"
+description: "ブック2、先生用の答え。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-2/files/test-1-key.pdf)
+
+先生用。画像はシミュレーターで撮ったものです。コントローラー上のプログラムと、ロボットが描く図形です。リンクを開くと、同じプログラムが動きます。
+
+### 問題1
+
+コントローラー:上段 前進100、右、前進50、右、前進100。50 × 100 mmのアーチ、Mの半分の形になります。上に100、右に50、下に100。ゴールはスタートの50 mm右で、ロボットは下を向きます。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題2
+
+コントローラー:上段 前進100、左、前進50、後退100。スタートは下の中央、ロボットは上を向く。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題3
+
+最初のまちがったペアはペア4：左が置かれていますが、右が必要です。向きのまちがいです。修正したプログラム：上段 前進100、右、前進100、右、前進50。ゴールは文字の左側で、ロボットは上を向きます。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題4
+
+コントローラー:上段 関数 × 6。下段:前進50、右60。全部で3ペアです。12ペアではありません。六角形は87 × 100 mmで、3.3と同じです。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 評価のしかた
+
+各問題を3段階で評価します。[付録. コースマップと教材](/jp/book-2/appendix)の「子どもができること」の表と同じです。
+
+- **自分で**：ヒントなしで正しく解けた。
+- **ヒントありで**：先生の質問を1つしたあとで正しく解けた。
+- **手伝ってもらって**：先生と一緒に解いた。
+
+別のプログラムでも、正しければ正解にしてください。シミュレーターで確認してください。

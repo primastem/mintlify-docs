@@ -1,0 +1,62 @@
+---
+title: "Prueba 1"
+description: "Libro 2, después del capítulo 4. 20 minutos, sin robot."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/test-1.pdf)
+
+Después del capítulo 4. 20 minutos, sin robot. La celda de la hoja es de 1 cm.
+
+Nombre \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupo \_\_\_\_\_\_ Curso \_\_\_\_\_\_ Fecha \_\_\_\_\_\_\_\_\_\_
+
+### Tarea 1. Predice el dibujo
+
+Tablero: fila superior Adelante 100, Derecha, Adelante 50, Derecha, Adelante 100. Salida: esquina inferior izquierda del marco, el robot mira hacia arriba. Dibuja en la hoja lo que saldrá y marca la meta con una flecha.
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dibuja aquí">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Hoja de 12 × 12 celdas con marco y salida" />
+  </Frame>
+</Columns>
+
+### Tarea 2. Escribe el programa del dibujo
+
+El robot dibujó la letra T en el marco. Salida: punto verde en el centro del borde inferior, el robot mira hacia arriba. Escribe el programa en el tablero vacío: en cada pareja, el comando arriba y el número debajo.
+
+<Columns cols={2}>
+  <Frame caption="Lo que dibujó el robot">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Letra T en el marco" />
+  </Frame>
+  <Frame caption="Escribe el programa">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tablero vacío: fila superior 6 parejas, fila inferior 5 parejas" />
+  </Frame>
+</Columns>
+
+### Tarea 3. Encuentra la primera pareja incorrecta
+
+Queríamos la letra J. Tablero: fila superior Adelante 100, Derecha, Adelante 100, Izquierda, Adelante 50. Salida: esquina superior derecha de la letra, el robot mira hacia abajo. El robot dibujó otra cosa. ¿Qué pareja es la primera incorrecta? ¿Qué ficha va en su lugar?
+
+<Columns cols={3}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que queríamos">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujó el robot">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Líneas para la respuesta](../../images/book-2/tests/lines-2.svg)
+
+### Tarea 4. Reduce a una función
+
+El hexágono está escrito en forma larga: Adelante 50, Derecha 60 seis veces, son 12 parejas. En la fila superior del tablero caben solo 6 parejas, así que el programa no cabe. Escríbelo más corto: coloca las fichas en el tablero vacío. En cada pareja, el comando arriba y el número debajo. La fila inferior del tablero es la función.
+
+![Tablero vacío: fila superior 6 parejas, fila inferior 5 parejas](../../images/book-1/attachment4-empty-board.svg)

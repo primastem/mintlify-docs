@@ -1,0 +1,80 @@
+---
+title: "1 patikros darbo atsakymai"
+description: "2 knyga, atsakymai mokytojui."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-2/files/test-1-key.pdf)
+
+Mokytojui. Paveikslėliai padaryti simuliatoriuje: programa pulte ir tai, ką nupieš robotas. Nuoroda paleidžia tą pačią programą.
+
+### 1 uždavinys
+
+Pultas: viršutinė eilė Pirmyn 100, Dešinėn, Pirmyn 50, Dešinėn, Pirmyn 100. Išeis arka 50 × 100 mm, kaip pusė M: aukštyn 100, į dešinę 50, žemyn 100. Finišas 50 mm į dešinę nuo starto, robotas žiūri žemyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 2 uždavinys
+
+Pultas: viršutinė eilė Pirmyn 100, Kairėn, Pirmyn 50, Atgal 100. Startas apačios viduryje, robotas žiūri aukštyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 3 uždavinys
+
+Pirma neteisinga pora yra 4: padėta Kairėn, reikia Dešinėn. Neteisinga pasukimo pusė. Ištaisyta programa: viršutinė eilė Pirmyn 100, Dešinėn, Pirmyn 100, Dešinėn, Pirmyn 50. Finišas kairėje raidės pusėje, robotas žiūri aukštyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 4 uždavinys
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 50, Dešinėn 60. Iš viso 3 poros vietoje 12. Šešiakampis 87 × 100 mm, kaip 3.3.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Kaip vertinti
+
+Įvertinkite kiekvieną uždavinį trimis lygiais, kaip lentelėje „Vaikas moka“ puslapyje [Priedas. Kurso žemėlapis ir priemonės](/en-lt/book-2/appendix):
+
+- **pats**: išsprendė teisingai be užuominos;
+- **su užuomina**: išsprendė teisingai po vieno mokytojo klausimo;
+- **su pagalba**: sprendė kartu su mokytoju.
+
+Kitą programą taip pat įskaitykite, jei ji teisinga. Patikrinkite ją simuliatoriuje.
