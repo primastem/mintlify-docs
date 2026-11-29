@@ -13,3 +13,38 @@ footer .nav-logo,
 :focus-visible {
   outline: none !important;
 }
+
+/* Pictures in neighbouring table cells start at the top, so pictures side by
+   side line up (the theme centres cell content vertically). A picture next to
+   a text cell (book-1 command tables) keeps the theme default. */
+.mdx-content td:has(img):has(+ td img),
+.mdx-content td:has(img) + td:has(img) {
+  vertical-align: top;
+}
+
+/* Worksheet drawings (images/book-2) are dark lines on a transparent
+   background: give them white paper so they stay visible in dark mode. */
+.mdx-content img[src*="/images/book-2/"] {
+  background: #fff;
+}
+
+/* A table with only a header row is a paper strip of program cards
+   (ru/book-2/sheet-strip): square cells, dashed cut line around, a thick
+   fold line before every odd card, that is after each «Вправо». */
+.mdx-content table:not(:has(tbody)) {
+  width: auto !important;
+  min-width: 0 !important;
+  border-collapse: collapse;
+  border: 1px dashed #9aa5b1;
+}
+.mdx-content table:not(:has(tbody)) th {
+  width: 5rem;
+  height: 5rem;
+  padding: 0.25rem 0.5rem !important;
+  text-align: center !important;
+  vertical-align: middle;
+  border: none !important;
+}
+.mdx-content table:not(:has(tbody)) th:nth-child(odd):not(:first-child) {
+  border-left: 3px solid currentColor !important;
+}

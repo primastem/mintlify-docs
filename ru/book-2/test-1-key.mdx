@@ -1,0 +1,78 @@
+---
+title: "Ключ к проверочной работе 1"
+description: "Книга 2, ответы для учителя."
+---
+
+Для печати: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/files/book-2/test-1-key.pdf)
+
+Для учителя. Картинки сняты в симуляторе: программа на пульте и что нарисует робот. Ссылка запускает ту же программу.
+
+### Задача 1
+
+Пульт: верхний ряд Вперёд 100, Вправо, Вперёд 50, Вправо, Вперёд 100. Выйдет арка 50 × 100 мм, как половина M: вверх 100, вправо 50, вниз 100. Финиш на 50 мм правее старта, робот смотрит вниз.
+
+[Запустить в симуляторе](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Программа на пульте">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Что нарисует робот">
+    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Задача 2
+
+Пульт: верхний ряд Вперёд 100, Влево, Вперёд 50, Назад 100. Старт в середине низа, робот смотрит вверх.
+
+[Запустить в симуляторе](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Программа на пульте">
+    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Что нарисует робот">
+    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Задача 3
+
+Первая неверная пара 4: лежит Влево, нужно Вправо. Ошибка в стороне поворота. Починенная программа: верхний ряд Вперёд 100, Вправо, Вперёд 100, Вправо, Вперёд 50. Финиш на левой стороне буквы, робот смотрит вверх.
+
+[Запустить в симуляторе](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Программа на пульте">
+    <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Что нарисует робот">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Задача 4
+
+Пульт: верхний ряд Функция × 6. Нижний ряд: Вперёд 50, Вправо 60. Всего 3 пары вместо 12. Шестиугольник 87 × 100 мм, как в 3.3.
+
+[Запустить в симуляторе](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Программа на пульте">
+    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Что нарисует робот">
+    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Как оценить
+
+Оцените каждую задачу по трём уровням, как в сводной таблице «Ученик умеет» (приложение Книги 2, раздел 2):
+
+- **сам**: решил верно без подсказки;
+- **с подсказкой**: решил верно после одного вопроса учителя;
+- **с помощью**: решали вместе с учителем.
+
+Другую программу тоже засчитайте, если она верная. Проверьте её в симуляторе.
