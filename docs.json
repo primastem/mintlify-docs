@@ -31,7 +31,17 @@
             "pages": [
               "en/teachersguide",
               "en/logo",
-              "en/book-1/book-1",
+              {
+                "group": "Book 1",
+                "icon": "book",
+                "root": "en/book-1/book-1",
+                "pages": [
+                  "en/book-1/attachment-1",
+                  "en/book-1/attachment-2",
+                  "en/book-1/attachment-3",
+                  "en/book-1/attachment-4"
+                ]
+              },
               "en/mathdrawings",
               "en/cognitive",
               "en/resources"
@@ -75,7 +85,17 @@
             "pages": [
               "fr/teachersguide",
               "fr/logo",
-              "fr/book-1/book-1",
+              {
+                "group": "Livre 1",
+                "icon": "book",
+                "root": "fr/book-1/book-1",
+                "pages": [
+                  "fr/book-1/attachment-1",
+                  "fr/book-1/attachment-2",
+                  "fr/book-1/attachment-3",
+                  "fr/book-1/attachment-4"
+                ]
+              },
               "fr/mathdrawings",
               "fr/cognitive",
               "fr/resources"
@@ -119,7 +139,17 @@
             "pages": [
               "de/teachersguide",
               "de/logo",
-              "de/book-1/book-1",
+              {
+                "group": "Buch 1",
+                "icon": "book",
+                "root": "de/book-1/book-1",
+                "pages": [
+                  "de/book-1/attachment-1",
+                  "de/book-1/attachment-2",
+                  "de/book-1/attachment-3",
+                  "de/book-1/attachment-4"
+                ]
+              },
               "de/mathdrawings",
               "de/cognitive",
               "de/resources"
@@ -163,7 +193,17 @@
             "pages": [
               "es/teachersguide",
               "es/logo",
-              "es/book-1/book-1",
+              {
+                "group": "Libro 1",
+                "icon": "book",
+                "root": "es/book-1/book-1",
+                "pages": [
+                  "es/book-1/attachment-1",
+                  "es/book-1/attachment-2",
+                  "es/book-1/attachment-3",
+                  "es/book-1/attachment-4"
+                ]
+              },
               "es/mathdrawings",
               "es/cognitive",
               "es/resources"
@@ -207,7 +247,17 @@
             "pages": [
               "nl/teachersguide",
               "nl/logo",
-              "nl/book-1/book-1",
+              {
+                "group": "Boek 1",
+                "icon": "book",
+                "root": "nl/book-1/book-1",
+                "pages": [
+                  "nl/book-1/attachment-1",
+                  "nl/book-1/attachment-2",
+                  "nl/book-1/attachment-3",
+                  "nl/book-1/attachment-4"
+                ]
+              },
               "nl/mathdrawings",
               "nl/cognitive",
               "nl/resources"
@@ -251,7 +301,17 @@
             "pages": [
               "it/teachersguide",
               "it/logo",
-              "it/book-1/book-1",
+              {
+                "group": "Libro 1",
+                "icon": "book",
+                "root": "it/book-1/book-1",
+                "pages": [
+                  "it/book-1/attachment-1",
+                  "it/book-1/attachment-2",
+                  "it/book-1/attachment-3",
+                  "it/book-1/attachment-4"
+                ]
+              },
               "it/mathdrawings",
               "it/cognitive",
               "it/resources"
@@ -295,7 +355,17 @@
             "pages": [
               "no/teachersguide",
               "no/logo",
-              "no/book-1/book-1",
+              {
+                "group": "Bok 1",
+                "icon": "book",
+                "root": "no/book-1/book-1",
+                "pages": [
+                  "no/book-1/attachment-1",
+                  "no/book-1/attachment-2",
+                  "no/book-1/attachment-3",
+                  "no/book-1/attachment-4"
+                ]
+              },
               "no/mathdrawings",
               "no/cognitive",
               "no/resources"
@@ -339,7 +409,17 @@
             "pages": [
               "sv/teachersguide",
               "sv/logo",
-              "sv/book-1/book-1",
+              {
+                "group": "Bok 1",
+                "icon": "book",
+                "root": "sv/book-1/book-1",
+                "pages": [
+                  "sv/book-1/attachment-1",
+                  "sv/book-1/attachment-2",
+                  "sv/book-1/attachment-3",
+                  "sv/book-1/attachment-4"
+                ]
+              },
               "sv/mathdrawings",
               "sv/cognitive",
               "sv/resources"
@@ -383,7 +463,17 @@
             "pages": [
               "pl/teachersguide",
               "pl/logo",
-              "pl/book-1/book-1",
+              {
+                "group": "Książka 1",
+                "icon": "book",
+                "root": "pl/book-1/book-1",
+                "pages": [
+                  "pl/book-1/attachment-1",
+                  "pl/book-1/attachment-2",
+                  "pl/book-1/attachment-3",
+                  "pl/book-1/attachment-4"
+                ]
+              },
               "pl/mathdrawings",
               "pl/cognitive",
               "pl/resources"
@@ -427,7 +517,17 @@
             "pages": [
               "en-hr/teachersguide",
               "en-hr/logo",
-              "en-hr/book-1/book-1",
+              {
+                "group": "Knjiga 1",
+                "icon": "book",
+                "root": "en-hr/book-1/book-1",
+                "pages": [
+                  "en-hr/book-1/attachment-1",
+                  "en-hr/book-1/attachment-2",
+                  "en-hr/book-1/attachment-3",
+                  "en-hr/book-1/attachment-4"
+                ]
+              },
               "en-hr/mathdrawings",
               "en-hr/cognitive",
               "en-hr/resources"
@@ -471,7 +571,17 @@
             "pages": [
               "en-lt/teachersguide",
               "en-lt/logo",
-              "en-lt/book-1/book-1",
+              {
+                "group": "1 knyga",
+                "icon": "book",
+                "root": "en-lt/book-1/book-1",
+                "pages": [
+                  "en-lt/book-1/attachment-1",
+                  "en-lt/book-1/attachment-2",
+                  "en-lt/book-1/attachment-3",
+                  "en-lt/book-1/attachment-4"
+                ]
+              },
               "en-lt/mathdrawings",
               "en-lt/cognitive",
               "en-lt/resources"
@@ -515,7 +625,17 @@
             "pages": [
               "jp/teachersguide",
               "jp/logo",
-              "jp/book-1/book-1",
+              {
+                "group": "ブック1",
+                "icon": "book",
+                "root": "jp/book-1/book-1",
+                "pages": [
+                  "jp/book-1/attachment-1",
+                  "jp/book-1/attachment-2",
+                  "jp/book-1/attachment-3",
+                  "jp/book-1/attachment-4"
+                ]
+              },
               "jp/mathdrawings",
               "jp/cognitive",
               "jp/resources"
@@ -559,7 +679,17 @@
             "pages": [
               "ru/teachersguide",
               "ru/logo",
-              "ru/book-1/book-1",
+              {
+                "group": "Книга 1",
+                "icon": "book",
+                "root": "ru/book-1/book-1",
+                "pages": [
+                  "ru/book-1/attachment-1",
+                  "ru/book-1/attachment-2",
+                  "ru/book-1/attachment-3",
+                  "ru/book-1/attachment-4"
+                ]
+              },
               "ru/mathdrawings",
               "ru/cognitive",
               "ru/resources"
