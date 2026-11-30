@@ -1,0 +1,62 @@
+---
+title: "Answer key to test 1"
+description: "Book 3, answers for the teacher."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/test-1-key.pdf)
+
+For the teacher. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+
+### Task 1
+
+Hexagon 60, octagon 45, star with 5 points 144.
+
+### Task 2
+
+The angle of the shape is 120. The robot's turn and the angle of the shape add up to 180: 180 − 60 = 120.
+
+### Task 3
+
+Shorthand: `L90 FN ×7 [F150 B R30]`. The drawing is called a fan. The rays are 30° apart and there are 7 rays, so the angle between the first ray and the last ray is 180°.
+
+Board: top row Left 90, Function × 7. Bottom row: Forward 150, Backward, Right 30.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Task 4
+
+The program `FN ×18 [F30 R10]` draws a half circle. The robot turns 18 × 10 = 180 degrees.
+
+Board: top row Function × 18. Bottom row: Forward 30, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### How to grade
+
+Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-3/appendix):
+
+- **on their own**: solved it correctly without a hint;
+- **with a hint**: solved it correctly after one question from the teacher;
+- **with help**: solved it together with the teacher.
+
+Accept a different program too, if it is correct. Check it in the simulator.

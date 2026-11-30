@@ -1,0 +1,341 @@
+---
+title: "Chapter 3. Circles and arcs"
+description: "Book 3. Activities 3.1–3.3."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
+
+Chapter goal: two circles, a rainbow of three arcs, a leaf and a pinwheel.
+
+## Activity 3.1. A circle from small steps
+
+**We draw.** Two circles from one cross: a large one and a smaller one.
+
+### Goals
+
+**The child can.** Draws a circle as a polygon with small sides and compares the distance around the circle with the diameter.
+
+**New.**
+- The robot drives only straight, and the circle comes from many short sides.
+- The distance around a circle is a little more than three diameters.
+
+### Materials
+
+One A2 sheet per group, ruler.
+
+Tokens:
+- Function, repeats × 18, × 36;
+- Forward, Right;
+- numbers 10, 20, 30, 50;
+- for fast finishers: × 72, numbers 5, 15.
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished circle: “The robot drives only straight. Today it draws a circle.”
+2. Body, 3 min. Walk around a circle in small steps, and turn a little after each step. How many steps does it take to get back to the start?
+3. Predict, 7 min. A polygon with 36 sides: what is the turn? The side is 30, so the distance around the circle is 36 × 30 = 1080 mm. Guess: what will the diameter be?
+4. Robot, 20 min. The large circle. The Measurer measures the diameter. Then a smaller circle from the same cross. Own task: work out the distance around the smaller circle before the run.
+5. Show, 7 min. Divide the distance around each circle by its diameter. In the notebook: “The distance around a circle is a little more than three diameters.” For the teacher: children meet this number in middle school as π. We do not introduce the word π here.
+
+### Programs
+
+Start: A2 with the long side toward you, the cross 10 cm from the left edge and 19 cm from the bottom edge, the robot faces up.
+
+Both circles go to the right of the cross. The large circle rises 186 mm above the cross and goes 156 mm below it. Draw the second circle when the line of the first one is dry.
+
+#### Large circle
+
+Shorthand: `FN ×36 [F30 R10]`.
+
+Board: top row Function × 36. Bottom row: Forward 30, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n010&s=l1047402&r=129-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Smaller circle
+
+The start is the same.
+
+Shorthand: `FN ×18 [F50 R20]`.
+
+Board: top row Function × 18. Bottom row: Forward 50, Right 20.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n050,crig.n020&s=l1047402&r=158-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+The turn is 360 ÷ 36 = 10. The large circle is 343 mm in diameter, and the distance around it is 1080: 1080 ÷ 343 ≈ 3.1. The smaller circle is 284–288 mm, depending on how you hold the ruler, and the distance around it is 18 × 50 = 900: 900 ÷ 286 ≈ 3.1.
+
+### Find the error
+
+For the large circle, someone put Function × 36 in the top row and Forward 30, Right 20 in the bottom row. What came out? (36 × 20 = 720: the robot went around a smaller circle two times, 170 × 173 mm.)
+
+Board: top row Function × 36. Bottom row: Forward 30, Right 20.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n020&s=l1047402&r=215-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A circle of 72 steps: Function × 72 in the top row, Forward 15, Right 5 in the bottom row. Is it bigger than the large circle, smaller or the same? Check it in the simulator or on the back of the sheet. (The same: 72 × 15 = 1080, the diameter is 344 mm. The steps are smaller, so the circle is smoother.)
+
+Board: top row Function × 72. Bottom row: Forward 15, Right 5.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r072&fn=cfor.n015,crig.n005&s=l1047402&r=128-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 3.2. Arcs and a rainbow
+
+**We draw.** A rainbow of three arcs with a shared center on an A2 sheet.
+
+### Goals
+
+**The child can.** Gets an arc of the needed part of a circle with the number of repeats.
+
+**New.**
+- An arc is part of the repeats of a circle: half of the repeats gives a half circle.
+
+### Materials
+
+One A2 sheet per group, ruler, colored pencils.
+
+Tokens:
+- Function, repeat × 18;
+- Forward, Right (two);
+- numbers 5, 10, 20, 30, 40;
+- for fast finishers: number 15.
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished rainbow: “Today we draw a rainbow of three arcs.”
+2. Body, 3 min. Walk half a circle in small steps. Where do you face at the end?
+3. Predict, 7 min. A whole circle is 36 repeats. How many repeats for a half? For a quarter? How many degrees does the robot turn? Guess: how wide will the middle arc be? Hint: the diameter of the large circle from 3.1.
+4. Robot, 20 min. The middle arc, then the small and the large arc. Before each arc, the Measurer puts the cross by the markings.
+5. Show, 7 min. In the notebook: “Half a circle is half of the repeats and a turn of 180°.” Color the rainbow. It goes to the exhibition.
+
+### Programs
+
+Markings: A2 with the long side toward you, a pencil line 8 cm from the bottom edge, and a center mark on it in the middle of the sheet. The crosses of all arcs are on this line, to the left of the center. Neighboring arcs are 57 mm apart.
+
+#### Middle arc
+
+Start: the cross 172 mm to the left of the center, the robot faces up.
+
+Shorthand: `R5 FN ×18 [F30 R10]`.
+
+Board: top row Right 5, Function × 18. Bottom row: Forward 30, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=128-386-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Small arc
+
+The top row is the same as for the middle arc. Start: the cross 115 mm to the left of the center, the robot faces up.
+
+Board: top row Right 5, Function × 18. Bottom row: Forward 20, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Large arc
+
+The top row is the same as for the middle arc. Start: the cross 230 mm to the left of the center, the robot faces up.
+
+Board: top row Right 5, Function × 18. Bottom row: Forward 40, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+Half a circle is 18 repeats, the turn is 18 × 10 = 180. A quarter is 9 repeats, 90. The arcs are 229, 344 and 459 mm wide and 115, 172 and 229 mm high. The large arc would not fit on A3 (420 mm), so the rainbow is on A2. Right 5 at the beginning puts both ends of the arc on one line. After the arc, the robot faces almost down.
+
+### Find the error
+
+Someone built the middle arc without Right 5: Function × 18 in the top row, Forward 30, Right 10 in the bottom row. What came out? (The right end of the arc came out 30 mm higher than the left end, and the arc is crooked.)
+
+Board: top row Function × 18. Bottom row: Forward 30, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A fourth arc inside the rainbow, with side 15. Where do you put the cross? Right 5, Function × 18 in the top row, Forward 15, Right 10 in the bottom row. (The arc is 172 mm wide, the cross is 86 mm to the left of the center.)
+
+Board: top row Right 5, Function × 18. Bottom row: Forward 15, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 3.3. A leaf and a pinwheel from arcs
+
+**We draw.** A leaf in 2 presses of ▶ and a pinwheel of 8 arcs in 8 presses.
+
+### Goals
+
+**The child can.** Uses a new press of ▶ as a repeat of the whole program.
+
+**New.**
+- ▶ again is a repeat that the Operator makes: the robot draws the same program from the place where it stands.
+- Between presses of one program, do not switch the board off and do not touch the robot.
+
+### Materials
+
+One A3 sheet per group, one more for fast finishers.
+
+Tokens:
+- Function, repeat × 9;
+- Forward, Right (two);
+- numbers 10, 20, 90, 135;
+- for fast finishers: number 180.
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished pinwheel: “Today we make one drawing in eight presses.”
+2. Body, 3 min. Walk an arc of a quarter circle, turn at the tip, and walk the arc back.
+3. Predict, 7 min. One press: an arc of 90° and a turn of 90. How far did the robot turn in one press? In two? Draw the leaf in pencil. Guess: after how many presses does the pinwheel close, with Right 135 at the end?
+4. Robot, 20 min. The leaf: ▶ two times. Then the pinwheel: ▶ eight times. The group takes turns to press ▶. In a group of four, each child presses two times. Press when the robot has finished and the board has played its tune. If the groups run out of time, only the fast finishers draw the pinwheel, and the others draw the leaf.
+5. Show, 7 min. In the notebook: “▶ again is a repeat that I make myself.” The pinwheels go to the exhibition.
+
+### Programs
+
+Both drawings are on one A3 sheet with the long side toward you. Before the pinwheel, switch the board off and on, as before any new program. In the simulator, press ▶ the same number of times.
+
+#### Leaf
+
+Start: 6 cm from the left edge and 5 cm from the bottom edge, the robot faces up. ▶ two times.
+
+Shorthand: `FN ×9 R90 [F20 R10]`.
+
+Board: top row Function × 9, Right 90. Bottom row: Forward 20, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pinwheel
+
+The bottom row is the same as for the leaf. Start: 26 cm from the left edge and 5 cm from the bottom edge, the robot faces up. ▶ eight times.
+
+Shorthand: `FN ×9 R135 [F20 R10]`.
+
+Board: top row Function × 9, Right 135. Bottom row: Forward 20, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+In one press, the robot turns 90 + 90 = 180, and in two presses 360: the leaf closed, 104 × 124 mm. In the pinwheel, one press turns 90 + 135 = 225. 8 × 225 = 1800, which is five turns: the pinwheel closed on the eighth press, 168 × 168 mm.
+
+### Find the error
+
+Someone ran the pinwheel eight times, but Right 90 was still at the end of the top row. (This is the leaf program: all eight presses draw the same leaf on top of the first one.)
+
+### For fast finishers
+
+Which turn do you put at the end instead of 135, so that the shape closes in 4 presses? Hint: 4 × (90 + turn) divides by 360. Start in the middle of a new A3 sheet, 3 cm from the bottom edge. (Right 180: 4 × 270 = 1080, three turns. You get a star of four arcs, 229 × 229 mm, and it rises 229 mm above the cross. Function × 9, Right 180 in the top row, Forward 20, Right 10 in the bottom row. With Right 90 the sum also divides by 360, but this is the leaf, and it closed already on the second press. Right 360 gives a circle of 229 × 229 mm. It goes below and to the right of the cross and does not fit from this start: we look at it in the simulator.)
+
+Board: top row Function × 9, Right 180. Bottom row: Forward 20, Right 10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

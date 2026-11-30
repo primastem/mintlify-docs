@@ -1,0 +1,230 @@
+---
+title: "Chapter 5. Slanted letters"
+description: "Book 3. Activities 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
+
+Chapter goal: the letters V and W, X, and a flock of large and small Vs.
+
+## Activity 5.1. The slanted line: V and W
+
+**We draw.** The letter V, then W from two Vs. If you do 7.3, both letters go into the class poster.
+
+### Goals
+
+**The child can.** Explains why a slanted line is longer than its height. Finds the turn as 180 − angle.
+
+**New.**
+- A slanted 100 mm leg rises only 87 mm.
+- The robot's turn = 180 − the angle between the lines in the drawing.
+
+### Materials
+
+1 cm grid sheet with a 100 × 87 frame for V, an A3 sheet for W, protractor, ruler.
+
+Tokens:
+- Forward (2), Left (2);
+- numbers 30, 100 (2), 120;
+- for “Find the error” and fast finishers: Right (2), number 60.
+
+### For printing
+
+- [1 cm grid sheet with frames](/en/book-3/sheet-blank-1cm).
+
+### Lesson steps
+
+1. Opening, 5 min. The teacher shows V and W: “Today we draw this”.
+2. Body, 3 min. Walk across the classroom from one corner to the other: straight across, and along the walls. Which way is shorter?
+3. Predict, 7 min. On the grid sheet, use the protractor to draw a 10 cm leg at 30° to the vertical, and measure its height. The angle between the legs of V is 60°: what is the turn at the bottom? Guess.
+4. Robot, 20 min. V from the program, on the grid sheet. Own task: W on A3. Before the first run, draw a second cross 10 cm to the right of the first one, with the arrow also pointing down. V ends exactly on the second cross. Do not move the robot to a new place: turn it on the spot so that its nose points down, and run the same program. You do not have to switch the board off between runs: all the numbers are in the program.
+5. Show, 7 min. In the notebook: “A slanted line is longer than its height. Turn = 180 − angle”. Sheets on the floor.
+
+### Programs
+
+#### V
+
+Start: the cross in the top-left corner of the frame, the robot faces down.
+
+Shorthand: `L30 F100 L120 F100`.
+
+Board: top row Left 30, Forward 100, Left 120, Forward 100.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, second run
+
+The same program. Start: the second cross, the robot faces down.
+
+Board: top row Left 30, Forward 100, Left 120, Forward 100.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W after two runs">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+V is 100 × 87 mm: the legs are 100 each, the height is 87. The angle between the legs is 60°, the turn is 180 − 60 = 120. W from two Vs is 200 × 87 mm.
+
+### Find the error
+
+At the bottom, someone put Left 60, the same as the angle in the drawing. What came out? (The second leg lies flat along the bottom, the drawing is 150 × 87 mm.)
+
+Board: top row Left 30, Forward 100, Left 60, Forward 100.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+V upside down: the roof of a house. Start: the cross in the bottom-left corner of the frame, the robot faces up. The top row has Right 30, Forward 100, Right 120, Forward 100. (100 × 87 mm.)
+
+Board: top row Right 30, Forward 100, Right 120, Forward 100.
+
+[Run in the simulator](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 5.2. X and a letter half the size
+
+**We draw.** The letter X, and a flock of birds from large and small Vs on an A3 sheet. If you do 7.3, the letters go into the class poster.
+
+### Goals
+
+**The child can.** Scales a program: divides the lengths by two and keeps the angles.
+
+**New.**
+- A token without a number repeats a number that is already in this program.
+- When you make a drawing smaller, the lengths get smaller and the angles stay the same.
+
+### Materials
+
+1 cm grid sheet, A3 sheet, protractor, ruler.
+
+Tokens:
+- Forward (2), Backward (2), Left (2), Right (2);
+- numbers 30, 50, 100 (2), 120;
+- for “Find the error”: numbers 15, 60.
+
+### For printing
+
+- [1 cm grid sheet with frames](/en/book-3/sheet-blank-1cm).
+
+### Lesson steps
+
+1. Opening, 5 min. The teacher shows X and a flock of large and small Vs: “Today we draw this”.
+2. Body, 3 min. A tall child and a short child show a V with their arms. Their arms are not the same length. And the angle between the arms?
+3. Predict, 7 min. X: where is the robot after Backward 50? After Backward without a number? A small V in a 50 × 43 frame: which numbers do you change? Guess: do the angles also get half as big?
+4. Robot, 20 min. X on the grid sheet. Then the flock on A3: a small V, next to it a large V from the program in 5.1, then more Vs, large and small. Each V has its own cross, with the arrow down. Own task: put the protractor on a large V and on a small V, and compare the angles.
+5. Show, 7 min. In the notebook: “When you make a drawing smaller, the lengths get smaller and the angles stay the same”. The flocks go to the exhibition.
+
+### Programs
+
+#### X
+
+Start: the cross in the bottom-left corner of the frame, the robot faces up.
+
+Shorthand: `R30 F100 B50 R120 B F`.
+
+Board: top row Right 30, Forward 100, Backward 50, Right 120, Backward, Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Small V
+
+Start: the cross in the top-left corner of the frame, the robot faces down.
+
+Shorthand: `L30 F50 L120 F`.
+
+Board: top row Left 30, Forward 50, Left 120, Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+X is 50 × 87 mm. Backward 50 takes the robot back to the center. Backward without a number drives the same 50 to the top-left corner. Forward without a number drives the same 100 and draws the second line. X is half as wide as V: 50 × 87 against 100 × 87. The small V is 50 × 43 mm: 100 became 50, the angles 30 and 120 stayed the same. Both Vs have an angle of 60° between the legs. So the birds in the flock look alike, and the large ones are just twice as wide.
+
+### Find the error
+
+Someone also halved the angles: `L15 F50 L60 F`. What came out? (The V fell apart: the left leg is almost vertical, the right leg goes off almost horizontally. The drawing is 61 × 61 mm instead of 50 × 43.)
+
+Board: top row Left 15, Forward 50, Left 60, Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A small W from two small Vs: the second cross is 5 cm to the right of the first one, with the arrow down. The small V ends on it. Turn the robot on the spot so that its nose points down, and run the same program. (100 × 43 mm.)
+
+Board: top row Left 30, Forward 50, Left 120, Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W after two runs">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

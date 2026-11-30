@@ -1,0 +1,199 @@
+---
+title: "Teaching guide. Book 3"
+description: "The robot draws with a marker: polygons, stars, circles, spirals and slanted letters. For children aged 9–12."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
+
+## About the book
+
+The book is for children aged 9–12 (US: grades 4–6; England: Years 5–7; France: cycle 3 and the start of cycle 4; Switzerland: the end of Zyklus 2 and Zyklus 3). It has 24 activities of 45 minutes, plus 2 activities for the tests and 2 spare ones, 28 in total. A short course of 15 activities is in [Appendix. Course map and materials](/en/book-3/appendix).
+
+Book 2 taught children to draw with the robot and to think in lengths. Book 3 teaches them to think in angles and variables.
+
+The book does not need Book 2, but it takes some techniques from it: the start with an arrow, Backward instead of an extra line, the function contract. A class after Book 2 skips 0.1 and 0.2 and starts with 0.3. A class without Book 2 does all of chapter 0. If the children did not do Book 1 either, start with activity 0.0 from Book 2 (20 minutes). It is on the page [Chapter 0. Bridge: the robot takes a marker](/en/book-2/chapter-0).
+
+### Contents
+
+| Chapter | What children draw |
+|---|---|
+| [Chapter 0. The function and shorthand](/en/book-3/chapter-0) | a square and a hedgehog, the letters F and H, a star or a letter from another group's shorthand |
+| [Chapter 1. Degrees](/en/book-3/chapter-1) | a clock face with 12 rays, a fan with 7 rays |
+| [Chapter 2. Polygons and stars](/en/book-3/chapter-2) | a row of polygons, a honeycomb, stars, a mobile |
+| [Chapter 3. Circles and arcs](/en/book-3/chapter-3) | two circles, a rainbow of three arcs, a leaf and a pinwheel |
+| [Test 1](/en/book-3/test-1) | no robot, 25 minutes |
+| [Chapter 4. Memory and arithmetic](/en/book-3/chapter-4) | square and triangular snails, a star spiral, two spirals and a growth table, nested squares |
+| [Chapter 5. Slanted letters](/en/book-3/chapter-5) | V, W, X, a flock of large and small Vs |
+| [Chapter 6. Chance and infinity](/en/book-3/chapter-6) | a class chart, a spiral on A2 |
+| [Chapter 7. Projects](/en/book-3/chapter-7) | a house and the class street, a glued cube, a poster of letters, a notebook page |
+| [Test 2](/en/book-3/test-2) | no robot, 25 minutes |
+
+The course map and what the child can do after each activity are in [Appendix. Course map and materials](/en/book-3/appendix). The appendix also has the materials, the tokens, the shorthand, the glossary and the list of worksheets. Each sheet has its own page and its own PDF.
+
+### What the child learns
+
+By the end of the book, the child:
+- measures an angle with a protractor and knows that 1° is 1/360 of a turn;
+- writes a program for a regular polygon and for a star and works out the turn as 360 ÷ n;
+- tells the robot's turn from the angle of the shape and knows that they add up to 180;
+- finds the side of a shape from its perimeter;
+- draws a circle and an arc from small steps;
+- keeps the memory table of the board and predicts how arithmetic changes the length;
+- compares growth by the rules “add” and “double”;
+- draws the slanted letters V, W, X and explains why a slanted line is longer than its height;
+- runs an experiment with a random step and draws a conclusion from the count;
+- writes a program in shorthand, and then as text in Logo and Python.
+
+## Before the first lesson
+
+Do this the day before the first activity.
+
+1. **Charge** the robots and the boards. One hour of charging is enough for one or two lessons.
+2. **Calibrate** each robot. Put the Calibration token without a number on the board and press ▶. This takes about 2 minutes. Do not touch the robot for the first half minute. To correct the turns, follow the page [Device & setup](/en/usermanual), section “Robot calibration”. In this book, the stars, the circles and the gap of the heptagon depend on calibration. Repeat calibration once a month and before chapter 2.
+3. **Check 150 mm.** Put the Default Step token without a number on the board and press ▶: the default step is 150 mm again. Switch the board off and on. Put one Forward token without a number on the board and run the robot on a sheet. The line must be 150 mm long.
+4. **Lay out the sheets.** For each group: A4, A3 and A2 sheets for the first activities, tape, the worksheets by activity number. One protractor and one 30 cm ruler for two children. The appendix says how many sheets you need, in the section “Materials for the course”. The worksheets are listed there too, in the section “Worksheets and tests”.
+5. **Open the simulator** simulator.primastem.com on the whiteboard or on your computer. The “Run in the simulator” link under each program opens it already built, and the robot starts at once. Go through the links of the first activity.
+
+The check from step 3 in the simulator:
+
+Board: top row Forward.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor&s=l1047602&r=350-450-0&run)
+
+The first activity: a class without Book 2 starts with 0.1, and a class after Book 2 starts with 0.3.
+
+## What the kit can do
+
+The robot carries a marker and draws on paper. Children build the program with tokens on the board: the top row has 6 pairs, the bottom row (Function) has 5 pairs. A pair holds one command and no more than one value: a number, a repeat or arithmetic.
+
+The robot can:
+- drive forward and backward a set number of millimeters and turn a set number of degrees;
+- repeat the Function the needed number of times;
+- remember the last number of each command until you switch off the board, and change it with arithmetic: add, subtract, multiply, divide. The board counts from −5000 to 5000, in whole numbers only. If the answer goes outside these limits, the cell blinks red and the number stays the same;
+- call the Function from inside the Function. Then the robot draws until the Operator presses ▶;
+- make a random step of one 150 mm cell.
+
+The robot cannot do the following, and the book takes this into account:
+- lift the marker. To move without drawing, you can only move the robot by hand between programs;
+- check conditions. A person checks the condition: the Operator presses ▶ when the robot reaches the edge of the sheet. The teacher shows “if the robot could check” with a decision tree on the whiteboard (6.2);
+- store more than one function;
+- draw an arc with one command. A circle is a polygon with small sides.
+
+All programs in the book use one kit. The book does not use blank tokens. The tokens for each activity are listed in [Appendix. Course map and materials](/en/book-3/appendix), in the section “Number, repeat and arithmetic tokens by activity”.
+
+### A token without a number and the board's memory
+
+- **Chapters 0–3.** A token without a number works as in Book 1: Forward and Backward drive 150 mm, Left and Right turn a quarter turn.
+- **Chapter 4** is about the board's memory. Each command remembers its last number, and arithmetic changes it. In 4.1, children learn why you switch off the board after each program.
+- **Chapters 5–7.** A token without a number repeats a number that is already in this program: X, the small V, the house. If the program has no number for this command, Forward and Backward drive 150 mm, Left and Right turn a quarter, Pause waits 1 s.
+- **Switch off the board after each program.** This is one step in the section “One run and classroom routine”, and the activities do not repeat it. There are two exceptions.
+  - Several presses of ▶ in a row (3.3 and 4.4). Do not switch off the board and do not touch the robot.
+  - The same program from a new cross: W from two Vs (5.1, 5.2, 7.3), the walks of 6.1, the squares of the cube net in 7.2. The program does not change the memory, so you can leave the board on. Between runs, move or turn the robot by hand.
+- **The default step** set by the Default Step token stays in the board even after you switch it off. So check it before the course.
+
+## How the class works
+
+Groups of 3–4 children per kit. After each run, the roles move on:
+- The Programmer places the tokens and reads the program aloud. From 0.3, the Programmer also writes it in shorthand.
+- The Checker follows the prediction with a finger and says “stop”.
+- The Operator switches on the board, puts the robot on the start and presses ▶. In 6.2, the Operator stops the endless program.
+- The Measurer measures with a ruler and a protractor and keeps the memory table.
+
+**If there are few kits** (4 per class) or only one place for the robot. Half of the class works on paper (memory table, 360 ÷ n calculations, trace sheet) or in the simulator on tablets, and half works with the robots. After 10 minutes, they swap. This book has more paper work than Book 2, so it is easy to keep half of the class busy without the robot.
+
+**The simulator** in Book 3 works on equal terms with the robot. It has none of the robot's inaccuracy, so the gap of the heptagon (2.1) and the growth of doubling (4.3) show at once. The rule: first the prediction on paper, then the simulator or the robot.
+
+### Activity template
+
+All activities follow one template, 45 minutes.
+
+| Step | Min | What children do |
+|---|---|---|
+| Opening | 5 | sheets and kits; the teacher shows the finished drawing: “today we draw this” |
+| Body | 3 | optional: children play robot |
+| Predict | 7 | a pencil drawing on the grid sheet, a guess |
+| Robot | 20 | run, comparison, own task for the same group |
+| Show | 7 | the rule in one sentence in the notebook, sheets on the floor, the drawing goes home or to the exhibition |
+| Tidy-up | 3 | boards off, tokens in the box |
+
+The lesson steps of each activity cover the first five steps. Tidy-up is always the same.
+
+**Guess.** Before ▶, each child in the group shows with fingers or writes on a slip of paper: how many rays, what angle, where the finish is. A guess within 1 cm earns a point.
+
+### How to read an activity
+
+- The order in each activity: we draw, goals (“The child can” and “New”), materials and tokens, sheets for printing, lesson steps (five steps with minutes), programs, answer, “Find the error”, “For fast finishers”.
+- Each program has a “Board” line: which tokens lie in the top row from left to right and in the bottom row. The Function token runs the bottom row.
+- “Forward 100” means the Forward token and the 100 token in one pair. “Function × 4” means the Function token and the repeat token 4.
+- From activity 0.3, many programs have a “Shorthand” line with the program in shorthand, for example `FN ×4 [F100 R]`. From chapter 4, it has arithmetic: `F+10` means “add 10 to the last number and drive”.
+- Start: a cross with an arrow for where the robot faces. The text says where to put the start on the sheet.
+- Most programs have two pictures from the simulator: the board with the tokens and what the robot draws.
+- The “Run in the simulator” link is for the teacher. The program in the simulator is already built and starts on its own. It is easy to show on the whiteboard in the “Opening” step.
+- “Find the error”: a program with one wrong token. Children look for it before the run. The answer is in parentheses.
+- If you run one program several times, the activity says so.
+
+### Shorthand
+
+From activity 0.3, children write programs with letters: `F100 R90`, `FN ×4 [F100 R]`. We chose these letters on purpose: Logo (`fd`, `rt`) and Python turtle (`forward`, `right`) have the same commands. In 7.4, children turn the programs into text. The table of signs is in activity 0.3 and in [Appendix. Course map and materials](/en/book-3/appendix), in the section “Shorthand”.
+
+## One run and classroom routine
+
+The activities do not repeat this section. They refer to it.
+
+**Where the robot draws.** Each group has its own place: two desks pushed together (about 120 × 120 cm) or a place on the floor, one meter from the neighbors. Put the sheet away from the table edge and tape its corners. Put books along the table edge on the drawing side: the robot does not see the edge and drives off it. The body of the robot (120 mm) can go past the edge of the sheet, and the paper does not stop it. But the table must go on past the edge of the sheet.
+
+**Switching on.** Switch on the robot first, then the board. The robot is ready when its eyes blink. When you switch on the board, it flashes blue, then the top row lights up white, then the board reads the tokens. Switch on at the start of the “Robot” step, not earlier: after 15 minutes without use, the robot and the board switch off on their own. If the robot or the board goes off in the middle of the lesson, switch it on again. This is not a fault. The bottom row lights up only when there is a Function token in the top row. Without it, the board does not read the bottom row.
+
+**Start on the sheet.** Draw a cross in pencil, with 15 cm arms, and an arrow for where the robot faces. Put the robot so that the marker is over the center of the cross, the arms stick out equally from under the body, and the nose points along the arrow. Do not put the robot on a fresh line.
+
+**Run.**
+1. The Programmer places the tokens and reads each pair aloud.
+2. Everyone makes a guess.
+3. The Operator takes the cap off, presses ▶ and keeps a hand near the button.
+4. While the robot drives, the Programmer names the pair that flashes on the board, and the Checker follows the prediction with a finger.
+5. The robot says that it has finished, and the board plays a short tune. The Operator puts the cap on and switches off the board.
+6. The group compares the sheet with the prediction, and the roles move on.
+
+**The robot goes the wrong way.** Do not grab it. The Operator presses ▶: the robot stops, and the tokens stay. If the table edge is less than a palm away, the Operator lifts the robot by its body straight up, so that the marker does not drag. The group looks for the first wrong pair and changes one token. Switch the board off and on, and put the robot back on the start.
+
+Is a turn or a length wrong, but the tokens are right? Then nobody switched off the board after the last program.
+
+**Quiet signal.** The teacher raises a hand: hands on knees, do not touch the tokens. A robot that is already driving finishes on its own.
+
+**End of the activity.** 3 minutes before the end: cap on the marker, board and robot off, tokens in the box. Children lay the sheets on the floor with the drawing up and write the group number in pencil on the back. The child on duty puts the kits on charge. Keep phones away from the kits: near phones, the link between the robot and the board can drop.
+
+**A group finishes early.** “For fast finishers” in the activity, a reverse task for the neighbors (here is a drawing, write the program), the same shape half the size.
+
+**A group cannot start.** The teacher places the first two pairs, and the group completes the program. Or the group first lays out the program on the [Paper board](/en/book-2/sheet-paper-board) from Book 2.
+
+### Before each activity
+
+- Go through the programs of the activity in the simulator with the links.
+- Print the worksheets for the activity number. They are listed in the “For printing” section of the activity and in the appendix.
+- Put the tokens from the “Tokens” list in the materials of the activity on each kit.
+
+### Common mistakes children make
+
+- They mix up the robot's turn and the angle of the shape: for a triangle, they put 60. Activity 2.2 starts with this mistake.
+- For a heptagon, they put a turn of 50 and are surprised that the shape does not close: 7 × 50 = 350 (2.1).
+- They forget that arithmetic changes the memory: in `F100 F+20 F`, the last `F` without a number already drives 120 (chapter 4). The trace sheet helps.
+- They change the angles when they make a letter smaller (5.2).
+- They switch off the board between presses of ▶ in one program, and the nested squares come out the same (4.4).
+- They move the robot between presses, and the leaf or the pinwheel does not line up (3.3).
+- They press ▶ a second time while the robot drives. The second press stops the program.
+
+### Fast finishers and slower children
+
+**For fast finishers.** “For fast finishers” in the activity, a reverse task, the same shape with fewer pairs, “Find the error” for the neighbors. In 4.3, ask the question “at which step” for 20 steps instead of 10.
+
+**For slower children.** The teacher gives the 360 ÷ n table half filled in. The paper board with cards and a calculator help in chapters 2 and 4, if the goal of the activity is not the calculation.
+
+## Assessment
+
+Each activity has one “The child can” line and three levels: with help, with a hint, on their own. The lines of all activities are in one table in [Appendix. Course map and materials](/en/book-3/appendix). There are two tests without the robot: [Test 1](/en/book-3/test-1) after chapter 3 and [Test 2](/en/book-3/test-2) at the end of the course. The book gives no points or marks.
+
+## Safety
+
+The marker has a cap, the tokens are small. The robot drives on the table: put books along the table edge or work on the floor. Only the Operator stops the endless program (6.2), with the ▶ button. Do not catch a moving robot with your hands.

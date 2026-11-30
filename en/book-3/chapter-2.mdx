@@ -1,0 +1,604 @@
+---
+title: "Chapter 2. Polygons and stars"
+description: "Book 3. Activities 2.1–2.4."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
+
+## Activity 2.1. A family of polygons
+
+**We draw.** A row of regular polygons, from a triangle to a dodecagon. We lay the sheets out on the floor.
+
+### Goals
+
+**The child can.** Writes the program of a regular polygon with two pairs in the function and finds the turn as 360 ÷ n.
+
+**New.**
+- The robot goes around the shape and turns exactly one full turn. This is why the turn = 360 ÷ number of sides.
+- If 360 does not divide by the number of sides, the shape does not close.
+
+### Materials
+
+One A3 sheet per shape, a table “sides, side, turn, repeats”.
+
+Tokens:
+- Function;
+- repeats × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Forward, Right;
+- numbers 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- for “Find the error” and “For fast finishers”: × 7, × 10, × 18, numbers 20, 36.
+
+### For printing
+
+- [Polygon table](/en/book-3/table-polygons).
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished triangle, square and dodecagon: “Today we draw the whole family”. The teacher gives each group two shapes from the table, so that none of the seven is left out. If there are fewer than four groups, one group gets three.
+2. Body, 3 min. Walk a triangle on the floor, then a square. How many times did we turn? How many degrees in total?
+3. Predict, 7 min. The side is already in the table. Write in the turn and the number of repeats for your shapes, and draw the shapes in pencil. Guess: where will the robot face at the end?
+4. Robot, 20 min. Each group draws its two shapes. The Measurer checks if the robot came back to the cross.
+5. Show, 7 min. Sheets on the floor in a row, from 3 sides to 12. In the notebook: “Turn = 360 ÷ number of sides”.
+
+### Programs
+
+All shapes from one start: A3 with the long side toward you, the cross 10 cm from the left edge and 10 cm from the bottom edge, the robot faces up.
+
+#### Nonagon
+
+Shorthand: `FN ×9 [F50 R40]`.
+
+Board: top row Function × 9. Bottom row: Forward 50, Right 40.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triangle
+
+Board: top row Function × 3. Bottom row: Forward 150, Right 120.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Square
+
+Board: top row Function × 4. Bottom row: Forward 100, Right 90.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentagon
+
+Board: top row Function × 5. Bottom row: Forward 120, Right 72.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hexagon
+
+Board: top row Function × 6. Bottom row: Forward 100, Right 60.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Octagon
+
+Board: top row Function × 8. Bottom row: Forward 60, Right 45.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodecagon
+
+Board: top row Function × 12. Bottom row: Forward 50, Right 30.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+Turn: triangle 120, square 90, pentagon 72, hexagon 60, octagon 45, nonagon 40, dodecagon 30. The number of repeats equals the number of sides. At the end, the robot stands on the cross and faces up, as at the start: it turned 360.
+
+### Find the error
+
+A heptagon was built like this: in the top row Function × 7, in the bottom row Forward 100, Right 50. (The shape did not close: 7 × 50 = 350, the robot turned 10° short. The finish is 20 mm from the cross. A heptagon has no whole-number turn: 360 ÷ 7 = 51.4…)
+
+Board: top row Function × 7. Bottom row: Forward 100, Right 50.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A polygon with 10 or 18 sides. First build it in the simulator and check if it fits on A3 from the same start.
+
+(10 sides: in the top row Function × 10, in the bottom row Forward 60, Right 36, 185 × 194 mm, it fits.)
+
+Board: top row Function × 10. Bottom row: Forward 60, Right 36.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 sides: in the top row Function × 18, in the bottom row Forward 40, Right 20, 227 × 230 mm. It goes 95 mm below the cross, and only 5 mm are left to the edge of the sheet: from this start it does not fit. Move the cross up to 13 cm from the bottom edge.)
+
+Board: top row Function × 18. Bottom row: Forward 40, Right 20.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 2.2. Angle of the shape and the turn: honeycomb
+
+**We draw.** A honeycomb of five hexagons.
+
+### Goals
+
+**The child can.** Tells the robot's turn from the angle of the shape and knows that they add up to 180.
+
+**New.**
+- The robot's turn and the angle of the shape add up to 180.
+- A shape fits tight against its neighbor if you put the start on a vertex of the neighbor.
+
+### Materials
+
+Two A3 sheets per group, protractor, ruler, two ropes, a table “turn, angle of the shape, sum”.
+
+Tokens:
+- Function;
+- repeats × 3, × 6;
+- Forward, Right;
+- numbers 50, 60, 100;
+- for “Find the error” and “For fast finishers”: × 8, numbers 45, 120.
+
+### For printing
+
+- [Polygon table](/en/book-3/table-polygons).
+
+### Lesson steps
+
+1. Opening, 5 min. Show a finished honeycomb: “Today we draw a honeycomb. First we look at Tom's program”.
+2. Body, 3 min. One child walks along a side of a triangle on the floor and turns at the corner. A second child puts two ropes on the floor along the sides of this angle. Are the turn and the angle of the shape the same thing?
+3. Predict, 7 min. Tom wanted a triangle with 60° angles and put Right 60. What does the robot draw? Draw it in pencil, make a guess.
+4. Robot, 20 min. Tom's program. The Measurer measures the angle on the drawing with a protractor. Then the honeycomb on the second sheet: one program, five starts. If there is not enough time, everyone draws three cells in a row, and fast finishers draw the second row.
+5. Show, 7 min. Fill in the table for the triangle, square, hexagon and octagon from 2.1. In the notebook: “The robot's turn and the angle of the shape add up to 180”. The honeycomb goes to the exhibition.
+
+### Programs
+
+#### Tom's program
+
+Shorthand: `FN ×3 [F100 R60]`. Start: A3 with the long side toward you, 10 cm from the left edge and 10 cm from the bottom edge, the robot faces up.
+
+Board: top row Function × 3. Bottom row: Forward 100, Right 60.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Honeycomb cell
+
+Shorthand: `FN ×6 [F50 R60]`. The robot draws a cell to the right of the cross and comes back to the cross. The cell has two vertical walls, left and right. First start: A3 with the long side toward you, 8 cm from the left edge and 13 cm from the bottom edge, the robot faces up.
+
+Board: top row Function × 6. Bottom row: Forward 50, Right 60.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Starts of the cells, the robot always faces up:
+- first row, three cells: the next cross is at the bottom end of the right wall of the last cell;
+- second row, two cells: the cross is 50 mm straight below the bottom vertices of the first and the second cell.
+
+Do not put the robot on a fresh line: while it dries, the Measurer measures the angle of the cell. Put the cross by eye. A gap or an overlap of 1–2 mm between the cells is not a problem.
+
+### Answer
+
+Tom got half a hexagon: three sides with 120° angles between them. The robot turned 60, the angle of the shape is 180 − 60 = 120. A triangle with 60° angles needs a turn of 120. Table: triangle 120 and 60, square 90 and 90, hexagon 60 and 120, octagon 45 and 135. At each vertex of the honeycomb, three angles of 120° meet: 3 × 120 = 360, so the cells fit with no gaps.
+
+### Find the error
+
+For a cell with 120° angles, someone put a turn of 120: in the top row Function × 6, in the bottom row Forward 50, Right 120. (The result is a small triangle, and the robot went around it twice. The turn must be 180 − 120 = 60.)
+
+Board: top row Function × 6. Bottom row: Forward 50, Right 120.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+The angle of the shape is 135°. What turn do you need, and what shape comes out? Check it with the robot. (Turn 45, an octagon. In the top row Function × 8, in the bottom row Forward 60, Right 45.)
+
+Board: top row Function × 8. Bottom row: Forward 60, Right 45.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 2.3. Stars
+
+**We draw.** A star with 5 points and an own star with 10 or 12 points. The children cut them out and hang them on the window.
+
+### Goals
+
+**The child can.** Finds the star turn from the number of turns.
+
+**New.**
+- A star is a shape where the robot turns several full turns.
+- Star turn = 360 × turns ÷ points.
+
+### Materials
+
+Two A3 sheets per group, protractor, scissors.
+
+Tokens:
+- Function;
+- repeats × 5, × 10, × 12;
+- Forward, Right;
+- numbers 100, 108, 144, 150;
+- for “Find the error”: number 72.
+
+### Lesson steps
+
+1. Opening, 5 min. Show a star with 5 points on a sheet and a star with 8 points in the simulator: “Today we draw stars”.
+2. Body, 3 min. Draw a five-pointed star in the air with a finger, without lifting the hand. How many times did we turn around?
+3. Predict, 7 min. The robot turned 2 full turns over 5 corners. What is the turn at each corner? Guess: what does the robot draw if the top row of the board has Function × 8 and the bottom row has Forward 150, Right 135?
+4. Robot, 20 min. Check the guess about the star with 8 points in the simulator: the children saw it in 0.3, and the class drew it after Book 2. The robot draws the star with 5 points. While the robot moves, the Checker counts the turns. The robot starts with its nose to the right. Each time the nose passes this direction during a turn, one full turn is done. The last full turn ends at the finish. Own task: a star with 10 points in 3 turns or with 12 points in 5 turns. The group finds the turn on its own.
+5. Show, 7 min. Measure the angle at the tip of a point of the five-pointed star with a protractor. In the notebook: “Star turn = 360 × turns ÷ points”. Cut out the stars here or at home.
+
+### Programs
+
+Each star on its own A3 with the long side toward you. Start: 8 cm from the left edge and 10 cm from the top edge, the robot faces right.
+
+#### 5 points
+
+Shorthand: `FN ×5 [F150 R144]`.
+
+Board: top row Function × 5. Bottom row: Forward 150, Right 144.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 points, only in the simulator, for the guess
+
+Shorthand: `FN ×8 [F150 R135]`.
+
+Board: top row Function × 8. Bottom row: Forward 150, Right 135.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Own star, 10 points
+
+Shorthand: `FN ×10 [F150 R108]`.
+
+Board: top row Function × 10. Bottom row: Forward 150, Right 108.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Own star, 12 points
+
+Shorthand: `FN ×12 [F100 R150]`.
+
+Board: top row Function × 12. Bottom row: Forward 100, Right 150.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+5 points: 720 ÷ 5 = 144, two turns, the star is 150 × 143 mm. 8 points: 8 × 135 = 1080, three turns, 150 × 150 mm. 10 points: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 points: 360 × 5 ÷ 12 = 150, 100 × 100 mm. The angle at the tip of a point of the five-pointed star is 180 − 144 = 36°.
+
+### Find the error
+
+For a five-pointed star, someone put in the top row Function × 5, in the bottom row Forward 150, Right 72. (The result is a pentagon: 5 × 72 = 360, one full turn, but a star needs two. It is 243 × 231 mm and from this start it goes off the bottom edge of the sheet, so we look at it in the simulator.)
+
+Board: top row Function × 5. Bottom row: Forward 150, Right 72.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+Find the angle at the tip of a point for the stars with 8, 10 and 12 points. Measure it on your own star with a protractor. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## Activity 2.4. A mobile with one perimeter
+
+**We draw.** Five shapes with a perimeter of 600 mm. Two groups draw them together, cut them out and make one mobile.
+
+### Goals
+
+**The child can.** Finds the side of a regular polygon from the perimeter.
+
+**New.**
+- Side = perimeter ÷ number of sides.
+- With the same perimeter, the shape with more sides has more space inside.
+
+### Materials
+
+One A3 sheet per shape, the mobile table from the appendix, a 70 cm string with two marks 600 mm apart per group, scissors, thread and a stick for the mobile.
+
+Tokens:
+- Function;
+- repeats × 4, × 5, × 6, × 10, × 12;
+- Forward, Right;
+- numbers 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- for “For fast finishers”: number 144.
+
+### For printing
+
+- [Mobile table](/en/book-3/table-mobile).
+
+### Lesson steps
+
+1. Opening, 5 min. Show the 600 mm string and a finished mobile or a picture of one: “Today all shapes have one distance around them, 600 mm”.
+2. Body, 3 min. One child holds the string so that the two marks meet. The others stretch it with their fingers: first a square, then a hexagon.
+3. Predict, 7 min. Find the side of a square, a pentagon, a hexagon, a decagon and a dodecagon with a perimeter of 600. Find the turn as in 2.1. Guess: which shape has the most space inside?
+4. Robot, 20 min. One mobile for two groups. The first group draws the square 150, the pentagon 120 and the hexagon 100, the second group draws the decagon 60 and the dodecagon 50. Each shape goes on its own sheet. Draw the square again: in 2.1 its side was 100. Take the other shapes that the group already drew in 2.1 from that sheet: the program and the start are the same. If the number of groups is odd, one group draws the three shapes of the first group and makes a mobile of three. The Measurer lays the string from mark to mark along the line of each shape: is it exactly enough?
+5. Show, 7 min. Put the sheets of the two groups on the floor, from the square to the dodecagon, and compare them by eye. In the notebook: “Side = perimeter ÷ number of sides”. Cut out the shapes and make the mobile here or at home.
+
+### Programs
+
+Start: A3 with the long side toward you, 10 cm from the left edge and 10 cm from the bottom edge, the robot faces up.
+
+#### Square
+
+Board: top row Function × 4. Bottom row: Forward 150, Right 90.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentagon
+
+Board: top row Function × 5. Bottom row: Forward 120, Right 72.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hexagon
+
+Board: top row Function × 6. Bottom row: Forward 100, Right 60.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Decagon
+
+Board: top row Function × 10. Bottom row: Forward 60, Right 36.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodecagon
+
+Board: top row Function × 12. Bottom row: Forward 50, Right 30.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+Sides 150, 120, 100, 60, 50. The 600 mm string goes exactly around each shape. The dodecagon has the most space, the square has the least. A circle with the same distance around it would hold even more.
+
+### Find the error
+
+For the hexagon, someone took the side of the pentagon: in the top row Function × 6, in the bottom row Forward 120, Right 60. (The shape closed, but the distance around it is 6 × 120 = 720 mm: the 600 mm string is 120 short.)
+
+Board: top row Function × 6. Bottom row: Forward 120, Right 60.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+A sixth hanging piece: a five-pointed star whose whole line is 600 mm. What is the side? Start as in 2.3. (600 ÷ 5 = 120. In the top row Function × 5, in the bottom row Forward 120, Right 144. The star is 120 × 114 mm.)
+
+Board: top row Function × 5. Bottom row: Forward 120, Right 144.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

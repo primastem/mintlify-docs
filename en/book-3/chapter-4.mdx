@@ -1,0 +1,412 @@
+---
+title: "Chapter 4. Memory and arithmetic"
+description: "Book 3. Activities 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
+
+Chapter goal: snails, spirals and four squares with a shared corner.
+
+This chapter is about the board's memory. Each command remembers its last number, and arithmetic changes it.
+
+## Activity 4.1. The snail and the memory table
+
+**We draw.** A square snail, 18 × 19 cm.
+
+### Goals
+
+**The child can.** Writes in the memory table what each command remembers after each pair.
+
+**New.**
+- Arithmetic changes the number in memory: Forward +10 adds 10 to the number Forward remembers and drives the new number.
+- The board remembers the number after the program ends too. This is why you switch it off before a new program.
+
+### Materials
+
+One A3 sheet per group, pencil, ruler. Memory table: the trace sheet with the columns “pair”, “what it does”, “Forward remembers”, “Right remembers”, “what is drawn”. The “What the robot remembers” card: what each command remembers after you switch on the board.
+
+Tokens:
+- Function, repeat × 18;
+- Forward (two), Right;
+- number 10, arithmetic +10;
+- for the own task, also numbers 5 and 20;
+- for fast finishers, also × 9 and +20.
+
+### For printing
+
+- [Trace sheet](/en/book-3/sheet-trace).
+- [“What the robot remembers” card](/en/book-3/card-memory).
+
+### Lesson steps
+
+1. Opening, 5 min. Sheets and kits. The teacher shows a finished snail: “Today we draw this.”
+2. Body, 3 min. “Number box”: a child holds a box with a card 10 in it. The teacher says “add 10”, then again, and again. What is in the box?
+3. Predict, 7 min. Fill in the memory table for the first five calls. Guess: how long is the last side?
+4. Robot, 20 min. Run, measure the first and the last side, compare with the table. The first 10 and 20 mm go in the same direction and merge into one 30 mm line. Own task: change the number in the first pair (5 or 20) and predict the last side again.
+5. Show, 7 min. In the notebook: “A number sets, arithmetic changes, a token without a number takes the saved value.” The sheets go on the floor.
+
+### Program
+
+Start: a cross in the center of the sheet, the robot faces right.
+
+Shorthand: `F10 FN ×18 [F+10 R]`.
+
+Board: top row Forward 10, Function × 18. Bottom row: Forward +10, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+Forward remembers 10, then 20, 30, 40 and so on up to 190. Right remembers 90 all the time: the arithmetic is only on Forward. The last side is 190 mm, the snail is 180 × 190 mm. The first side on the sheet is 30 mm: Forward 10 and the first Forward +10 go in the same direction, so 10 and 20 merged. After the program, Forward remembers 190. If nobody switches the board off, the next program with Forward without a number goes 190, not 150. Own task: with 5, the last side is 5 + 180 = 185 mm, the snail is 175 × 185 mm. With 20, the last side is 200 mm, the snail is 190 × 200 mm.
+
+### Find the error
+
+Someone forgot +10 in the function: the bottom row of the board has Forward, Right. (The snail does not grow, the drawing is 20 × 10 mm. Forward without a number takes 10 from the top row, and the robot goes around a 10 mm square again and again.)
+
+Board: top row Forward 10, Function × 18. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+The top row of the board has Forward 10, Function × 9, the bottom row has Forward +20, Right. What will the last side be? How is this snail different from the first one? (10 + 9 × 20 = 190 mm, as in the first one. It has half as many coils, and the lines are further apart. The drawing is 190 × 170 mm, the start is the same.)
+
+Board: top row Forward 10, Function × 9. Bottom row: Forward +20, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 4.2. Snails and a star spiral
+
+**We draw.** A triangular snail and a star spiral.
+
+### Goals
+
+**The child can.** Builds a spiral with arithmetic in a function and explains how the order of the pairs changes the drawing.
+
+**New.**
+- The turn sets the shape of the snail, arithmetic sets the growth.
+- The order of the pairs changes where the drawing begins and how it is turned.
+
+### Materials
+
+Two A3 sheets per group, memory table. A computer or tablet with the simulator for the swapped pairs.
+
+Tokens:
+- Function, repeat × 18;
+- Forward (two), Right;
+- numbers: 10, 120, 144; arithmetic +10;
+- for “Find the error” and for fast finishers, also: × 12, numbers 60, 72.
+
+### For printing
+
+- [Trace sheet](/en/book-3/sheet-trace).
+
+### Lesson steps
+
+1. Opening, 5 min. The teacher shows both spirals: “Today we draw this.”
+2. Body, 3 min. Walk the snail on the floor: 1 step, turn, 2 steps, turn, 3 steps.
+3. Predict, 7 min. Triangular snail: what turn does a triangle need? (120.) The function has Right 144, Forward +10: what comes out, a star, a spiral or both? Guess.
+4. Robot, 20 min. The triangular snail, then the star spiral. Own task: in the simulator, swap the pairs of the function and find what changed.
+5. Show, 7 min. In the notebook: “The turn makes the shape, arithmetic makes the growth.” The sheets go on the floor.
+
+### Programs
+
+Start: a cross in the center of the sheet, the robot faces right.
+
+#### Triangular snail
+
+Shorthand: `F10 FN ×18 [F+10 R120]`.
+
+Board: top row Forward 10, Function × 18. Bottom row: Forward +10, Right 120.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Star spiral
+
+Shorthand: `F10 FN ×18 [R144 F+10]`.
+
+Board: top row Forward 10, Function × 18. Bottom row: Right 144, Forward +10.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pairs swapped, in the simulator only
+
+Shorthand: `F10 FN ×18 [F+10 R144]`.
+
+Board: top row Forward 10, Function × 18. Bottom row: Forward +10, Right 144.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+The triangular snail is 185 × 165 mm, the last side is 190. The star spiral is 160 × 181 mm: a star where each point is 10 mm longer than the one before. Pairs swapped: the first two points, 10 and 20, merged into one 30 mm point. After that the points are the same, 30, 40 and so on up to 190, only the star is turned. The drawing is 170 × 181 mm.
+
+### Find the error
+
+In the triangular snail, someone put Right 60, because the angle of a triangle is 60. (A hexagonal snail came out, 340 × 320 mm. It does not fit on A3. The robot's turn and the angle of the shape add up to 180, as in 2.2. Look in the simulator.)
+
+Board: top row Forward 10, Function × 18. Bottom row: Forward +10, Right 60.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+Pentagonal snail: the top row of the board has Function × 12, the bottom row has Forward +10, Right 72. (194 × 163 mm, the last side is 130.)
+
+Board: top row Forward 10, Function × 12. Bottom row: Forward +10, Right 72.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activity 4.3. Add or double
+
+**We draw.** Two spirals, “+50” and “*2”, and a growth table.
+
+### Goals
+
+**The child can.** Compares growth by two rules.
+
+**New.**
+- Adding grows evenly. Doubling grows slowly at first, then overtakes.
+- The board counts up to 5000. If the answer is bigger, the cell blinks red and the number stays the same.
+
+### Materials
+
+Two A2 sheets per group, the “Two rules table” sheet for 10 steps. No A2? Tape two A3 sheets together along the long sides.
+
+Tokens:
+- Function, repeat × 6;
+- Forward (two), Right;
+- number 5; arithmetic +50, *2;
+- for “Find the error”, also +2.
+
+### For printing
+
+- [Two rules table](/en/book-3/table-two-rules).
+
+### Lesson steps
+
+1. Opening, 5 min. The teacher shows both spirals: “Today we draw this.”
+2. Body, 3 min. Two rows of children. The first child in each row takes 1 step. In the first row, each next child takes 1 step more, in the second row twice as many. Who reaches the wall first?
+3. Predict, 7 min. A table of 10 steps for “+50” and “*2”, both start at 5. Guess: at which step does the length get longer than the short side of A2 (420 mm)?
+4. Robot, 20 min. Each program on its own A2 sheet, with the narrow side of the sheet toward you. Mark the start before the run. Own task: continue “*2” in the table until the number is bigger than 5000. What does the board do at this step?
+5. Show, 7 min. In the notebook: “Adding grows evenly, doubling later overtakes any adding.” The sheets go on the floor.
+
+### Programs
+
+Both sheets have the same start: a cross 15 cm from the left edge and 15 cm from the top edge, the robot faces right.
+
+#### Doubling
+
+Shorthand: `F5 FN ×6 [F*2 R]`.
+
+Board: top row Forward 5, Function × 6. Bottom row: Forward *2, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Adding
+
+Shorthand: `F5 FN ×6 [F+50 R]`.
+
+Board: top row Forward 5, Function × 6. Bottom row: Forward +50, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+| Step | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Longer than 420 mm: doubling at step 7, adding at step 9. The robot makes 6 steps: doubling is 160 × 320 mm, adding is 255 × 305 mm. At step 10, the result is 5120: the board blinks red and keeps 2560.
+
+### Find the error
+
+In doubling, someone took Forward +2 instead of Forward *2. (A tiny snail came out, 16 × 17 mm: +2 adds 2, and *2 doubles.)
+
+Board: top row Forward 5, Function × 6. Bottom row: Forward +2, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For fast finishers
+
+Continue “+50” in the table until the number is bigger than 1000. At which step? (At step 20: 5 + 20 × 50 = 1005.)
+
+## Activity 4.4. Nested squares
+
+**We draw.** Four squares with a shared corner, 17, 19, 21 and 23 cm.
+
+### Goals
+
+**The child can.** Uses the memory between presses of ▶ as a counter.
+
+**New.**
+- The memory stays between presses of ▶: each press starts from what the board remembered last time.
+- Today you switch the board off only once, at the start. Between presses, do not switch it off and do not touch the robot.
+
+### Materials
+
+One A3 sheet per group, a card with the number 150 for the warm-up.
+
+Tokens:
+- Function, repeat × 3;
+- Forward (two), Right (two);
+- arithmetic +20;
+- for fast finishers, also −20.
+
+### Lesson steps
+
+1. Opening, 5 min. The teacher shows four squares with a shared corner: “Today we draw this.”
+2. Body, 3 min. “Counter”: a child holds a card 150. At each clap, the child adds 20 and says the number.
+3. Predict, 7 min. After you switch on the board, Forward remembers 150. What is the side of the first square? Of the second, of the fourth? Guess.
+4. Robot, 20 min. Switch the board off and on. Press ▶ four times in a row, do not switch the board off, do not touch the robot. Measure the sides. Own task: the side of the tenth square, on paper.
+5. Show, 7 min. In the notebook: “The side of the n-th square = 150 + 20 × n.” The sheets go on the floor.
+
+### Program
+
+Start: a cross near the bottom-left corner of the sheet, 4 cm from the edges, the robot faces up. Press ▶ four times.
+
+Shorthand: `F+20 R FN ×3 [F R]`.
+
+The pictures show the first press. Make the next presses with the ▶ button in the simulator.
+
+Board: top row Forward +20, Right, Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Answer
+
+170, 190, 210, 230 mm, the drawing is 230 × 230 mm. After each square, the robot stands at the start and faces up, so the next square starts from the same corner. Tenth square: 150 + 20 × 10 = 350 mm.
+
+### Find the error
+
+The Operator switched the board off between presses. (All four squares are 170 and lie on top of each other: after you switch the board on, Forward again remembers 150.)
+
+### For fast finishers
+
+A new program: first switch the board off and on. In the top row of the board, put Forward −20 instead of Forward +20, then press ▶ four times. What squares come out? (130, 110, 90, 70: each next square is smaller. Nobody switched the board off? Then Forward remembers 230, and the squares are 210, 190, 170, 150.)
+
+The pictures show the first press.
+
+Board: top row Forward −20, Right, Function × 3. Bottom row: Forward, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

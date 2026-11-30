@@ -1,0 +1,25 @@
+---
+title: "Board, shorthand, Logo, Python table"
+description: "Book 3, worksheet 15, activity 7.4."
+icon: "book"
+mode: "default"
+---
+
+For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/table-languages.pdf)
+
+Activity 7.4. Logo and Python: the same commands as text.
+
+| Board | Shorthand | Logo | Python turtle |
+|---|---|---|---|
+| Forward 100 | `F100` | `fd 100` | `forward(100)` |
+| Backward 50 | `B50` | `bk 50` | `back(50)` |
+| Left 90 | `L90` | `lt 90` | `left(90)` |
+| Right 90 | `R90` | `rt 90` | `right(90)` |
+| Pause | `W` | `wait 60` | `time.sleep(1)`, `import time` at the start of the program |
+| Random Movement | `?` | no single command | no single command |
+| command without a number | a letter without a number: `F` | the value from the variable | the value from the variable |
+| Function × 4, bottom row of the board: Forward 100, Right | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, inside it `forward(100)` and `right(90)` |
+| Forward +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, then `forward(a)` |
+| Forward \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, then `forward(a)` |
+
+A Python program starts with the line `from turtle import *`.
