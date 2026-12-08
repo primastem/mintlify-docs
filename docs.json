@@ -996,6 +996,46 @@
                   }
                 ]
               },
+              {
+                "group": "Bok 3",
+                "icon": "book",
+                "root": "sv/book-3/book-3",
+                "pages": [
+                  "sv/book-3/chapter-0",
+                  "sv/book-3/chapter-1",
+                  "sv/book-3/chapter-2",
+                  "sv/book-3/chapter-3",
+                  "sv/book-3/test-1",
+                  "sv/book-3/test-1-key",
+                  "sv/book-3/chapter-4",
+                  "sv/book-3/chapter-5",
+                  "sv/book-3/chapter-6",
+                  "sv/book-3/chapter-7",
+                  "sv/book-3/test-2",
+                  "sv/book-3/test-2-key",
+                  "sv/book-3/appendix",
+                  {
+                    "group": "Arbetsblad",
+                    "pages": [
+                      "sv/book-3/card-contract",
+                      "sv/book-3/card-shorthand",
+                      "sv/book-3/table-polygons",
+                      "sv/book-3/table-mobile",
+                      "sv/book-3/card-memory",
+                      "sv/book-3/sheet-trace",
+                      "sv/book-3/table-two-rules",
+                      "sv/book-3/sheet-blank-1cm",
+                      "sv/book-3/sheet-count",
+                      "sv/book-3/sheet-decision-tree",
+                      "sv/book-3/template-start-30",
+                      "sv/book-3/plan-net",
+                      "sv/book-3/sheet-plan",
+                      "sv/book-3/cards-font",
+                      "sv/book-3/table-languages"
+                    ]
+                  }
+                ]
+              },
               "sv/mathdrawings",
               "sv/cognitive",
               "sv/resources"
