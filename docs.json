@@ -603,6 +603,46 @@
                   }
                 ]
               },
+              {
+                "group": "Boek 3",
+                "icon": "book",
+                "root": "nl/book-3/book-3",
+                "pages": [
+                  "nl/book-3/chapter-0",
+                  "nl/book-3/chapter-1",
+                  "nl/book-3/chapter-2",
+                  "nl/book-3/chapter-3",
+                  "nl/book-3/test-1",
+                  "nl/book-3/test-1-key",
+                  "nl/book-3/chapter-4",
+                  "nl/book-3/chapter-5",
+                  "nl/book-3/chapter-6",
+                  "nl/book-3/chapter-7",
+                  "nl/book-3/test-2",
+                  "nl/book-3/test-2-key",
+                  "nl/book-3/appendix",
+                  {
+                    "group": "Werkbladen",
+                    "pages": [
+                      "nl/book-3/card-contract",
+                      "nl/book-3/card-shorthand",
+                      "nl/book-3/table-polygons",
+                      "nl/book-3/table-mobile",
+                      "nl/book-3/card-memory",
+                      "nl/book-3/sheet-trace",
+                      "nl/book-3/table-two-rules",
+                      "nl/book-3/sheet-blank-1cm",
+                      "nl/book-3/sheet-count",
+                      "nl/book-3/sheet-decision-tree",
+                      "nl/book-3/template-start-30",
+                      "nl/book-3/plan-net",
+                      "nl/book-3/sheet-plan",
+                      "nl/book-3/cards-font",
+                      "nl/book-3/table-languages"
+                    ]
+                  }
+                ]
+              },
               "nl/mathdrawings",
               "nl/cognitive",
               "nl/resources"
