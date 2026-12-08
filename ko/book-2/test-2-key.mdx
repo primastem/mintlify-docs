@@ -1,0 +1,80 @@
+---
+title: "확인 문제 2 정답"
+description: "2권, 교사용 정답."
+icon: "book"
+mode: "default"
+---
+
+인쇄용: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/ko/book-2/files/test-2-key.pdf)
+
+교사용입니다. 그림은 시뮬레이터에서 가져왔습니다. 컨트롤 보드의 프로그램과 로봇이 그리는 그림입니다. 링크를 누르면 같은 프로그램이 실행됩니다.
+
+### 문제 1
+
+컨트롤 보드: 위쪽 줄 앞으로 60, 오른쪽 120, 함수 × 2. 아래쪽 줄 앞으로, 오른쪽. 숫자가 없는 앞으로는 60을 가고, 숫자가 없는 오른쪽은 120도를 돕니다. 한 변이 60mm인 삼각형이고, 그림의 크기는 52 × 60mm입니다. 로봇은 출발 위치에 있고 위쪽을 봅니다.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 문제 2
+
+호출 전: 빗살 하나의 출발 위치에 있고, 오른쪽을 봅니다. 호출 후: 호출 전보다 40mm 아래에 있고, 오른쪽을 봅니다. 세 번째 호출 뒤에 로봇은 출발에서 120mm 아래에 있고 오른쪽을 봅니다. 빗살이 세 개인 100 × 120mm 빗입니다.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 문제 3
+
+컨트롤 보드: 위쪽 줄 앞으로 100, 왼쪽, 앞으로 100, 왼쪽, 앞으로 50. 출발: 틀의 왼쪽 위 모서리, 로봇이 아래쪽을 봅니다. 오른쪽이 모두 왼쪽이 되었고, 출발은 반대쪽 모서리로 옮겨졌습니다.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 문제 4
+
+처음으로 틀린 짝은 2번입니다. 컨트롤 보드에는 왼쪽이 있는데, 오른쪽이어야 합니다. 오류는 회전 방향이 틀린 것입니다. 가로대가 왼쪽으로 100mm 가서 틀 밖으로 나갔고, 두 번째 기둥이 틀 위로 20mm 튀어나왔습니다. 고친 H는 오른쪽 기둥에서 끝나고, 로봇이 위쪽을 봅니다.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 채점 방법
+
+[부록. 과정 안내도와 자료](/ko/book-2/appendix)의 “어린이는 할 수 있습니다” 표처럼, 문제마다 세 단계로 채점합니다.
+
+- **혼자**: 힌트 없이 바르게 풀었습니다.
+- **힌트와 함께**: 교사의 질문 하나를 들은 뒤 바르게 풀었습니다.
+- **도움을 받아**: 교사와 함께 풀었습니다.
+
+다른 프로그램도 맞으면 인정합니다. 시뮬레이터에서 확인하세요.

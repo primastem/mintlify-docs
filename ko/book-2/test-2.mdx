@@ -1,0 +1,70 @@
+---
+title: "확인 문제 2"
+description: "2권, 과정 끝. 20분, 로봇 없이."
+icon: "book"
+mode: "default"
+---
+
+인쇄용: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/ko/book-2/files/test-2.pdf)
+
+과정 끝. 20분, 로봇 없이. 격자 용지의 칸은 1cm입니다.
+
+이름 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 모둠 \_\_\_\_\_\_ 반 \_\_\_\_\_\_ 날짜 \_\_\_\_\_\_\_\_\_\_
+
+### 문제 1. 그림을 예측하기
+
+컨트롤 보드: 위쪽 줄 앞으로 60, 오른쪽 120, 함수 × 2. 아래쪽 줄 앞으로, 오른쪽. 출발: 초록색 점, 로봇이 위쪽을 봅니다. 숫자가 없는 토큰마다 위에 그 토큰이 가져오는 숫자를 쓰세요. 어떤 그림이 나오는지 용지에 그리고, 도착 위치를 화살표로 표시하세요.
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
+  </Frame>
+  <Frame caption="여기에 그리세요">
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="아래쪽에 출발 표시가 있는 10 × 10칸 격자 용지" />
+  </Frame>
+</Columns>
+
+### 문제 2. 함수 약속
+
+컨트롤 보드: 위쪽 줄 함수 × 3. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽, 앞으로 40, 왼쪽. 출발: 틀의 왼쪽 위 모서리, 로봇이 오른쪽을 봅니다. 약속을 채우세요. 함수를 호출하기 전과 후에 로봇이 어디에 있고 어디를 보는지 씁니다. 세 번째 호출 뒤에 로봇은 어디에 있습니까?
+
+![컨트롤 보드의 프로그램](../../images/book-2/tests/test2-comb-board.svg)
+
+| | 로봇이 있는 곳 | 로봇이 보는 방향 |
+|---|---|---|
+| 호출 전 | | |
+| 호출 후 | | |
+| 세 번째 호출 후 | | |
+
+### 문제 3. 거울
+
+컨트롤 보드: 위쪽 줄 앞으로 100, 오른쪽, 앞으로 100, 오른쪽, 앞으로 50. 로봇이 J를 그렸습니다. 출발: 오른쪽 위 모서리, 로봇이 아래쪽을 봅니다. 거울에 비친 J의 프로그램을 쓰세요. 빈 컨트롤 보드에 토큰을 쓰고, 짝마다 명령은 위에, 숫자는 그 아래에 씁니다. 빈 틀에 거울에 비친 J의 출발 위치와 화살표를 표시하세요.
+
+<Columns cols={2}>
+  <Frame caption="로봇이 그린 그림">
+    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="출발 표시가 있는 틀 안의 글자 J" />
+  </Frame>
+  <Frame caption="거울에 비친 J의 출발 위치를 그리세요">
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="10 × 10칸의 빈 틀" />
+  </Frame>
+</Columns>
+
+![빈 컨트롤 보드: 위쪽 줄 짝 6개, 아래쪽 줄 짝 5개](../../images/book-1/attachment4-empty-board.svg)
+
+### 문제 4. 처음으로 틀린 짝 찾기
+
+글자 H를 그리려고 했습니다. 컨트롤 보드: 위쪽 줄 함수, 왼쪽, 앞으로 100, 왼쪽, 함수. 아래쪽 줄 앞으로 40, 뒤로 100, 앞으로 60. 출발: 틀의 왼쪽 변, 아래에서 60mm, 로봇이 위쪽을 봅니다. 로봇은 다른 그림을 그렸습니다. 처음으로 틀린 짝은 어느 것입니까? 그 자리에 무엇을 놓습니까?
+
+<Columns cols={3}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="원래 목표">
+    <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그린 그림">
+    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![정답을 쓰는 줄](../../images/book-2/tests/lines-2.svg)

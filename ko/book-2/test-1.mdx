@@ -1,0 +1,62 @@
+---
+title: "확인 문제 1"
+description: "2권, 4장 뒤. 20분, 로봇 없이."
+icon: "book"
+mode: "default"
+---
+
+인쇄용: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/ko/book-2/files/test-1.pdf)
+
+4장 뒤. 20분, 로봇 없이. 격자 용지의 칸은 1cm입니다.
+
+이름 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 모둠 \_\_\_\_\_\_ 반 \_\_\_\_\_\_ 날짜 \_\_\_\_\_\_\_\_\_\_
+
+### 문제 1. 그림을 예측하기
+
+컨트롤 보드: 위쪽 줄 앞으로 100, 오른쪽, 앞으로 50, 오른쪽, 앞으로 100. 출발: 틀의 왼쪽 아래 모서리, 로봇이 위쪽을 봅니다. 어떤 그림이 나오는지 용지에 그리고, 도착 위치를 화살표로 표시하세요.
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+  </Frame>
+  <Frame caption="여기에 그리세요">
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="틀과 출발 표시가 있는 12 × 12칸 격자 용지" />
+  </Frame>
+</Columns>
+
+### 문제 2. 그림에 맞는 프로그램 쓰기
+
+로봇이 틀 안에 글자 T를 그렸습니다. 출발: 아래쪽 변의 가운데에 있는 초록색 점, 로봇이 위쪽을 봅니다. 빈 컨트롤 보드에 프로그램을 쓰세요. 짝마다 명령은 위에, 숫자는 그 아래에 씁니다.
+
+<Columns cols={2}>
+  <Frame caption="로봇이 그린 그림">
+    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="틀 안의 글자 T" />
+  </Frame>
+  <Frame caption="프로그램을 쓰세요">
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="빈 컨트롤 보드: 위쪽 줄 짝 6개, 아래쪽 줄 짝 5개" />
+  </Frame>
+</Columns>
+
+### 문제 3. 처음으로 틀린 짝 찾기
+
+글자 J를 그리려고 했습니다. 컨트롤 보드: 위쪽 줄 앞으로 100, 오른쪽, 앞으로 100, 왼쪽, 앞으로 50. 출발: 글자의 오른쪽 위 모서리, 로봇이 아래쪽을 봅니다. 로봇은 다른 그림을 그렸습니다. 처음으로 틀린 짝은 어느 것입니까? 그 자리에 무엇을 놓습니까?
+
+<Columns cols={3}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
+  </Frame>
+  <Frame caption="원래 목표">
+    <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그린 그림">
+    <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![정답을 쓰는 줄](../../images/book-2/tests/lines-2.svg)
+
+### 문제 4. 함수로 줄이기
+
+육각형을 길게 쓰면 앞으로 50, 오른쪽 60을 여섯 번 쓰는 것이니 짝이 12개입니다. 컨트롤 보드의 위쪽 줄에는 짝이 6개뿐이어서 프로그램이 들어가지 않습니다. 더 짧게 쓰세요. 빈 컨트롤 보드에 토큰을 쓰세요. 짝마다 명령은 위에, 숫자는 그 아래에 씁니다. 컨트롤 보드의 아래쪽 줄이 함수입니다.
+
+![빈 컨트롤 보드: 위쪽 줄 짝 6개, 아래쪽 줄 짝 5개](../../images/book-1/attachment4-empty-board.svg)
