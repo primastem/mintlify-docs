@@ -1,0 +1,62 @@
+---
+title: "Odpowiedzi do sprawdzianu 1"
+description: "Książka 3, odpowiedzi dla nauczyciela."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/test-1-key.pdf)
+
+Dla nauczyciela. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+
+### Zadanie 1
+
+Sześciokąt 60, ośmiokąt 45, gwiazda z 5 ramionami 144.
+
+### Zadanie 2
+
+Kąt figury 120. Obrót robota i kąt figury razem dają 180: 180 − 60 = 120.
+
+### Zadanie 3
+
+Zapis: `L90 FN ×7 [F150 B R30]`. Ten rysunek to wachlarz. Między promieniami jest 30°, promieni jest 7, dlatego między pierwszym a ostatnim promieniem jest 180°.
+
+Pilot: górny rząd Lewo 90, Funkcja × 7. Dolny rząd: Naprzód 150, Wstecz, Prawo 30.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadanie 4
+
+Program `FN ×18 [F30 R10]` rysuje półkole. Robot obróci się o 18 × 10 = 180 stopni.
+
+Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 30, Prawo 10.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Jak oceniać
+
+Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-3/appendix):
+
+- **samodzielnie**: rozwiązało poprawnie bez podpowiedzi;
+- **z podpowiedzią**: rozwiązało poprawnie po jednym pytaniu nauczyciela;
+- **z pomocą**: rozwiązywaliśmy razem z nauczycielem.
+
+Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.

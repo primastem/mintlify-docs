@@ -1,0 +1,126 @@
+---
+title: "Rozdział 6. Przypadek i nieskończoność"
+description: "Książka 3. Ćwiczenia 6.1–6.2."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
+
+Zadanie rozdziału: diagram klasy „gdzie skończył się spacer robota” i kwadratowa spirala, która rośnie, dopóki ktoś jej nie zatrzyma.
+
+Słowa „prawdopodobieństwo” nie wprowadzamy. Mówimy „eksperyment”, „częściej”, „rzadziej”, „po równo” i liczymy.
+
+## Ćwiczenie 6.1. Losowy spacer i kostka
+
+**Rysujemy.** Diagram klasy „gdzie skończył się spacer robota”. Wisi na ścianie obok rysunków.
+
+### Cele
+
+**Dziecko potrafi.** Przeprowadza eksperyment, liczy wyniki kreskami i wyciąga wniosek z zliczania.
+
+**Nowe.**
+- Eksperyment: jedno uruchomienie nic nie mówi, wiele uruchomień pokazuje, co zdarza się częściej.
+- Diagram słupkowy według zliczania.
+
+### Materiały
+
+Mapa 6 × 6 z Książki 1 z polami 15 cm na podłodze (albo taka sama siatka z taśmy malarskiej), zwykła kostka do gry na grupę, arkusz zliczania ze słupkami 0, 1, 2, 3, 4, 5, 6 i „poza mapą”, duży arkusz na diagram klasy. Pisak wyjąć z robota: po mapie nie rysujemy.
+
+Żetony:
+- Losowy ruch;
+- powtórzenie × 6.
+
+### Do wydruku
+
+- [Arkusz zliczania](/pl/book-3/sheet-count).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Mapy i zestawy. Nauczyciel pokazuje pusty arkusz zliczania: „Robot zrobi 6 losowych kroków. Gdzie się znajdzie? Dziś odpowiedź da klasa”.
+2. Ciało, 3 min. Dziecko-robot stoi na polu mapy, sąsiad rzuca kostką: 1 krok naprzód, 2 krok wstecz, 3 obrót w lewo i krok, 4 obrót w prawo i krok, 5 i 6 rzucić jeszcze raz. Gdzie jest po 6 ruchach?
+3. Przewidywanie, 7 min. Metę liczymy w polach od startu po siatce, bez przekątnych: ile w bok i ile w górę albo w dół. Zakład: który słupek arkusza wyjdzie najwyższy?
+4. Robot, 20 min. 10 uruchomień na grupę. Po każdym Mierzący liczy pola, Kontroler stawia kreskę, Programista wraca robotem na start. Między uruchomieniami nie wyłącza się pilota: pamięć w tym programie nie bierze udziału. Własne zadanie: jeszcze 10 uruchomień ze startu w rogu mapy. Ile razy robot wyjechał poza mapę?
+5. Pokaz, 7 min. Grupy zapisują kreski na tablicy, klasa je dodaje i rysuje diagram na dużym arkuszu. Do zeszytu: „Jedno uruchomienie nic nie mówi. Wiele uruchomień pokazuje, co zdarza się częściej”. Diagram na ścianę.
+
+### Program
+
+Start: pole przy środku mapy, robot patrzy w górę.
+
+Zapis: `? ×6`, znak `?` oznacza losowy ruch.
+
+Pilot: górny rząd Losowy ruch × 6.
+
+Każde uruchomienie idzie inaczej.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+
+### Odpowiedź
+
+Gotowej odpowiedzi nie ma, to eksperyment. Zwykle widać dwie rzeczy.
+- Słupki 1, 3 i 5 są puste, jeśli Losowy ruch za każdym razem przejeżdża na sąsiednie pole i nie kręci się w miejscu. Każdy krok prowadzi na sąsiednie pole, na szachownicy to pole innego koloru. Kroków jest 6, to liczba parzysta, więc robot kończy na polu tego samego koloru co start.
+- Najczęściej meta jest 2 pola od startu, rzadziej 4, najrzadziej na samym starcie i 6 pól: około 1 uruchomienie na 10 albo mniej. To obliczenie dla przypadku, gdy wszystkie cztery ruchy wypadają jednakowo często.
+
+### Znajdź błąd
+
+Grupa nie wracała robotem na start i uruchamiała go stamtąd, gdzie stanął. (Wyszedł jeden spacer z 60 kroków, a nie 10 spacerów po 6. Kreski liczą już nie to.)
+
+### Dla tych, którzy skończą szybciej
+
+Rzućcie kostką 30 razy i stawiajcie kreski przy liczbach 1–6. Czy wypadło po równo? (Średnio każda liczba wypada 5 razy, ale równo po 5 prawie nigdy się nie zdarza. W małym eksperymencie po równo nie wychodzi, to normalne.)
+
+## Ćwiczenie 6.2. Nieskończona spirala
+
+**Rysujemy.** Kwadratową spiralę na A2. Rośnie, dopóki ktoś jej nie zatrzyma.
+
+### Cele
+
+**Dziecko potrafi.** Zatrzymuje program, który sam się nie kończy, według zasady zatrzymania.
+
+**Nowe.**
+- Funkcja wywołuje samą siebie i program się nie kończy.
+- Zasadę zatrzymania sprawdza człowiek: robot nie umie sprawdzać.
+
+### Materiały
+
+Arkusz A2 na grupę (drugie uruchomienie na odwrocie), linijka, arkusz „drzewo decyzyjne” dla tych, którzy skończą szybciej.
+
+Żetony:
+- Funkcja (dwa);
+- Naprzód (dwa), Prawo, Pauza;
+- liczba 10;
+- arytmetyka +10.
+
+### Do wydruku
+
+- [Drzewo decyzyjne](/pl/book-3/sheet-decision-tree), dla tych, którzy skończą szybciej.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Nauczyciel uruchamia spiralę w symulatorze i zatrzymuje ją przyciskiem: „Dziś rysujemy to. Program sam się nie skończy”.
+2. Ciało, 3 min. „Zrób krok i powiedz sobie to jeszcze raz”. Kiedy się zatrzymać? Kto decyduje?
+3. Przewidywanie, 7 min. Program na tablicy. Gdzie jest druga Funkcja? W dolnym rzędzie: funkcja wywołuje samą siebie. Zasada zatrzymania: Kontroler stoi przy dalekiej krawędzi arkusza i mówi „krawędź”, Operator naciska ▶ podczas pauzy. Zakład: ile wywołań zdąży zrobić robot do krawędzi arkusza?
+4. Robot, 20 min. Uruchomienie 1 do krawędzi arkusza, Kontroler liczy wywołania na głos. Uruchomienie 2 na odwrocie, inny Operator, zasada „dokładnie 10 wywołań”. Mierzący mierzy ostatni bok. Własne zadanie: grupa wymyśla własną zasadę zatrzymania i próbuje jej na wolnym miejscu odwrotu.
+5. Pokaz, 7 min. U kogo więcej wywołań do krawędzi i dlaczego? Nauczyciel rysuje na tablicy drzewo decyzyjne: romb „Czy robot jest przy krawędzi arkusza?”, strzałka „tak” do „stop”, strzałka „nie” do „jeszcze jedno wywołanie”. Tak wyglądałaby zasada, gdyby robot umiał sprawdzać. Do zeszytu: „Funkcja może wywoływać samą siebie. Wtedy potrzebny jest stop i decyduje o nim człowiek”. Arkusze na podłogę.
+
+### Program
+
+Start: krzyżyk na środku arkusza, robot patrzy w prawo.
+
+Zapis: `F10 FN [F+10 R W FN]`, `W` to Pauza.
+
+Pilot: górny rząd Naprzód 10, Funkcja. Dolny rząd: Naprzód +10, Prawo, Pauza, Funkcja.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
+
+### Odpowiedź
+
+To ślimak z 4.1 bez powtórzenia: funkcja wywołuje samą siebie i każdy bok jest o 10 mm dłuższy od poprzedniego. Po 10 wywołaniach ostatni bok ma 110 mm, rysunek 100 × 110 mm. Na A2 ze startu na środku linie dochodzą do krawędzi po około 40 wywołaniach. Pauza bez liczby czeka 1 s: to czas Operatora.
+
+### Znajdź błąd
+
+Z funkcji usunięto Pauzę. (Robot rysuje bez przerw, Operator nie zdąży nacisnąć dokładnie przy 10. wywołaniu i spirala wychodzi większa. Pauza daje człowiekowi czas, żeby sprawdzić zasadę.)
+
+### Dla tych, którzy skończą szybciej
+
+Narysujcie na arkuszu drzewo decyzyjne dla swojej zasady zatrzymania, jak na tablicy: romb z pytaniem, strzałki „tak” i „nie”.

@@ -1,0 +1,248 @@
+---
+title: "Rozdział 1. Stopnie"
+description: "Książka 3. Ćwiczenia 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
+
+Zadanie rozdziału: tarcza zegara z 12 promieni i wachlarz z 7 promieni.
+
+Kto przeszedł Książkę 2, zna 90, 180, 45 i 360 jako nazwy obrotów. Teraz dowiadujemy się, czym są te liczby.
+
+## Ćwiczenie 1.1. Stopień: jeżyk-zegar
+
+**Rysujemy.** Tarcza zegara z 12 promieni, przy promieniach podpisane godziny od 1 do 12.
+
+### Cele
+
+**Dziecko potrafi.** Znajduje obrót, który dzieli pełny obrót na n równych części.
+
+**Nowe.**
+- 1° to 1/360 pełnego obrotu.
+- Obrót dla n promieni = 360 ÷ n.
+
+### Materiały
+
+Arkusz A3 na grupę.
+
+Żetony:
+- Funkcja, powtórzenia × 5, × 6, × 8, × 10, × 12;
+- Naprzód, Wstecz, Prawo;
+- liczby 30, 36, 40, 60, 72, 100 (dwie).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze na stół, krzyżyk startu na środku. Pokazać gotową tarczę zegara.
+2. Ciało, 3 min. Obrócić się o ćwierć obrotu, o pół obrotu, o pełny obrót. Ile to „godzin” na tarczy zegara?
+3. Przewidywanie, 7 min. Pełny obrót to 360°. Ile stopni ma jedna godzina? A ćwierć? Zakład: ile promieni narysuje program?
+4. Robot, 20 min. Tarcza zegara. Podpisać promienie: pierwszy promień w górę to 12. Własne zadanie na odwrocie: jeżyk z 10 albo z 5 promieni. Jaką liczbę położyć w parze z Prawo? Zapisać obliczenie.
+5. Pokaz, 7 min. Do zeszytu: „Obrót dla n promieni = 360 ÷ n”. Tarcze zegara na podłogę.
+
+### Programy
+
+#### Tarcza zegara
+
+Start: środek arkusza, robot patrzy w górę.
+
+Zapis: `FN ×12 [F100 B100 R30]`.
+
+Pilot: górny rząd Funkcja × 12. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 30.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Własne zadanie, 10 promieni
+
+Start jak przy tarczy zegara.
+
+Zapis: `FN ×10 [F100 B100 R36]`.
+
+Pilot: górny rząd Funkcja × 10. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 36.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Własne zadanie, 5 promieni
+
+Start jak przy tarczy zegara.
+
+Zapis: `FN ×5 [F100 B100 R72]`.
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 72.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+12 promieni po 100 mm, rysunek 200 × 200. Jedna godzina 360 ÷ 12 = 30°, ćwierć 90° = 3 godziny. 10 promieni: 360 ÷ 10 = 36, Prawo 36, Funkcja × 10. 5 promieni: 360 ÷ 5 = 72, Prawo 72, Funkcja × 5.
+
+### Znajdź błąd
+
+Dla 8 promieni ustawiono Prawo 40 i Funkcja × 8. Co wyszło? (8 × 40 = 320, do pełnego obrotu brakuje 40°. Jedna szpara między promieniami jest dwa razy szersza od innych.)
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 40.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Płatek śniegu z 6 promieni, gałązki na promieniach dorysować ręcznie. (360 ÷ 6 = 60.)
+
+Zapis: `FN ×6 [F100 B100 R60]`.
+
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 1.2. Kątomierz i wachlarz
+
+**Rysujemy.** Wachlarz z 7 promieni. W domu arkusz można złożyć w harmonijkę wzdłuż promieni.
+
+### Cele
+
+**Dziecko potrafi.** Mierzy kątomierzem kąt, który narysował robot, i dodaje sąsiednie kąty.
+
+**Nowe.**
+- Kątomierz: środek na wierzchołek kąta, zero na pierwszy promień.
+- Kąty się dodaje: 30 + 30 + 30 = 90. Kąt półpełny ma 180°.
+
+### Materiały
+
+Arkusz A4 i arkusz A3 na grupę, kątomierz i linijka na parę dzieci.
+
+Żetony:
+- Funkcja, powtórzenia × 5, × 6, × 7;
+- Naprzód (2), Wstecz, Lewo, Prawo;
+- liczby 30, 45, 50, 90, 100, 150;
+- do własnego kąta liczby 20, 40, 60, 120, 135.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze na stół. Pokazać gotowy wachlarz.
+2. Ciało, 3 min. Ręce-wskazówki: kąt ostry, prosty, rozwarty, półpełny.
+3. Przewidywanie, 7 min. Jak przyłożyć kątomierz. Zakład: jaki kąt jest między pierwszym a ostatnim promieniem wachlarza?
+4. Robot, 20 min. Kąt na A4, zmierzyć kątomierzem. Własne zadanie: zamienić 50 na 20, 40, 60, 120 albo 135, kąt mierzy sąsiednia grupa. Potem wachlarz na A3, zmierzyć kąt między sąsiednimi promieniami.
+5. Pokaz, 7 min. Do zeszytu: „Ostry jest mniejszy niż 90, prosty ma 90, rozwarty jest większy niż 90 i mniejszy niż 180”. Przy każdym promieniu wachlarza podpisać, ile stopni dzieli go od lewego promienia.
+
+### Programy
+
+#### Kąt
+
+Start: na środku arkusza, 10 cm od dolnej krawędzi, robot patrzy w górę.
+
+Zapis: `F150 B R50 F100`.
+
+Pilot: górny rząd Naprzód 150, Wstecz, Prawo 50, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Wachlarz
+
+Start: środek długiej krawędzi arkusza, 5 cm od krawędzi, robot patrzy w górę.
+
+Zapis: `L90 FN ×7 [F150 B R30]`.
+
+Pilot: górny rząd Lewo 90, Funkcja × 7. Dolny rząd: Naprzód 150, Wstecz, Prawo 30.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Między promieniami 50°. Robot wrócił do wierzchołka po pierwszym promieniu, dlatego jego obrót jest równy kątowi między promieniami. Różnicę do 2° uznajemy za zgodność: kątomierz i robot nie są dokładne. Wachlarz: promienie na 0, 30, 60, 90, 120, 150, 180 od lewego, rysunek 300 × 150 mm. Między pierwszym a ostatnim promieniem 6 × 30 = 180°.
+
+### Znajdź błąd
+
+W wachlarzu ustawiono Funkcja × 6. Co wyszło? (Nie ma ostatniego promienia, w prawo. Od pierwszego promienia do ostatniego jest 150°, a nie 180.)
+
+Pilot: górny rząd Lewo 90, Funkcja × 6. Dolny rząd: Naprzód 150, Wstecz, Prawo 30.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Wachlarz co 45°. Ile będzie promieni? (5: na 0, 45, 90, 135, 180.)
+
+Pilot: górny rząd Lewo 90, Funkcja × 5. Dolny rząd: Naprzód 150, Wstecz, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

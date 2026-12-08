@@ -1,0 +1,355 @@
+---
+title: "Rozdział 7. Projekty"
+description: "Książka 3. Ćwiczenia 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
+
+Zadanie rozdziału: dom i ulica klasy, sklejony sześcian, plakat z liter i strona w zeszycie.
+
+Pisak się nie podnosi: między uruchomieniami robota przenosi się rękami za obudowę. Każdy projekt zaczyna się od planu na papierze: każda część ma start, strzałkę i numer uruchomienia. Plan pisze się na arkuszu [Arkusz planu projektu](/pl/book-3/sheet-plan).
+
+## Ćwiczenie 7.1. Miasto z domków
+
+**Rysujemy.** Dom na arkuszu A3. Arkusze klasy w rzędzie na podłodze, to ulica.
+
+### Cele
+
+**Dziecko potrafi.** Zmienia rozmiar całego rysunku jedną liczbą w pierwszej parze.
+
+**Nowe.**
+- Rozmiar domu wyznacza jedna liczba: żetony bez liczby powtarzają liczby z tego samego programu.
+- Start pod kątem 30° według szablonu.
+
+### Materiały
+
+Arkusz A3 na dom, szablon startu 30° (narożnik ze strzałką), arkusz w kratkę 1 cm.
+
+Żetony:
+- Funkcja, powtórzenie × 3;
+- Naprzód (cztery), Lewo, Prawo (dwa);
+- liczby 100, 120;
+- dla drugiego domu 150, 90, 60 albo 50.
+
+### Do wydruku
+
+- [Szablon startu 30°](/pl/book-3/template-start-30).
+- [Arkusz w kratkę 1 cm z ramką](/pl/book-3/sheet-blank-1cm).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Nauczyciel pokazuje gotowy dom: „Dziś rysujemy to”. Plan ulicy na tablicy: która grupa rysuje drugi dom jakiego rozmiaru.
+2. Ciało, 3 min. Dziecko-robot przechodzi dach po podłodze: krok, obrót o trzecią część obrotu, krok, jeszcze trzecia część, krok. Gdzie stoi i dokąd patrzy?
+3. Przewidywanie, 7 min. Programista czyta program na głos. Która para wyznacza rozmiar domu? Zakład: czy Prawo bez liczby w czwartej parze obróci o 90, czy o 120? Dom ołówkiem na arkuszu.
+4. Robot, 20 min. Arkusz A3 na stojąco, krzyżyk 20 cm od górnej krawędzi i 7 cm od lewej. Narożnik szablonu kładzie się na krzyżyku, robot patrzy zgodnie z jego strzałką. Rysują dom 100. Własne zadanie: drugi dom innego rozmiaru na nowym arkuszu, zmieniają tylko pierwszą parę.
+5. Pokaz, 7 min. Arkusze w rzędzie na podłodze: ulica. Do zeszytu: „Jedna liczba w pierwszej parze zmienia cały dom”.
+
+### Programy
+
+Start: lewy górny róg ścian, robot patrzy w górę i o 30° w prawo.
+
+#### Dom 100
+
+Zapis: `F100 R120 F R F FN ×3 [L F]`.
+
+Robot rysuje lewy skos, prawy skos, dół dachu, potem ściany.
+
+Pilot: górny rząd Naprzód 100, Prawo 120, Naprzód, Prawo, Naprzód, Funkcja × 3. Dolny rząd: Lewo, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dom 150
+
+W pierwszej parze Naprzód 150.
+
+Pilot: górny rząd Naprzód 150, Prawo 120, Naprzód, Prawo, Naprzód, Funkcja × 3. Dolny rząd: Lewo, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Naprzód bez liczby powtarza liczbę z pierwszej pary, Prawo bez liczby powtarza 120 z drugiej. Dlatego po prawym skosie robot jedzie dokładnie po dole dachu. Przed funkcją w programie nie ma Lewo, więc obraca o ćwierć obrotu. Dom 100 zajmuje 100 × 187 mm, dom 150 zajmuje 150 × 280 mm, dom 90 zajmuje 90 × 168, dom 60 zajmuje 60 × 112, dom 50 zajmuje 50 × 93. Robot kończy w prawym górnym rogu ścian i patrzy w górę.
+
+### Znajdź błąd
+
+W czwartej parze położono Prawo 90 zamiast Prawo bez liczby. (Dół dachu poszedł ukośnie, ściany wyszły krzywo, rysunek 150 × 223 mm zamiast 100 × 187.)
+
+Pilot: górny rząd Naprzód 100, Prawo 120, Naprzód, Prawo 90, Naprzód, Funkcja × 3. Dolny rząd: Lewo, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Ile odcinków rysuje robot w domu i ile z nich bierze długość z pamięci? (Sześć odcinków: trzy w dachu, trzy w ścianach. Liczba stoi tylko w pierwszym, pozostałe pięć ją powtarza.)
+
+## Ćwiczenie 7.2. Siatka sześcianu
+
+**Rysujemy.** Siatkę sześcianu na arkuszu A2. Z niej sklejamy sześcian z krawędzią 10 cm.
+
+### Cele
+
+**Dziecko potrafi.** Układa plan startów: jeden program, kilka uruchomień z różnych miejsc.
+
+**Nowe.**
+- Plan startów: każde uruchomienie ma swój krzyżyk, strzałkę i numer.
+
+### Materiały
+
+Arkusz papieru A2 na grupę, arkusz w kratkę 1 cm, nożyczki, taśma klejąca.
+
+Żetony:
+- Funkcja, powtórzenie × 4;
+- Naprzód, Prawo;
+- liczba 100.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm z ramką](/pl/book-3/sheet-blank-1cm).
+- [Plan startów siatki sześcianu](/pl/book-3/plan-net).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Nauczyciel pokazuje sklejony sześcian i rozkłada go na krzyż z sześciu kwadratów: „Dziś rysujemy to”.
+2. Ciało, 3 min. Dziecko-robot obchodzi kwadrat na podłodze. Gdzie jest na końcu i dokąd patrzy? (Tam, gdzie zaczął, i w tę samą stronę.)
+3. Przewidywanie, 7 min. Na arkuszu 1 cm jedna kratka to kwadrat 10 cm. Narysować krzyż: słupek z czterech kwadratów i po kwadracie z lewej i z prawej od drugiego od góry. W lewym dolnym rogu każdego kwadratu krzyżyk ze strzałką w górę i numer uruchomienia. Zakład: czy sześcian się złoży?
+4. Robot, 20 min. Krzyżyki przenosi się na arkusz według tabeli poniżej. Sześć uruchomień według numerów, między nimi Operator przenosi robota za obudowę. Pilota między uruchomieniami nie wyłącza się: program nie zmienia pamięci i każde uruchomienie rysuje ten sam kwadrat. Własne zadanie: Programista rysuje na arkuszu inną siatkę sześcianu, grupa rysuje ją na odwrocie, jeśli zdąży.
+5. Pokaz, 7 min. Wyciąć po konturze, zgiąć po liniach wewnętrznych, skleić taśmą klejącą. Do zeszytu: „Jeden program, sześć startów. Co wyjdzie, decyduje plan”. Sześciany na stół.
+
+### Program
+
+Start: lewy dolny róg kwadratu, robot patrzy w górę.
+
+Zapis: `FN ×4 [F100 R]`.
+
+Kwadrat leży w górę i w prawo od krzyżyka, robot kończy na starcie i patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Krzyżyki na arkuszu A2 na stojąco, strzałka u wszystkich w górę:
+
+| Uruchomienie | Kwadrat | Od lewej krawędzi | Od dolnej krawędzi |
+|---|---|---|---|
+| 1 | dolny w słupku | 16 cm | 10 cm |
+| 2 | drugi od dołu | 16 cm | 20 cm |
+| 3 | drugi od góry | 16 cm | 30 cm |
+| 4 | górny | 16 cm | 40 cm |
+| 5 | po lewej od drugiego od góry | 6 cm | 30 cm |
+| 6 | po prawej od drugiego od góry | 26 cm | 30 cm |
+
+### Odpowiedź
+
+Sześć kwadratów 100 × 100 mm w krzyż, cała siatka 300 × 400 mm. To jedna z 11 siatek sześcianu. Sześcian z krawędzią 10 cm.
+
+### Znajdź błąd
+
+Na starcie 4 robot patrzył w prawo, a nie w górę. (Kwadrat położył się w dół i w prawo od krzyżyka, prosto na kwadrat 3. Kwadratów na arkuszu jest pięć, sześcian się nie składa.)
+
+### Dla tych, którzy skończą szybciej
+
+Sześcian z krawędzią 5 cm: w dolnym rzędzie pilota Naprzód 50. Jak zmieni się plan startów? (Wszystkie odległości między krzyżykami są dwa razy mniejsze, wystarczy arkusz A3.)
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 7.3. Plakat klasy
+
+**Rysujemy.** Plakat klasy: napis z liter, każda litera na swoim arkuszu.
+
+### Cele
+
+**Dziecko potrafi.** Rysuje swoją część wspólnej pracy według planu i łączy ją z częściami innych.
+
+**Nowe.** Nic, to projekt.
+
+### Materiały
+
+Arkusz A4 na literę, karty z literami (czcionka Książki 2 oraz V, W, X z 5.1 i 5.2), długi pasek papieru albo ściana, taśma klejąca.
+
+Żetony:
+- według kart z literami.
+
+### Do wydruku
+
+- [Karty z literami](/pl/book-3/cards-font).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Nauczyciel pokazuje gotową literę na arkuszu z ołówkową linią na dole. Klasa wybiera napis z liter A B C F G H I J L M O P S T U V W X i cyfr 0 1 2 4 5 6 7 8 9, na przykład LOGO, MATH, MAGIC albo WOW. Jedno dziecko odpowiada za jedną literę.
+2. Ciało, 3 min. Dzieci ustawiają się w rzędzie w kolejności liter napisu.
+3. Przewidywanie, 7 min. Plan na tablicy: litera, grupa, numer uruchomienia. Każdy stawia na swoim arkuszu krzyżyk i strzałkę według karty i rysuje literę ołówkiem.
+4. Robot, 20 min. Litery według planu, jedna litera na arkusz. Po uruchomieniu Mierzący prowadzi ołówkiem linię bazową pod literą przez cały arkusz.
+5. Pokaz, 7 min. Arkusze skleja się w rzędzie tak, żeby linie bazowe się zgadzały. V, W i X są niższe od pozostałych o 13 mm (87 mm wobec 100): dół mają na tej samej linii, góra jest niżej. Do zeszytu: „Dużą pracę dzieli się na części, części schodzą się przy wspólnej linii”. Plakat na ścianę.
+
+### Programy
+
+Nowych nie ma: programy liter są na kartach z literami.
+
+### Odpowiedź
+
+Wszystkie litery stoją na jednej linii bazowej. Góra V, W i X jest o 13 mm niżej, tak ma być.
+
+### Znajdź błąd
+
+U litery L robot na starcie patrzył w górę, a na karcie strzałka jest w dół. (Litera wyszła do góry nogami.)
+
+Pilot: górny rząd Naprzód 100, Lewo, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Gwiazdka na końcu napisu, wielkości litery: `FN ×5 [F100 R144]`, jak gwiazda z 2.3 z bokiem 100. (Gwiazda 100 × 95 mm.)
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 100, Prawo 144.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 7.4. Ten sam program jako tekst
+
+**Rysujemy.** Stronę w zeszycie: jeden program na pilocie, w zapisie, w Logo i w Pythonie.
+
+### Cele
+
+**Dziecko potrafi.** Przekłada program pilota na Logo i Pythona i z powrotem.
+
+**Nowe.**
+- Logo i Python: te same polecenia jako tekst.
+- W tekście każde polecenie ma liczbę, a pamięć pilota zapisuje się zmienną: `a = a + 10` robi to samo co Naprzód +10.
+
+### Materiały
+
+Tabela „pilot, zapis, Logo, Python”, zeszyt. Jeśli jest, komputer albo tablet ze środowiskiem Logo albo Python turtle. Przykłady dla nauczyciela na stronie [PrimaSTEM i LOGO](/pl/logo).
+
+| Pilot | Zapis | Logo | Python turtle |
+|---|---|---|---|
+| Naprzód 100 | `F100` | `fd 100` | `forward(100)` |
+| Wstecz 50 | `B50` | `bk 50` | `back(50)` |
+| Lewo 90 | `L90` | `lt 90` | `left(90)` |
+| Prawo 90 | `R90` | `rt 90` | `right(90)` |
+| Funkcja × 4, w dolnym rzędzie pilota Naprzód 100, Prawo | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, wewnątrz `forward(100)` i `right(90)` |
+| Naprzód +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, potem `forward(a)` |
+
+Program w Pythonie zaczyna się wierszem `from turtle import *`. Pełna tabela z Pauzą, `F*2` i poleceniem bez liczby jest na arkuszu [Tabela: pilot, zapis, Logo, Python](/pl/book-3/table-languages).
+
+Żetony:
+- niepotrzebne;
+- bez komputerów: zestaw na grupę do sprawdzenia.
+
+### Do wydruku
+
+- [Tabela: pilot, zapis, Logo, Python](/pl/book-3/table-languages).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pisze na tablicy kwadrat na trzy sposoby: pilot, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Co się zgadza?
+2. Ciało, 3 min. „Żółw”: jedno dziecko czyta na głos tekst Logo, drugie chodzi i się obraca.
+3. Przewidywanie, 7 min. Przełożyć na Logo i Pythona kwadrat i gwiazdę pięcioramienną z 2.3.
+4. Komputer albo papier, 20 min. Przełożyć koło z 3.1 i ślimaka z 4.1, uruchomić w środowisku. Co wyszło tak samo, co inaczej? Bez komputerów: wymienić się zeszytami, sąsiad składa kwadrat albo gwiazdę według tekstu na pilocie i uruchamia robota. Czy rysunek się zgadza?
+5. Pokaz, 7 min. Do zeszytu: „Pilot, zapis i tekst to jeden program. Zmienia się tylko sposób zapisu”.
+
+### Programy
+
+Nowych nie ma: kwadrat, gwiazda 2.3, koło 3.1, ślimak 4.1.
+
+### Odpowiedź
+
+Kwadrat: `repeat 4 [fd 100 rt 90]`. Gwiazda: `repeat 5 [fd 150 rt 144]`. Koło: `repeat 36 [fd 30 rt 10]`. Ślimak w Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Ślimak w Pythonie:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+Pierwsze `fd :a` i pierwsze `forward(a)` to górna para Naprzód 10, łatwo ją zgubić. W tekście pisak można podnieść (`pu` i `pd`, `penup()` i `pendown()`), u robota pisak się nie podnosi.
+
+### Znajdź błąd
+
+Kwadrat przełożono tak: `repeat 4 [fd 100 rt]`. (Logo zgłasza błąd: nie wie, o ile obrócić. Na pilocie Prawo bez liczby obraca o ćwierć obrotu, w tekście liczbę podaje się zawsze.)
+
+### Dla tych, którzy skończą szybciej
+
+Nieskończona spirala z 6.2 w Logo: procedura, która wywołuje samą siebie. Gdzie w niej jest zasada zatrzymania?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(Zasady zatrzymania nie ma. Zatrzymać można tylko przyciskiem stop w środowisku, tak jak Operator zatrzymuje robota.)

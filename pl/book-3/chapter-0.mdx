@@ -1,0 +1,363 @@
+---
+title: "Rozdział 0. Funkcja i skrócony zapis"
+description: "Książka 3. Ćwiczenia 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
+
+Klasa bez Książki 2 przechodzi 0.1–0.3. Klasa po Książce 2 zaczyna od 0.3.
+
+## Ćwiczenie 0.1. Kwadrat i jeżyk
+
+Dla klasy bez Książki 2.
+
+**Rysujemy.** Kwadrat i jeżyk z ośmiu promieni.
+
+### Cele
+
+**Dziecko potrafi.** Składa program z par i funkcji oraz przewiduje, ile razy robot powtórzy dolny rząd.
+
+**Nowe.**
+- Para: polecenie i jedna wartość. Funkcja × 8 wykonuje dolny rząd 8 razy.
+- 45 to połowa ćwierci obrotu.
+
+### Materiały
+
+Arkusz A4 i arkusz A3 na grupę, taśma klejąca.
+
+Żetony:
+- Funkcja; powtórzenia × 4, × 6, × 8;
+- Naprzód, Wstecz, Prawo;
+- liczby: 45, 100 (dwie), 150.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze na stół, taśma klejąca na rogi. Pokazać gotowy kwadrat i jeżyk.
+2. Ciało, 3 min. Dziecko przechodzi kwadrat po podłodze: krok, obrót w prawo. Klasa liczy, ile razy to zrobiło.
+3. Przewidywanie, 7 min. Nauczyciel pokazuje pilot kwadratu: górny rząd wywołuje dolny. Zakład: ile promieni ma jeżyk i dokąd patrzy pierwszy promień?
+4. Robot, 20 min. Kwadrat na A4, potem jeżyk na A3. Własne zadanie: kwadrat z bokiem 150 na odwrocie A4, zmienić jeden żeton.
+5. Pokaz, 7 min. Do zeszytu: „Funkcja × 8 wykonuje dolny rząd 8 razy”. Jeżyki na podłogę.
+
+### Programy
+
+#### Kwadrat
+
+Start: lewy dolny róg kwadratu, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Jeżyk
+
+Start: środek arkusza, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Własne zadanie, kwadrat 150
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 150, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Kwadrat 100 × 100 mm, robot wrócił na start i patrzy w górę. Jeżyk: 8 promieni po 100 mm, rysunek 200 × 200, pierwszy promień w górę. 4 ćwierci obrotu i 8 ósmych części obrotu dają pełny obrót. Kwadrat 150: zamienić 100 na 150.
+
+### Znajdź błąd
+
+W jeżyku w górnym rzędzie położono Funkcja × 6. Co wyszło? (Jeżyk bez dwóch promieni: brakuje promienia w lewo i promienia w górę w lewo. Robot skończył, patrząc w lewo.)
+
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Jeżyk z czterech promieni. Które dwa żetony zmienić? (× 8 na × 4, przy Prawo zdjąć 45.)
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Wstecz 100, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 0.2. Umowa funkcji: F i H
+
+Dla klasy bez Książki 2.
+
+**Rysujemy.** Litery F i H, każda na osobnym arkuszu.
+
+### Cele
+
+**Dziecko potrafi.** Wypełnia umowę funkcji: gdzie robot stoi i dokąd patrzy przed wywołaniem i po nim.
+
+**Nowe.**
+- Umowa funkcji: gdzie jest robot przed wywołaniem i po nim.
+- Funkcję można wywołać w dwóch miejscach programu.
+
+### Materiały
+
+Dwa arkusze A4 na grupę, ramka 100 × 100 mm ołówkiem, karta umowy „przed: … po: …”.
+
+Żetony:
+- Funkcja (dwie); powtórzenia × 2, × 3;
+- Naprzód (trzy), Wstecz, Lewo, Prawo;
+- liczby: 40, 50, 60, 100 (dwie).
+
+### Do wydruku
+
+- [Karta umowy funkcji](/pl/book-3/card-contract).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze na stół, ramki i krzyżyki startu ołówkiem. Pokazać gotowe F i H.
+2. Ciało, 3 min. „Ząbek”: ręka w prawo, wrócić, krok w dół. Dwa razy. Gdzie dziecko stoi i dokąd patrzy po każdym ząbku?
+3. Przewidywanie, 7 min. Umowa ząbka F na karcie. Zakład: gdzie robot skończy H i dokąd będzie patrzył?
+4. Robot, 20 min. F, potem H. Gdy robot jedzie, Programista liczy wywołania na głos. Własne zadanie: z F zrobić grzebień, zmienić jeden żeton.
+5. Pokaz, 7 min. Do zeszytu: „Umowa: gdzie jest robot przed funkcją i gdzie po niej”. Litery na podłogę.
+
+### Programy
+
+#### F
+
+Start: góra pionowej kreski, robot patrzy w prawo.
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Start: lewa pionowa kreska, 60 mm od dołu, robot patrzy w górę.
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 100, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Własne zadanie, grzebień
+
+Dolny rząd jak przy F.
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Umowa ząbka: przed wywołaniem robot stoi na pionowej kresce i patrzy w prawo, po wywołaniu jest 50 mm niżej i znów patrzy w prawo. Dlatego ząbek można powtórzyć. F: 100 × 100 mm. H: funkcja rysuje pionową kreskę i zwraca robota tam, gdzie był, zwróconego w górę. Prawo, Naprzód 100, Lewo rysuje poprzeczkę i ustawia robota na początku drugiej pionowej kreski. Meta na prawej pionowej kresce, 60 mm od dołu, robot patrzy w górę. Grzebień: 100 × 150, trzy ząbki.
+
+### Znajdź błąd
+
+W funkcji F brakuje ostatniej pary Lewo. Co wyszło? (Umowa złamana: po pierwszym ząbku robot patrzy w dół. Pionowa kreska wydłużyła się do 150 mm, drugi ząbek sterczy w lewo.)
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 50.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Ile par zajęłoby H bez funkcji? (9 par, a w górnym rzędzie jest 6 miejsc.)
+
+## Ćwiczenie 0.3. Skrócony zapis
+
+**Rysujemy.** Gwiazdę albo literę według zapisu, który przysłała inna grupa.
+
+### Cele
+
+**Dziecko potrafi.** Zamienia program z pilota na skrócony zapis i z powrotem.
+
+**Nowe.**
+- Zapis: F, B, L, R i FN ×N, dolny rząd w nawiasach kwadratowych.
+
+| Pilot | Zapis | Przykład |
+|---|---|---|
+| Naprzód, Wstecz, Lewo, Prawo | F, B, L, R | `F100`, `R45` |
+| polecenie bez liczby | litera bez liczby | `R` = ćwierć obrotu |
+| Funkcja z powtórzeniem | FN ×N | `FN ×4` |
+| dolny rząd | w nawiasach kwadratowych | `FN ×4 [F100 R]` |
+
+Litery z angielskich nazw poleceń wybraliśmy celowo: te same polecenia są w Logo (`fd`, `bk`, `lt`, `rt`) i w Pythonie (`forward`, `back`, `left`, `right`).
+
+### Materiały
+
+Zeszyt, arkusze A4, karty z zapisem gwiazdy i U, symulator na tablicy.
+
+Żetony:
+- Funkcja; powtórzenia × 3, × 8;
+- Naprzód, Lewo, Prawo;
+- liczby: 100, 135, 150;
+- do „Znajdź błąd” i dla tych, którzy skończą szybciej jeszcze: druga Funkcja, dwa Naprzód, Wstecz, drugie Prawo, liczby 40, 45, 60 i druga 100.
+
+### Do wydruku
+
+- [Karta skróconego zapisu](/pl/book-3/card-shorthand).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Na tablicy gwiazda i jej zapis `FN ×8 [F150 R135]`.
+2. Ciało, 3 min. Nauczyciel czyta `FN ×4 [F R]`, klasa idzie kwadrat.
+3. Przewidywanie, 7 min. Zapisać w skrócie kwadrat, jeżyk, F i H z 0.1 i 0.2. Klasa po Książce 2 bierze te same rysunki z Książki 2.
+4. Robot, 20 min. Grupa dostaje kartę z zapisem, rysunku pilota na niej nie ma. Złożyć, zakład, uruchomienie. Własne zadanie: zapisać w skrócie własny program dla sąsiedniej grupy i złożyć jej zapis.
+5. Pokaz, 7 min. Do zeszytu: „Zapis jest krótszy niż rysunek pilota, nawiasy pokazują dolny rząd”.
+
+### Programy
+
+#### Gwiazda
+
+Start: robot patrzy w prawo.
+
+Zapis: `FN ×8 [F150 R135]`.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 150, Prawo 135.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Start: góra lewej pionowej kreski, robot patrzy w dół.
+
+Zapis: `FN ×3 [F100 L]`.
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Lewo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Kwadrat `FN ×4 [F100 R]`. Jeżyk `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Gwiazda ośmioramienna, 150 × 150 mm. U 100 × 100.
+
+### Znajdź błąd
+
+Sąsiedzi przysłali zapis H: `FN R F100 R FN [F40 B100 F60]`. Gdzie jest błąd? (Drugie R powinno być L. Prawa pionowa kreska wyszła o 20 mm wyżej niż lewa, robot skończył, patrząc w dół.) Dolny rząd jak przy H.
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 100, Prawo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Nauczyciel daje tylko rysunek ośmiokąta. Zmierzyć bok, policzyć kąty i napisać zapis. (`FN ×8 [F60 R45]`: bok 60 mm, 8 kątów.)
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 60, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

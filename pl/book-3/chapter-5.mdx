@@ -1,0 +1,230 @@
+---
+title: "Rozdział 5. Ukośne litery"
+description: "Książka 3. Ćwiczenia 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
+
+Zadanie rozdziału: litery V i W, X oraz stado z dużych i małych V.
+
+## Ćwiczenie 5.1. Linia ukośna: V i W
+
+**Rysujemy.** Literę V, potem W z dwóch V. Jeśli robicie 7.3, obie litery wejdą na plakat klasy.
+
+### Cele
+
+**Dziecko potrafi.** Tłumaczy, dlaczego linia ukośna jest dłuższa od swojej wysokości; znajduje obrót jako 180 − kąt.
+
+**Nowe.**
+- Ukośna kreska 100 mm podnosi się tylko o 87 mm.
+- Obrót robota = 180 − kąt między liniami na rysunku.
+
+### Materiały
+
+Arkusz w kratkę 1 cm z ramką 100 × 87 do V, arkusz A3 do W, kątomierz, linijka.
+
+Żetony:
+- Naprzód (dwa), Lewo (dwa);
+- liczby 30, 100 (dwa), 120;
+- do „Znajdź błąd” i dla tych, którzy skończą szybciej: Prawo (dwa), liczba 60.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm z ramką](/pl/book-3/sheet-blank-1cm).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje V i W: „Dziś rysujemy to”.
+2. Ciało, 3 min. Przejść przez klasę z rogu do rogu na wprost i wzdłuż ścian. Co jest krótsze?
+3. Przewidywanie, 7 min. Na arkuszu narysować kątomierzem kreskę 10 cm pod kątem 30° do pionu i zmierzyć jej wysokość. Kąt między kreskami V ma 60°: jaki obrót jest na dole? Zakład.
+4. Robot, 20 min. V według programu na arkuszu. Własne zadanie: W na A3. Przed pierwszym uruchomieniem narysować drugi krzyżyk 10 cm na prawo od pierwszego, strzałka też w dół. V kończy się dokładnie na drugim krzyżyku. Robota się nie przestawia: obraca się go w miejscu nosem w dół i uruchamia ten sam program. Pilota między uruchomieniami można nie wyłączać: wszystkie liczby są w programie.
+5. Pokaz, 7 min. Do zeszytu: „Linia ukośna jest dłuższa od swojej wysokości. Obrót = 180 − kąt”. Arkusze na podłogę.
+
+### Programy
+
+#### V
+
+Start: krzyżyk w lewym górnym rogu ramki, robot patrzy w dół.
+
+Zapis: `L30 F100 L120 F100`.
+
+Pilot: górny rząd Lewo 30, Naprzód 100, Lewo 120, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, drugie uruchomienie
+
+Ten sam program. Start: drugi krzyżyk, robot patrzy w dół.
+
+Pilot: górny rząd Lewo 30, Naprzód 100, Lewo 120, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W po dwóch uruchomieniach">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+V 100 × 87 mm: kreski po 100, wysokość 87. Kąt między kreskami 60°, obrót 180 − 60 = 120. W z dwóch V 200 × 87 mm.
+
+### Znajdź błąd
+
+Na dole ustawiono Lewo 60, jak kąt na rysunku. Co wyszło? (Druga kreska położyła się poziomo na dole, rysunek 150 × 87 mm.)
+
+Pilot: górny rząd Lewo 30, Naprzód 100, Lewo 60, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+V do góry nogami, dach domku. Start: krzyżyk w lewym dolnym rogu ramki, robot patrzy w górę. W górnym rzędzie Prawo 30, Naprzód 100, Prawo 120, Naprzód 100. (100 × 87 mm.)
+
+Pilot: górny rząd Prawo 30, Naprzód 100, Prawo 120, Naprzód 100.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 5.2. X i litera dwa razy mniejsza
+
+**Rysujemy.** Literę X i stado ptaków z dużych i małych V na arkuszu A3. Jeśli robicie 7.3, litery wejdą na plakat klasy.
+
+### Cele
+
+**Dziecko potrafi.** Zmienia skalę programu: długości dzieli na pół, kąty zostawia.
+
+**Nowe.**
+- Żeton bez liczby powtarza liczbę, która już stoi w tym programie.
+- Gdy zmniejszamy rysunek, długości się zmniejszają, a kąty zostają takie same.
+
+### Materiały
+
+Arkusz w kratkę 1 cm, arkusz A3, kątomierz, linijka.
+
+Żetony:
+- Naprzód (dwa), Wstecz (dwa), Lewo (dwa), Prawo (dwa);
+- liczby 30, 50, 100 (dwa), 120;
+- do „Znajdź błąd”: liczby 15, 60.
+
+### Do wydruku
+
+- [Arkusz w kratkę 1 cm z ramką](/pl/book-3/sheet-blank-1cm).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje X i stado z dużych i małych V: „Dziś rysujemy to”.
+2. Ciało, 3 min. Wysokie i niskie dziecko pokazują rękami V. Ręce mają różnej długości. A kąt między rękami?
+3. Przewidywanie, 7 min. X: gdzie jest robot po Wstecz 50? Po Wstecz bez liczby? Mała V w ramce 50 × 43: które liczby zmienić? Zakład: kąty też zmniejszyć o połowę?
+4. Robot, 20 min. X na arkuszu. Potem stado na A3: mała V, obok duża V według programu z 5.1, dalej jeszcze V, duże i małe. Każda V ma swój krzyżyk, strzałka w dół. Własne zadanie: przyłożyć kątomierz do dużej i małej V i porównać kąty.
+5. Pokaz, 7 min. Do zeszytu: „Gdy zmniejszamy rysunek, długości się zmniejszają, a kąty się nie zmieniają”. Stada na wystawę.
+
+### Programy
+
+#### X
+
+Start: krzyżyk w lewym dolnym rogu ramki, robot patrzy w górę.
+
+Zapis: `R30 F100 B50 R120 B F`.
+
+Pilot: górny rząd Prawo 30, Naprzód 100, Wstecz 50, Prawo 120, Wstecz, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Mała V
+
+Start: krzyżyk w lewym górnym rogu ramki, robot patrzy w dół.
+
+Zapis: `L30 F50 L120 F`.
+
+Pilot: górny rząd Lewo 30, Naprzód 50, Lewo 120, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+X 50 × 87 mm. Wstecz 50 wraca robotem do środka, Wstecz bez liczby jedzie te same 50 do lewego górnego rogu, Naprzód bez liczby jedzie te same 100 i rysuje drugą linię. X jest dwa razy węższe niż V: 50 × 87 wobec 100 × 87. Mała V 50 × 43 mm: 100 zmieniło się na 50, kąty 30 i 120 zostały. Kąt między kreskami obu V ma 60°, dlatego ptaki w stadzie są podobne, tylko duże są dwa razy szersze.
+
+### Znajdź błąd
+
+Zmniejszono o połowę także kąty: `L15 F50 L60 F`. Co wyszło? (V się rozpadła: lewa kreska jest prawie pionowa, prawa odchodzi prawie poziomo. Rysunek 61 × 61 mm zamiast 50 × 43.)
+
+Pilot: górny rząd Lewo 15, Naprzód 50, Lewo 60, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Mała W z dwóch małych V: drugi krzyżyk 5 cm na prawo od pierwszego, strzałka w dół. Mała V kończy się na nim. Obrócić robota w miejscu nosem w dół i uruchomić ten sam program. (100 × 43 mm.)
+
+Pilot: górny rząd Lewo 30, Naprzód 50, Lewo 120, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W po dwóch uruchomieniach">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

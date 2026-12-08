@@ -1,0 +1,412 @@
+---
+title: "Rozdział 4. Pamięć i arytmetyka"
+description: "Książka 3. Ćwiczenia 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
+
+Zadanie rozdziału: ślimaki, spirale i cztery kwadraty ze wspólnym rogiem.
+
+Ten rozdział dotyczy pamięci pilota. Każde polecenie pamięta swoją ostatnią liczbę, a arytmetyka ją zmienia.
+
+## Ćwiczenie 4.1. Ślimak i tabela pamięci
+
+**Rysujemy.** Kwadratowego ślimaka 18 × 19 cm.
+
+### Cele
+
+**Dziecko potrafi.** Zapisuje w tabeli pamięci, co pamięta każde polecenie po każdej parze.
+
+**Nowe.**
+- Arytmetyka zmienia liczbę w pamięci: Naprzód +10 dodaje 10 do tego, co pamięta Naprzód, i jedzie o nową liczbę.
+- Pilot pamięta liczbę także po zakończeniu programu. Dlatego przed nowym programem się go wyłącza.
+
+### Materiały
+
+Arkusz A3 na grupę, ołówek, linijka. Tabela pamięci: arkusz śledzenia programu, kolumny „para”, „co robi”, „Naprzód pamięta”, „Prawo pamięta”, „co narysowano”. Karta „co pamięta robot”: co pamięta każde polecenie po włączeniu.
+
+Żetony:
+- Funkcja, powtórzenie × 18;
+- Naprzód (dwa), Prawo;
+- liczba 10, arytmetyka +10;
+- do własnego zadania jeszcze liczby 5 i 20;
+- dla tych, którzy skończą szybciej, jeszcze × 9 i +20.
+
+### Do wydruku
+
+- [Arkusz śledzenia programu](/pl/book-3/sheet-trace).
+- [Karta „co pamięta robot”](/pl/book-3/card-memory).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Arkusze i zestawy. Nauczyciel pokazuje gotowego ślimaka: „Dziś rysujemy to”.
+2. Ciało, 3 min. „Pudełko z liczbą”: dziecko ma pudełko z kartką 10. Nauczyciel: „dodaj 10”, jeszcze raz, jeszcze raz. Co jest w pudełku?
+3. Przewidywanie, 7 min. Wypełnić tabelę pamięci dla pierwszych pięciu wywołań. Zakład: jaki będzie ostatni bok?
+4. Robot, 20 min. Uruchomić, zmierzyć pierwszy i ostatni bok, porównać z tabelą. Pierwsze 10 i 20 mm jadą w tę samą stronę i łączą się w jedną linię 30 mm. Własne zadanie: zmienić liczbę w pierwszej parze (5 albo 20) i znów przewidzieć ostatni bok.
+5. Pokaz, 7 min. Do zeszytu: „Liczba ustawia, arytmetyka zmienia, żeton bez liczby bierze zapamiętaną wartość”. Arkusze na podłogę.
+
+### Program
+
+Start: krzyżyk na środku arkusza, robot patrzy w prawo.
+
+Zapis: `F10 FN ×18 [F+10 R]`.
+
+Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód +10, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Naprzód pamięta 10, potem 20, 30, 40 i tak do 190. Prawo cały czas pamięta 90: arytmetyka jest tylko przy Naprzód. Ostatni bok ma 190 mm, ślimak 180 × 190 mm. Pierwszy bok na arkuszu ma 30 mm: Naprzód 10 i pierwszy Naprzód +10 jadą w tę samą stronę, 10 i 20 się połączyły. Po programie Naprzód pamięta 190. Jeśli nie wyłączono pilota, następny program z Naprzód bez liczby przejedzie 190, a nie 150. Własne zadanie: od 5 ostatni bok to 5 + 180 = 185 mm, ślimak 175 × 185 mm; od 20 ostatni bok ma 200 mm, ślimak 190 × 200 mm.
+
+### Znajdź błąd
+
+W funkcji zabrakło +10: w dolnym rzędzie pilota Naprzód, Prawo. (Ślimak nie rośnie, rysunek 20 × 10 mm. Naprzód bez liczby bierze 10 z górnego rzędu, robot raz po raz obrysowuje kwadracik 10 mm.)
+
+Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+W górnym rzędzie pilota Naprzód 10, Funkcja × 9, w dolnym Naprzód +20, Prawo. Jaki będzie ostatni bok? Czym ten ślimak różni się od pierwszego? (10 + 9 × 20 = 190 mm, tak samo jak w pierwszym. Zwojów jest o połowę mniej, linie idą rzadziej. Rysunek 190 × 170 mm, start ten sam.)
+
+Pilot: górny rząd Naprzód 10, Funkcja × 9. Dolny rząd: Naprzód +20, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 4.2. Ślimaki i gwiezdna spirala
+
+**Rysujemy.** Trójkątnego ślimaka i gwiezdną spiralę.
+
+### Cele
+
+**Dziecko potrafi.** Buduje spiralę arytmetyką w funkcji i tłumaczy, jak kolejność par zmienia rysunek.
+
+**Nowe.**
+- Kształt ślimaka ustawia obrót, wzrost ustawia arytmetyka.
+- Kolejność par zmienia początek rysunku i jego obrót.
+
+### Materiały
+
+Dwa arkusze A3 na grupę, tabela pamięci. Komputer albo tablet z symulatorem do zamiany par miejscami.
+
+Żetony:
+- Funkcja, powtórzenie × 18;
+- Naprzód (dwa), Prawo;
+- liczby: 10, 120, 144; arytmetyka +10;
+- do „Znajdź błąd” i dla tych, którzy skończą szybciej, jeszcze: × 12, liczby 60, 72.
+
+### Do wydruku
+
+- [Arkusz śledzenia programu](/pl/book-3/sheet-trace).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje obie spirale: „Dziś rysujemy to”.
+2. Ciało, 3 min. Przejść ślimaka po podłodze: 1 krok, obrót, 2 kroki, obrót, 3 kroki.
+3. Przewidywanie, 7 min. Trójkątny ślimak: jaki obrót jest potrzebny trójkątowi? (120.) W funkcji Prawo 144, Naprzód +10: co wyjdzie, gwiazda, spirala czy jedno i drugie? Zakład.
+4. Robot, 20 min. Trójkątny ślimak, potem gwiezdna spirala. Własne zadanie: w symulatorze zamienić pary funkcji miejscami i znaleźć, co się zmieniło.
+5. Pokaz, 7 min. Do zeszytu: „Obrót robi kształt, arytmetyka robi wzrost”. Arkusze na podłogę.
+
+### Programy
+
+Start: krzyżyk na środku arkusza, robot patrzy w prawo.
+
+#### Trójkątny ślimak
+
+Zapis: `F10 FN ×18 [F+10 R120]`.
+
+Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód +10, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Gwiezdna spirala
+
+Zapis: `F10 FN ×18 [R144 F+10]`.
+
+Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Prawo 144, Naprzód +10.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pary zamienione miejscami, tylko w symulatorze
+
+Zapis: `F10 FN ×18 [F+10 R144]`.
+
+Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód +10, Prawo 144.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+Trójkątny ślimak 185 × 165 mm, ostatni bok 190. Gwiezdna spirala 160 × 181 mm: gwiazda, w której każde ramię jest o 10 mm dłuższe od poprzedniego. Pary zamienione miejscami: pierwsze dwa ramiona, 10 i 20, połączyły się w jedno ramię 30 mm. Dalej ramiona są te same, 30, 40 i tak do 190, tylko gwiazda jest obrócona. Rysunek 170 × 181 mm.
+
+### Znajdź błąd
+
+W trójkątnym ślimaku ustawiono Prawo 60: w trójkącie kąt ma 60. (Wyszedł sześciokątny ślimak 340 × 320 mm, na A3 się nie mieści. Obrót robota i kąt figury razem dają 180, jak w 2.2. Sprawdzić w symulatorze.)
+
+Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód +10, Prawo 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Pięciokątny ślimak: w górnym rzędzie pilota Funkcja × 12, w dolnym Naprzód +10, Prawo 72. (194 × 163 mm, ostatni bok 130.)
+
+Pilot: górny rząd Naprzód 10, Funkcja × 12. Dolny rząd: Naprzód +10, Prawo 72.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Ćwiczenie 4.3. Dodawać czy podwajać
+
+**Rysujemy.** Dwie spirale, „+50” i „*2”, oraz tabelę wzrostu.
+
+### Cele
+
+**Dziecko potrafi.** Porównuje wzrost według dwóch zasad.
+
+**Nowe.**
+- Dodawanie rośnie równo, podwajanie najpierw wolno, a potem wyprzedza.
+- Pilot liczy do 5000. Jeśli wynik jest większy, pole miga na czerwono, a liczba się nie zmienia.
+
+### Materiały
+
+Dwa arkusze A2 na grupę, arkusz „Tabela dwóch zasad” na 10 kroków. Brak A2: skleić dwa arkusze A3 dłuższymi bokami.
+
+Żetony:
+- Funkcja, powtórzenie × 6;
+- Naprzód (dwa), Prawo;
+- liczba 5; arytmetyka +50, *2;
+- do „Znajdź błąd” jeszcze +2.
+
+### Do wydruku
+
+- [Tabela dwóch zasad](/pl/book-3/table-two-rules).
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje obie spirale: „Dziś rysujemy to”.
+2. Ciało, 3 min. Dwa rzędy dzieci, pierwsze w każdym rzędzie robi 1 krok. W pierwszym rzędzie każde następne robi o 1 krok więcej, w drugim dwa razy więcej. Kto pierwszy dojdzie do ściany?
+3. Przewidywanie, 7 min. Tabela na 10 kroków dla „+50” i „*2”, obie zaczynają się od 5. Zakład: w którym kroku długość będzie większa niż krótszy bok A2 (420 mm)?
+4. Robot, 20 min. Każdy program na swoim arkuszu A2, arkusz krótszym bokiem do siebie, start zaznaczyć przed uruchomieniem. Własne zadanie: kontynuować „*2” w tabeli, aż liczba będzie większa niż 5000. Co zrobi pilot w tym kroku?
+5. Pokaz, 7 min. Do zeszytu: „Dodawanie rośnie równo, podwajanie potem wyprzedza każde dodawanie”. Arkusze na podłogę.
+
+### Programy
+
+Start na obu arkuszach jest ten sam: krzyżyk 15 cm od lewej krawędzi i 15 cm od górnej, robot patrzy w prawo.
+
+#### Podwajanie
+
+Zapis: `F5 FN ×6 [F*2 R]`.
+
+Pilot: górny rząd Naprzód 5, Funkcja × 6. Dolny rząd: Naprzód *2, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodawanie
+
+Zapis: `F5 FN ×6 [F+50 R]`.
+
+Pilot: górny rząd Naprzód 5, Funkcja × 6. Dolny rząd: Naprzód +50, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+| Krok | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Więcej niż 420 mm: podwajanie w 7. kroku, dodawanie w 9. Na robocie jest 6 kroków: podwajanie 160 × 320 mm, dodawanie 255 × 305 mm. W 10. kroku wychodzi 5120: pilot mignie na czerwono i zostawi 2560.
+
+### Znajdź błąd
+
+W podwajaniu wzięto Naprzód +2 zamiast Naprzód *2. (Wyszedł malutki ślimak 16 × 17 mm: +2 dodaje 2, a *2 podwaja.)
+
+Pilot: górny rząd Naprzód 5, Funkcja × 6. Dolny rząd: Naprzód +2, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Dla tych, którzy skończą szybciej
+
+Kontynuować „+50” w tabeli, aż liczba będzie większa niż 1000. W którym kroku? (W 20.: 5 + 20 × 50 = 1005.)
+
+## Ćwiczenie 4.4. Zagnieżdżone kwadraty
+
+**Rysujemy.** Cztery kwadraty ze wspólnym rogiem, 17, 19, 21 i 23 cm.
+
+### Cele
+
+**Dziecko potrafi.** Używa pamięci między naciśnięciami ▶ jako licznika.
+
+**Nowe.**
+- Pamięć żyje między naciśnięciami ▶: każde naciśnięcie zaczyna od tego, co pilot zapamiętał poprzednim razem.
+- Dziś pilot wyłącza się raz, na początku. Między naciśnięciami się go nie wyłącza, robota się nie rusza.
+
+### Materiały
+
+Arkusz A3 na grupę, kartka z liczbą 150 do rozgrzewki.
+
+Żetony:
+- Funkcja, powtórzenie × 3;
+- Naprzód (dwa), Prawo (dwa);
+- arytmetyka +20;
+- dla tych, którzy skończą szybciej, jeszcze −20.
+
+### Przebieg zajęć
+
+1. Początek, 5 min. Nauczyciel pokazuje cztery kwadraty ze wspólnym rogiem: „Dziś rysujemy to”.
+2. Ciało, 3 min. „Licznik”: dziecko ma kartkę 150. Na każde klaśnięcie dodaje 20 i mówi liczbę.
+3. Przewidywanie, 7 min. Po włączeniu Naprzód pamięta 150. Jaki bok ma pierwszy kwadrat? Drugi, czwarty? Zakład.
+4. Robot, 20 min. Wyłączyć i włączyć pilot. Nacisnąć ▶ cztery razy z rzędu, pilota nie wyłączać, robota nie ruszać. Zmierzyć boki. Własne zadanie: bok dziesiątego kwadratu na papierze.
+5. Pokaz, 7 min. Do zeszytu: „Bok n-tego kwadratu = 150 + 20 × n”. Arkusze na podłogę.
+
+### Program
+
+Start: krzyżyk przy lewym dolnym rogu arkusza, 4 cm od krawędzi, robot patrzy w górę. Nacisnąć ▶ cztery razy.
+
+Zapis: `F+20 R FN ×3 [F R]`.
+
+Obrazki pokazują pierwsze naciśnięcie. Następne naciśnięcia wykonać przyciskiem ▶ w symulatorze.
+
+Pilot: górny rząd Naprzód +20, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odpowiedź
+
+170, 190, 210, 230 mm, rysunek 230 × 230 mm. Po każdym kwadracie robot stoi na starcie i patrzy w górę, więc następny kwadrat zaczyna się od tego samego rogu. Dziesiąty kwadrat: 150 + 20 × 10 = 350 mm.
+
+### Znajdź błąd
+
+Mierzący wyłączał pilot między naciśnięciami. (Wszystkie cztery kwadraty mają po 170 i leżą jeden na drugim: po włączeniu Naprzód znów pamięta 150.)
+
+### Dla tych, którzy skończą szybciej
+
+Nowy program: najpierw wyłączyć i włączyć pilot. W górnym rzędzie pilota Naprzód −20 zamiast Naprzód +20, ▶ cztery razy. Jakie będą kwadraty? (130, 110, 90, 70: każdy następny kwadrat jest mniejszy. Nie wyłączono pilota? Wtedy Naprzód pamięta 230, a kwadraty wyjdą 210, 190, 170, 150.)
+
+Obrazki pokazują pierwsze naciśnięcie.
+
+Pilot: górny rząd Naprzód −20, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

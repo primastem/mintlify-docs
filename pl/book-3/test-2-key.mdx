@@ -1,0 +1,75 @@
+---
+title: "Odpowiedzi do sprawdzianu 2"
+description: "Książka 3, odpowiedzi dla nauczyciela."
+icon: "book"
+mode: "default"
+---
+
+Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/test-2-key.pdf)
+
+Dla nauczyciela. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+
+### Zadanie 1
+
+Naprzód pamięta 50, 70, 140, 140, 140, 150.
+
+Pilot: górny rząd Naprzód 50, Naprzód +20, Naprzód *2, Lewo, Naprzód, Naprzód +10.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadanie 2
+
+Po kolejnych krokach „\*2” daje 20, 40, 80, 160, 320, a „+50” daje 60, 110, 160, 210, 260. Na 4. kroku „\*2” jest jeszcze z tyłu (160 wobec 210), na 5. z przodu (320 wobec 260). „\*2” wyprzedzi „+50” na 5. kroku.
+
+### Zadanie 3
+
+Długości o połowę mniejsze, kąty te same: `L30 F50 L120 F`. Ostatnie Naprzód bez liczby powtórzy 50.
+
+Pilot: górny rząd Lewo 30, Naprzód 50, Lewo 120, Naprzód.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadanie 4
+
+W Logo: `repeat 5 [fd 100 rt 72]`.
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 100, Prawo 72.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Jak oceniać
+
+Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-3/appendix):
+
+- **samodzielnie**: rozwiązało poprawnie bez podpowiedzi;
+- **z podpowiedzią**: rozwiązało poprawnie po jednym pytaniu nauczyciela;
+- **z pomocą**: rozwiązywaliśmy razem z nauczycielem.
+
+Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.
