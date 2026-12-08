@@ -1,0 +1,248 @@
+---
+title: "1 skyrius. Laipsniai"
+description: "3 knyga. 1.1–1.2 užsiėmimai."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/book-3.pdf)
+
+Skyriaus užduotis: ciferblatas iš 12 spindulių ir vėduoklė iš 7 spindulių.
+
+Kas išėjo 2 knygą, žino 90, 180, 45 ir 360 kaip posūkių vardus. Dabar sužinome, kas tai per skaičiai.
+
+## 1.1 užsiėmimas. Laipsnis: ežiukas ciferblatas
+
+**Piešiame.** Ciferblatą iš 12 spindulių, prie spindulių užrašytos valandos nuo 1 iki 12.
+
+### Tikslai
+
+**Vaikas moka.** Randa posūkį, kuris padalija apsisukimą į n lygių dalių.
+
+**Nauja.**
+- 1° yra 1/360 pilno apsisukimo.
+- Posūkis n spindulių = 360 ÷ n.
+
+### Priemonės
+
+A3 lapas grupei.
+
+Žetonai:
+- Funkcija, kartojimai × 5, × 6, × 8, × 10, × 12;
+- Pirmyn, Atgal, Dešinėn;
+- skaičiai 30, 36, 40, 60, 72, 100 (du).
+
+### Eiga
+
+1. Pradžia, 5 min. Lapai ant stalo, starto kryželis centre. Parodykite gatavą ciferblatą.
+2. Kūnas, 3 min. Pasisukite ketvirtadaliu, puse apsisukimo, pilnu apsisukimu. Kiek tai „valandų“ ciferblate?
+3. Nuspėk, 7 min. Pilnas apsisukimas 360°. Kiek laipsnių vienoje valandoje? Ketvirtadalyje? Spėjimas: kiek spindulių nupieš programa?
+4. Robotas, 20 min. Ciferblatas. Užrašykite valandas prie spindulių: pirmas spindulys aukštyn yra 12. Sava užduotis kitoje lapo pusėje: ežiukas iš 10 arba 5 spindulių. Kokį skaičių dėti į porą su Dešinėn? Užrašykite skaičiavimą.
+5. Parodymas, 7 min. Į sąsiuvinį: „Posūkis n spindulių = 360 ÷ n“. Ciferblatai ant grindų.
+
+### Programos
+
+#### Ciferblatas
+
+Startas: lapo centras, robotas žiūri aukštyn.
+
+Užrašas: `FN ×12 [F100 B100 R30]`.
+
+Pultas: viršutinė eilė Funkcija × 12. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 30.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sava užduotis, 10 spindulių
+
+Startas kaip ciferblato.
+
+Užrašas: `FN ×10 [F100 B100 R36]`.
+
+Pultas: viršutinė eilė Funkcija × 10. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 36.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sava užduotis, 5 spinduliai
+
+Startas kaip ciferblato.
+
+Užrašas: `FN ×5 [F100 B100 R72]`.
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 72.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+12 spindulių po 100 mm, piešinys 200 × 200. Viena valanda 360 ÷ 12 = 30°, ketvirtadalis 90° = 3 valandos. 10 spindulių: 360 ÷ 10 = 36, Dešinėn 36, Funkcija × 10. 5 spinduliai: 360 ÷ 5 = 72, Dešinėn 72, Funkcija × 5.
+
+### Rask klaidą
+
+8 spindulių programoje pastatė Dešinėn 40 ir Funkcija × 8. Kas išėjo? (8 × 40 = 320, iki pilno apsisukimo trūksta 40°. Vienas tarpas tarp spindulių dvigubai platesnis už kitus.)
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 40.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Snaigė iš 6 spindulių, šakeles ant spindulių pridėkite ranka. (360 ÷ 6 = 60.)
+
+Užrašas: `FN ×6 [F100 B100 R60]`.
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 1.2 užsiėmimas. Matlankis ir vėduoklė
+
+**Piešiame.** Vėduoklę iš 7 spindulių. Namuose lapą galima sulankstyti kaip armoniką pagal spindulius.
+
+### Tikslai
+
+**Vaikas moka.** Matlankiu išmatuoja kampą, kurį nupiešė robotas, ir sudeda gretimus kampus.
+
+**Nauja.**
+- Matlankis: centras į kampo viršūnę, nulis ant pirmo spindulio.
+- Kampai sudedami: 30 + 30 + 30 = 90. Ištiestinis kampas yra 180°.
+
+### Priemonės
+
+A4 ir A3 lapas grupei, matlankis ir liniuotė kiekvienai vaikų porai.
+
+Žetonai:
+- Funkcija, kartojimai × 5, × 6, × 7;
+- Pirmyn (2), Atgal, Kairėn, Dešinėn;
+- skaičiai 30, 45, 50, 90, 100, 150;
+- savo kampui skaičiai 20, 40, 60, 120, 135.
+
+### Eiga
+
+1. Pradžia, 5 min. Lapai ant stalo. Parodykite gatavą vėduoklę.
+2. Kūnas, 3 min. Rankos kaip rodyklės: smailusis kampas, statusis, bukasis, ištiestinis.
+3. Nuspėk, 7 min. Kaip pridėti matlankį. Spėjimas: koks kampas tarp pirmo ir paskutinio vėduoklės spindulio?
+4. Robotas, 20 min. Kampas ant A4, išmatuokite matlankiu. Sava užduotis: 50 pakeiskite į 20, 40, 60, 120 arba 135, kampą matuoja kaimyninė grupė. Paskui vėduoklė ant A3, išmatuokite kampą tarp gretimų spindulių.
+5. Parodymas, 7 min. Į sąsiuvinį: „Smailusis mažesnis už 90, statusis lygus 90, bukasis didesnis už 90 ir mažesnis už 180“. Prie kiekvieno vėduoklės spindulio užrašykite, kiek laipsnių nuo kairiojo spindulio.
+
+### Programos
+
+#### Kampas
+
+Startas: lapo viduryje, 10 cm nuo apatinio krašto, robotas žiūri aukštyn.
+
+Užrašas: `F150 B R50 F100`.
+
+Pultas: viršutinė eilė Pirmyn 150, Atgal, Dešinėn 50, Pirmyn 100.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vėduoklė
+
+Startas: ilgojo lapo krašto vidurys, 5 cm nuo krašto, robotas žiūri aukštyn.
+
+Užrašas: `L90 FN ×7 [F150 B R30]`.
+
+Pultas: viršutinė eilė Kairėn 90, Funkcija × 7. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 30.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Tarp spindulių 50°. Robotas grįžo į viršūnę pirmuoju spinduliu, todėl jo posūkis lygus kampui tarp spindulių. Skirtumą iki 2° laikome sutapimu: matlankis ir robotas netikslūs. Vėduoklė: spinduliai ties 0, 30, 60, 90, 120, 150, 180 nuo kairiojo, piešinys 300 × 150 mm. Tarp pirmo ir paskutinio spindulio 6 × 30 = 180°.
+
+### Rask klaidą
+
+Vėduoklėje pastatė Funkcija × 6. Kas išėjo? (Nėra paskutinio spindulio, dešinėje. Nuo pirmo iki paskutinio spindulio 150°, o ne 180.)
+
+Pultas: viršutinė eilė Kairėn 90, Funkcija × 6. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 30.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Vėduoklė kas 45°. Kiek bus spindulių? (5: ties 0, 45, 90, 135, 180.)
+
+Pultas: viršutinė eilė Kairėn 90, Funkcija × 5. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 45.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

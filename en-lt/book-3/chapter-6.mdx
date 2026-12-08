@@ -1,0 +1,126 @@
+---
+title: "6 skyrius. Atsitiktinumas ir begalybė"
+description: "3 knyga. 6.1–6.2 užsiėmimai."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/book-3.pdf)
+
+Skyriaus užduotis: klasės diagrama „kur baigėsi roboto pasivaikščiojimas“ ir kvadratinė spiralė, kuri auga, kol jos nesustabdo.
+
+Žodžio „tikimybė“ neįvedame. Sakome „eksperimentas“, „dažniau“, „rečiau“, „po lygiai“ ir skaičiuojame.
+
+## 6.1 užsiėmimas. Atsitiktinis pasivaikščiojimas ir kauliukas
+
+**Piešiame.** Klasės diagramą „kur baigėsi roboto pasivaikščiojimas“. Ji kabo ant sienos šalia piešinių.
+
+### Tikslai
+
+**Vaikas moka.** Atlieka eksperimentą, skaičiuoja rezultatus brūkšneliais ir daro išvadą iš skaičiavimo.
+
+**Nauja.**
+- Eksperimentas: vienas paleidimas nieko nesako, daug paleidimų parodo, kas būna dažniau.
+- Stulpelinė diagrama pagal skaičiavimą.
+
+### Priemonės
+
+6 × 6 žemėlapis su 15 cm langeliais iš 1 knygos ant grindų (arba tokia pati tinklelio juosta iš popierinės lipnios juostos), paprastas žaidimų kauliukas grupei, skaičiavimo lapas su stulpeliais 0, 1, 2, 3, 4, 5, 6 ir „už žemėlapio“, didelis lapas klasės diagramai. Flomasterį iš roboto išimkite: ant žemėlapio nepiešiame.
+
+Žetonai:
+- Atsitiktinis judesys;
+- kartojimas × 6.
+
+### Spausdinti
+
+- [Skaičiavimo lapas](/en-lt/book-3/sheet-count).
+
+### Eiga
+
+1. Pradžia, 5 min. Žemėlapiai ir rinkiniai. Mokytojas parodo tuščią skaičiavimo lapą: „Robotas padarys 6 atsitiktinius žingsnius. Kur jis atsidurs? Šiandien atsakymą duos klasė“.
+2. Kūnas, 3 min. Vaikas robotas stovi žemėlapio langelyje, kaimynas meta kauliuką: 1 žingsnis pirmyn, 2 žingsnis atgal, 3 posūkis kairėn ir žingsnis, 4 posūkis dešinėn ir žingsnis, 5 ir 6 mesti dar kartą. Kur jis po 6 ėjimų?
+3. Nuspėk, 7 min. Finišą skaičiuojame langeliais nuo starto pagal tinklelį, be įstrižainių: kiek į šoną ir kiek aukštyn ar žemyn. Spėjimas: kuris lapo stulpelis bus aukščiausias?
+4. Robotas, 20 min. 10 paleidimų grupei. Po kiekvieno Matuotojas skaičiuoja langelius, Tikrintojas deda brūkšnelį, Programuotojas grąžina robotą į startą. Tarp paleidimų pulto neišjungia: atmintis šioje programoje nedalyvauja. Sava užduotis: dar 10 paleidimų nuo starto žemėlapio kampe. Kiek kartų robotas išvažiavo už žemėlapio?
+5. Parodymas, 7 min. Grupės rašo brūkšnelius ant lentos, klasė juos sudeda ir nubraižo diagramą ant didelio lapo. Į sąsiuvinį: „Vienas paleidimas nieko nesako. Daug paleidimų parodo, kas būna dažniau“. Diagramą ant sienos.
+
+### Programa
+
+Startas: langelis prie žemėlapio centro, robotas žiūri aukštyn.
+
+Užrašas: `? ×6`, ženklas `?` reiškia atsitiktinį judesį.
+
+Pultas: viršutinė eilė Atsitiktinis judesys × 6.
+
+Kiekvienas paleidimas eina savaip.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+
+### Atsakymas
+
+Paruošto atsakymo nėra, tai eksperimentas. Paprastai matyti du dalykai.
+- Stulpeliai 1, 3 ir 5 tušti, jei Atsitiktinis judesys kaskart nuvažiuoja į gretimą langelį ir nesisuka vietoje. Kiekvienas žingsnis veda į gretimą langelį, šachmatiniame žemėlapyje tai kitos spalvos langelis. Žingsnių 6, tai lyginis skaičius, todėl robotas baigia tos pačios spalvos langelyje kaip startas.
+- Dažniausiai finišas yra už 2 langelių nuo starto, rečiau už 4, rečiausiai pačiame starte ir už 6 langelių: maždaug 1 paleidimas iš 10 arba mažiau. Tai skaičiavimas tam atvejui, kai visi keturi ėjimai iškrenta vienodai dažnai.
+
+### Rask klaidą
+
+Grupė negrąžino roboto į startą ir paleido jį iš ten, kur jis sustojo. (Išėjo vienas 60 žingsnių pasivaikščiojimas, o ne 10 pasivaikščiojimų po 6. Brūkšneliai skaičiuoja jau ne tą.)
+
+### Greitesniems
+
+Meskite kauliuką 30 kartų ir dėkite brūkšnelius prie skaičių 1–6. Ar iškrito po lygiai? (Vidutiniškai kiekvienas skaičius iškrenta 5 kartus, bet lygiai po 5 beveik niekada nebūna. Mažame eksperimente po lygiai neišeina, tai normalu.)
+
+## 6.2 užsiėmimas. Begalinė spiralė
+
+**Piešiame.** Kvadratinę spiralę ant A2. Ji auga, kol jos nesustabdo.
+
+### Tikslai
+
+**Vaikas moka.** Sustabdo programą, kuri pati nesibaigia, pagal sustojimo taisyklę.
+
+**Nauja.**
+- Funkcija kviečia pati save, ir programa nesibaigia.
+- Sustojimo taisyklę tikrina žmogus: robotas tikrinti nemoka.
+
+### Priemonės
+
+A2 lapas grupei (antras paleidimas kitoje pusėje), liniuotė, sprendimų medžio lapas greitesniems.
+
+Žetonai:
+- Funkcija (2);
+- Pirmyn (2), Dešinėn, Pauzė;
+- skaičius 10;
+- aritmetika +10.
+
+### Spausdinti
+
+- [Sprendimų medis](/en-lt/book-3/sheet-decision-tree), greitesniems.
+
+### Eiga
+
+1. Pradžia, 5 min. Lapai ir rinkiniai. Mokytojas paleidžia spiralę simuliatoriuje ir sustabdo ją mygtuku: „Šiandien piešiame štai tai. Pati programa nesibaigs“.
+2. Kūnas, 3 min. „Žengk žingsnį ir pasakyk sau tą patį dar kartą“. Kada sustoti? Kas sprendžia?
+3. Nuspėk, 7 min. Programa ant lentos. Kur antra Funkcija? Ji apatinėje eilėje: funkcija kviečia pati save. Sustojimo taisyklė: Tikrintojas stovi prie tolimo lapo krašto ir sako „kraštas“, Operatorius spaudžia ▶ per pauzę. Spėjimas: kiek iškvietimų robotas spės padaryti iki lapo krašto?
+4. Robotas, 20 min. 1 paleidimas iki lapo krašto, Tikrintojas garsiai skaičiuoja iškvietimus. 2 paleidimas kitoje pusėje, kitas Operatorius, taisyklė „lygiai 10 iškvietimų“. Matuotojas išmatuoja paskutinę kraštinę. Sava užduotis: grupė sugalvoja savo sustojimo taisyklę ir išbando ją laisvoje kitos pusės vietoje.
+5. Parodymas, 7 min. Kas turi daugiau iškvietimų iki krašto ir kodėl? Mokytojas ant lentos nupiešia sprendimų medį: klausimo rombas „Ar robotas prie lapo krašto?“, rodyklė „taip“ į „stop“, rodyklė „ne“ į „dar vienas iškvietimas“. Taip atrodytų taisyklė, jei robotas mokėtų tikrinti. Į sąsiuvinį: „Funkcija gali kviesti pati save. Tada reikia stop, ir sprendžia žmogus“. Lapus ant grindų.
+
+### Programa
+
+Startas: kryželis lapo centre, robotas žiūri į dešinę.
+
+Užrašas: `F10 FN [F+10 R W FN]`, `W` yra Pauzė.
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija. Apatinė eilė: Pirmyn +10, Dešinėn, Pauzė, Funkcija.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
+
+### Atsakymas
+
+Tai sraigė iš 4.1 be kartojimo: funkcija kviečia pati save, ir kiekviena kraštinė 10 mm ilgesnė už ankstesnę. Po 10 iškvietimų paskutinė kraštinė 110 mm, piešinys 100 × 110 mm. Ant A2 nuo starto centre linijos pasiekia kraštą maždaug per 40 iškvietimų. Pauzė be skaičiaus laukia 1 s: tai Operatoriaus laikas.
+
+### Rask klaidą
+
+Iš funkcijos išėmė Pauzę. (Robotas piešia be sustojimų, Operatorius nespėja paspausti lygiai 10 iškvietimo metu, ir spiralė išeina didesnė. Pauzė duoda žmogui laiko patikrinti taisyklę.)
+
+### Greitesniems
+
+Nubraižykite lape sprendimų medį savo sustojimo taisyklei, kaip ant lentos: klausimo rombas, rodyklės „taip“ ir „ne“.

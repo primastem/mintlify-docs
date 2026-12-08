@@ -1,0 +1,25 @@
+---
+title: "Lentelė: pultas, užrašas, Logo, Python"
+description: "3 knyga, 15 darbo lapas, 7.4 užsiėmimas."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/table-languages.pdf)
+
+7.4 užsiėmimas. Logo ir Python: tos pačios komandos tekstu.
+
+| Pultas | Užrašas | Logo | Python turtle |
+|---|---|---|---|
+| Pirmyn 100 | `F100` | `fd 100` | `forward(100)` |
+| Atgal 50 | `B50` | `bk 50` | `back(50)` |
+| Kairėn 90 | `L90` | `lt 90` | `left(90)` |
+| Dešinėn 90 | `R90` | `rt 90` | `right(90)` |
+| Pauzė | `W` | `wait 60` | `time.sleep(1)`, programos pradžioje `import time` |
+| Atsitiktinis judesys | `?` | vienos komandos nėra | vienos komandos nėra |
+| komanda be skaičiaus | raidė be skaičiaus: `F` | reikšmė iš kintamojo | reikšmė iš kintamojo |
+| Funkcija × 4, pulto apatinėje eilėje Pirmyn 100, Dešinėn | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, viduje `forward(100)` ir `right(90)` |
+| Pirmyn +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, paskui `forward(a)` |
+| Pirmyn \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, paskui `forward(a)` |
+
+Python programa prasideda eilute `from turtle import *`.

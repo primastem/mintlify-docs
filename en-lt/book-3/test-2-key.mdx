@@ -1,0 +1,75 @@
+---
+title: "2 patikros darbo atsakymai"
+description: "3 knyga, atsakymai mokytojui."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/test-2-key.pdf)
+
+Mokytojui. Paveikslėliai padaryti simuliatoriuje: programa pulte ir tai, ką nupieš robotas. Nuoroda paleidžia tą pačią programą.
+
+### 1 uždavinys
+
+Pirmyn įsimena 50, 70, 140, 140, 140, 150.
+
+Pultas: viršutinė eilė Pirmyn 50, Pirmyn +20, Pirmyn *2, Kairėn, Pirmyn, Pirmyn +10.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 2 uždavinys
+
+Po kiekvieno žingsnio „\*2“ duoda 20, 40, 80, 160, 320, o „+50“ duoda 60, 110, 160, 210, 260. 4 žingsnyje „\*2“ dar atsilieka (160 prieš 210), 5 žingsnyje pirmauja (320 prieš 260). „\*2“ aplenks „+50“ 5 žingsnyje.
+
+### 3 uždavinys
+
+Ilgiai perpus, kampai tie patys: `L30 F50 L120 F`. Paskutinis Pirmyn be skaičiaus pakartos 50.
+
+Pultas: viršutinė eilė Kairėn 30, Pirmyn 50, Kairėn 120, Pirmyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 4 uždavinys
+
+Logo kalba: `repeat 5 [fd 100 rt 72]`.
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 100, Dešinėn 72.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Kaip vertinti
+
+Įvertinkite kiekvieną uždavinį trimis lygiais, kaip lentelėje „Vaikas moka“ puslapyje [Priedas. Kurso žemėlapis ir priemonės](/en-lt/book-3/appendix):
+
+- **pats**: išsprendė teisingai be užuominos;
+- **su užuomina**: išsprendė teisingai po vieno mokytojo klausimo;
+- **su pagalba**: sprendė kartu su mokytoju.
+
+Kitą programą taip pat įskaitykite, jei ji teisinga. Patikrinkite ją simuliatoriuje.

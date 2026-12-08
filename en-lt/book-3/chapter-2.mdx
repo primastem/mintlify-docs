@@ -1,0 +1,604 @@
+---
+title: "2 skyrius. Daugiakampiai ir žvaigždės"
+description: "3 knyga. 2.1–2.4 užsiėmimai."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/book-3.pdf)
+
+## 2.1 užsiėmimas. Daugiakampių šeima
+
+**Piešiame.** Taisyklingųjų daugiakampių eilę nuo trikampio iki dvylikakampio. Lapus dėliojame ant grindų.
+
+### Tikslai
+
+**Vaikas moka.** Parašo taisyklingojo daugiakampio programą dviem poromis funkcijoje ir skaičiuoja posūkį kaip 360 ÷ n.
+
+**Nauja.**
+- Robotas apeina figūrą ir pasisuka lygiai vieną apsisukimą. Todėl posūkis = 360 ÷ kraštinių skaičius.
+- Jei 360 nesidalija iš kraštinių skaičiaus, figūra neužsidarys.
+
+### Priemonės
+
+A3 lapas figūrai, lentelė „kraštinių, kraštinė, posūkis, kartojimų“.
+
+Žetonai:
+- Funkcija;
+- kartojimai × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Pirmyn, Dešinėn;
+- skaičiai 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- skirta „Rask klaidą“ ir „Greitesniems“: × 7, × 10, × 18, skaičiai 20, 36.
+
+### Spausdinti
+
+- [Daugiakampių lentelė](/en-lt/book-3/table-polygons).
+
+### Eiga
+
+1. Pradžia, 5 min. Parodykite gatavus trikampį, kvadratą ir dvylikakampį: „Šiandien piešiame visą šeimą“. Mokytojas išdalija grupėms po dvi figūras iš lentelės, kad nė viena iš septynių nebūtų pamesta. Jei grupių mažiau nei keturios, kai kurios gauna po tris.
+2. Kūnas, 3 min. Apeikite ant grindų trikampį, paskui kvadratą. Kiek kartų pasisukote? Kiek laipsnių iš viso?
+3. Nuspėk, 7 min. Kraštinė jau įrašyta lentelėje. Įrašykite posūkį ir kartojimų skaičių savo figūroms, figūras nubraižykite pieštuku. Spėjimas: kur žiūrės robotas pabaigoje?
+4. Robotas, 20 min. Kiekviena grupė piešia savo dvi figūras. Matuotojas tikrina, ar robotas grįžo į kryželį.
+5. Parodymas, 7 min. Lapai ant grindų eilėje, nuo 3 kraštinių iki 12. Į sąsiuvinį: „Posūkis = 360 ÷ kraštinių skaičius“.
+
+### Programos
+
+Visos figūros startuoja iš to paties taško: A3 ilgąja kraštine į save, kryželis 10 cm nuo kairiojo ir 10 cm nuo apatinio krašto, robotas žiūri aukštyn.
+
+#### Devyniakampis
+
+Užrašas: `FN ×9 [F50 R40]`.
+
+Pultas: viršutinė eilė Funkcija × 9. Apatinė eilė: Pirmyn 50, Dešinėn 40.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Trikampis
+
+Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 150, Dešinėn 120.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadratas
+
+Pultas: viršutinė eilė Funkcija × 4. Apatinė eilė: Pirmyn 100, Dešinėn 90.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Penkiakampis
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 120, Dešinėn 72.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Šešiakampis
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 100, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Aštuonkampis
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 60, Dešinėn 45.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dvylikakampis
+
+Pultas: viršutinė eilė Funkcija × 12. Apatinė eilė: Pirmyn 50, Dešinėn 30.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Posūkis: trikampis 120, kvadratas 90, penkiakampis 72, šešiakampis 60, aštuonkampis 45, devyniakampis 40, dvylikakampis 30. Kartojimų tiek pat, kiek kraštinių. Pabaigoje robotas stovi ant kryželio ir žiūri aukštyn kaip starte: jis pasisuko 360.
+
+### Rask klaidą
+
+Septyniakampį sudėjo taip: viršutinėje eilėje Funkcija × 7, apatinėje Pirmyn 100, Dešinėn 50. (Figūra neužsidarė: 7 × 50 = 350, robotas pasisuko 10° per mažai. Finišas 20 mm nuo kryželio. Sveiko posūkio septyniakampiui nėra: 360 ÷ 7 = 51,4…)
+
+Pultas: viršutinė eilė Funkcija × 7. Apatinė eilė: Pirmyn 100, Dešinėn 50.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Daugiakampis su 10 arba 18 kraštinių. Pirmiausia sudėkite simuliatoriuje ir patikrinkite, ar jis tilps ant A3 nuo to paties starto.
+
+(10 kraštinių: viršutinėje eilėje Funkcija × 10, apatinėje Pirmyn 60, Dešinėn 36, 185 × 194 mm, tilps.)
+
+Pultas: viršutinė eilė Funkcija × 10. Apatinė eilė: Pirmyn 60, Dešinėn 36.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 kraštinių: viršutinėje eilėje Funkcija × 18, apatinėje Pirmyn 40, Dešinėn 20, 227 × 230 mm. Jis nueina 95 mm žemiau kryželio, iki lapo krašto lieka 5 mm: iš šio starto netilps. Kryželį pakelkite iki 13 cm nuo apatinio krašto.)
+
+Pultas: viršutinė eilė Funkcija × 18. Apatinė eilė: Pirmyn 40, Dešinėn 20.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 2.2 užsiėmimas. Figūros kampas ir posūkis: korys
+
+**Piešiame.** Korį iš penkių šešiakampių.
+
+### Tikslai
+
+**Vaikas moka.** Skiria roboto posūkį ir figūros kampą ir žino, kad kartu jie sudaro 180.
+
+**Nauja.**
+- Roboto posūkis ir figūros kampas kartu sudaro 180.
+- Figūra atsistoja glaudžiai prie kaimynės, jei startą pastatai kaimynės viršūnėje.
+
+### Priemonės
+
+Du A3 lapai grupei, matlankis, liniuotė, dvi virvelės, lentelė „posūkis, figūros kampas, suma“.
+
+Žetonai:
+- Funkcija;
+- kartojimai × 3, × 6;
+- Pirmyn, Dešinėn;
+- skaičiai 50, 60, 100;
+- skirta „Rask klaidą“ ir „Greitesniems“: × 8, skaičiai 45, 120.
+
+### Spausdinti
+
+- [Daugiakampių lentelė](/en-lt/book-3/table-polygons).
+
+### Eiga
+
+1. Pradžia, 5 min. Parodykite gatavą korį: „Šiandien piešiame korį. Pirmiausia išnagrinėkime Tomo programą“.
+2. Kūnas, 3 min. Vienas vaikas eina ant grindų išilgai trikampio kraštinės ir kampe pasisuka. Antras deda ant grindų dvi virveles išilgai šio kampo kraštinių. Ar posūkis ir figūros kampas yra tas pats?
+3. Nuspėk, 7 min. Tomas norėjo trikampio su 60° kampais ir pastatė Dešinėn 60. Ką nupieš robotas? Nubraižykite pieštuku, spėjimas.
+4. Robotas, 20 min. Tomo programa. Matuotojas matlankiu matuoja kampą piešinyje. Paskui korys ant antro lapo: viena programa, penki startai. Jei nespėja, visi piešia tris korio akutes eilėje, antrą eilę piešia greitesni.
+5. Parodymas, 7 min. Užpildykite lentelę trikampiui, kvadratui, šešiakampiui ir aštuonkampiui iš 2.1. Į sąsiuvinį: „Roboto posūkis ir figūros kampas kartu sudaro 180“. Korys į parodą.
+
+### Programos
+
+#### Tomo programa
+
+Užrašas: `FN ×3 [F100 R60]`. Startas: A3 ilgąja kraštine į save, 10 cm nuo kairiojo ir 10 cm nuo apatinio krašto, robotas žiūri aukštyn.
+
+Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 100, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Korio akutė
+
+Užrašas: `FN ×6 [F50 R60]`. Robotas nupiešia korio akutę į dešinę nuo kryželio ir grįžta į kryželį. Akutė turi dvi vertikalias sieneles, kairiąją ir dešiniąją. Pirmas startas: A3 ilgąja kraštine į save, 8 cm nuo kairiojo ir 13 cm nuo apatinio krašto, robotas žiūri aukštyn.
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 50, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Korio akučių startai, robotas visada žiūri aukštyn:
+- pirma eilė, trys akutės: kitas kryželis ankstesnės akutės dešiniosios sienelės apatiniame gale;
+- antra eilė, dvi akutės: kryželis 50 mm tiesiai po pirmos ir antros akutės apatinėmis viršūnėmis.
+
+Roboto ant šviežios linijos nestatome: kol ji džiūsta, Matuotojas matuoja akutės kampą. Kryželį statome iš akies, 1–2 mm tarpas ar persidengimas tarp akučių nesvarbu.
+
+### Atsakymas
+
+Tomui išėjo pusė šešiakampio: trys kraštinės, tarp jų 120° kampai. Robotas pasisuko 60, figūros kampas 180 − 60 = 120. Trikampiui su 60° kampais reikia posūkio 120. Lentelė: trikampis 120 ir 60, kvadratas 90 ir 90, šešiakampis 60 ir 120, aštuonkampis 45 ir 135. Kiekvienoje korio viršūnėje susitinka trys 120° kampai: 3 × 120 = 360, todėl akutės guli be tarpų.
+
+### Rask klaidą
+
+Korio akutei su 120° kampais pastatė posūkį 120: viršutinėje eilėje Funkcija × 6, apatinėje Pirmyn 50, Dešinėn 120. (Išėjo mažas trikampis, robotas jį apvedė du kartus. Posūkis turi būti 180 − 120 = 60.)
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 50, Dešinėn 120.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Figūros kampas 135°. Koks reikalingas posūkis ir kokia figūra išeis? Patikrinkite su robotu. (Posūkis 45, aštuonkampis. Viršutinėje eilėje Funkcija × 8, apatinėje Pirmyn 60, Dešinėn 45.)
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 60, Dešinėn 45.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 2.3 užsiėmimas. Žvaigždės
+
+**Piešiame.** Žvaigždę su 5 smaigaliais ir savo žvaigždę su 10 arba 12 smaigalių. Jas iškerpa ir kabina ant lango.
+
+### Tikslai
+
+**Vaikas moka.** Randa žvaigždės posūkį per apsisukimų skaičių.
+
+**Nauja.**
+- Žvaigždė yra figūra, kurioje robotas pasisuka keliais pilnais apsisukimais.
+- Žvaigždės posūkis = 360 × apsisukimai ÷ smaigaliai.
+
+### Priemonės
+
+Du A3 lapai grupei, matlankis, žirklės.
+
+Žetonai:
+- Funkcija;
+- kartojimai × 5, × 10, × 12;
+- Pirmyn, Dešinėn;
+- skaičiai 100, 108, 144, 150;
+- skirta „Rask klaidą“: skaičius 72.
+
+### Eiga
+
+1. Pradžia, 5 min. Parodykite žvaigždę su 5 smaigaliais ant lapo ir su 8 smaigaliais simuliatoriuje: „Šiandien piešiame žvaigždes“.
+2. Kūnas, 3 min. Nupieškite pirštu ore penkiakampę žvaigždę, nepakeldami rankos. Kiek kartų apsisukote aplink save?
+3. Nuspėk, 7 min. Robotas pasisuko 2 apsisukimais per 5 kampus. Koks posūkis kiekviename kampe? Spėjimas: ką nupieš robotas, jei pulto viršutinėje eilėje Funkcija × 8, o apatinėje Pirmyn 150, Dešinėn 135?
+4. Robotas, 20 min. Spėjimą apie žvaigždę su 8 smaigaliais patikrinkite simuliatoriuje: ją jau matėte 0.3 užsiėmime, o klasė po 2 knygos ją piešė. Su robotu piešiame žvaigždę su 5 smaigaliais. Kol robotas važiuoja, Tikrintojas skaičiuoja apsisukimus. Robotas startuoja nosimi į dešinę. Kiekvieną kartą, kai posūkyje nosis praeina šią kryptį, praėjo vienas apsisukimas. Paskutinis apsisukimas baigiasi finiše. Sava užduotis: žvaigždė su 10 smaigalių per 3 apsisukimus arba su 12 smaigalių per 5 apsisukimus. Posūkį grupė skaičiuoja pati.
+5. Parodymas, 7 min. Matlankiu išmatuokite kampą penkiakampės žvaigždės smaigalio gale. Į sąsiuvinį: „Žvaigždės posūkis = 360 × apsisukimai ÷ smaigaliai“. Žvaigždes iškirpkite čia arba namuose.
+
+### Programos
+
+Kiekviena žvaigždė ant savo A3 ilgąja kraštine į save. Startas: 8 cm nuo kairiojo ir 10 cm nuo viršutinio krašto, robotas žiūri į dešinę.
+
+#### 5 smaigaliai
+
+Užrašas: `FN ×5 [F150 R144]`.
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 150, Dešinėn 144.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 smaigaliai, tik simuliatoriuje, spėjimui
+
+Užrašas: `FN ×8 [F150 R135]`.
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 150, Dešinėn 135.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sava žvaigždė, 10 smaigalių
+
+Užrašas: `FN ×10 [F150 R108]`.
+
+Pultas: viršutinė eilė Funkcija × 10. Apatinė eilė: Pirmyn 150, Dešinėn 108.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sava žvaigždė, 12 smaigalių
+
+Užrašas: `FN ×12 [F100 R150]`.
+
+Pultas: viršutinė eilė Funkcija × 12. Apatinė eilė: Pirmyn 100, Dešinėn 150.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+5 smaigaliai: 720 ÷ 5 = 144, du apsisukimai, žvaigždė 150 × 143 mm. 8 smaigaliai: 8 × 135 = 1080, trys apsisukimai, 150 × 150 mm. 10 smaigalių: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 smaigalių: 360 × 5 ÷ 12 = 150, 100 × 100 mm. Kampas penkiakampės žvaigždės smaigalio gale 180 − 144 = 36°.
+
+### Rask klaidą
+
+Penkiakampei žvaigždei viršutinėje eilėje pastatė Funkcija × 5, apatinėje Pirmyn 150, Dešinėn 72. (Išėjo penkiakampis: 5 × 72 = 360, vienas apsisukimas, o žvaigždei reikia dviejų. Jis 243 × 231 mm ir iš šio starto išeina už apatinio lapo krašto, todėl žiūrime simuliatoriuje.)
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 150, Dešinėn 72.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Suskaičiuokite kampą smaigalio gale žvaigždėms su 8, 10 ir 12 smaigalių, savo žvaigždės kampą išmatuokite matlankiu. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## 2.4 užsiėmimas. Vieno perimetro mobilis
+
+**Piešiame.** Penkias figūras, kurių perimetras 600 mm. Dvi grupės jas piešia kartu, iškerpa ir surenka vieną mobilį.
+
+### Tikslai
+
+**Vaikas moka.** Randa taisyklingojo daugiakampio kraštinę pagal perimetrą.
+
+**Nauja.**
+- Kraštinė = perimetras ÷ kraštinių skaičius.
+- Esant tam pačiam perimetrui, daugiau vietos viduje turi figūra su daugiau kraštinių.
+
+### Priemonės
+
+A3 lapas figūrai, mobilio lentelė iš priedo, 70 cm siūlas grupei su dviem žymėmis per 600 mm, žirklės, siūlai ir pagaliukas mobiliui.
+
+Žetonai:
+- Funkcija;
+- kartojimai × 4, × 5, × 6, × 10, × 12;
+- Pirmyn, Dešinėn;
+- skaičiai 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- skirta „Greitesniems“: skaičius 144.
+
+### Spausdinti
+
+- [Mobilio lentelė](/en-lt/book-3/table-mobile).
+
+### Eiga
+
+1. Pradžia, 5 min. Parodykite 600 mm siūlą ir gatavą mobilį arba jo paveikslėlį: „Šiandien visų figūrų apėjimas vienas, 600 mm“.
+2. Kūnas, 3 min. Vienas laiko siūlą taip, kad dvi žymės sutaptų. Kiti tempia jį pirštais: pirmiausia kvadratą, paskui šešiakampį.
+3. Nuspėk, 7 min. Raskite kvadrato, penkiakampio, šešiakampio, dešimtkampio ir dvylikakampio, kurių perimetras 600, kraštinę. Posūkį suskaičiuokite kaip 2.1. Spėjimas: kuri figūra turi daugiausia vietos viduje?
+4. Robotas, 20 min. Vienas mobilis dviem grupėms. Pirma grupė piešia kvadratą 150, penkiakampį 120 ir šešiakampį 100, antra dešimtkampį 60 ir dvylikakampį 50. Kiekviena figūra ant savo lapo. Kvadratą piešia iš naujo: 2.1 jo kraštinė buvo 100. Kitas figūras, kurias grupė jau nupiešė 2.1, ima iš to lapo: programa ir startas tie patys. Jei grupių nelyginis skaičius, viena grupė piešia tris pirmos grupės figūras ir surenka mobilį iš trijų. Matuotojas deda siūlą nuo žymės iki žymės išilgai kiekvienos figūros linijos: ar užtenka tiksliai?
+5. Parodymas, 7 min. Dviejų grupių lapai ant grindų nuo kvadrato iki dvylikakampio, palyginkite iš akies. Į sąsiuvinį: „Kraštinė = perimetras ÷ kraštinių skaičius“. Figūras iškirpkite ir surinkite mobilį čia arba namuose.
+
+### Programos
+
+Startas: A3 ilgąja kraštine į save, 10 cm nuo kairiojo ir 10 cm nuo apatinio krašto, robotas žiūri aukštyn.
+
+#### Kvadratas
+
+Pultas: viršutinė eilė Funkcija × 4. Apatinė eilė: Pirmyn 150, Dešinėn 90.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Penkiakampis
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 120, Dešinėn 72.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Šešiakampis
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 100, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dešimtkampis
+
+Pultas: viršutinė eilė Funkcija × 10. Apatinė eilė: Pirmyn 60, Dešinėn 36.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dvylikakampis
+
+Pultas: viršutinė eilė Funkcija × 12. Apatinė eilė: Pirmyn 50, Dešinėn 30.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Kraštinės 150, 120, 100, 60, 50. 600 mm siūlas apeina kiekvieną figūrą tiksliai. Daugiausia vietos turi dvylikakampis, mažiausiai kvadratas. Apskritimas su tokiu pat ilgiu sutalpintų dar daugiau.
+
+### Rask klaidą
+
+Šešiakampiui paėmė penkiakampio kraštinę: viršutinėje eilėje Funkcija × 6, apatinėje Pirmyn 120, Dešinėn 60. (Figūra užsidarė, bet apėjimas 6 × 120 = 720 mm: 600 mm siūlo trūksta 120.)
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 120, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Šeštas pakabukas: penkiakampė žvaigždė, kurios visa linija 600 mm. Kokia kraštinė? Startas kaip 2.3. (600 ÷ 5 = 120. Viršutinėje eilėje Funkcija × 5, apatinėje Pirmyn 120, Dešinėn 144. Žvaigždė 120 × 114 mm.)
+
+Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 120, Dešinėn 144.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,363 @@
+---
+title: "0 skyrius. Funkcija ir trumpasis užrašas"
+description: "3 knyga. 0.1–0.3 užsiėmimai."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/book-3.pdf)
+
+Klasė be 2 knygos eina 0.1–0.3. Klasė po 2 knygos pradeda nuo 0.3.
+
+## 0.1 užsiėmimas. Kvadratas ir ežiukas
+
+Klasei be 2 knygos.
+
+**Piešiame.** Kvadratą ir ežiuką iš aštuonių spindulių.
+
+### Tikslai
+
+**Vaikas moka.** Sudeda programą iš porų ir funkcijos ir nuspėja, kiek kartų robotas pakartos apatinę eilę.
+
+**Nauja.**
+- Pora: komanda ir viena reikšmė. Funkcija × 8 įvykdo apatinę eilę 8 kartus.
+- 45 yra pusė ketvirtadalio apsisukimo.
+
+### Priemonės
+
+A4 lapas ir A3 lapas grupei, lipni juosta.
+
+Žetonai:
+- Funkcija; kartojimai × 4, × 6, × 8;
+- Pirmyn, Atgal, Dešinėn;
+- skaičiai: 45, 100 (du), 150.
+
+### Eiga
+
+1. Pradžia, 5 min. Lapai ant stalo, lipni juosta už kampų. Parodykite gatavus kvadratą ir ežiuką.
+2. Kūnas, 3 min. Vaikas eina kvadratą ant grindų: žingsnis, posūkis į dešinę. Klasė skaičiuoja, kiek kartų jis tai padarė.
+3. Nuspėk, 7 min. Mokytojas parodo kvadrato pultą: viršutinė eilė kviečia apatinę. Spėjimas: kiek spindulių turės ežiukas ir kur žiūri pirmas spindulys?
+4. Robotas, 20 min. Kvadratas ant A4, paskui ežiukas ant A3. Sava užduotis: kvadratas su 150 kraštine kitoje A4 pusėje, pakeisti vieną žetoną.
+5. Parodymas, 7 min. Į sąsiuvinį: „Funkcija × 8 įvykdo apatinę eilę 8 kartus“. Ežiukai ant grindų.
+
+### Programos
+
+#### Kvadratas
+
+Startas: apatinis kairysis kvadrato kampas, robotas žiūri aukštyn.
+
+Pultas: viršutinė eilė Funkcija × 4. Apatinė eilė: Pirmyn 100, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ežiukas
+
+Startas: lapo centras, robotas žiūri aukštyn.
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 45.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sava užduotis, kvadratas 150
+
+Pultas: viršutinė eilė Funkcija × 4. Apatinė eilė: Pirmyn 150, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Kvadratas 100 × 100 mm, robotas grįžo į startą ir žiūri aukštyn. Ežiukas: 8 spinduliai po 100 mm, piešinys 200 × 200, pirmas spindulys aukštyn. 4 ketvirtadaliai ir 8 aštuntadaliai sudaro pilną apsisukimą. Kvadratas 150: 100 pakeisti į 150.
+
+### Rask klaidą
+
+Ežiuko viršutinėje eilėje padėjo Funkcija × 6. Kas išėjo? (Ežiukas be dviejų spindulių: nėra spindulio į kairę ir spindulio aukštyn į kairę. Robotas baigė žiūrėdamas į kairę.)
+
+Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 45.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Ežiukas iš keturių spindulių. Kuriuos du žetonus pakeisti? (× 8 į × 4, prie Dešinėn nuimti 45.)
+
+Pultas: viršutinė eilė Funkcija × 4. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 0.2 užsiėmimas. Funkcijos sutartis: F ir H
+
+Klasei be 2 knygos.
+
+**Piešiame.** Raides F ir H, kiekvieną savo lape.
+
+### Tikslai
+
+**Vaikas moka.** Užpildo funkcijos sutartį: kur robotas stovi ir kur žiūri prieš iškvietimą ir po jo.
+
+**Nauja.**
+- Funkcijos sutartis: kur robotas prieš iškvietimą ir po jo.
+- Funkciją galima iškviesti dviejose programos vietose.
+
+### Priemonės
+
+Du A4 lapai grupei, 100 × 100 mm rėmelis pieštuku, sutarties kortelė „prieš: … po: …“.
+
+Žetonai:
+- Funkcija (du); kartojimai × 2, × 3;
+- Pirmyn (trys), Atgal, Kairėn, Dešinėn;
+- skaičiai: 40, 50, 60, 100 (du).
+
+### Spausdinti
+
+- [Funkcijos sutarties kortelė](/en-lt/book-3/card-contract).
+
+### Eiga
+
+1. Pradžia, 5 min. Lapai ant stalo, rėmeliai ir starto kryželiai pieštuku. Parodykite gatavas F ir H.
+2. Kūnas, 3 min. „Dantukas“: ranka į dešinę, grąžinti, žingsnis žemyn. Du kartus. Kur vaikas stovi ir kur žiūri po kiekvieno dantuko?
+3. Nuspėk, 7 min. F dantuko sutartis kortelėje. Spėjimas: kur robotas baigs H ir kur jis žiūrės?
+4. Robotas, 20 min. F, paskui H. Kol robotas važiuoja, Programuotojas garsiai skaičiuoja iškvietimus. Sava užduotis: iš F padaryti šukas, pakeisti vieną žetoną.
+5. Parodymas, 7 min. Į sąsiuvinį: „Sutartis: kur robotas prieš funkciją ir kur po jos“. Raidės ant grindų.
+
+### Programos
+
+#### F
+
+Startas: stulpelio viršus, robotas žiūri į dešinę.
+
+Pultas: viršutinė eilė Funkcija × 2. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn, Pirmyn 50, Kairėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Startas: kairysis stulpelis, 60 mm nuo apačios, robotas žiūri aukštyn.
+
+Pultas: viršutinė eilė Funkcija, Dešinėn, Pirmyn 100, Kairėn, Funkcija. Apatinė eilė: Pirmyn 40, Atgal 100, Pirmyn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sava užduotis, šukos
+
+Apatinė eilė kaip F.
+
+Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn, Pirmyn 50, Kairėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Dantuko sutartis: prieš iškvietimą robotas ant stulpelio ir žiūri į dešinę, po iškvietimo jis 50 mm žemiau ir vėl žiūri į dešinę. Todėl dantuką galima kartoti. F: 100 × 100 mm. H: funkcija nupiešia stulpelį ir grąžina robotą ten, kur jis buvo, veidu aukštyn. Dešinėn, Pirmyn 100, Kairėn nupiešia skersinį ir pastato robotą antro stulpelio pradžioje. Finišas ant dešiniojo stulpelio, 60 mm nuo apačios, veidu aukštyn. Šukos: 100 × 150, trys dantukai.
+
+### Rask klaidą
+
+F funkcijoje nėra paskutinės poros Kairėn. Kas išėjo? (Sutartis pažeista: po pirmo dantuko robotas žiūri žemyn. Stulpelis ištįso iki 150 mm, antras dantukas kyšo į kairę.)
+
+Pultas: viršutinė eilė Funkcija × 2. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn, Pirmyn 50.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Kiek porų užimtų H be funkcijos? (9 poras, o viršutinėje eilėje yra 6 vietos.)
+
+## 0.3 užsiėmimas. Trumpasis užrašas
+
+**Piešiame.** Žvaigždę arba raidę pagal užrašą, kurį atsiuntė kita grupė.
+
+### Tikslai
+
+**Vaikas moka.** Verčia programą iš pulto į trumpąjį užrašą ir atgal.
+
+**Nauja.**
+- Užrašas: F, B, L, R ir FN ×N, apatinė eilė laužtiniuose skliaustuose.
+
+| Pultas | Užrašas | Pavyzdys |
+|---|---|---|
+| Pirmyn, Atgal, Kairėn, Dešinėn | F, B, L, R | `F100`, `R45` |
+| komanda be skaičiaus | raidė be skaičiaus | `R` = posūkis ketvirtadaliu |
+| Funkcija su kartojimu | FN ×N | `FN ×4` |
+| apatinė eilė | laužtiniuose skliaustuose | `FN ×4 [F100 R]` |
+
+Lotyniškas raides pasirinkome tyčia: tokias pačias komandas turi Logo (`fd`, `bk`, `lt`, `rt`) ir Python (`forward`, `back`, `left`, `right`).
+
+### Priemonės
+
+Sąsiuvinis, A4 lapai, kortelės su žvaigždės ir U užrašu, simuliatorius ant lentos.
+
+Žetonai:
+- Funkcija; kartojimai × 3, × 8;
+- Pirmyn, Kairėn, Dešinėn;
+- skaičiai: 100, 135, 150;
+- „Rask klaidą“ ir greitesniems dar: antra Funkcija, du Pirmyn, Atgal, antras Dešinėn, skaičiai 40, 45, 60 ir antras 100.
+
+### Spausdinti
+
+- [Trumpojo užrašo kortelė](/en-lt/book-3/card-shorthand).
+
+### Eiga
+
+1. Pradžia, 5 min. Ant lentos žvaigždė ir jos užrašas `FN ×8 [F150 R135]`.
+2. Kūnas, 3 min. Mokytojas skaito `FN ×4 [F R]`, klasė žingsniuoja kvadratą.
+3. Nuspėk, 7 min. Užrašyti trumpai kvadratą, ežiuką, F ir H iš 0.1 ir 0.2. Klasė po 2 knygos ima tuos pačius piešinius iš 2 knygos.
+4. Robotas, 20 min. Grupė gauna kortelę su užrašu, pulto piešinio ant jos nėra. Sudėti, spėjimas, paleidimas. Sava užduotis: užrašyti trumpai savo programą kaimynų grupei ir sudėti jos užrašą.
+5. Parodymas, 7 min. Į sąsiuvinį: „Užrašas trumpesnis už pulto piešinį, skliaustai rodo apatinę eilę“.
+
+### Programos
+
+#### Žvaigždė
+
+Startas: robotas žiūri į dešinę.
+
+Užrašas: `FN ×8 [F150 R135]`.
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 150, Dešinėn 135.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Startas: kairiojo stulpelio viršus, robotas žiūri žemyn.
+
+Užrašas: `FN ×3 [F100 L]`.
+
+Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 100, Kairėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Kvadratas `FN ×4 [F100 R]`. Ežiukas `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Žvaigždė aštuonkampė, 150 × 150 mm. U 100 × 100.
+
+### Rask klaidą
+
+Kaimynai atsiuntė H užrašą: `FN R F100 R FN [F40 B100 F60]`. Kur klaida? (Antras R turi būti L. Dešinysis stulpelis išėjo 20 mm aukščiau už kairįjį, robotas baigė žiūrėdamas žemyn.) Apatinė eilė kaip H.
+
+Pultas: viršutinė eilė Funkcija, Dešinėn, Pirmyn 100, Dešinėn, Funkcija. Apatinė eilė: Pirmyn 40, Atgal 100, Pirmyn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Mokytojas duoda tik aštuonkampio piešinį. Išmatuoti kraštinę, suskaičiuoti kampus ir užrašyti užrašą. (`FN ×8 [F60 R45]`: kraštinė 60 mm, 8 kampai.)
+
+Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 60, Dešinėn 45.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

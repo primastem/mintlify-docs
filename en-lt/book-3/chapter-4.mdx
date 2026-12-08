@@ -1,0 +1,412 @@
+---
+title: "4 skyrius. Atmintis ir aritmetika"
+description: "3 knyga. 4.1–4.4 užsiėmimai."
+icon: "book"
+mode: "default"
+---
+
+Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/book-3.pdf)
+
+Skyriaus užduotis: sraigės, spiralės ir keturi kvadratai su bendru kampu.
+
+Šis skyrius apie pulto atmintį. Kiekviena komanda prisimena savo paskutinį skaičių, aritmetika jį keičia.
+
+## 4.1 užsiėmimas. Sraigė ir atminties lentelė
+
+**Piešiame.** Kvadratinę sraigę 18 × 19 cm.
+
+### Tikslai
+
+**Vaikas moka.** Į atminties lentelę įrašo, ką prisimena kiekviena komanda po kiekvienos poros.
+
+**Nauja.**
+- Aritmetika keičia skaičių atmintyje: Pirmyn +10 prideda 10 prie to, ką prisimena Pirmyn, ir važiuoja nauju skaičiumi.
+- Pultas prisimena skaičių ir pasibaigus programai. Todėl prieš naują programą jį išjungia.
+
+### Priemonės
+
+A3 lapas grupei, pieštukas, liniuotė. Atminties lentelė: sekimo lapas, stulpeliai „pora“, „ką daro“, „Pirmyn įsimena“, „Dešinėn įsimena“, „kas nupiešta“. Kortelė „Ką prisimena robotas“: ką prisimena kiekviena komanda įjungus pultą.
+
+Žetonai:
+- Funkcija, kartojimas × 18;
+- Pirmyn (du), Dešinėn;
+- skaičius 10, aritmetika +10;
+- savai užduočiai dar skaičiai 5 ir 20;
+- greitesniems dar × 9 ir +20.
+
+### Spausdinti
+
+- [Sekimo lapas](/en-lt/book-3/sheet-trace).
+- [Kortelė „Ką prisimena robotas“](/en-lt/book-3/card-memory).
+
+### Eiga
+
+1. Pradžia, 5 min. Lapai ir rinkiniai. Mokytojas parodo gatavą sraigę: „Šiandien piešiame štai tai“.
+2. Kūnas, 3 min. „Dėžutė su skaičiumi“: vaikas turi dėžutę su kortele 10. Mokytojas: „pridėk 10“, dar kartą, dar kartą. Koks skaičius dėžutėje?
+3. Nuspėk, 7 min. Užpildykite atminties lentelę pirmiems penkiems iškvietimams. Spėjimas: kokio ilgio bus paskutinė kraštinė?
+4. Robotas, 20 min. Paleiskite, išmatuokite pirmą ir paskutinę kraštinę, palyginkite su lentele. Pirmieji 10 ir 20 mm važiuoja ta pačia kryptimi ir susilieja į vieną 30 mm liniją. Sava užduotis: pakeiskite skaičių pirmoje poroje (5 arba 20) ir vėl nuspėkite paskutinę kraštinę.
+5. Parodymas, 7 min. Į sąsiuvinį: „Skaičius nustato, aritmetika keičia, žetonas be skaičiaus ima išsaugotą reikšmę“. Lapai ant grindų.
+
+### Programa
+
+Startas: kryželis lapo centre, robotas žiūri į dešinę.
+
+Užrašas: `F10 FN ×18 [F+10 R]`.
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 18. Apatinė eilė: Pirmyn +10, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Pirmyn įsimena 10, paskui 20, 30, 40 ir taip iki 190. Dešinėn visą laiką įsimena 90: aritmetika stovi tik ant Pirmyn. Paskutinė kraštinė 190 mm, sraigė 180 × 190 mm. Pirma kraštinė lape 30 mm: Pirmyn 10 ir pirmas Pirmyn +10 važiuoja ta pačia kryptimi, 10 ir 20 susiliejo. Po programos Pirmyn įsimena 190. Neišjungus pulto, kita programa su Pirmyn be skaičiaus nuvažiuos 190, o ne 150. Sava užduotis: su 5 paskutinė kraštinė 5 + 180 = 185 mm, sraigė 175 × 185 mm; su 20 paskutinė kraštinė 200 mm, sraigė 190 × 200 mm.
+
+### Rask klaidą
+
+Funkcijoje pamiršo +10: apatinėje pulto eilėje Pirmyn, Dešinėn. (Sraigė neauga, piešinys 20 × 10 mm. Pirmyn be skaičiaus ima 10 iš viršutinės eilės, robotas kartą po karto apveda 10 mm kvadratėlį.)
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 18. Apatinė eilė: Pirmyn, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Viršutinėje pulto eilėje Pirmyn 10, Funkcija × 9, apatinėje Pirmyn +20, Dešinėn. Kokia bus paskutinė kraštinė? Kuo sraigė skiriasi nuo pirmosios? (10 + 9 × 20 = 190 mm, kaip pirmoje. Vingių perpus mažiau, linijos eina rečiau. Piešinys 190 × 170 mm, startas tas pats.)
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 9. Apatinė eilė: Pirmyn +20, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 4.2 užsiėmimas. Sraigės ir žvaigždinė spiralė
+
+**Piešiame.** Trikampę sraigę ir žvaigždinę spiralę.
+
+### Tikslai
+
+**Vaikas moka.** Stato spiralę aritmetika funkcijoje ir paaiškina, kaip porų tvarka keičia piešinį.
+
+**Nauja.**
+- Sraigės formą nustato posūkis, augimą nustato aritmetika.
+- Porų tvarka keičia piešinio pradžią ir jo posūkį.
+
+### Priemonės
+
+Du A3 lapai grupei, atminties lentelė. Kompiuteris ar planšetė su simuliatoriumi porų sukeitimui.
+
+Žetonai:
+- Funkcija, kartojimas × 18;
+- Pirmyn (du), Dešinėn;
+- skaičiai: 10, 120, 144; aritmetika +10;
+- „Rask klaidą“ ir greitesniems dar: × 12, skaičiai 60, 72.
+
+### Spausdinti
+
+- [Sekimo lapas](/en-lt/book-3/sheet-trace).
+
+### Eiga
+
+1. Pradžia, 5 min. Mokytojas parodo abi spirales: „Šiandien piešiame štai tai“.
+2. Kūnas, 3 min. Eikite sraigę grindimis: 1 žingsnis, posūkis, 2 žingsniai, posūkis, 3 žingsniai.
+3. Nuspėk, 7 min. Trikampė sraigė: koks posūkis reikalingas trikampiui? (120.) Funkcijoje Dešinėn 144, Pirmyn +10: kas išeis, žvaigždė, spiralė ar abu? Spėjimas.
+4. Robotas, 20 min. Trikampė sraigė, paskui žvaigždinė spiralė. Sava užduotis: simuliatoriuje sukeiskite funkcijos poras vietomis ir raskite, kas pasikeitė.
+5. Parodymas, 7 min. Į sąsiuvinį: „Posūkis daro formą, aritmetika daro augimą“. Lapai ant grindų.
+
+### Programos
+
+Startas: kryželis lapo centre, robotas žiūri į dešinę.
+
+#### Trikampė sraigė
+
+Užrašas: `F10 FN ×18 [F+10 R120]`.
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 18. Apatinė eilė: Pirmyn +10, Dešinėn 120.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Žvaigždinė spiralė
+
+Užrašas: `F10 FN ×18 [R144 F+10]`.
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 18. Apatinė eilė: Dešinėn 144, Pirmyn +10.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Poros sukeistos, tik simuliatoriuje
+
+Užrašas: `F10 FN ×18 [F+10 R144]`.
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 18. Apatinė eilė: Pirmyn +10, Dešinėn 144.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+Trikampė sraigė 185 × 165 mm, paskutinė kraštinė 190. Žvaigždinė spiralė 160 × 181 mm: žvaigždė, kurios kiekvienas smaigalys 10 mm ilgesnis už ankstesnį. Poros sukeistos: pirmi du smaigaliai, 10 ir 20, susiliejo į vieną 30 mm smaigalį. Toliau smaigaliai tie patys, 30, 40 ir taip iki 190, tik žvaigždė pasukta. Piešinys 170 × 181 mm.
+
+### Rask klaidą
+
+Trikampėje sraigėje padėjo Dešinėn 60: trikampio kampas 60. (Išėjo šešiakampė sraigė 340 × 320 mm, A3 lape ji netelpa. Roboto posūkis ir figūros kampas kartu sudaro 180, kaip 2.2. Žiūrėti simuliatoriuje.)
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 18. Apatinė eilė: Pirmyn +10, Dešinėn 60.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Penkiakampė sraigė: viršutinėje pulto eilėje Funkcija × 12, apatinėje Pirmyn +10, Dešinėn 72. (194 × 163 mm, paskutinė kraštinė 130.)
+
+Pultas: viršutinė eilė Pirmyn 10, Funkcija × 12. Apatinė eilė: Pirmyn +10, Dešinėn 72.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 4.3 užsiėmimas. Pridėti ar dvigubinti
+
+**Piešiame.** Dvi spirales, „+50“ ir „*2“, ir augimo lentelę.
+
+### Tikslai
+
+**Vaikas moka.** Palygina augimą pagal dvi taisykles.
+
+**Nauja.**
+- Sudėtis auga tolygiai, padvigubinimas iš pradžių lėtai, paskui aplenkia.
+- Pultas skaičiuoja iki 5000. Jei atsakymas didesnis, lizdas mirksi raudonai, o skaičius nesikeičia.
+
+### Priemonės
+
+Du A2 lapai grupei, lapas „Dviejų taisyklių lentelė“ 10 žingsnių. Nėra A2: suklijuokite du A3 lapus ilgosiomis kraštinėmis.
+
+Žetonai:
+- Funkcija, kartojimas × 6;
+- Pirmyn (du), Dešinėn;
+- skaičius 5; aritmetika +50, *2;
+- „Rask klaidą“ dar +2.
+
+### Spausdinti
+
+- [Dviejų taisyklių lentelė](/en-lt/book-3/table-two-rules).
+
+### Eiga
+
+1. Pradžia, 5 min. Mokytojas parodo abi spirales: „Šiandien piešiame štai tai“.
+2. Kūnas, 3 min. Dvi vaikų eilės, pirmas kiekvienoje eilėje žengia 1 žingsnį. Pirmoje eilėje kiekvienas kitas žengia 1 žingsniu daugiau, antroje dvigubai daugiau. Kas pirmas atsirems į sieną?
+3. Nuspėk, 7 min. 10 žingsnių lentelė „+50“ ir „*2“, abi prasideda nuo 5. Spėjimas: kuriame žingsnyje ilgis taps didesnis už trumpąją A2 kraštinę (420 mm)?
+4. Robotas, 20 min. Kiekviena programa savo A2 lape, lapas siaurąja puse į save, startą pažymi prieš paleidimą. Sava užduotis: tęskite „*2“ lentelėje, kol skaičius taps didesnis už 5000. Ką pultas padarys tame žingsnyje?
+5. Parodymas, 7 min. Į sąsiuvinį: „Sudėtis auga tolygiai, padvigubinimas paskui aplenkia bet kokią sudėtį“. Lapai ant grindų.
+
+### Programos
+
+Startas abiejuose lapuose vienas: kryželis 15 cm nuo kairiojo ir 15 cm nuo viršutinio krašto, robotas žiūri į dešinę.
+
+#### Padvigubinimas
+
+Užrašas: `F5 FN ×6 [F*2 R]`.
+
+Pultas: viršutinė eilė Pirmyn 5, Funkcija × 6. Apatinė eilė: Pirmyn *2, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sudėtis
+
+Užrašas: `F5 FN ×6 [F+50 R]`.
+
+Pultas: viršutinė eilė Pirmyn 5, Funkcija × 6. Apatinė eilė: Pirmyn +50, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+| Žingsnis | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Daugiau nei 420 mm: padvigubinimas septintame žingsnyje, sudėtis devintame. Robotas padaro 6 žingsnius: padvigubinimas 160 × 320 mm, sudėtis 255 × 305 mm. Dešimtame žingsnyje išeina 5120: pultas mirktelės raudonai ir paliks 2560.
+
+### Rask klaidą
+
+Padvigubinime paėmė Pirmyn +2 vietoj Pirmyn *2. (Išėjo mažytė sraigė 16 × 17 mm: +2 prideda 2, o *2 padvigubina.)
+
+Pultas: viršutinė eilė Pirmyn 5, Funkcija × 6. Apatinė eilė: Pirmyn +2, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Greitesniems
+
+Tęskite „+50“ lentelėje, kol skaičius taps didesnis už 1000. Kuriame žingsnyje? (Dvidešimtame: 5 + 20 × 50 = 1005.)
+
+## 4.4 užsiėmimas. Įdėtiniai kvadratai
+
+**Piešiame.** Keturis kvadratus su bendru kampu, 17, 19, 21 ir 23 cm.
+
+### Tikslai
+
+**Vaikas moka.** Naudoja atmintį tarp ▶ paspaudimų kaip skaitiklį.
+
+**Nauja.**
+- Atmintis gyvena tarp ▶ paspaudimų: kiekvienas paspaudimas prasideda nuo to, ką pultas įsiminė praeitą kartą.
+- Šiandien pultą išjungia vieną kartą, pradžioje. Tarp paspaudimų jo neišjungia, roboto nejudina.
+
+### Priemonės
+
+A3 lapas grupei, kortelė su skaičiumi 150 apšilimui.
+
+Žetonai:
+- Funkcija, kartojimas × 3;
+- Pirmyn (du), Dešinėn (du);
+- aritmetika +20;
+- greitesniems dar −20.
+
+### Eiga
+
+1. Pradžia, 5 min. Mokytojas parodo keturis kvadratus su bendru kampu: „Šiandien piešiame štai tai“.
+2. Kūnas, 3 min. „Skaitiklis“: vaikas turi kortelę 150. Per kiekvieną plojimą jis prideda 20 ir pasako skaičių.
+3. Nuspėk, 7 min. Įjungus pultą Pirmyn įsimena 150. Kokia pirmo kvadrato kraštinė? Antro, ketvirto? Spėjimas.
+4. Robotas, 20 min. Išjunkite ir įjunkite pultą. Paspauskite ▶ keturis kartus iš eilės, pulto neišjunkite, roboto nejudinkite. Išmatuokite kraštines. Sava užduotis: dešimto kvadrato kraštinė popieriuje.
+5. Parodymas, 7 min. Į sąsiuvinį: „n-ojo kvadrato kraštinė = 150 + 20 × n“. Lapai ant grindų.
+
+### Programa
+
+Startas: kryželis apatiniame kairiajame lapo kampe, 4 cm nuo kraštų, robotas žiūri aukštyn. Paspauskite ▶ keturis kartus.
+
+Užrašas: `F+20 R FN ×3 [F R]`.
+
+Paveikslėliai rodo pirmą paspaudimą. Kitus paspaudimus padarykite ▶ mygtuku simuliatoriuje.
+
+Pultas: viršutinė eilė Pirmyn +20, Dešinėn, Funkcija × 3. Apatinė eilė: Pirmyn, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Atsakymas
+
+170, 190, 210, 230 mm, piešinys 230 × 230 mm. Po kiekvieno kvadrato robotas stovi starte ir žiūri aukštyn, todėl kitas kvadratas guli nuo to paties kampo. Dešimtas kvadratas: 150 + 20 × 10 = 350 mm.
+
+### Rask klaidą
+
+Operatorius išjungė pultą tarp paspaudimų. (Visi keturi kvadratai po 170 ir atsigulė vienas ant kito: įjungus pultą Pirmyn vėl įsimena 150.)
+
+### Greitesniems
+
+Nauja programa: pirmiausia išjunkite ir įjunkite pultą. Viršutinėje pulto eilėje Pirmyn −20 vietoj Pirmyn +20, ▶ keturis kartus. Kokie bus kvadratai? (130, 110, 90, 70: kiekvienas kitas kvadratas mažesnis. Pulto neišjungė? Tada Pirmyn įsimena 230, ir kvadratai išeis 210, 190, 170, 150.)
+
+Paveikslėliai rodo pirmą paspaudimą.
+
+Pultas: viršutinė eilė Pirmyn −20, Dešinėn, Funkcija × 3. Apatinė eilė: Pirmyn, Dešinėn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ką nupieš robotas">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
