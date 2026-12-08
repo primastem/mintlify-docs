@@ -1,0 +1,355 @@
+---
+title: "Kapitel 7. Projekt"
+description: "Bok 3. Aktiviteterna 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/book-3.pdf)
+
+Kapitlets uppgift: klassens hus och gata, en ihoptejpad kub, en affisch av bokstäver och en sida i skrivboken.
+
+Tuschpennan lyfts inte: mellan körningarna flyttar man roboten för hand och håller i kroppen. Varje projekt börjar med en plan på papper: varje del har en start, en pil och ett körningsnummer. Planen skrivs på bladet [Planeringsblad för projekt](/sv/book-3/sheet-plan).
+
+## Aktivitet 7.1. En stad av hus
+
+**Vi ritar.** Ett hus på ett A3-ark. Klassens ark i en rad på golvet, det är gatan.
+
+### Mål
+
+**Barnet kan.** Ändrar storleken på hela ritningen med ett tal i den första dubbelcellen.
+
+**Nytt.**
+- Husets storlek bestäms av ett tal: brickor utan tal upprepar talen från samma program.
+- Start i 30° enligt mallen.
+
+### Material
+
+Ett A3-ark per hus, startmall 30° (hörnbit med pil), rutnät 1 cm.
+
+Brickor:
+- Funktion, upprepning × 3;
+- Framåt (fyra), Vänster, Höger (två);
+- tal 100, 120;
+- för det andra huset 150, 90, 60 eller 50.
+
+### För utskrift
+
+- [Startmall 30°](/sv/book-3/template-start-30).
+- [Rutnät 1 cm med ramar](/sv/book-3/sheet-blank-1cm).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set. Läraren visar ett färdigt hus: ”I dag ritar vi det här”. Gatans plan på tavlan: vilken grupp ritar ett andra hus i vilken storlek.
+2. Kropp, 3 min. Ett barn är robot och går taket på golvet: steg, sväng ett tredjedels varv, steg, ett tredjedels varv till, steg. Var står barnet och åt vilket håll tittar det?
+3. Förutse, 7 min. Programmeraren läser programmet högt. Vilken dubbelcell bestämmer husets storlek? Gissning: svänger Höger utan tal i den fjärde dubbelcellen 90 eller 120? Huset med blyerts på rutnätet.
+4. Roboten, 20 min. A3-arket stående, korset 20 cm från överkanten och 7 cm från vänsterkanten. Mallens hörnbit läggs på korset, roboten tittar längs dess pil. Rita hus 100. Egen uppgift: ett andra hus i en annan storlek på ett nytt ark, ändra bara den första dubbelcellen.
+5. Visa, 7 min. Arken i en rad på golvet: en gata. I skrivboken: ”Ett tal i den första dubbelcellen ändrar hela huset”.
+
+### Program
+
+Start: väggarnas övre vänstra hörn, roboten tittar uppåt och 30° åt höger.
+
+#### Hus 100
+
+Kortskrift: `F100 R120 F R F FN ×3 [L F]`.
+
+Roboten ritar vänstra taksidan, högra taksidan, takets underkant, sedan väggarna.
+
+Kontrollpanel: övre raden Framåt 100, Höger 120, Framåt, Höger, Framåt, Funktion × 3. Nedre raden: Vänster, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hus 150
+
+I den första dubbelcellen Framåt 150.
+
+Kontrollpanel: övre raden Framåt 150, Höger 120, Framåt, Höger, Framåt, Funktion × 3. Nedre raden: Vänster, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Framåt utan tal upprepar talet från den första dubbelcellen, Höger utan tal upprepar 120 från den andra. Därför kör roboten efter den högra taksidan precis längs takets underkant. Före funktionen finns ingen Vänster i programmet, så den svänger ett kvarts varv. Hus 100 tar 100 × 187 mm, hus 150 tar 150 × 280 mm, hus 90 tar 90 × 168, hus 60 tar 60 × 112, hus 50 tar 50 × 93. Roboten slutar i väggarnas övre högra hörn och tittar uppåt.
+
+### Hitta felet
+
+I den fjärde dubbelcellen lade någon Höger 90 i stället för Höger utan tal. (Takets underkant gick snett, väggarna hamnade snett, ritningen är 150 × 223 mm i stället för 100 × 187.)
+
+Kontrollpanel: övre raden Framåt 100, Höger 120, Framåt, Höger 90, Framåt, Funktion × 3. Nedre raden: Vänster, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Hur många sträckor ritar roboten i huset och hur många av dem tar längden från minnet? (Sex sträckor: tre i taket, tre i väggarna. Talet står bara i den första, de andra fem upprepar det.)
+
+## Aktivitet 7.2. Kubens utvikning
+
+**Vi ritar.** Kubens utvikning på ett A2-ark. Av den tejpar vi ihop en kub med kanten 10 cm.
+
+### Mål
+
+**Barnet kan.** Gör en startplan: ett program, flera körningar från olika platser.
+
+**Nytt.**
+- Startplan: varje körning har sitt eget kors, sin pil och sitt nummer.
+
+### Material
+
+Ett A2-pappersark per grupp, rutnät 1 cm, sax, tejp.
+
+Brickor:
+- Funktion, upprepning × 4;
+- Framåt, Höger;
+- talet 100.
+
+### För utskrift
+
+- [Rutnät 1 cm med ramar](/sv/book-3/sheet-blank-1cm).
+- [Startplan för kubens utvikning](/sv/book-3/plan-net).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set. Läraren visar en ihoptejpad kub och vecklar ut den till ett kors av sex kvadrater: ”I dag ritar vi det här”.
+2. Kropp, 3 min. Ett barn är robot och går runt en kvadrat på golvet. Var är barnet till slut och åt vilket håll tittar det? (På samma plats där det började, och åt samma håll.)
+3. Förutse, 7 min. På rutnätet 1 cm är en ruta en kvadrat på 10 cm. Rita korset: en stapel av fyra kvadrater och en kvadrat till vänster och till höger om den andra uppifrån. I varje kvadrats nedre vänstra hörn ett kors med pil uppåt och körningsnumret. Gissning: går kuben att vika ihop?
+4. Roboten, 20 min. Korsen flyttas över till arket enligt tabellen nedan. Sex körningar i nummerordning, mellan dem flyttar Operatören roboten och håller i kroppen. Kontrollpanelen stängs inte av mellan körningarna: programmet ändrar inte minnet, och varje körning ritar samma kvadrat. Egen uppgift: Programmeraren ritar en annan utvikning av kuben på rutnätet, gruppen ritar den på baksidan om den hinner.
+5. Visa, 7 min. Klipp ut längs konturen, vik längs de inre linjerna, tejpa ihop. I skrivboken: ”Ett program, sex starter. Planen bestämmer vad det blir”. Kuberna på bordet.
+
+### Program
+
+Start: kvadratens nedre vänstra hörn, roboten tittar uppåt.
+
+Kortskrift: `FN ×4 [F100 R]`.
+
+Kvadraten hamnar uppåt och åt höger från korset, roboten slutar på starten och tittar uppåt.
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Korsen på A2-arket stående, alla pilar uppåt:
+
+| Körning | Kvadrat | Från vänsterkanten | Från nederkanten |
+|---|---|---|---|
+| 1 | den nedersta i stapeln | 16 cm | 10 cm |
+| 2 | den andra nerifrån | 16 cm | 20 cm |
+| 3 | den andra uppifrån | 16 cm | 30 cm |
+| 4 | den översta | 16 cm | 40 cm |
+| 5 | till vänster om den andra uppifrån | 6 cm | 30 cm |
+| 6 | till höger om den andra uppifrån | 26 cm | 30 cm |
+
+### Svar
+
+Sex kvadrater 100 × 100 mm i ett kors, hela utvikningen är 300 × 400 mm. Det är en av kubens 11 utvikningar. En kub med kanten 10 cm.
+
+### Hitta felet
+
+Vid start 4 tittade roboten åt höger, inte uppåt. (Kvadraten hamnade nedåt och åt höger från korset, rakt på kvadrat 3. Det finns fem kvadrater på arket, kuben går inte att vika ihop.)
+
+### För dem som blir klara snabbt
+
+En liten kub med kanten 5 cm: i kontrollpanelens nedre rad Framåt 50. Hur ändras startplanen? (Alla avstånd mellan korsen blir hälften så stora, det räcker med ett A3-ark.)
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 7.3. Klassens affisch
+
+**Vi ritar.** Klassens affisch: en fras av bokstäver, varje bokstav på ett eget ark.
+
+### Mål
+
+**Barnet kan.** Ritar sin del av ett gemensamt arbete enligt planen och passar ihop den med de andras delar.
+
+**Nytt.** Inget, det här är ett projekt.
+
+### Material
+
+Ett A4-ark per bokstav, bokstavskort (typsnittet från Bok 2 och V, W, X från 5.1 och 5.2), en lång pappersremsa eller en vägg, tejp.
+
+Brickor:
+- enligt bokstavskorten.
+
+### För utskrift
+
+- [Bokstavskort](/sv/book-3/cards-font).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set. Läraren visar en färdig bokstav på ett ark med en blyertslinje längs underkanten. Klassen väljer en fras av bokstäverna A B C F G H I J L M O P S T U V W X och siffrorna 0 1 2 4 5 6 7 8 9, till exempel LOGO, MATH, MAGIC eller WOW. Ett barn ansvarar för en bokstav.
+2. Kropp, 3 min. Barnen ställer sig i en rad i samma ordning som bokstäverna i frasen.
+3. Förutse, 7 min. Planen på tavlan: bokstav, grupp, körningsnummer. Var och en sätter ut ett kors och en pil på sitt ark enligt kortet och ritar bokstaven med blyerts.
+4. Roboten, 20 min. Bokstäverna enligt planen, en bokstav per ark. Efter körningen drar Mätaren en blyertslinje längs bokstavens underkant över hela arket.
+5. Visa, 7 min. Arken tejpas i en rad så att baslinjerna möts. V, W och X är 13 mm lägre än de andra (87 mm mot 100): underkanten är på samma linje, överkanten lägre. I skrivboken: ”Ett stort arbete delas i delar, delarna möts längs en gemensam linje”. Affischen på väggen.
+
+### Program
+
+Inga nya: bokstävernas program står på bokstavskorten.
+
+### Svar
+
+Alla bokstäver står på samma baslinje. Överkanten på V, W och X är 13 mm lägre, så ska det vara.
+
+### Hitta felet
+
+För bokstaven L tittade roboten uppåt vid starten, men på kortet pekar pilen nedåt. (Bokstaven blev upp och ner.)
+
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En liten stjärna i slutet av frasen, lika stor som en bokstav: `FN ×5 [F100 R144]`, som stjärnan från 2.3 med sidan 100. (Stjärnan är 100 × 95 mm.)
+
+Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 100, Höger 144.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 7.4. Samma program som text
+
+**Vi ritar.** En sida i skrivboken: ett program på kontrollpanelen, i kortskrift, i Logo och i Python.
+
+### Mål
+
+**Barnet kan.** Översätter ett program från kontrollpanelen till Logo och Python och tillbaka.
+
+**Nytt.**
+- Logo och Python: samma kommandon som text.
+- I texten har varje kommando ett tal, och kontrollpanelens minne skrivs som en variabel: `a = a + 10` gör samma sak som Framåt +10.
+
+### Material
+
+Tabellen ”kontrollpanel, kortskrift, Logo, Python”, skrivbok. Om det finns, en dator eller surfplatta med en miljö för Logo eller Python turtle. Exempel för läraren finns på sidan [PrimaSTEM och LOGO](/sv/logo).
+
+| Kontrollpanel | Kortskrift | Logo | Python turtle |
+|---|---|---|---|
+| Framåt 100 | `F100` | `fd 100` | `forward(100)` |
+| Bakåt 50 | `B50` | `bk 50` | `back(50)` |
+| Vänster 90 | `L90` | `lt 90` | `left(90)` |
+| Höger 90 | `R90` | `rt 90` | `right(90)` |
+| Funktion × 4, i kontrollpanelens nedre rad Framåt 100, Höger | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, inuti `forward(100)` och `right(90)` |
+| Framåt +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, sedan `forward(a)` |
+
+Ett Python-program börjar med raden `from turtle import *`. Hela tabellen med Paus, `F*2` och kommandot utan tal finns på bladet [Tabell: kontrollpanel, kortskrift, Logo, Python](/sv/book-3/table-languages).
+
+Brickor:
+- behövs inte;
+- utan datorer: ett set per grupp för kontroll.
+
+### För utskrift
+
+- [Tabell: kontrollpanel, kortskrift, Logo, Python](/sv/book-3/table-languages).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren skriver en kvadrat på tavlan på tre sätt: kontrollpanel, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Vad är likadant?
+2. Kropp, 3 min. ”Sköldpaddan”: en läser Logo-texten högt, en annan går och svänger.
+3. Förutse, 7 min. Översätt kvadraten och den femuddiga stjärnan från 2.3 till Logo och Python.
+4. Dator eller papper, 20 min. Översätt cirkeln från 3.1 och snäckan från 4.1, kör dem i miljön. Vad blev likadant, vad blev annorlunda? Utan datorer: byt skrivböcker, grannen bygger kvadraten eller stjärnan på kontrollpanelen enligt texten och kör roboten. Stämde ritningen?
+5. Visa, 7 min. I skrivboken: ”Kontrollpanelen, kortskriften och texten är ett och samma program. Bara sättet att skriva ändras”.
+
+### Program
+
+Inga nya: kvadraten, stjärnan 2.3, cirkeln 3.1, snäckan 4.1.
+
+### Svar
+
+Kvadraten: `repeat 4 [fd 100 rt 90]`. Stjärnan: `repeat 5 [fd 150 rt 144]`. Cirkeln: `repeat 36 [fd 30 rt 10]`. Snäckan i Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Snäckan i Python:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+Den första `fd :a` och den första `forward(a)` är dubbelcellen Framåt 10 i övre raden, den är lätt att tappa bort. I texten kan man lyfta pennan (`pu` och `pd`, `penup()` och `pendown()`), robotens tuschpenna lyfts inte.
+
+### Hitta felet
+
+Kvadraten översattes så här: `repeat 4 [fd 100 rt]`. (Logo skriver ett fel: det vet inte hur mycket det ska svänga. På kontrollpanelen svänger Höger utan tal ett kvarts varv, i texten skriver man alltid ett tal.)
+
+### För dem som blir klara snabbt
+
+Den oändliga spiralen från 6.2 i Logo: en procedur som anropar sig själv. Var finns stoppregeln i den?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(Det finns ingen stoppregel. Man kan bara stoppa med stoppknappen i miljön, som Operatören stoppar roboten.)

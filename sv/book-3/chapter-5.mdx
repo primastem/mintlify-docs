@@ -1,0 +1,230 @@
+---
+title: "Kapitel 5. Sneda bokstäver"
+description: "Bok 3. Aktiviteterna 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/book-3.pdf)
+
+Kapitlets uppgift: bokstäverna V och W, X och en flock av stora och små V.
+
+## Aktivitet 5.1. Den sneda linjen: V och W
+
+**Vi ritar.** Bokstaven V, sedan W av två V. Om ni gör 7.3, kommer båda bokstäverna med på klassens affisch.
+
+### Mål
+
+**Barnet kan.** Förklarar varför en sned linje är längre än sin höjd; hittar svängen som 180 − vinkel.
+
+**Nytt.**
+- Ett snett ben på 100 mm stiger bara 87 mm.
+- Robotens sväng = 180 − vinkeln mellan linjerna på ritningen.
+
+### Material
+
+Rutnät 1 cm med ram 100 × 87 för V, ett A3-ark för W, gradskiva, linjal.
+
+Brickor:
+- Framåt (två), Vänster (två);
+- tal 30, 100 (två), 120;
+- för ”Hitta felet” och för dem som blir klara snabbt: Höger (två), talet 60.
+
+### För utskrift
+
+- [Rutnät 1 cm med ramar](/sv/book-3/sheet-blank-1cm).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar V och W: ”I dag ritar vi det här”.
+2. Kropp, 3 min. Gå genom klassrummet från hörn till hörn, rakt över och längs väggarna. Vad är kortare?
+3. Förutse, 7 min. Rita med gradskivan ett ben på 10 cm på rutnätet, 30° från lodlinjen, och mät dess höjd. Vinkeln mellan V:s ben är 60°: vilken sväng blir det i botten? Gissning.
+4. Roboten, 20 min. V enligt programmet på rutnätet. Egen uppgift: W på A3. Rita före den första körningen ett andra kors 10 cm till höger om det första, pilen också nedåt. V slutar precis på det andra korset. Roboten flyttas inte: den vrids på stället med nosen nedåt, och samma program körs. Kontrollpanelen behöver inte stängas av mellan körningarna: alla tal står i programmet.
+5. Visa, 7 min. I skrivboken: ”En sned linje är längre än sin höjd. Sväng = 180 − vinkel”. Bladen på golvet.
+
+### Program
+
+#### V
+
+Start: korset i ramens övre vänstra hörn, roboten tittar nedåt.
+
+Kortskrift: `L30 F100 L120 F100`.
+
+Kontrollpanel: övre raden Vänster 30, Framåt 100, Vänster 120, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, andra körningen
+
+Samma program. Start: det andra korset, roboten tittar nedåt.
+
+Kontrollpanel: övre raden Vänster 30, Framåt 100, Vänster 120, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W efter två körningar">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+V är 100 × 87 mm: benen är 100 var, höjden 87. Vinkeln mellan benen är 60°, svängen 180 − 60 = 120. W av två V är 200 × 87 mm.
+
+### Hitta felet
+
+I botten lade någon Vänster 60, som vinkeln på ritningen. Vad blev det? (Det andra benet hamnade vågrätt längs botten, ritningen är 150 × 87 mm.)
+
+Kontrollpanel: övre raden Vänster 30, Framåt 100, Vänster 60, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+V upp och ner, ett tak på ett hus. Start: korset i ramens nedre vänstra hörn, roboten tittar uppåt. I övre raden Höger 30, Framåt 100, Höger 120, Framåt 100. (100 × 87 mm.)
+
+Kontrollpanel: övre raden Höger 30, Framåt 100, Höger 120, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.2. X och en bokstav hälften så stor
+
+**Vi ritar.** Bokstaven X och en flock fåglar av stora och små V på ett A3-ark. Om ni gör 7.3, kommer bokstäverna med på klassens affisch.
+
+### Mål
+
+**Barnet kan.** Skalar ett program: delar längderna med två och behåller vinklarna.
+
+**Nytt.**
+- En bricka utan tal upprepar ett tal som redan står i det här programmet.
+- När ritningen blir mindre delas längderna, men vinklarna förblir desamma.
+
+### Material
+
+Rutnät 1 cm, ett A3-ark, gradskiva, linjal.
+
+Brickor:
+- Framåt (två), Bakåt (två), Vänster (två), Höger (två);
+- tal 30, 50, 100 (två), 120;
+- för ”Hitta felet”: tal 15, 60.
+
+### För utskrift
+
+- [Rutnät 1 cm med ramar](/sv/book-3/sheet-blank-1cm).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar X och flocken av stora och små V: ”I dag ritar vi det här”.
+2. Kropp, 3 min. Ett långt och ett kort barn visar V med armarna. Deras armar är olika långa. Och vinkeln mellan armarna?
+3. Förutse, 7 min. X: var är roboten efter Bakåt 50? Efter Bakåt utan tal? Ett litet V i ramen 50 × 43: vilka tal ska bytas? Gissning: ska vinklarna också bli hälften så stora?
+4. Roboten, 20 min. X på rutnätet. Sedan flocken på A3: ett litet V, bredvid ett stort V enligt programmet från 5.1, sedan fler V, stora och små. Varje V har sitt eget kors, pilen nedåt. Egen uppgift: lägg gradskivan mot det stora och det lilla V och jämför vinklarna.
+5. Visa, 7 min. I skrivboken: ”När ritningen blir mindre delas längderna, vinklarna ändras inte”. Flockarna till utställningen.
+
+### Program
+
+#### X
+
+Start: korset i ramens nedre vänstra hörn, roboten tittar uppåt.
+
+Kortskrift: `R30 F100 B50 R120 B F`.
+
+Kontrollpanel: övre raden Höger 30, Framåt 100, Bakåt 50, Höger 120, Bakåt, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Lilla V
+
+Start: korset i ramens övre vänstra hörn, roboten tittar nedåt.
+
+Kortskrift: `L30 F50 L120 F`.
+
+Kontrollpanel: övre raden Vänster 30, Framåt 50, Vänster 120, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+X är 50 × 87 mm. Bakåt 50 för roboten tillbaka till mitten, Bakåt utan tal kör samma 50 till det övre vänstra hörnet, Framåt utan tal kör samma 100 och ritar den andra linjen. X är hälften så brett som V: 50 × 87 mot 100 × 87. Det lilla V är 50 × 43 mm: 100 blev 50, vinklarna 30 och 120 blev kvar. Vinkeln mellan benen är 60° i båda V, därför liknar fåglarna i flocken varandra, de stora är bara dubbelt så breda.
+
+### Hitta felet
+
+Någon gjorde vinklarna hälften så stora också: `L15 F50 L60 F`. Vad blev det? (V föll isär: det vänstra benet är nästan lodrätt, det högra går nästan vågrätt. Ritningen är 61 × 61 mm i stället för 50 × 43.)
+
+Kontrollpanel: övre raden Vänster 15, Framåt 50, Vänster 60, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Ett litet W av två små V: det andra korset 5 cm till höger om det första, pilen nedåt. Det lilla V slutar på det. Vrid roboten på stället med nosen nedåt och kör samma program. (100 × 43 mm.)
+
+Kontrollpanel: övre raden Vänster 30, Framåt 50, Vänster 120, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W efter två körningar">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

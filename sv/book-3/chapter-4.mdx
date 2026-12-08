@@ -1,0 +1,412 @@
+---
+title: "Kapitel 4. Minne och aritmetik"
+description: "Bok 3. Aktiviteterna 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/book-3.pdf)
+
+Kapitlets uppgift: snäckor, spiraler och fyra kvadrater med ett gemensamt hörn.
+
+Det här kapitlet handlar om kontrollpanelens minne. Varje kommando minns sitt senaste tal, aritmetiken ändrar det.
+
+## Aktivitet 4.1. Snäckan och minnestabellen
+
+**Vi ritar.** En kvadratisk snäcka, 18 × 19 cm.
+
+### Mål
+
+**Barnet kan.** Skriver i minnestabellen vad varje kommando minns efter varje dubbelcell.
+
+**Nytt.**
+- Aritmetiken ändrar talet i minnet: Framåt +10 lägger till 10 till det som Framåt minns och kör det nya talet.
+- Kontrollpanelen minns talet även när programmet är slut. Därför stänger man av den före ett nytt program.
+
+### Material
+
+Ett A3-ark per grupp, blyertspenna, linjal. Minnestabell: spårningsbladet med kolumnerna ”dubbelcell”, ”vad den gör”, ”Framåt minns”, ”Höger minns”, ”vad som är ritat”. Kortet ”Vad roboten minns”: vad varje kommando minns efter påslagning.
+
+Brickor:
+- Funktion, upprepning × 18;
+- Framåt (två), Höger;
+- talet 10, aritmetik +10;
+- för den egna uppgiften också tal 5 och 20;
+- för dem som blir klara snabbt också × 9 och +20.
+
+### För utskrift
+
+- [Spårningsblad](/sv/book-3/sheet-trace).
+- [Kortet ”Vad roboten minns”](/sv/book-3/card-memory).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Ark och set. Läraren visar en färdig snäcka: ”I dag ritar vi det här”.
+2. Kropp, 3 min. ”Lådan med talet”: ett barn har en låda med ett kort där det står 10. Läraren: ”lägg till 10”, en gång till, en gång till. Vad finns i lådan?
+3. Förutse, 7 min. Fyll i minnestabellen för de fem första anropen. Gissning: hur lång blir den sista sidan?
+4. Roboten, 20 min. Kör, mät den första och den sista sidan, jämför med tabellen. De första 10 och 20 mm går åt samma håll och smälter ihop till en linje på 30 mm. Egen uppgift: byt talet i den första dubbelcellen (5 eller 20) och förutse den sista sidan igen.
+5. Visa, 7 min. I skrivboken: ”Ett tal sätter värdet, aritmetiken ändrar det, en bricka utan tal tar det sparade värdet”. Lägg bladen på golvet.
+
+### Program
+
+Start: korset mitt på arket, roboten tittar åt höger.
+
+Kortskrift: `F10 FN ×18 [F+10 R]`.
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 18. Nedre raden: Framåt +10, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Framåt minns 10, sedan 20, 30, 40 och så vidare till 190. Höger minns hela tiden 90: aritmetiken står bara på Framåt. Den sista sidan är 190 mm, snäckan är 180 × 190 mm. Den första sidan på arket är 30 mm: Framåt 10 och den första Framåt +10 går åt samma håll, 10 och 20 smälte ihop. Efter programmet minns Framåt 190. Om ingen stänger av kontrollpanelen kör nästa program med Framåt utan tal 190, inte 150. Egen uppgift: med 5 blir den sista sidan 5 + 180 = 185 mm, snäckan 175 × 185 mm; med 20 blir den sista sidan 200 mm, snäckan 190 × 200 mm.
+
+### Hitta felet
+
+I funktionen glömde gruppen +10: i nedre raden på kontrollpanelen ligger Framåt, Höger. (Snäckan växer inte, ritningen är 20 × 10 mm. Framåt utan tal tar 10 från övre raden, roboten går runt en liten kvadrat på 10 mm gång på gång.)
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 18. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+I övre raden på kontrollpanelen Framåt 10, Funktion × 9, i nedre Framåt +20, Höger. Hur lång blir den sista sidan? Hur skiljer sig snäckan från den första? (10 + 9 × 20 = 190 mm, som i den första. Varven är hälften så många, linjerna ligger glesare. Ritningen är 190 × 170 mm, samma start.)
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 9. Nedre raden: Framåt +20, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 4.2. Snäckor och en stjärnspiral
+
+**Vi ritar.** En triangulär snäcka och en stjärnspiral.
+
+### Mål
+
+**Barnet kan.** Bygger en spiral med aritmetik i funktionen och förklarar hur dubbelcellernas ordning ändrar ritningen.
+
+**Nytt.**
+- Svängen bestämmer snäckans form, aritmetiken bestämmer tillväxten.
+- Dubbelcellernas ordning ändrar ritningens början och hur den är vriden.
+
+### Material
+
+Två A3-ark per grupp, minnestabell. Dator eller surfplatta med simulatorn för att byta plats på dubbelcellerna.
+
+Brickor:
+- Funktion, upprepning × 18;
+- Framåt (två), Höger;
+- tal: 10, 120, 144; aritmetik +10;
+- för ”Hitta felet” och för dem som blir klara snabbt också: × 12, tal 60, 72.
+
+### För utskrift
+
+- [Spårningsblad](/sv/book-3/sheet-trace).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar båda spiralerna: ”I dag ritar vi det här”.
+2. Kropp, 3 min. Gå en snäcka på golvet: 1 steg, sväng, 2 steg, sväng, 3 steg.
+3. Förutse, 7 min. Triangulär snäcka: vilken sväng behöver en triangel? (120.) I funktionen Höger 144, Framåt +10: vad blir det, en stjärna, en spiral eller båda? Gissning.
+4. Roboten, 20 min. Den triangulära snäckan, sedan stjärnspiralen. Egen uppgift: byt plats på funktionens dubbelceller i simulatorn och hitta vad som ändrades.
+5. Visa, 7 min. I skrivboken: ”Svängen gör formen, aritmetiken gör tillväxten”. Lägg bladen på golvet.
+
+### Program
+
+Start: korset mitt på arket, roboten tittar åt höger.
+
+#### Triangulär snäcka
+
+Kortskrift: `F10 FN ×18 [F+10 R120]`.
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 18. Nedre raden: Framåt +10, Höger 120.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stjärnspiral
+
+Kortskrift: `F10 FN ×18 [R144 F+10]`.
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 18. Nedre raden: Höger 144, Framåt +10.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dubbelcellerna byter plats, bara i simulatorn
+
+Kortskrift: `F10 FN ×18 [F+10 R144]`.
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 18. Nedre raden: Framåt +10, Höger 144.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Den triangulära snäckan är 185 × 165 mm, den sista sidan 190. Stjärnspiralen är 160 × 181 mm: en stjärna där varje udd är 10 mm längre än den förra. Dubbelcellerna byter plats: de två första uddarna, 10 och 20, smälte ihop till en udd på 30 mm. Sedan är uddarna desamma, 30, 40 och så vidare till 190, bara stjärnan är vriden. Ritningen är 170 × 181 mm.
+
+### Hitta felet
+
+I den triangulära snäckan lade gruppen Höger 60: i en triangel är vinkeln 60. (Det blev en sexhörnig snäcka, 340 × 320 mm, den får inte plats på A3. Robotens sväng och figurens vinkel blir tillsammans 180, som i 2.2. Titta i simulatorn.)
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 18. Nedre raden: Framåt +10, Höger 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En femhörnig snäcka: Funktion × 12 i övre raden på kontrollpanelen, Framåt +10, Höger 72 i nedre. (194 × 163 mm, den sista sidan 130.)
+
+Kontrollpanel: övre raden Framåt 10, Funktion × 12. Nedre raden: Framåt +10, Höger 72.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 4.3. Lägga till eller dubbla
+
+**Vi ritar.** Två spiraler, ”+50” och ”*2”, och en tillväxttabell.
+
+### Mål
+
+**Barnet kan.** Jämför tillväxten med två regler.
+
+**Nytt.**
+- Addition växer jämnt, fördubbling växer först långsamt och går sedan om.
+- Kontrollpanelen räknar till 5000. Om svaret är större blinkar cellen rött och talet förblir detsamma.
+
+### Material
+
+Två A2-ark per grupp, bladet ”Tabell med två regler” för 10 steg. Inget A2: klistra ihop två A3-ark längs långsidorna.
+
+Brickor:
+- Funktion, upprepning × 6;
+- Framåt (två), Höger;
+- talet 5; aritmetik +50, *2;
+- för ”Hitta felet” också +2.
+
+### För utskrift
+
+- [Tabell med två regler](/sv/book-3/table-two-rules).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar båda spiralerna: ”I dag ritar vi det här”.
+2. Kropp, 3 min. Två led med barn, det första barnet i varje led tar 1 steg. I det första ledet tar varje nästa barn 1 steg mer, i det andra dubbelt så många. Vem når väggen först?
+3. Förutse, 7 min. En tabell på 10 steg för ”+50” och ”*2”, båda börjar med 5. Gissning: vid vilket steg blir längden större än A2-arkets kortsida (420 mm)?
+4. Roboten, 20 min. Varje program på sitt eget A2-ark, arket med kortsidan mot dig, markera starten före körningen. Egen uppgift: fortsätt ”*2” i tabellen tills talet blir större än 5000. Vad gör kontrollpanelen vid det steget?
+5. Visa, 7 min. I skrivboken: ”Addition växer jämnt, fördubbling går till slut om varje addition”. Lägg bladen på golvet.
+
+### Program
+
+Samma start på båda arken: korset 15 cm från vänsterkanten och 15 cm från överkanten, roboten tittar åt höger.
+
+#### Fördubbling
+
+Kortskrift: `F5 FN ×6 [F*2 R]`.
+
+Kontrollpanel: övre raden Framåt 5, Funktion × 6. Nedre raden: Framåt *2, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Addition
+
+Kortskrift: `F5 FN ×6 [F+50 R]`.
+
+Kontrollpanel: övre raden Framåt 5, Funktion × 6. Nedre raden: Framåt +50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+| Steg | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Större än 420 mm: fördubblingen vid det 7:e steget, additionen vid det 9:e. Roboten kör 6 steg: fördubblingen blir 160 × 320 mm, additionen 255 × 305 mm. Vid det 10:e steget blir det 5120: kontrollpanelen blinkar rött och behåller 2560.
+
+### Hitta felet
+
+I fördubblingen tog gruppen Framåt +2 i stället för Framåt *2. (Det blev en pytteliten snäcka, 16 × 17 mm: +2 lägger till 2, men *2 dubblar.)
+
+Kontrollpanel: övre raden Framåt 5, Funktion × 6. Nedre raden: Framåt +2, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+Fortsätt ”+50” i tabellen tills talet blir större än 1000. Vid vilket steg? (Vid det 20:e: 5 + 20 × 50 = 1005.)
+
+## Aktivitet 4.4. Kvadrater i varandra
+
+**Vi ritar.** Fyra kvadrater med ett gemensamt hörn, 17, 19, 21 och 23 cm.
+
+### Mål
+
+**Barnet kan.** Använder minnet mellan tryck på ▶ som en räknare.
+
+**Nytt.**
+- Minnet lever mellan tryck på ▶: varje tryck börjar med det som kontrollpanelen mindes förra gången.
+- I dag stänger man av kontrollpanelen en gång, i början. Mellan trycken stänger man inte av den och rör inte roboten.
+
+### Material
+
+Ett A3-ark per grupp, ett kort med talet 150 för uppvärmningen.
+
+Brickor:
+- Funktion, upprepning × 3;
+- Framåt (två), Höger (två);
+- aritmetik +20;
+- för dem som blir klara snabbt också −20.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Läraren visar fyra kvadrater med ett gemensamt hörn: ”I dag ritar vi det här”.
+2. Kropp, 3 min. ”Räknaren”: ett barn har kortet 150. Vid varje handklapp lägger barnet till 20 och säger talet.
+3. Förutse, 7 min. Efter påslagning minns Framåt 150. Vilken sida har den första kvadraten? Den andra, den fjärde? Gissning.
+4. Roboten, 20 min. Stäng av och slå på kontrollpanelen. Tryck på ▶ fyra gånger i rad, stäng inte av kontrollpanelen, rör inte roboten. Mät sidorna. Egen uppgift: den tionde kvadratens sida på papper.
+5. Visa, 7 min. I skrivboken: ”Sidan i den n:te kvadraten = 150 + 20 × n”. Lägg bladen på golvet.
+
+### Program
+
+Start: korset vid arkets nedre vänstra hörn, 4 cm från kanterna, roboten tittar uppåt. Tryck på ▶ fyra gånger.
+
+Kortskrift: `F+20 R FN ×3 [F R]`.
+
+Bilderna visar det första trycket. Gör nästa tryck med knappen ▶ i simulatorn.
+
+Kontrollpanel: övre raden Framåt +20, Höger, Funktion × 3. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+170, 190, 210, 230 mm, ritningen är 230 × 230 mm. Efter varje kvadrat står roboten på starten och tittar uppåt, därför läggs nästa kvadrat från samma hörn. Den tionde kvadraten: 150 + 20 × 10 = 350 mm.
+
+### Hitta felet
+
+Operatören stängde av kontrollpanelen mellan trycken. (Alla fyra kvadraterna blev 170 och hamnade ovanpå varandra: efter påslagning minns Framåt 150 igen.)
+
+### För dem som blir klara snabbt
+
+Ett nytt program: stäng först av och slå på kontrollpanelen. I övre raden på kontrollpanelen Framåt −20 i stället för Framåt +20, ▶ fyra gånger. Vilka kvadrater blir det? (130, 110, 90, 70: varje nästa kvadrat är mindre. Stängde ingen av kontrollpanelen? Då minns Framåt 230, och kvadraterna blir 210, 190, 170, 150.)
+
+Bilderna visar det första trycket.
+
+Kontrollpanel: övre raden Framåt −20, Höger, Funktion × 3. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

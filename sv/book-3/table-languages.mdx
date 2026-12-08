@@ -1,0 +1,25 @@
+---
+title: "Tabell: kontrollpanel, kortskrift, Logo, Python"
+description: "Bok 3, arbetsblad 15, aktivitet 7.4."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/table-languages.pdf)
+
+Aktivitet 7.4. Logo och Python: samma kommandon som text.
+
+| Kontrollpanel | Kortskrift | Logo | Python turtle |
+|---|---|---|---|
+| Framåt 100 | `F100` | `fd 100` | `forward(100)` |
+| Bakåt 50 | `B50` | `bk 50` | `back(50)` |
+| Vänster 90 | `L90` | `lt 90` | `left(90)` |
+| Höger 90 | `R90` | `rt 90` | `right(90)` |
+| Paus | `W` | `wait 60` | `time.sleep(1)`, `import time` i början av programmet |
+| Slumpmässig rörelse | `?` | inget enskilt kommando | inget enskilt kommando |
+| kommando utan tal | bokstav utan tal: `F` | värdet från variabeln | värdet från variabeln |
+| Funktion × 4, i kontrollpanelens nedre rad Framåt 100, Höger | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, inuti `forward(100)` och `right(90)` |
+| Framåt +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, sedan `forward(a)` |
+| Framåt \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, sedan `forward(a)` |
+
+Ett Python-program börjar med raden `from turtle import *`.

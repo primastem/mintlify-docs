@@ -1,0 +1,248 @@
+---
+title: "Kapitel 1. Grader"
+description: "Bok 3. Aktiviteterna 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/book-3.pdf)
+
+Kapitlets uppgift: en urtavla med 12 strålar och en solfjäder med 7 strålar.
+
+Den som har gått igenom Bok 2 känner till 90, 180, 45 och 360 som namn på svängar. Nu tar vi reda på vad de här talen är.
+
+## Aktivitet 1.1. Graden: en igelkott som urtavla
+
+**Vi ritar.** En urtavla med 12 strålar, vid strålarna står timmarna från 1 till 12.
+
+### Mål
+
+**Barnet kan.** Hittar svängen som delar ett varv i n lika delar.
+
+**Nytt.**
+- 1° är 1/360 av ett helt varv.
+- Sväng för n strålar = 360 ÷ n.
+
+### Material
+
+Ett A3-ark per grupp.
+
+Brickor:
+- Funktion, upprepningar × 5, × 6, × 8, × 10, × 12;
+- Framåt, Bakåt, Höger;
+- tal 30, 36, 40, 60, 72, 100 (två).
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Bladen på bordet, startkorset i mitten. Visa en färdig urtavla.
+2. Kropp, 3 min. Vänd er ett kvarts varv, ett halvt varv, ett helt varv. Hur många ”timmar” på urtavlan är det?
+3. Förutse, 7 min. Ett helt varv är 360°. Hur många grader är en timme? Ett kvarts varv? Gissning: hur många strålar ritar programmet?
+4. Roboten, 20 min. Urtavlan. Skriv timmarna vid strålarna: den första strålen uppåt är 12. Egen uppgift på baksidan: en igelkott med 10 eller 5 strålar. Vilket tal ska ligga i dubbelcellen med Höger? Skriv ner uträkningen.
+5. Visa, 7 min. I skrivboken: ”Sväng för n strålar = 360 ÷ n”. Urtavlorna på golvet.
+
+### Program
+
+#### Urtavla
+
+Start: mitten av bladet, roboten tittar uppåt.
+
+Kortskrift: `FN ×12 [F100 B100 R30]`.
+
+Kontrollpanel: övre raden Funktion × 12. Nedre raden: Framåt 100, Bakåt 100, Höger 30.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen uppgift, 10 strålar
+
+Start som för urtavlan.
+
+Kortskrift: `FN ×10 [F100 B100 R36]`.
+
+Kontrollpanel: övre raden Funktion × 10. Nedre raden: Framåt 100, Bakåt 100, Höger 36.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen uppgift, 5 strålar
+
+Start som för urtavlan.
+
+Kortskrift: `FN ×5 [F100 B100 R72]`.
+
+Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 100, Bakåt 100, Höger 72.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+12 strålar på 100 mm var, ritningen är 200 × 200. En timme är 360 ÷ 12 = 30°, ett kvarts varv är 90° = 3 timmar. 10 strålar: 360 ÷ 10 = 36, Höger 36, Funktion × 10. 5 strålar: 360 ÷ 5 = 72, Höger 72, Funktion × 5.
+
+### Hitta felet
+
+För 8 strålar lade någon Höger 40 och Funktion × 8. Vad blev det? (8 × 40 = 320, det fattas 40° till ett helt varv. En glipa mellan strålarna är dubbelt så bred som de andra.)
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 40.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En snöflinga med 6 strålar, rita kvistarna på strålarna för hand. (360 ÷ 6 = 60.)
+
+Kortskrift: `FN ×6 [F100 B100 R60]`.
+
+Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Bakåt 100, Höger 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 1.2. Gradskiva och solfjäder
+
+**Vi ritar.** En solfjäder med 7 strålar. Hemma kan man vika bladet som ett dragspel längs strålarna.
+
+### Mål
+
+**Barnet kan.** Mäter vinkeln som roboten ritade med gradskivan och lägger ihop vinklar som ligger bredvid varandra.
+
+**Nytt.**
+- Gradskiva: mittpunkten på vinkelns hörn, nollan på den första strålen.
+- Vinklar kan läggas ihop: 30 + 30 + 30 = 90. En rak vinkel är 180°.
+
+### Material
+
+Ett A4-ark och ett A3-ark per grupp, en gradskiva och en linjal per två barn.
+
+Brickor:
+- Funktion, upprepningar × 5, × 6, × 7;
+- Framåt (2), Bakåt, Vänster, Höger;
+- tal 30, 45, 50, 90, 100, 150;
+- för den egna vinkeln tal 20, 40, 60, 120, 135.
+
+### Så går aktiviteten till
+
+1. Start, 5 min. Bladen på bordet. Visa en färdig solfjäder.
+2. Kropp, 3 min. Armarna som visare: spetsig vinkel, rät, trubbig, rak.
+3. Förutse, 7 min. Hur man lägger gradskivan. Gissning: hur stor är vinkeln mellan solfjäderns första och sista stråle?
+4. Roboten, 20 min. Vinkeln på A4, mät den med gradskivan. Egen uppgift: byt 50 mot 20, 40, 60, 120 eller 135, grannagruppen mäter vinkeln. Sedan solfjädern på A3, mät vinkeln mellan två strålar som ligger bredvid varandra.
+5. Visa, 7 min. I skrivboken: ”Spetsig är mindre än 90, rät är 90, trubbig är större än 90 och mindre än 180”. Skriv vid varje stråle i solfjädern hur många grader den ligger från den vänstra strålen.
+
+### Program
+
+#### Vinkel
+
+Start: mitt på bladet, 10 cm från nederkanten, roboten tittar uppåt.
+
+Kortskrift: `F150 B R50 F100`.
+
+Kontrollpanel: övre raden Framåt 150, Bakåt, Höger 50, Framåt 100.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Solfjäder
+
+Start: mitt på bladets långa kant, 5 cm från kanten, roboten tittar uppåt.
+
+Kortskrift: `L90 FN ×7 [F150 B R30]`.
+
+Kontrollpanel: övre raden Vänster 90, Funktion × 7. Nedre raden: Framåt 150, Bakåt, Höger 30.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Mellan strålarna är det 50°. Roboten kom tillbaka till hörnet längs den första strålen, därför är dess sväng lika stor som vinkeln mellan strålarna. En skillnad på upp till 2° räknar vi som att det stämmer: gradskivan och roboten är inte exakta. Solfjädern: strålarna ligger på 0, 30, 60, 90, 120, 150, 180 från den vänstra, ritningen är 300 × 150 mm. Mellan den första och den sista strålen är det 6 × 30 = 180°.
+
+### Hitta felet
+
+I solfjädern lade någon Funktion × 6. Vad blev det? (Den sista strålen, åt höger, saknas. Från den första strålen till den sista är det 150°, inte 180.)
+
+Kontrollpanel: övre raden Vänster 90, Funktion × 6. Nedre raden: Framåt 150, Bakåt, Höger 30.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### För dem som blir klara snabbt
+
+En solfjäder med 45° mellan strålarna. Hur många strålar blir det? (5: på 0, 45, 90, 135, 180.)
+
+Kontrollpanel: övre raden Vänster 90, Funktion × 5. Nedre raden: Framåt 150, Bakåt, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

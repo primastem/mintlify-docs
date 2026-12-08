@@ -1,0 +1,75 @@
+---
+title: "Facit till prov 2"
+description: "Bok 3, svar för läraren."
+icon: "book"
+mode: "default"
+---
+
+För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/test-2-key.pdf)
+
+För läraren. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+
+### Uppgift 1
+
+Framåt minns 50, 70, 140, 140, 140, 150.
+
+Kontrollpanel: övre raden Framåt 50, Framåt +20, Framåt *2, Vänster, Framåt, Framåt +10.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 2
+
+Efter varje steg ger ”\*2” 20, 40, 80, 160, 320, och ”+50” ger 60, 110, 160, 210, 260. På steg 4 ligger ”\*2” fortfarande efter (160 mot 210), på steg 5 ligger det före (320 mot 260). ”\*2” går om ”+50” på steg 5.
+
+### Uppgift 3
+
+Längderna halveras, vinklarna är desamma: `L30 F50 L120 F`. Den sista Framåt utan tal upprepar 50.
+
+Kontrollpanel: övre raden Vänster 30, Framåt 50, Vänster 120, Framåt.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Uppgift 4
+
+I Logo: `repeat 5 [fd 100 rt 72]`.
+
+Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 100, Höger 72.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Så bedömer du
+
+Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-3/appendix):
+
+- **själv**: löste rätt utan ledtråd;
+- **med ledtråd**: löste rätt efter en fråga från läraren;
+- **med hjälp**: löste tillsammans med läraren.
+
+Räkna också ett annat program som rätt, om det är rätt. Kontrollera det i simulatorn.
