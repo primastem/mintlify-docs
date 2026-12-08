@@ -1,0 +1,95 @@
+---
+title: "펌웨어 업데이트"
+description: "브라우저에서 로봇과 컨트롤 보드를 업데이트하는 방법입니다."
+icon: "download"
+mode: "default"
+---
+
+업데이트는 브라우저에서 [update.primastem.com](https://update.primastem.com)으로 합니다. 아무것도 설치하지 않아도 됩니다. 업데이트 사이트는 영어이므로 화면 캡처도 영어입니다.
+
+<Info>Chrome 또는 Edge가 있는 컴퓨터와 데이터를 전송하는 USB-C 케이블이 필요합니다. 충전만 되는 케이블은 쓸 수 없습니다.</Info>
+
+<Steps>
+  <Step title="기기를 켜고 연결합니다">
+    로봇이나 컨트롤 보드를 켜고 케이블로 컴퓨터에 연결합니다. 꺼진 기기는 컴퓨터가 인식하지 못합니다.
+  </Step>
+  <Step title="업데이트 사이트를 엽니다">
+    Chrome 또는 Edge에서 [update.primastem.com](https://update.primastem.com)을 엽니다.
+  </Step>
+  <Step title="기기를 고릅니다">
+    위쪽 두 줄에서 **Robot** 또는 **Control board**를 고릅니다. 다른 줄은 테스트 버전이므로 건드리지 마세요.
+
+    <Frame>
+      <img src="../images/update/01-select-device.png" alt="기기 선택" />
+    </Frame>
+  </Step>
+  <Step title="언어를 고릅니다">
+    기기가 말할 언어를 고릅니다.
+
+    <Frame>
+      <img src="../images/update/02-select-language.png" alt="언어 선택" />
+    </Frame>
+  </Step>
+  <Step title="Connect를 누릅니다">
+    페이지 아래쪽의 파란색 **Connect** 버튼을 누릅니다.
+
+    <Frame>
+      <img src="../images/update/03-connect.png" alt="Connect" />
+    </Frame>
+  </Step>
+  <Step title="포트를 고릅니다">
+    브라우저 언어로 창이 열립니다. **USB JTAG/serial debug unit (COM...)** 줄을 고르고 그 창의 연결 버튼으로 확인합니다. COM 뒤의 숫자는 컴퓨터마다 다릅니다.
+
+    <Frame>
+      <img src="../images/update/04-choose-port.png" alt="USB JTAG/serial debug unit" style={{ maxWidth: "360px" }} />
+    </Frame>
+  </Step>
+  <Step title="설치를 시작합니다">
+    **Install Robot update**를 누릅니다. 컨트롤 보드는 이 줄이 **Install Control update**입니다.
+
+    <Frame>
+      <img src="../images/update/05-install-menu.png" alt="Install Robot update" style={{ maxWidth: "340px" }} />
+    </Frame>
+  </Step>
+  <Step title="Erase device는 체크하지 않습니다">
+    **Erase device** 칸을 비워 두고 **Next**를 누릅니다. 지우면 보정과 로봇과 컨트롤 보드의 연결 정보가 사라집니다. PrimaSTEM 지원팀이 요청할 때만 사용합니다.
+
+    <Frame>
+      <img src="../images/update/06-erase-device.png" alt="Erase device" style={{ maxWidth: "460px" }} />
+    </Frame>
+  </Step>
+  <Step title="확인합니다">
+    **Install**을 누릅니다.
+
+    <Frame>
+      <img src="../images/update/07-confirm-install.png" alt="Confirm Installation" style={{ maxWidth: "340px" }} />
+    </Frame>
+  </Step>
+  <Step title="기다립니다">
+    업데이트에는 약 2분이 걸립니다. 이 페이지를 화면에 두고 케이블을 뽑지 마세요.
+
+    <Frame>
+      <img src="../images/update/08-installing.png" alt="Installing" style={{ maxWidth: "340px" }} />
+    </Frame>
+  </Step>
+  <Step title="끝냅니다">
+    **Installation complete!** 문구가 보이면 **Next**를 누르고 창을 닫은 뒤 케이블을 뽑습니다.
+
+    <Frame>
+      <img src="../images/update/09-complete.png" alt="Installation complete!" style={{ maxWidth: "340px" }} />
+    </Frame>
+  </Step>
+</Steps>
+
+다른 기기도 같은 방법으로 업데이트합니다.
+
+## 문제가 생겼을 때
+
+- **로봇과 컨트롤 보드가 연결되지 않습니다.** 다시 연결합니다. [기기와 설정](/ko/usermanual#connecting-the-control-board-and-robot)을 참고하세요.
+- **No port selected 창이 나타납니다.** 컴퓨터가 기기를 찾지 못했거나 목록에서 줄을 고르지 않았습니다. 기기가 켜져 있고 케이블이 데이터를 전송하는지 확인한 다음 **Try Again**을 누릅니다.
+
+<Frame>
+  <img src="../images/update/10-no-port.png" alt="No port selected" style={{ maxWidth: "420px" }} />
+</Frame>
+
+- **업데이트가 Installation failed로 멈춥니다.** 케이블을 뽑았다가 다시 꽂고 2단계부터 다시 합니다. 그래도 안 되면 [문의하세요](/ko/contacts).

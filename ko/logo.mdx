@@ -1,0 +1,194 @@
+---
+title: "PrimaSTEM과 LOGO"
+description: "PrimaSTEM 컨트롤 보드로 하는 LOGO 거북이 그래픽입니다. 화면 없이 손으로 합니다. 컨트롤 보드의 개념마다 LOGO에서 대응하는 것을 보여 줍니다."
+icon: "turtle"
+mode: "default"
+---
+
+PrimaSTEM은 [LOGO](https://en.wikipedia.org/wiki/Logo_(programming_language))의 아이디어로 만들었습니다. Seymour Papert와 동료들이 1967년에 어린이를 위해 이 언어를 만들었습니다. LOGO에서는 아이가 명령을 입력하면 거북이가 화면에 그림을 그립니다. PrimaSTEM에서는 아이가 컨트롤 보드에 토큰을 놓으면 마커를 꽂은 나무 로봇이 종이에 그림을 그립니다. 아이에게는 키보드도 화면도 글자도 필요 없습니다.
+
+이 페이지는 LOGO나 Scratch를 아는 교사와, 토큰이 실제로 무엇을 하는지 알고 싶은 분을 위한 것입니다.
+
+## 컨트롤 보드의 개념
+
+| 개념 | PrimaSTEM 컨트롤 보드에서 | LOGO에서 |
+|---|---|---|
+| 순서 | 토큰이 위쪽 줄을 따라 왼쪽에서 오른쪽으로 실행됩니다. 실행 중인 짝의 표시등이 깜박이고 꺼집니다 | 명령이 하나씩 차례로 실행됨 |
+| 명령 | 앞으로, 뒤로, 왼쪽, 오른쪽, 잠깐 멈춤, 무작위 이동 | `forward`, `back`, `left`, `right`, `wait` |
+| 매개변수 | 같은 짝에 있는 숫자 토큰: 앞으로와 200 | `forward 200` |
+| 기본값 | 숫자 없는 앞으로는 150mm 가고, 숫자 없는 왼쪽과 오른쪽은 90° 돕니다 | |
+| 반복 | 짝에 있는 반복 토큰: 앞으로와 반복 4 | `repeat 4 [forward 150]` |
+| 프로시저 | 아래쪽 줄(짝 5개)이 함수입니다. 함수 토큰이 이것을 부릅니다 | `to shape ... end`, 그다음 `shape` |
+| 반복 안의 프로시저 | 함수 토큰과 반복 토큰이 한 짝에 있습니다: 함수와 반복 5 | `repeat 5 [shape]` |
+| 프로시저에 값 주기 | 앞으로 100은 100mm 가고 100을 저장합니다. 다음에 숫자 없는 앞으로가 있는 함수를 부르면 그 함수도 100을 갑니다. 다음 호출 전에 앞으로를 바꾸면 같은 함수가 다른 크기로 도형을 그립니다 | `shape 100`, `shape 50`과 비슷함 |
+| 재귀 | 아래쪽 줄 안에 있는 함수 토큰: 함수가 ▶ 시작을 다시 누를 때까지 자기 자신을 부릅니다 | 자기 자신을 부르는 프로시저 |
+| 변수 | 명령마다 자기의 마지막 값을 기억합니다. 앞으로, 뒤로, 왼쪽, 오른쪽, 잠깐 멈춤은 서로 독립된 변수 다섯 개입니다. 숫자 없는 앞으로는 마지막 앞으로만큼 갑니다 | `make "step 200`, 그다음 `forward :step` |
+| 변수에 대한 산수 | 앞으로와 "+30": 컨트롤 보드가 저장된 값에 30을 더하고 로봇이 움직입니다 | `make "step :step + 30 forward :step` |
+| 연산 | 저장된 값에 대한 + − × ÷ √ ^. −5000부터 5000까지, 정수 | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
+| 음수 값 | 결과가 음수이면 이동이 반대로 됩니다. 앞으로 −50은 50mm 뒤로 가고, 왼쪽 −30은 오른쪽으로 30° 돕니다 | `forward -50` |
+| 무작위 | 주사위가 그려진 반복 토큰(1번에서 6번)과 무작위 이동 토큰 | `random 6` |
+| 펜 | 로봇 가운데에 꽂은 마커 | `pendown` |
+| 디버깅 | 로봇을 보고, 잘못된 토큰을 찾아서 바꿉니다 | 줄을 고침 |
+
+명령마다 저장된 값이 따로 있습니다. 앞으로를 바꿔도 왼쪽은 바뀌지 않습니다. 컨트롤 보드를 끄면 모든 값이 기본값으로 돌아갑니다. 150mm, 90°, 잠깐 멈춤은 1초입니다. 기본 걸음을 계속 바꾸려면 "기본 걸음" 서비스 토큰을 씁니다([기기와 설정](/ko/usermanual) 참고).
+
+계산은 아이가 합니다. 로봇은 프로그램을 정확히 실행합니다.
+
+## 예: 컨트롤 보드와 LOGO의 같은 프로그램
+
+예마다 링크가 있습니다. 링크는 [시뮬레이터](https://simulator.primastem.com)를 열어 이 프로그램을 컨트롤 보드에 놓고 실행합니다.
+
+### 정사각형
+
+컨트롤 보드: 위쪽 줄 함수 × 4. 아래쪽 줄 앞으로 300, 오른쪽.
+
+```
+repeat 4 [forward 300 right 90]
+```
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n300,crig&s=l1047602&r=300-600-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../images/logo/square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../images/logo/square-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+4–6세는 숫자를 빼고 합니다. 숫자 없는 앞으로와 오른쪽은 한 변이 15cm인 정사각형을 그립니다.
+
+### 정삼각형
+
+컨트롤 보드: 위쪽 줄 함수 × 3. 아래쪽 줄 앞으로 400, 오른쪽 120.
+
+```
+repeat 3 [forward 400 right 120]
+```
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n400,crig.n120&s=l1047602&r=250-623-30&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../images/logo/triangle-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../images/logo/triangle-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+왜 60이 아니라 120일까요? 로봇은 바깥각만큼 돕니다. 세 번의 회전을 합치면 한 바퀴가 되어야 합니다. 3 × 120 = 360입니다.
+
+### 오각별
+
+컨트롤 보드: 위쪽 줄 함수 × 5. 아래쪽 줄 앞으로 400, 오른쪽 144.
+
+```
+repeat 5 [forward 400 right 144]
+```
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n400,crig.n144&s=l1047602&r=250-405-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../images/logo/star-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../images/logo/star-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+5 × 144 = 720입니다. 로봇이 두 바퀴 돌고, 선이 이어져 별이 됩니다.
+
+### 원
+
+컨트롤 보드: 위쪽 줄 함수 × 36. 아래쪽 줄 앞으로 25, 오른쪽 10.
+
+```
+repeat 36 [forward 25 right 10]
+```
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n025,crig.n010&s=l1047602&r=438-307-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../images/logo/circle-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../images/logo/circle-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+여기서 로봇은 짧은 변이 많은 다각형으로 원을 그립니다. 36 × 10° = 360°입니다.
+
+### 정사각 나선(변수와 산수)
+
+컨트롤 보드: 위쪽 줄 앞으로 30, 함수 × 20. 아래쪽 줄 오른쪽, 앞으로 +30.
+
+```
+make "side 30
+forward :side
+repeat 20 [
+  right 90
+  make "side :side + 30
+  forward :side
+]
+```
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../images/logo/spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../images/logo/spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+앞으로 30이 저장된 값을 정합니다. 함수가 실행될 때마다 "+30"이 변을 30mm씩 길게 합니다. 60, 90, 120, 이렇게 이어집니다. 처음의 앞으로 30이 값을 다시 정하므로 ▶ 시작을 다시 누르면 같은 나선이 나옵니다.
+
+### 정육각형(나눗셈으로 구한 각도)
+
+컨트롤 보드: 위쪽 줄 오른쪽 360, 오른쪽 ÷6, 함수 × 6. 아래쪽 줄 앞으로 200, 오른쪽.
+
+```
+make "angle 360 / 6
+repeat 6 [forward 200 right :angle]
+```
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=crig.n360,crig.d006,cfun.r006&fn=cfor.n200,crig&s=l1047602&r=350-232-39&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../images/logo/hexagon-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그리는 그림">
+    <img src="../images/logo/hexagon-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+오른쪽 360은 한 바퀴를 돌고 360을 저장합니다. 오른쪽 ÷6은 저장된 값을 나누고 60° 돕니다. 함수 안에서 숫자 없는 오른쪽은 다시 60°를 씁니다. 처음의 두 회전은 로봇이 그리기 전에 바라보는 방향만 바꿉니다. 도형은 정육각형 그대로입니다.
+
+컨트롤 보드는 나눗셈을 하고 가장 가까운 정수로 반올림합니다. 도형이 닫히려면 360을 나머지 없이 나누어떨어지는 수로 나눕니다. 3, 4, 5, 6, 8, 9, 10, 12입니다. 예를 들어 360 ÷ 7 = 51.4는 51°가 되고, 정칠각형은 3° 모자라서 닫히지 않습니다.
+
+그림은 [그림 예제](/ko/mathdrawings)에 더 있습니다.
+
+## PrimaSTEM이 LOGO와 다른 점
+
+PrimaSTEM은 LOGO 거북이 그래픽의 핵심을 다룹니다. 몇 가지는 일부러 다르게 작동합니다.
+
+- **짝에는 명령 하나와 값 하나가 있습니다.** 짝 칸에는 명령과 값이 최대 하나 들어갑니다. 값은 숫자, 반복, 연산 중 하나입니다. 그래서 네 살 아이도 프로그램을 읽을 수 있습니다.
+- **조건문(`if`)이 없습니다.** 프로그램은 매번 똑같이 실행됩니다. 주사위와 무작위 이동만 우연을 더합니다.
+- **함수에는 이름 있는 매개변수가 없습니다.** 반복으로 부르고, 호출 전에 정해 둔 값을 씁니다(위 표 참고).
+- **프로그램 길이:** 메인 프로그램 짝 6개, 함수 짝 5개.
+- **마커는 손으로 꽂습니다.** 아이가 로봇에게 그림을 그리게 하고 싶을 때 꽂습니다.
+
+아이가 컨트롤 보드보다 더 자라면 같은 로봇을 [Scratch](https://scratch.primastem.com)로 쓸 수 있습니다.
+
+## 더 읽을거리
+
+- [Seymour Papert](https://en.wikipedia.org/wiki/Seymour_Papert), *Mindstorms: Children, Computers, and Powerful Ideas*, 1980.
+- [교사용 안내서](/ko/teachersguide): 첫 프로그램부터 산수까지의 수업.
+- [학습 안내서. 1권](/ko/book-1/book-1): 4세 이상 어린이를 위한 12개 수업.

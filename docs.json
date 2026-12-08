@@ -1283,26 +1283,26 @@
             "icon": "rocket",
             "pages": [
               "ko/quickstart",
-              "en/intro",
-              "en/usermanual",
-              "en/update"
+              "ko/intro",
+              "ko/usermanual",
+              "ko/update"
             ]
           },
           {
             "tab": "가르치는 방법",
             "icon": "graduation-cap",
             "pages": [
-              "en/teachersguide",
-              "en/logo",
+              "ko/teachersguide",
+              "ko/logo",
               {
                 "group": "1권",
                 "icon": "book",
-                "root": "en/book-1/book-1",
+                "root": "ko/book-1/book-1",
                 "pages": [
-                  "en/book-1/attachment-1",
-                  "en/book-1/attachment-2",
-                  "en/book-1/attachment-3",
-                  "en/book-1/attachment-4"
+                  "ko/book-1/attachment-1",
+                  "ko/book-1/attachment-2",
+                  "ko/book-1/attachment-3",
+                  "ko/book-1/attachment-4"
                 ]
               },
               {
@@ -1382,26 +1382,26 @@
                   }
                 ]
               },
-              "en/mathdrawings",
-              "en/cognitive",
-              "en/resources"
+              "ko/mathdrawings",
+              "ko/cognitive",
+              "ko/resources"
             ]
           },
           {
             "tab": "참고 자료",
             "icon": "book-marked",
             "pages": [
-              "en/nfc",
-              "en/sounds_reference"
+              "ko/nfc",
+              "ko/sounds_reference"
             ]
           },
           {
             "tab": "안전 및 지원",
             "icon": "shield-check",
             "pages": [
-              "en/safety",
-              "en/warranty",
-              "en/contacts"
+              "ko/safety",
+              "ko/warranty",
+              "ko/contacts"
             ]
           }
         ]
