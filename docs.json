@@ -1218,6 +1218,46 @@
                   }
                 ]
               },
+              {
+                "group": "Knjiga 3",
+                "icon": "book",
+                "root": "en-hr/book-3/book-3",
+                "pages": [
+                  "en-hr/book-3/chapter-0",
+                  "en-hr/book-3/chapter-1",
+                  "en-hr/book-3/chapter-2",
+                  "en-hr/book-3/chapter-3",
+                  "en-hr/book-3/test-1",
+                  "en-hr/book-3/test-1-key",
+                  "en-hr/book-3/chapter-4",
+                  "en-hr/book-3/chapter-5",
+                  "en-hr/book-3/chapter-6",
+                  "en-hr/book-3/chapter-7",
+                  "en-hr/book-3/test-2",
+                  "en-hr/book-3/test-2-key",
+                  "en-hr/book-3/appendix",
+                  {
+                    "group": "Radni listovi",
+                    "pages": [
+                      "en-hr/book-3/card-contract",
+                      "en-hr/book-3/card-shorthand",
+                      "en-hr/book-3/table-polygons",
+                      "en-hr/book-3/table-mobile",
+                      "en-hr/book-3/card-memory",
+                      "en-hr/book-3/sheet-trace",
+                      "en-hr/book-3/table-two-rules",
+                      "en-hr/book-3/sheet-blank-1cm",
+                      "en-hr/book-3/sheet-count",
+                      "en-hr/book-3/sheet-decision-tree",
+                      "en-hr/book-3/template-start-30",
+                      "en-hr/book-3/plan-net",
+                      "en-hr/book-3/sheet-plan",
+                      "en-hr/book-3/cards-font",
+                      "en-hr/book-3/table-languages"
+                    ]
+                  }
+                ]
+              },
               "en-hr/mathdrawings",
               "en-hr/cognitive",
               "en-hr/resources"
