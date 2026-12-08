@@ -1,0 +1,363 @@
+---
+title: "0장. 함수와 줄임 표기"
+description: "3권. 활동 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+인쇄용: [책 전체 PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/ko/book-3/files/book-3.pdf)
+
+2권을 하지 않은 학급은 0.1–0.3을 합니다. 2권을 마친 학급은 0.3부터 시작합니다.
+
+## 활동 0.1. 정사각형과 고슴도치
+
+2권을 하지 않은 학급용입니다.
+
+**그림을 그립니다.** 정사각형과 가시가 여덟 개인 고슴도치입니다.
+
+### 목표
+
+**어린이는 할 수 있습니다.** 짝과 함수로 프로그램을 만들고, 로봇이 아래쪽 줄을 몇 번 반복할지 예측합니다.
+
+**새로운 내용.**
+- 짝: 명령 하나와 값 하나. 함수 × 8은 아래쪽 줄을 8번 실행합니다.
+- 45는 4분의 1바퀴의 절반입니다.
+
+### 재료
+
+모둠마다 A4 용지 한 장과 A3 용지 한 장, 테이프.
+
+토큰:
+- 함수; × 4, × 6, × 8;
+- 앞으로, 뒤로, 오른쪽;
+- 숫자 45, 100 (2개), 150.
+
+### 활동 방법
+
+1. 시작, 5분. 종이를 책상에 놓고 모서리를 테이프로 붙입니다. 완성된 정사각형과 고슴도치를 보여 줍니다.
+2. 본활동, 3분. 한 어린이가 바닥에서 정사각형을 걷습니다. 한 걸음 가고 오른쪽으로 돕니다. 학급은 몇 번 했는지 셉니다.
+3. 예측하기, 7분. 교사가 정사각형의 컨트롤 보드를 보여 줍니다. 위쪽 줄이 아래쪽 줄을 부릅니다. 내기: 고슴도치의 가시는 몇 개이고, 첫 번째 가시는 어디를 향합니까?
+4. 로봇, 20분. A4에 정사각형을, 그다음 A3에 고슴도치를 그립니다. 내가 만든 과제: A4 뒷면에 한 변이 150인 정사각형을 그립니다. 토큰 하나를 바꿉니다.
+5. 보여 주기, 7분. 공책에 씁니다. “함수 × 8은 아래쪽 줄을 8번 실행합니다.” 고슴도치는 바닥에 놓습니다.
+
+### 프로그램
+
+#### 정사각형
+
+출발: 정사각형의 왼쪽 아래 모서리, 로봇이 위쪽을 봅니다.
+
+컨트롤 보드: 위쪽 줄 함수 × 4. 아래쪽 줄 앞으로 100, 오른쪽.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 고슴도치
+
+출발: 종이의 가운데, 로봇이 위쪽을 봅니다.
+
+컨트롤 보드: 위쪽 줄 함수 × 8. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽 45.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 내가 만든 과제, 정사각형 150
+
+컨트롤 보드: 위쪽 줄 함수 × 4. 아래쪽 줄 앞으로 150, 오른쪽.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 정답
+
+정사각형은 100 × 100mm이고, 로봇은 출발점으로 돌아와 위쪽을 봅니다. 고슴도치: 100mm 가시 8개, 그림은 200 × 200, 첫 번째 가시는 위쪽입니다. 4분의 1바퀴 4개와 8분의 1바퀴 8개는 한 바퀴가 됩니다. 정사각형 150: 100을 150으로 바꿉니다.
+
+### 오류 찾기
+
+고슴도치의 위쪽 줄에 함수 × 6을 놓았습니다. 무엇이 그려졌습니까? (가시 두 개가 없는 고슴도치: 왼쪽 가시와 왼쪽 위 가시가 없습니다. 로봇은 왼쪽을 보고 끝납니다.)
+
+컨트롤 보드: 위쪽 줄 함수 × 6. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽 45.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 빨리 끝낸 어린이를 위해
+
+가시가 네 개인 고슴도치. 바꿀 토큰 두 개는 무엇입니까? (× 8을 × 4로 바꾸고, 오른쪽에서 45를 뺍니다.)
+
+컨트롤 보드: 위쪽 줄 함수 × 4. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 활동 0.2. 함수 약속: F와 H
+
+2권을 하지 않은 학급용입니다.
+
+**그림을 그립니다.** 글자 F와 H입니다. 각각 다른 종이에 그립니다.
+
+### 목표
+
+**어린이는 할 수 있습니다.** 함수 약속을 채웁니다. 호출하기 전과 후에 로봇이 어디에 서 있고 어느 쪽을 보는지입니다.
+
+**새로운 내용.**
+- 함수 약속: 호출하기 전과 호출한 뒤에 로봇이 있는 곳.
+- 함수를 프로그램의 두 곳에서 부를 수 있습니다.
+
+### 재료
+
+모둠마다 A4 용지 두 장, 연필로 그린 100 × 100mm 틀, 약속 카드 “호출 전: … 호출 후: …”.
+
+토큰:
+- 함수 (2개); × 2, × 3;
+- 앞으로 (3개), 뒤로, 왼쪽, 오른쪽;
+- 숫자 40, 50, 60, 100 (2개).
+
+### 인쇄용
+
+- [함수 약속 카드](/ko/book-3/card-contract).
+
+### 활동 방법
+
+1. 시작, 5분. 종이를 책상에 놓고, 틀과 출발 표시를 연필로 그립니다. 완성된 F와 H를 보여 줍니다.
+2. 본활동, 3분. “빗살”: 팔을 오른쪽으로 뻗고, 다시 가져오고, 한 걸음 아래로. 두 번 합니다. 빗살을 하나 그린 뒤마다 어린이는 어디에 서 있고 어느 쪽을 봅니까?
+3. 예측하기, 7분. 카드에서 F의 빗살의 함수 약속을 봅니다. 내기: H는 어디에서 끝나고 로봇은 어느 쪽을 봅니까?
+4. 로봇, 20분. F를 그리고, 그다음 H를 그립니다. 로봇이 움직이는 동안 프로그래머는 호출 횟수를 소리 내어 셉니다. 내가 만든 과제: F를 빗으로 바꿉니다. 토큰 하나를 바꿉니다.
+5. 보여 주기, 7분. 공책에 씁니다. “함수 약속: 함수 전에 로봇이 있는 곳과 함수 뒤에 있는 곳.” 글자는 바닥에 놓습니다.
+
+### 프로그램
+
+#### F
+
+출발: 세로줄의 위쪽, 로봇이 오른쪽을 봅니다.
+
+컨트롤 보드: 위쪽 줄 함수 × 2. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽, 앞으로 50, 왼쪽.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+출발: 왼쪽 세로줄, 아래에서 60mm 위, 로봇이 위쪽을 봅니다.
+
+컨트롤 보드: 위쪽 줄 함수, 오른쪽, 앞으로 100, 왼쪽, 함수. 아래쪽 줄 앞으로 40, 뒤로 100, 앞으로 60.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 내가 만든 과제, 빗
+
+아래쪽 줄은 F와 같습니다.
+
+컨트롤 보드: 위쪽 줄 함수 × 3. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽, 앞으로 50, 왼쪽.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 정답
+
+빗살의 함수 약속: 호출하기 전에 로봇은 세로줄 위에서 오른쪽을 봅니다. 호출한 뒤에는 50mm 아래에서 다시 오른쪽을 봅니다. 그래서 빗살을 반복할 수 있습니다. F는 100 × 100mm입니다. H: 함수가 세로줄을 그리고 로봇을 있던 곳으로 되돌려 놓습니다. 로봇은 위쪽을 봅니다. 오른쪽, 앞으로 100, 왼쪽은 가로줄을 그리고 로봇을 두 번째 세로줄의 시작에 놓습니다. 끝은 오른쪽 세로줄, 아래에서 60mm 위이고 로봇은 위쪽을 봅니다. 빗은 100 × 150이고 빗살이 세 개입니다.
+
+### 오류 찾기
+
+F의 함수에 마지막 짝인 왼쪽이 없습니다. 무엇이 그려졌습니까? (함수 약속이 깨졌습니다. 첫 번째 빗살을 그린 뒤 로봇은 아래쪽을 봅니다. 세로줄이 150mm로 늘어나고, 두 번째 빗살은 왼쪽으로 튀어나옵니다.)
+
+컨트롤 보드: 위쪽 줄 함수 × 2. 아래쪽 줄 앞으로 100, 뒤로 100, 오른쪽, 앞으로 50.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 빨리 끝낸 어린이를 위해
+
+함수 없이 H를 그리면 짝이 몇 개 필요합니까? (9개입니다. 위쪽 줄에는 자리가 6개뿐입니다.)
+
+## 활동 0.3. 줄임 표기
+
+**그림을 그립니다.** 다른 모둠이 보낸 줄임 표기에 따라 별이나 글자를 그립니다.
+
+### 목표
+
+**어린이는 할 수 있습니다.** 컨트롤 보드의 프로그램을 줄임 표기로 옮기고, 줄임 표기를 컨트롤 보드의 프로그램으로 옮깁니다.
+
+**새로운 내용.**
+- 줄임 표기: F, B, L, R과 FN ×N. 아래쪽 줄은 대괄호 안에 씁니다.
+
+| 컨트롤 보드 | 줄임 표기 | 예 |
+|---|---|---|
+| 앞으로, 뒤로, 왼쪽, 오른쪽 | F, B, L, R | `F100`, `R45` |
+| 숫자가 없는 명령 | 숫자가 없는 글자 | `R` = 4분의 1바퀴 회전 |
+| 반복이 있는 함수 | FN ×N | `FN ×4` |
+| 아래쪽 줄 | 대괄호 안에 | `FN ×4 [F100 R]` |
+
+라틴 글자를 일부러 골랐습니다. LOGO(`fd`, `bk`, `lt`, `rt`)와 Python(`forward`, `back`, `left`, `right`)에도 같은 명령이 있습니다.
+
+### 재료
+
+공책, A4 용지, 별과 U의 줄임 표기가 적힌 카드, 칠판의 시뮬레이터.
+
+토큰:
+- 함수; × 3, × 8;
+- 앞으로, 왼쪽, 오른쪽;
+- 숫자 100, 135, 150;
+- “오류 찾기”와 빨리 끝낸 어린이를 위해 더: 함수 하나 더, 앞으로 두 개, 뒤로, 오른쪽 하나 더, 숫자 40, 45, 60, 그리고 100 하나 더.
+
+### 인쇄용
+
+- [줄임 표기 카드](/ko/book-3/card-shorthand).
+
+### 활동 방법
+
+1. 시작, 5분. 칠판에 별과 그 줄임 표기 `FN ×8 [F150 R135]`를 씁니다.
+2. 본활동, 3분. 교사가 `FN ×4 [F R]`을 읽고 학급이 정사각형을 걷습니다.
+3. 예측하기, 7분. 0.1과 0.2의 정사각형, 고슴도치, F, H를 줄여서 씁니다. 2권을 마친 학급은 2권의 같은 그림을 씁니다.
+4. 로봇, 20분. 모둠이 줄임 표기가 적힌 카드를 받습니다. 카드에는 컨트롤 보드 그림이 없습니다. 프로그램을 만들고, 내기를 하고, 실행합니다. 내가 만든 과제: 이웃 모둠을 위해 자기 프로그램을 줄여서 쓰고, 이웃 모둠이 쓴 줄임 표기로 프로그램을 만듭니다.
+5. 보여 주기, 7분. 공책에 씁니다. “줄임 표기는 컨트롤 보드 그림보다 짧고, 대괄호는 아래쪽 줄을 보여 줍니다.”
+
+### 프로그램
+
+#### 별
+
+출발: 로봇이 오른쪽을 봅니다.
+
+줄임 표기: `FN ×8 [F150 R135]`.
+
+컨트롤 보드: 위쪽 줄 함수 × 8. 아래쪽 줄 앞으로 150, 오른쪽 135.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+출발: 왼쪽 세로줄의 위쪽, 로봇이 아래쪽을 봅니다.
+
+줄임 표기: `FN ×3 [F100 L]`.
+
+컨트롤 보드: 위쪽 줄 함수 × 3. 아래쪽 줄 앞으로 100, 왼쪽.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 정답
+
+정사각형 `FN ×4 [F100 R]`. 고슴도치 `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. 별은 팔각별이고 150 × 150mm입니다. U는 100 × 100입니다.
+
+### 오류 찾기
+
+이웃이 H의 줄임 표기를 보냈습니다. `FN R F100 R FN [F40 B100 F60]`. 오류는 어디에 있습니까? (두 번째 R은 L이어야 합니다. 오른쪽 세로줄이 왼쪽 세로줄보다 20mm 높게 나왔고, 로봇은 아래쪽을 보고 끝났습니다.) 아래쪽 줄은 H와 같습니다.
+
+컨트롤 보드: 위쪽 줄 함수, 오른쪽, 앞으로 100, 오른쪽, 함수. 아래쪽 줄 앞으로 40, 뒤로 100, 앞으로 60.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 빨리 끝낸 어린이를 위해
+
+교사가 팔각형 그림만 줍니다. 한 변을 재고, 각을 세고, 줄임 표기를 씁니다. (`FN ×8 [F60 R45]`: 한 변 60mm, 각 8개.)
+
+컨트롤 보드: 위쪽 줄 함수 × 8. 아래쪽 줄 앞으로 60, 오른쪽 45.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

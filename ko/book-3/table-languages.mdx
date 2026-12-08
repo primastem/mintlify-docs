@@ -1,0 +1,25 @@
+---
+title: "컨트롤 보드, 줄임 표기, LOGO, Python 표"
+description: "3권, 활동지 15, 활동 7.4."
+icon: "book"
+mode: "default"
+---
+
+인쇄용: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/ko/book-3/files/table-languages.pdf)
+
+활동 7.4. LOGO와 Python: 같은 명령을 글로 씁니다.
+
+| 컨트롤 보드 | 줄임 표기 | LOGO | Python turtle |
+|---|---|---|---|
+| 앞으로 100 | `F100` | `fd 100` | `forward(100)` |
+| 뒤로 50 | `B50` | `bk 50` | `back(50)` |
+| 왼쪽 90 | `L90` | `lt 90` | `left(90)` |
+| 오른쪽 90 | `R90` | `rt 90` | `right(90)` |
+| 잠깐 멈춤 | `W` | `wait 60` | `time.sleep(1)`, 프로그램 맨 앞에 `import time` |
+| 무작위 이동 | `?` | 명령 하나로는 안 됩니다 | 명령 하나로는 안 됩니다 |
+| 숫자가 없는 명령 | 숫자가 없는 글자: `F` | 변수의 값 | 변수의 값 |
+| 함수 × 4, 컨트롤 보드의 아래쪽 줄에 앞으로 100, 오른쪽 | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, 안에 `forward(100)`과 `right(90)` |
+| 앞으로 +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, 그다음 `forward(a)` |
+| 앞으로 \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, 그다음 `forward(a)` |
+
+Python 프로그램은 `from turtle import *` 줄로 시작합니다.

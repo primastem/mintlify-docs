@@ -1,0 +1,75 @@
+---
+title: "확인 문제 2 정답"
+description: "3권, 교사용 정답."
+icon: "book"
+mode: "default"
+---
+
+인쇄용: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/ko/book-3/files/test-2-key.pdf)
+
+교사용. 그림은 시뮬레이터에서 가져왔습니다: 컨트롤 보드의 프로그램과 로봇이 그릴 그림입니다. 링크는 같은 프로그램을 실행합니다.
+
+### 문제 1
+
+앞으로가 기억하는 값은 50, 70, 140, 140, 140, 150입니다.
+
+컨트롤 보드: 위쪽 줄 앞으로 50, 앞으로 +20, 앞으로 *2, 왼쪽, 앞으로, 앞으로 +10.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 문제 2
+
+단계마다 “\*2”는 20, 40, 80, 160, 320이 되고, “+50”은 60, 110, 160, 210, 260이 됩니다. 4번째 단계에서는 “\*2”가 아직 뒤에 있습니다(160 대 210). 5번째 단계에서는 앞에 있습니다(320 대 260). “\*2”는 5번째 단계에서 “+50”을 앞지릅니다.
+
+### 문제 3
+
+길이는 절반으로 줄이고 각은 그대로 둡니다: `L30 F50 L120 F`. 숫자가 없는 마지막 앞으로는 50을 반복합니다.
+
+컨트롤 보드: 위쪽 줄 왼쪽 30, 앞으로 50, 왼쪽 120, 앞으로.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 문제 4
+
+LOGO로 쓰면 `repeat 5 [fd 100 rt 72]`입니다.
+
+컨트롤 보드: 위쪽 줄 함수 × 5. 아래쪽 줄 앞으로 100, 오른쪽 72.
+
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="컨트롤 보드의 프로그램">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="로봇이 그릴 그림">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 평가하는 방법
+
+문제마다 세 단계로 평가하세요. [부록. 과정 안내도와 자료](/ko/book-3/appendix)의 “어린이는 할 수 있습니다” 표와 같습니다.
+
+- **혼자**: 힌트 없이 바르게 풀었습니다.
+- **힌트와 함께**: 교사의 질문 하나를 들은 뒤 바르게 풀었습니다.
+- **도움을 받아**: 교사와 함께 풀었습니다.
+
+다른 프로그램도 맞으면 인정합니다. 시뮬레이터에서 확인하세요.
