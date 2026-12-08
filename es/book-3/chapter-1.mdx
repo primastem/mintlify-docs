@@ -1,0 +1,248 @@
+---
+title: "Capítulo 1. Grados"
+description: "Libro 3. Actividades 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Objetivo del capítulo: una esfera de reloj de 12 rayos y un abanico de 7 rayos.
+
+Quien ha hecho el Libro 2 conoce 90, 180, 45 y 360 como nombres de giros. Ahora vemos qué son estos números.
+
+## Actividad 1.1. El grado: el erizo reloj
+
+**Dibujamos.** Una esfera de reloj de 12 rayos, con las horas del 1 al 12 escritas junto a los rayos.
+
+### Objetivos
+
+**El niño sabe.** Encuentra el giro que divide una vuelta en n partes iguales.
+
+**Novedad.**
+- 1° es 1/360 de una vuelta completa.
+- Giro para n rayos = 360 ÷ n.
+
+### Materiales
+
+Una hoja A3 por grupo.
+
+Fichas:
+- Función, repeticiones × 5, × 6, × 8, × 10, × 12;
+- Adelante, Atrás, Derecha;
+- números 30, 36, 40, 60, 72, 100 (dos).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Las hojas, a la mesa, con la cruz de salida en el centro. Muestre una esfera de reloj ya hecha.
+2. Cuerpo, 3 min. Girar un cuarto de vuelta, media vuelta, una vuelta completa. ¿Cuántas «horas» de la esfera son?
+3. Predice, 7 min. Una vuelta completa son 360°. ¿Cuántos grados hay en una hora? ¿Y en un cuarto? Apuesta: ¿cuántos rayos dibujará el programa?
+4. Robot, 20 min. La esfera del reloj. Escribir las horas junto a los rayos: el primer rayo, hacia arriba, es el 12. Tarea propia en el reverso de la hoja: un erizo de 10 o de 5 rayos. ¿Qué número va en la pareja con Derecha? Anotar el cálculo.
+5. Muestra, 7 min. En el cuaderno: «Giro para n rayos = 360 ÷ n». Las esferas, al suelo.
+
+### Programas
+
+#### Esfera del reloj
+
+Salida: centro de la hoja, el robot mira hacia arriba.
+
+Notación: `FN ×12 [F100 B100 R30]`.
+
+Tablero: fila superior Función × 12. Fila inferior: Adelante 100, Atrás 100, Derecha 30.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tarea propia, 10 rayos
+
+Salida como en la esfera del reloj.
+
+Notación: `FN ×10 [F100 B100 R36]`.
+
+Tablero: fila superior Función × 10. Fila inferior: Adelante 100, Atrás 100, Derecha 36.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tarea propia, 5 rayos
+
+Salida como en la esfera del reloj.
+
+Notación: `FN ×5 [F100 B100 R72]`.
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 100, Atrás 100, Derecha 72.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+12 rayos de 100 mm, el dibujo mide 200 × 200. Una hora son 360 ÷ 12 = 30°, un cuarto son 90° = 3 horas. 10 rayos: 360 ÷ 10 = 36, Derecha 36, Función × 10. 5 rayos: 360 ÷ 5 = 72, Derecha 72, Función × 5.
+
+### Encuentra el error
+
+Para 8 rayos pusieron Derecha 40 y Función × 8. ¿Qué salió? (8 × 40 = 320, faltan 40° para la vuelta completa. Un hueco entre los rayos es el doble de ancho que los demás.)
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 40.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un copo de nieve de 6 rayos; las ramitas de los rayos se dibujan a mano. (360 ÷ 6 = 60.)
+
+Notación: `FN ×6 [F100 B100 R60]`.
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Atrás 100, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 1.2. Transportador y abanico
+
+**Dibujamos.** Un abanico de 7 rayos. En casa, la hoja se puede plegar en acordeón por los rayos.
+
+### Objetivos
+
+**El niño sabe.** Mide con el transportador el ángulo que dibujó el robot y suma ángulos vecinos.
+
+**Novedad.**
+- Transportador: el centro en el vértice del ángulo, el cero sobre el primer rayo.
+- Los ángulos se suman: 30 + 30 + 30 = 90. Un ángulo llano mide 180°.
+
+### Materiales
+
+Una hoja A4 y una hoja A3 por grupo, un transportador y una regla por cada dos niños.
+
+Fichas:
+- Función, repeticiones × 5, × 6, × 7;
+- Adelante (2), Atrás, Izquierda, Derecha;
+- números 30, 45, 50, 90, 100, 150;
+- para el ángulo propio, números 20, 40, 60, 120, 135.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Las hojas, a la mesa. Muestre un abanico ya hecho.
+2. Cuerpo, 3 min. Brazos como agujas: ángulo agudo, recto, obtuso, llano.
+3. Predice, 7 min. Cómo colocar el transportador. Apuesta: ¿qué ángulo hay entre el primer rayo y el último del abanico?
+4. Robot, 20 min. Un ángulo en la hoja A4, medirlo con el transportador. Tarea propia: cambiar 50 por 20, 40, 60, 120 o 135; el ángulo lo mide el grupo vecino. Después el abanico en la hoja A3, medir el ángulo entre rayos vecinos.
+5. Muestra, 7 min. En el cuaderno: «Agudo, menos de 90; recto, 90; obtuso, más de 90 y menos de 180». Escribir junto a cada rayo del abanico cuántos grados hay desde el rayo izquierdo.
+
+### Programas
+
+#### Ángulo
+
+Salida: en medio de la hoja, a 10 cm del borde inferior, el robot mira hacia arriba.
+
+Notación: `F150 B R50 F100`.
+
+Tablero: fila superior Adelante 150, Atrás, Derecha 50, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Abanico
+
+Salida: en el centro del lado largo de la hoja, a 5 cm del borde, el robot mira hacia arriba.
+
+Notación: `L90 FN ×7 [F150 B R30]`.
+
+Tablero: fila superior Izquierda 90, Función × 7. Fila inferior: Adelante 150, Atrás, Derecha 30.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Entre los rayos hay 50°. El robot volvió al vértice por el primer rayo, por eso su giro es igual al ángulo entre los rayos. Una diferencia de hasta 2° cuenta como coincidencia: el transportador y el robot no son exactos. Abanico: los rayos están en 0, 30, 60, 90, 120, 150, 180 desde el izquierdo, el dibujo mide 300 × 150 mm. Entre el primer rayo y el último hay 6 × 30 = 180°.
+
+### Encuentra el error
+
+En el abanico pusieron Función × 6. ¿Qué salió? (Falta el último rayo, el de la derecha. Del primer rayo al último hay 150°, no 180.)
+
+Tablero: fila superior Izquierda 90, Función × 6. Fila inferior: Adelante 150, Atrás, Derecha 30.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un abanico cada 45°. ¿Cuántos rayos tendrá? (5: en 0, 45, 90, 135, 180.)
+
+Tablero: fila superior Izquierda 90, Función × 5. Fila inferior: Adelante 150, Atrás, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

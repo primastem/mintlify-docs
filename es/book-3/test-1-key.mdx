@@ -1,0 +1,62 @@
+---
+title: "Respuestas de la prueba 1"
+description: "Libro 3, respuestas para el docente."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/test-1-key.pdf)
+
+Para el docente. Las imágenes vienen del simulador: el programa en el tablero y lo que dibujará el robot. El enlace ejecuta el mismo programa.
+
+### Tarea 1
+
+Hexágono 60, octógono 45, estrella de 5 puntas 144.
+
+### Tarea 2
+
+El ángulo de la figura es 120. El giro del robot y el ángulo de la figura suman 180: 180 − 60 = 120.
+
+### Tarea 3
+
+Notación: `L90 FN ×7 [F150 B R30]`. El dibujo se llama abanico. Entre los rayos hay 30°, hay 7 rayos, por eso entre el primer rayo y el último hay 180°.
+
+Tablero: fila superior Izquierda 90, Función × 7. Fila inferior: Adelante 150, Atrás, Derecha 30.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 4
+
+El programa `FN ×18 [F30 R10]` dibuja un semicírculo. El robot girará 18 × 10 = 180 grados.
+
+Tablero: fila superior Función × 18. Fila inferior: Adelante 30, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Cómo evaluar
+
+Evalúe cada tarea en tres niveles, como en la tabla «El niño sabe» del [Anexo. Mapa del curso y materiales](/es/book-3/appendix):
+
+- **solo**: resolvió bien sin ayuda;
+- **con una pista**: resolvió bien después de una pregunta del docente;
+- **con ayuda**: resolvieron juntos con el docente.
+
+Cuente también otro programa, si es correcto. Compruébelo en el simulador.

@@ -1,0 +1,341 @@
+---
+title: "Capítulo 3. Círculos y arcos"
+description: "Libro 3. Actividades 3.1–3.3."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Objetivo del capítulo: dos círculos, un arcoíris de tres arcos, una hoja de árbol y un molinillo.
+
+## Actividad 3.1. Un círculo de pasos pequeños
+
+**Dibujamos.** Dos círculos desde la misma cruz: uno grande y otro más pequeño.
+
+### Objetivos
+
+**El niño sabe.** Dibuja un círculo como un polígono de lados pequeños y compara el contorno del círculo con el diámetro.
+
+**Novedad.**
+- El robot solo avanza en línea recta, y el círculo sale de muchos lados cortos.
+- El contorno del círculo es un poco más de tres diámetros.
+
+### Materiales
+
+Una hoja A2 por grupo, regla.
+
+Fichas:
+- Función, repeticiones × 18, × 36;
+- Adelante, Derecha;
+- números 10, 20, 30, 50;
+- para los que terminan antes: × 72, números 5, 15.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre un círculo ya hecho: «El robot solo avanza en línea recta. Hoy dibujará un círculo».
+2. Cuerpo, 3 min. Recorrer un círculo con pasos pequeños y girar un poco después de cada paso. ¿Cuántos pasos hasta la salida?
+3. Predice, 7 min. Un polígono de 36 lados: ¿qué giro? El lado es 30, así que el contorno del círculo es 36 × 30 = 1080 mm. Apuesta: ¿qué diámetro tendrá?
+4. Robot, 20 min. El círculo grande, el Medidor mide el diámetro. Después un círculo más pequeño desde la misma cruz. Tarea propia: calcular el contorno del círculo más pequeño antes de ejecutar.
+5. Muestra, 7 min. Dividir el contorno de cada círculo entre su diámetro. En el cuaderno: «El contorno del círculo es un poco más de tres diámetros». Para el docente: los niños verán este número en secundaria como π; aquí no introducimos la palabra π.
+
+### Programas
+
+Salida: hoja A2 con el lado largo hacia usted, cruz a 10 cm del borde izquierdo y a 19 cm del borde inferior, el robot mira hacia arriba.
+
+Los dos círculos van hacia la derecha de la cruz. El círculo grande sube 186 mm por encima de la cruz y baja 156 mm por debajo. El segundo círculo se dibuja cuando la línea del primero se ha secado.
+
+#### Círculo grande
+
+Notación: `FN ×36 [F30 R10]`.
+
+Tablero: fila superior Función × 36. Fila inferior: Adelante 30, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n010&s=l1047402&r=129-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Círculo más pequeño
+
+La misma salida.
+
+Notación: `FN ×18 [F50 R20]`.
+
+Tablero: fila superior Función × 18. Fila inferior: Adelante 50, Derecha 20.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n050,crig.n020&s=l1047402&r=158-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Giro 360 ÷ 36 = 10. El círculo grande tiene 343 mm de diámetro y un contorno de 1080: 1080 ÷ 343 ≈ 3,1. El círculo más pequeño mide 284–288 mm, según cómo se coloque la regla, y su contorno es 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+
+### Encuentra el error
+
+Para el círculo grande pusieron en la fila superior Función × 36, y en la inferior Adelante 30, Derecha 20. ¿Qué salió? (36 × 20 = 720: el robot recorrió dos veces un círculo más pequeño, de 170 × 173 mm.)
+
+Tablero: fila superior Función × 36. Fila inferior: Adelante 30, Derecha 20.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n020&s=l1047402&r=215-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un círculo de 72 pasos: en la fila superior Función × 72, en la inferior Adelante 15, Derecha 5. ¿Es más grande que el círculo grande, más pequeño o igual? Comprobarlo en el simulador o en el reverso de la hoja. (Igual: 72 × 15 = 1080, diámetro 344 mm. Los pasos son más pequeños, por eso el círculo sale más liso.)
+
+Tablero: fila superior Función × 72. Fila inferior: Adelante 15, Derecha 5.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r072&fn=cfor.n015,crig.n005&s=l1047402&r=128-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 3.2. Arcos y arcoíris
+
+**Dibujamos.** Un arcoíris de tres arcos con un centro común en una hoja A2.
+
+### Objetivos
+
+**El niño sabe.** Obtiene un arco de la parte de círculo que necesita con el número de repeticiones.
+
+**Novedad.**
+- Un arco es una parte de las repeticiones del círculo: la mitad de las repeticiones da un semicírculo.
+
+### Materiales
+
+Una hoja A2 por grupo, regla, lápices de colores.
+
+Fichas:
+- Función, repetición × 18;
+- Adelante, Derecha (dos);
+- números 5, 10, 20, 30, 40;
+- para los que terminan antes: número 15.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre un arcoíris ya hecho: «Hoy dibujamos un arcoíris de tres arcos».
+2. Cuerpo, 3 min. Recorrer medio círculo con pasos pequeños. ¿Hacia dónde miran al final?
+3. Predice, 7 min. Un círculo entero son 36 repeticiones. ¿Cuántas repeticiones para la mitad? ¿Y para un cuarto? ¿Cuántos grados girará el robot? Apuesta: ¿qué ancho tendrá el arco mediano? Pista: el diámetro del círculo grande de 3.1.
+4. Robot, 20 min. El arco mediano, después el pequeño y el grande. Antes de cada arco, el Medidor dibuja la cruz según las marcas.
+5. Muestra, 7 min. En el cuaderno: «Medio círculo es la mitad de las repeticiones y un giro de 180°». Colorear el arcoíris, y va a la exposición.
+
+### Programas
+
+Marcas: hoja A2 con el lado largo hacia usted, una línea a lápiz a 8 cm del borde inferior, y sobre ella una marca del centro en el medio de la hoja. Las cruces de todos los arcos están en esta línea, a la izquierda del centro. Entre arcos vecinos hay 57 mm.
+
+#### Arco mediano
+
+Salida: cruz 172 mm a la izquierda del centro, el robot mira hacia arriba.
+
+Notación: `R5 FN ×18 [F30 R10]`.
+
+Tablero: fila superior Derecha 5, Función × 18. Fila inferior: Adelante 30, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=128-386-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Arco pequeño
+
+La fila superior es como la del arco mediano. Salida: cruz 115 mm a la izquierda del centro, el robot mira hacia arriba.
+
+Tablero: fila superior Derecha 5, Función × 18. Fila inferior: Adelante 20, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Arco grande
+
+La fila superior es como la del arco mediano. Salida: cruz 230 mm a la izquierda del centro, el robot mira hacia arriba.
+
+Tablero: fila superior Derecha 5, Función × 18. Fila inferior: Adelante 40, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Medio círculo son 18 repeticiones, giro 18 × 10 = 180. Un cuarto son 9 repeticiones, 90. Los arcos miden 229, 344 y 459 mm de ancho y 115, 172 y 229 mm de alto. El grande no cabría en una A3 (420 mm), por eso el arcoíris va en una A2. Derecha 5 al principio pone los dos extremos del arco en la misma línea. Después del arco, el robot mira casi hacia abajo.
+
+### Encuentra el error
+
+Montaron el arco mediano sin Derecha 5: en la fila superior Función × 18, en la inferior Adelante 30, Derecha 10. ¿Qué salió? (El extremo derecho del arco quedó 30 mm más alto que el izquierdo, y el arco quedó torcido.)
+
+Tablero: fila superior Función × 18. Fila inferior: Adelante 30, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un cuarto arco dentro del arcoíris, con lado 15. ¿Dónde hay que poner la cruz? En la fila superior Derecha 5, Función × 18, en la inferior Adelante 15, Derecha 10. (Un arco de 172 mm de ancho, la cruz 86 mm a la izquierda del centro.)
+
+Tablero: fila superior Derecha 5, Función × 18. Fila inferior: Adelante 15, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 3.3. Hoja de árbol y molinillo de arcos
+
+**Dibujamos.** Una hoja de árbol con 2 pulsaciones de ▶ y un molinillo de 8 arcos con 8 pulsaciones.
+
+### Objetivos
+
+**El niño sabe.** Usa una nueva pulsación de ▶ como repetición de todo el programa.
+
+**Novedad.**
+- ▶ otra vez es una repetición que hace el Operador: el robot dibuja el mismo programa desde el lugar donde está.
+- Entre las pulsaciones de un mismo programa no se apaga el tablero y no se toca el robot.
+
+### Materiales
+
+Una hoja A3 por grupo, y otra más para los que terminan antes.
+
+Fichas:
+- Función, repetición × 9;
+- Adelante, Derecha (dos);
+- números 10, 20, 90, 135;
+- para los que terminan antes: número 180.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre un molinillo ya hecho: «Hoy, un dibujo con ocho pulsaciones».
+2. Cuerpo, 3 min. Recorrer un arco de un cuarto de círculo, girar en el extremo y recorrer el arco de vuelta.
+3. Predice, 7 min. Una pulsación: un arco de 90° y un giro de 90. ¿Cuánto giró el robot en una pulsación? ¿Y en dos? Dibujar la hoja de árbol a lápiz. Apuesta: ¿con cuántas pulsaciones se cerrará el molinillo, que tiene Derecha 135 al final?
+4. Robot, 20 min. Hoja de árbol: ▶ dos veces. Después el molinillo: ▶ ocho veces. El grupo presiona ▶ por turnos; en un grupo de cuatro, cada uno dos veces. Presionar cuando el robot ha terminado y el tablero ha tocado la melodía. Si los grupos no tienen tiempo, solo los que terminan antes dibujan el molinillo, y los demás dibujan la hoja de árbol.
+5. Muestra, 7 min. En el cuaderno: «▶ otra vez es una repetición que hago yo mismo». Los molinillos van a la exposición.
+
+### Programas
+
+Los dos dibujos van en la misma hoja A3 con el lado largo hacia usted. Antes del molinillo, el tablero se apaga y se enciende, como antes de cualquier programa nuevo. En el simulador, ▶ se presiona el mismo número de veces.
+
+#### Hoja de árbol
+
+Salida: a 6 cm del borde izquierdo y a 5 cm del borde inferior, el robot mira hacia arriba. ▶ dos veces.
+
+Notación: `FN ×9 R90 [F20 R10]`.
+
+Tablero: fila superior Función × 9, Derecha 90. Fila inferior: Adelante 20, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Molinillo
+
+La fila inferior es como la de la hoja de árbol. Salida: a 26 cm del borde izquierdo y a 5 cm del borde inferior, el robot mira hacia arriba. ▶ ocho veces.
+
+Notación: `FN ×9 R135 [F20 R10]`.
+
+Tablero: fila superior Función × 9, Derecha 135. Fila inferior: Adelante 20, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+En una pulsación el robot gira 90 + 90 = 180, en dos 360: la hoja de árbol se cerró, 104 × 124 mm. En el molinillo, cada pulsación gira 90 + 135 = 225. 8 × 225 = 1800, son cinco vueltas: el molinillo se cerró en la octava pulsación, 168 × 168 mm.
+
+### Encuentra el error
+
+Ejecutaron el molinillo ocho veces, pero al final de la fila superior quedó Derecha 90. (Es el programa de la hoja de árbol: las ocho pulsaciones dibujan la misma hoja de árbol encima de la primera.)
+
+### Para los que terminan antes
+
+¿Qué giro hay que poner al final en lugar de 135 para que la figura se cierre en 4 pulsaciones? Pista: 4 × (90 + giro) es divisible entre 360. Salida en el medio de una hoja A3 nueva, a 3 cm del borde inferior. (Derecha 180: 4 × 270 = 1080, tres vueltas. Sale una estrella de cuatro arcos, 229 × 229 mm, que sube 229 mm por encima de la cruz. En la fila superior Función × 9, Derecha 180, en la inferior Adelante 20, Derecha 10. Con Derecha 90 también es divisible, pero es la hoja de árbol, que se cerró ya en la segunda pulsación. Derecha 360 da un círculo de 229 × 229 mm, que va hacia abajo y a la derecha de la cruz y desde esta salida no cabe: lo vemos en el simulador.)
+
+Tablero: fila superior Función × 9, Derecha 180. Fila inferior: Adelante 20, Derecha 10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

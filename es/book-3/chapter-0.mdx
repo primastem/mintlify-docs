@@ -1,0 +1,363 @@
+---
+title: "Capítulo 0. La función y la notación abreviada"
+description: "Libro 3. Actividades 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Una clase sin el Libro 2 hace 0.1–0.3. Una clase que ha hecho el Libro 2 empieza con 0.3.
+
+## Actividad 0.1. Cuadrado y erizo
+
+Para una clase sin el Libro 2.
+
+**Dibujamos.** Un cuadrado y un erizo de ocho rayos.
+
+### Objetivos
+
+**El niño sabe.** Monta un programa con parejas y una función y predice cuántas veces el robot repetirá la fila inferior.
+
+**Novedad.**
+- Pareja: un comando y un valor. Función × 8 ejecuta la fila inferior 8 veces.
+- 45 es la mitad de un cuarto de vuelta.
+
+### Materiales
+
+Una hoja A4 y una hoja A3 por grupo, cinta.
+
+Fichas:
+- Función; repeticiones × 4, × 6, × 8;
+- Adelante, Atrás, Derecha;
+- números: 45, 100 (dos), 150.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas en la mesa, cinta en las esquinas. Mostrar el cuadrado y el erizo terminados.
+2. Cuerpo, 3 min. Un niño recorre un cuadrado por el suelo: paso, giro a la derecha. La clase cuenta cuántas veces lo ha hecho.
+3. Predice, 7 min. El profesor muestra el tablero del cuadrado: la fila superior llama a la inferior. Apuesta: ¿cuántos rayos tiene el erizo y hacia dónde mira el primer rayo?
+4. Robot, 20 min. El cuadrado en A4, después el erizo en A3. Tarea propia: un cuadrado de lado 150 en el reverso de la A4, cambiando una ficha.
+5. Muestra, 7 min. En el cuaderno: «Función × 8 ejecuta la fila inferior 8 veces». Los erizos al suelo.
+
+### Programas
+
+#### Cuadrado
+
+Salida: esquina inferior izquierda del cuadrado, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Erizo
+
+Salida: centro de la hoja, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tarea propia, cuadrado de 150
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 150, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Cuadrado de 100 × 100 mm, el robot ha vuelto a la salida y mira hacia arriba. Erizo: 8 rayos de 100 mm, un dibujo de 200 × 200, el primer rayo hacia arriba. 4 cuartos y 8 octavos dan una vuelta completa. Cuadrado de 150: cambiar 100 por 150.
+
+### Encuentra el error
+
+En el erizo se puso Función × 6 en la fila superior. ¿Qué salió? (Un erizo sin dos rayos: falta el rayo hacia la izquierda y el rayo hacia arriba a la izquierda. El robot terminó mirando a la izquierda.)
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un erizo de cuatro rayos. ¿Qué dos fichas hay que cambiar? (× 8 por × 4, y quitar el 45 de Derecha.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Atrás 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 0.2. Acuerdo de la función: F y H
+
+Para una clase sin el Libro 2.
+
+**Dibujamos.** Las letras F y H, cada una en su hoja.
+
+### Objetivos
+
+**El niño sabe.** Rellena el acuerdo de la función: dónde está el robot y hacia dónde mira antes de la llamada y después.
+
+**Novedad.**
+- Acuerdo de la función: dónde está el robot antes de la llamada y después.
+- La función se puede llamar en dos lugares del programa.
+
+### Materiales
+
+Dos hojas A4 por grupo, un marco de 100 × 100 mm a lápiz, la tarjeta del acuerdo «antes: … después: …».
+
+Fichas:
+- Función (dos); repeticiones × 2, × 3;
+- Adelante (tres), Atrás, Izquierda, Derecha;
+- números: 40, 50, 60, 100 (dos).
+
+### Para imprimir
+
+- [Tarjeta del acuerdo de la función](/es/book-3/card-contract).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas en la mesa, marcos y cruces de salida a lápiz. Mostrar la F y la H terminadas.
+2. Cuerpo, 3 min. «Diente»: brazo a la derecha, volver, paso hacia abajo. Dos veces. ¿Dónde está el niño y hacia dónde mira después de cada diente?
+3. Predice, 7 min. El acuerdo del diente de la F en la tarjeta. Apuesta: ¿dónde terminará el robot la H y hacia dónde mirará?
+4. Robot, 20 min. F, después H. Mientras el robot avanza, el Programador cuenta las llamadas en voz alta. Tarea propia: hacer un peine a partir de la F, cambiando una ficha.
+5. Muestra, 7 min. En el cuaderno: «Acuerdo: dónde está el robot antes de la función y dónde después». Las letras al suelo.
+
+### Programas
+
+#### F
+
+Salida: arriba del palo, el robot mira a la derecha.
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Salida: palo izquierdo, a 60 mm de abajo, el robot mira hacia arriba.
+
+Tablero: fila superior Función, Derecha, Adelante 100, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tarea propia, peine
+
+La fila inferior es como en la F.
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Acuerdo del diente: antes de la llamada, el robot está en el palo y mira a la derecha; después de la llamada, está 50 mm más abajo y otra vez mira a la derecha. Por eso el diente se puede repetir. F: 100 × 100 mm. H: la función dibuja un palo y devuelve el robot adonde estaba, mirando hacia arriba. Derecha, Adelante 100, Izquierda dibuja el travesaño y lleva el robot al principio del segundo palo. Meta en el palo derecho, a 60 mm de abajo, mirando hacia arriba. Peine: 100 × 150, tres dientes.
+
+### Encuentra el error
+
+En la función de la F falta la última pareja, Izquierda. ¿Qué salió? (El acuerdo no se cumple: después del primer diente el robot mira hacia abajo. El palo se alargó hasta 150 mm, y el segundo diente sobresale hacia la izquierda.)
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+¿Cuántas parejas ocuparía la H sin función? (9 parejas, y en la fila superior solo hay 6 lugares.)
+
+## Actividad 0.3. Notación abreviada
+
+**Dibujamos.** Una estrella o una letra según la notación que ha enviado otro grupo.
+
+### Objetivos
+
+**El niño sabe.** Pasa un programa del tablero a notación abreviada y al revés.
+
+**Novedad.**
+- Notación: F, B, L, R y FN ×N, la fila inferior entre corchetes.
+
+| Tablero | Notación | Ejemplo |
+|---|---|---|
+| Adelante, Atrás, Izquierda, Derecha | F, B, L, R (de las palabras inglesas forward, back, left, right) | `F100`, `R45` |
+| comando sin número | letra sin número | `R` = giro de un cuarto |
+| Función con repetición | FN ×N | `FN ×4` |
+| fila inferior | entre corchetes | `FN ×4 [F100 R]` |
+
+Elegimos estas letras a propósito: Logo (`fd`, `bk`, `lt`, `rt`) y Python (`forward`, `back`, `left`, `right`) tienen los mismos comandos.
+
+### Materiales
+
+Cuaderno, hojas A4, tarjetas con la notación de la estrella y de la U, el simulador en la pizarra.
+
+Fichas:
+- Función; repeticiones × 3, × 8;
+- Adelante, Izquierda, Derecha;
+- números: 100, 135, 150;
+- para «Encuentra el error» y para los que terminan antes, además: una segunda Función, dos Adelante, Atrás, una segunda Derecha, los números 40, 45, 60 y un segundo 100.
+
+### Para imprimir
+
+- [Tarjeta de notación abreviada](/es/book-3/card-shorthand).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. En la pizarra, la estrella y su notación `FN ×8 [F150 R135]`.
+2. Cuerpo, 3 min. El profesor lee `FN ×4 [F R]`, y la clase recorre un cuadrado a pasos.
+3. Predice, 7 min. Escribir en notación abreviada el cuadrado, el erizo, la F y la H de 0.1 y 0.2. Una clase que ha hecho el Libro 2 toma los mismos dibujos del Libro 2.
+4. Robot, 20 min. El grupo recibe una tarjeta con la notación, sin la imagen del tablero. Montar, apuesta, ejecución. Tarea propia: escribir en notación abreviada un programa propio para el grupo vecino y montar la notación que envían ellos.
+5. Muestra, 7 min. En el cuaderno: «La notación es más corta que la imagen del tablero, los corchetes muestran la fila inferior».
+
+### Programas
+
+#### Estrella
+
+Salida: el robot mira a la derecha.
+
+Notación: `FN ×8 [F150 R135]`.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Salida: arriba del palo izquierdo, el robot mira hacia abajo.
+
+Notación: `FN ×3 [F100 L]`.
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Izquierda.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Cuadrado `FN ×4 [F100 R]`. Erizo `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Estrella de ocho puntas, 150 × 150 mm. U 100 × 100.
+
+### Encuentra el error
+
+Los vecinos han enviado la notación de la H: `FN R F100 R FN [F40 B100 F60]`. ¿Dónde está el error? (La segunda R debe ser L. El palo derecho salió 20 mm más alto que el izquierdo, y el robot terminó mirando hacia abajo.) La fila inferior es como en la H.
+
+Tablero: fila superior Función, Derecha, Adelante 100, Derecha, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+El profesor da solo el dibujo del octógono. Medir el lado, contar los ángulos y escribir la notación. (`FN ×8 [F60 R45]`: lado de 60 mm, 8 ángulos.)
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 60, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,355 @@
+---
+title: "Capítulo 7. Proyectos"
+description: "Libro 3. Actividades 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Objetivo del capítulo: la casa y la calle de la clase, un cubo montado, un cartel de letras y una página del cuaderno.
+
+El rotulador no se levanta: entre ejecuciones, el robot se lleva con las manos, cogiéndolo por el cuerpo. Cada proyecto empieza con un plan en papel: cada pieza tiene su salida, su flecha y su número de ejecución. El plan se escribe en la [Hoja de plan del proyecto](/es/book-3/sheet-plan).
+
+## Actividad 7.1. Un pueblo de casitas
+
+**Dibujamos.** Una casa en una hoja A3. Las hojas de la clase, en fila en el suelo, son una calle.
+
+### Objetivos
+
+**El niño sabe.** Cambia el tamaño de todo el dibujo con un solo número en la primera pareja.
+
+**Novedad.**
+- El tamaño de la casa lo fija un solo número: las fichas sin número repiten los números del mismo programa.
+- Salida a 30° con la plantilla.
+
+### Materiales
+
+Una hoja A3 por casa, plantilla de salida de 30° (cuña con flecha), hoja cuadriculada de 1 cm.
+
+Fichas:
+- Función, repetición × 3;
+- Adelante (cuatro), Izquierda, Derecha (dos);
+- números 100, 120;
+- para la segunda casa, 150, 90, 60 o 50.
+
+### Para imprimir
+
+- [Plantilla de salida de 30°](/es/book-3/template-start-30).
+- [Hoja cuadriculada de 1 cm con marcos](/es/book-3/sheet-blank-1cm).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. El profesor muestra una casa terminada: «Hoy dibujamos esto». El plan de la calle en la pizarra: qué grupo dibuja la segunda casa y de qué tamaño.
+2. Cuerpo, 3 min. Un niño hace de robot y recorre el tejado por el suelo: paso, giro de un tercio de vuelta, paso, otro tercio, paso. ¿Dónde está y hacia dónde mira?
+3. Predice, 7 min. El Programador lee el programa en voz alta. ¿Qué pareja fija el tamaño de la casa? Apuesta: ¿Derecha sin número en la cuarta pareja girará 90 o 120? La casa, a lápiz en la hoja cuadriculada.
+4. Robot, 20 min. La hoja A3 en vertical, la cruz a 20 cm del borde superior y a 7 cm del izquierdo. La cuña de la plantilla se pone sobre la cruz y el robot mira según su flecha. Dibujan la casa de 100. Tarea propia: una segunda casa de otro tamaño en una hoja nueva; solo se cambia la primera pareja.
+5. Muestra, 7 min. Las hojas en fila en el suelo: una calle. En el cuaderno: «Un número en la primera pareja cambia toda la casa».
+
+### Programas
+
+Salida: esquina superior izquierda de las paredes, el robot mira hacia arriba y 30° a la derecha.
+
+#### Casa de 100
+
+Notación: `F100 R120 F R F FN ×3 [L F]`.
+
+El robot dibuja el lado izquierdo del tejado, el lado derecho del tejado, la base del tejado y después las paredes.
+
+Tablero: fila superior Adelante 100, Derecha 120, Adelante, Derecha, Adelante, Función × 3. Fila inferior: Izquierda, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Casa de 150
+
+En la primera pareja, Adelante 150.
+
+Tablero: fila superior Adelante 150, Derecha 120, Adelante, Derecha, Adelante, Función × 3. Fila inferior: Izquierda, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Adelante sin número repite el número de la primera pareja, Derecha sin número repite el 120 de la segunda. Por eso, después del lado derecho del tejado, el robot va justo por la base del tejado. Antes de la función no hay ninguna Izquierda en el programa, así que gira un cuarto. La casa de 100 ocupa 100 × 187 mm, la de 150 ocupa 150 × 280 mm, la de 90 ocupa 90 × 168, la de 60 ocupa 60 × 112, la de 50 ocupa 50 × 93. El robot termina en la esquina superior derecha de las paredes y mira hacia arriba.
+
+### Encuentra el error
+
+En la cuarta pareja pusieron Derecha 90 en lugar de Derecha sin número. (La base del tejado salió en diagonal, las paredes quedaron torcidas, el dibujo mide 150 × 223 mm en lugar de 100 × 187.)
+
+Tablero: fila superior Adelante 100, Derecha 120, Adelante, Derecha 90, Adelante, Función × 3. Fila inferior: Izquierda, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+¿Cuántos segmentos dibuja el robot en la casa y cuántos toman la longitud de la memoria? (Seis segmentos: tres en el tejado y tres en las paredes. Solo el primero tiene número, los otros cinco lo repiten.)
+
+## Actividad 7.2. Desarrollo del cubo
+
+**Dibujamos.** El desarrollo de un cubo en una hoja A2. Con él montamos un cubo de 10 cm de arista.
+
+### Objetivos
+
+**El niño sabe.** Hace un plan de salidas: un programa, varias ejecuciones desde lugares distintos.
+
+**Novedad.**
+- Plan de salidas: cada ejecución tiene su cruz, su flecha y su número.
+
+### Materiales
+
+Una hoja de papel A2 por grupo, hoja cuadriculada de 1 cm, tijeras, cinta adhesiva.
+
+Fichas:
+- Función, repetición × 4;
+- Adelante, Derecha;
+- número 100.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm con marcos](/es/book-3/sheet-blank-1cm).
+- [Plan de salidas del desarrollo del cubo](/es/book-3/plan-net).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. El profesor muestra el cubo montado y lo abre en una cruz de seis cuadrados: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. Un niño hace de robot y recorre un cuadrado en el suelo. ¿Dónde está al final y hacia dónde mira? (Donde empezó, y hacia el mismo lado.)
+3. Predice, 7 min. En la hoja cuadriculada de 1 cm, una casilla es un cuadrado de 10 cm. Dibujar la cruz: una columna de cuatro cuadrados y un cuadrado a la izquierda y otro a la derecha del segundo empezando por arriba. En la esquina inferior izquierda de cada cuadrado, una cruz con la flecha hacia arriba y el número de ejecución. Apuesta: ¿se podrá montar el cubo?
+4. Robot, 20 min. Las cruces se pasan a la hoja según la tabla de abajo. Seis ejecuciones por orden de número; entre una y otra, el Operador lleva el robot cogiéndolo por el cuerpo. Entre ejecuciones no se apaga el tablero: el programa no cambia la memoria y cada ejecución dibuja el mismo cuadrado. Tarea propia: el Programador traza en la hoja cuadriculada otro desarrollo del cubo, y el grupo lo dibuja en el reverso si le da tiempo.
+5. Muestra, 7 min. Recortar por el contorno, doblar por las líneas interiores, unir con cinta. En el cuaderno: «Un programa, seis salidas. Lo que sale lo decide el plan». Los cubos, a la mesa.
+
+### Programa
+
+Salida: esquina inferior izquierda del cuadrado, el robot mira hacia arriba.
+
+Notación: `FN ×4 [F100 R]`.
+
+El cuadrado queda hacia arriba y a la derecha de la cruz; el robot termina en la salida y mira hacia arriba.
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Las cruces en la hoja A2 en vertical, todas con la flecha hacia arriba:
+
+| Ejecución | Cuadrado | Desde el borde izquierdo | Desde el borde inferior |
+|---|---|---|---|
+| 1 | el de abajo de la columna | 16 cm | 10 cm |
+| 2 | el segundo empezando por abajo | 16 cm | 20 cm |
+| 3 | el segundo empezando por arriba | 16 cm | 30 cm |
+| 4 | el de arriba | 16 cm | 40 cm |
+| 5 | a la izquierda del segundo empezando por arriba | 6 cm | 30 cm |
+| 6 | a la derecha del segundo empezando por arriba | 26 cm | 30 cm |
+
+### Respuesta
+
+Seis cuadrados de 100 × 100 mm en cruz; todo el desarrollo mide 300 × 400 mm. Es uno de los 11 desarrollos del cubo. El cubo tiene 10 cm de arista.
+
+### Encuentra el error
+
+En la salida 4 el robot miraba a la derecha, no hacia arriba. (El cuadrado quedó hacia abajo y a la derecha de la cruz, justo encima del cuadrado 3. En la hoja hay cinco cuadrados y el cubo no se puede montar.)
+
+### Para los que terminan antes
+
+Un cubito de 5 cm de arista: en la fila inferior del tablero, Adelante 50. ¿Cómo cambia el plan de salidas? (Todas las distancias entre las cruces se reducen a la mitad, basta con una hoja A3.)
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 7.3. Cartel de la clase
+
+**Dibujamos.** El cartel de la clase: una frase hecha de letras, cada letra en su hoja.
+
+### Objetivos
+
+**El niño sabe.** Dibuja su parte de un trabajo común según el plan y la junta con las partes de los demás.
+
+**Novedad.** Nada, es un proyecto.
+
+### Materiales
+
+Una hoja A4 por letra, tarjetas de letras (la fuente del Libro 2 y V, W, X de 5.1 y 5.2), una tira larga de papel o una pared, cinta adhesiva.
+
+Fichas:
+- según las tarjetas de letras.
+
+### Para imprimir
+
+- [Tarjetas de letras](/es/book-3/cards-font).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. El profesor muestra una letra terminada en una hoja con una línea a lápiz por la base. La clase elige una frase con las letras A B C F G H I J L M O P S T U V W X y las cifras 0 1 2 4 5 6 7 8 9, por ejemplo LOGO, MATH, MAGIC o WOW. Cada niño se encarga de una letra.
+2. Cuerpo, 3 min. Los niños se ponen en fila en el orden de las letras de la frase.
+3. Predice, 7 min. El plan en la pizarra: letra, grupo, número de ejecución. Cada uno pone en su hoja la cruz y la flecha según la tarjeta y dibuja la letra a lápiz.
+4. Robot, 20 min. Las letras según el plan, una letra por hoja. Después de la ejecución, el Medidor traza a lápiz una línea por la base de la letra, de un lado a otro de la hoja.
+5. Muestra, 7 min. Las hojas se pegan en fila de modo que coincidan las líneas de base. V, W y X son 13 mm más bajas que las demás (87 mm frente a 100): su base está en la misma línea y su parte de arriba queda más abajo. En el cuaderno: «Un trabajo grande se divide en partes, y las partes se juntan por una línea común». El cartel, a la pared.
+
+### Programas
+
+No hay programas nuevos: los programas de las letras están en las tarjetas de letras.
+
+### Respuesta
+
+Todas las letras están sobre la misma línea de base. La parte de arriba de V, W y X queda 13 mm más abajo, y así debe ser.
+
+### Encuentra el error
+
+En la letra L, el robot miraba hacia arriba en la salida, pero en la tarjeta la flecha va hacia abajo. (La letra salió boca abajo.)
+
+Tablero: fila superior Adelante 100, Izquierda, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una estrellita al final de la frase, del tamaño de una letra: `FN ×5 [F100 R144]`, como la estrella de 2.3 con lado 100. (La estrella mide 100 × 95 mm.)
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 100, Derecha 144.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 7.4. El mismo programa en texto
+
+**Dibujamos.** Una página del cuaderno: un programa en el tablero, en notación abreviada, en Logo y en Python.
+
+### Objetivos
+
+**El niño sabe.** Pasa un programa del tablero a Logo y a Python, y al revés.
+
+**Novedad.**
+- Logo y Python: los mismos comandos en texto.
+- En el texto cada comando lleva su número, y la memoria del tablero se escribe con una variable: `a = a + 10` hace lo mismo que Adelante +10.
+
+### Materiales
+
+La tabla «tablero, notación, Logo, Python», cuaderno. Si los hay, un ordenador o una tableta con un entorno de Logo o de Python turtle. Ejemplos para el profesor en la página [PrimaSTEM y LOGO](/es/logo).
+
+| Tablero | Notación | Logo | Python turtle |
+|---|---|---|---|
+| Adelante 100 | `F100` | `fd 100` | `forward(100)` |
+| Atrás 50 | `B50` | `bk 50` | `back(50)` |
+| Izquierda 90 | `L90` | `lt 90` | `left(90)` |
+| Derecha 90 | `R90` | `rt 90` | `right(90)` |
+| Función × 4, en la fila inferior del tablero Adelante 100, Derecha | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, dentro `forward(100)` y `right(90)` |
+| Adelante +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, después `forward(a)` |
+
+Un programa en Python empieza con la línea `from turtle import *`. La tabla completa con Pausa, `F*2` y el comando sin número está en la hoja [Tabla: tablero, notación, Logo, Python](/es/book-3/table-languages).
+
+Fichas:
+- no hacen falta;
+- sin ordenadores: un kit por grupo para comprobar.
+
+### Para imprimir
+
+- [Tabla: tablero, notación, Logo, Python](/es/book-3/table-languages).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor escribe en la pizarra un cuadrado de tres maneras: tablero, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. ¿Qué coincide?
+2. Cuerpo, 3 min. «La tortuga»: uno lee en voz alta el texto en Logo y otro camina y gira.
+3. Predice, 7 min. Pasar a Logo y a Python el cuadrado y la estrella de cinco puntas de 2.3.
+4. Ordenador o papel, 20 min. Pasar el círculo de 3.1 y el caracol de 4.1 y ejecutarlos en el entorno. ¿Qué salió igual y qué salió distinto? Sin ordenadores: intercambiar los cuadernos; el compañero monta en el tablero el cuadrado o la estrella según el texto y ejecuta el robot. ¿Coincide el dibujo?
+5. Muestra, 7 min. En el cuaderno: «Tablero, notación y texto son un mismo programa. Solo cambia la forma de escribirlo».
+
+### Programas
+
+No hay programas nuevos: el cuadrado, la estrella de 2.3, el círculo de 3.1, el caracol de 4.1.
+
+### Respuesta
+
+Cuadrado: `repeat 4 [fd 100 rt 90]`. Estrella: `repeat 5 [fd 150 rt 144]`. Círculo: `repeat 36 [fd 30 rt 10]`. Caracol en Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Caracol en Python:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+El primer `fd :a` y el primer `forward(a)` son la pareja Adelante 10 de la fila superior; es fácil olvidarla. En el texto se puede levantar el lápiz (`pu` y `pd`, `penup()` y `pendown()`); en el robot el rotulador no se levanta.
+
+### Encuentra el error
+
+El cuadrado se pasó así: `repeat 4 [fd 100 rt]`. (Logo da un error: no sabe cuánto girar. En el tablero, Derecha sin número gira un cuarto; en el texto siempre se pone el número.)
+
+### Para los que terminan antes
+
+La espiral infinita de 6.2 en Logo: un procedimiento que se llama a sí mismo. ¿Dónde está la regla de parada?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(No hay regla de parada. Solo se puede detener con el botón de parada del entorno, como el Operador detiene el robot.)

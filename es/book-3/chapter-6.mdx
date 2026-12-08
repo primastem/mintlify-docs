@@ -1,0 +1,126 @@
+---
+title: "Capítulo 6. El azar y el infinito"
+description: "Libro 3. Actividades 6.1–6.2."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Objetivo del capítulo: el diagrama de la clase «dónde terminó el paseo del robot» y una espiral cuadrada que crece hasta que alguien la detiene.
+
+La palabra «probabilidad» no la introducimos. Decimos «experimento», «más a menudo», «menos a menudo», «las mismas veces» y contamos.
+
+## Actividad 6.1. Paseo aleatorio y dado
+
+**Dibujamos.** El diagrama de la clase «dónde terminó el paseo del robot». Se cuelga en la pared junto a los dibujos.
+
+### Objetivos
+
+**El niño sabe.** Hace un experimento, cuenta los resultados con palitos y saca una conclusión del recuento.
+
+**Novedad.**
+- Experimento: una ejecución no dice nada, muchas ejecuciones muestran qué pasa más a menudo.
+- Diagrama de barras a partir del recuento.
+
+### Materiales
+
+El mapa de 6 × 6 del Libro 1 con casillas de 15 cm en el suelo (o la misma cuadrícula hecha con cinta de carrocero), un dado normal por grupo, la hoja de recuento con columnas 0, 1, 2, 3, 4, 5, 6 y «fuera del mapa», una hoja grande para el diagrama de la clase. Saque el rotulador del robot: en el mapa no se dibuja.
+
+Fichas:
+- Movimiento aleatorio;
+- repetición × 6.
+
+### Para imprimir
+
+- [Hoja de recuento](/es/book-3/sheet-count).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Mapas y kits. El profesor muestra la hoja de recuento vacía: «El robot dará 6 pasos aleatorios. ¿Dónde acabará? Hoy la respuesta la da la clase».
+2. Cuerpo, 3 min. Un niño hace de robot y está en una casilla del mapa; el compañero tira el dado: 1, un paso adelante; 2, un paso atrás; 3, giro a la izquierda y un paso; 4, giro a la derecha y un paso; 5 y 6, tirar otra vez. ¿Dónde está después de 6 tiradas?
+3. Predice, 7 min. La meta se cuenta en casillas desde la salida, por la cuadrícula, sin diagonales: cuántas hacia un lado y cuántas hacia arriba o hacia abajo. Apuesta: ¿qué columna de la hoja saldrá más alta?
+4. Robot, 20 min. 10 ejecuciones por grupo. Después de cada una, el Medidor cuenta las casillas, el Revisor pone un palito y el Programador devuelve el robot a la salida. Entre ejecuciones no se apaga el tablero: en este programa la memoria no interviene. Tarea propia: 10 ejecuciones más desde una salida en una esquina del mapa. ¿Cuántas veces salió el robot fuera del mapa?
+5. Muestra, 7 min. Los grupos escriben sus palitos en la pizarra, la clase los suma y dibuja el diagrama en la hoja grande. En el cuaderno: «Una ejecución no dice nada. Muchas ejecuciones muestran qué pasa más a menudo». El diagrama, a la pared.
+
+### Programa
+
+Salida: una casilla junto al centro del mapa, el robot mira hacia arriba.
+
+Notación: `? ×6`, el signo `?` significa movimiento aleatorio.
+
+Tablero: fila superior Movimiento aleatorio × 6.
+
+Cada ejecución va por su propio camino.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+
+### Respuesta
+
+No hay una respuesta fija, es un experimento. Normalmente se ven dos cosas.
+- Las columnas 1, 3 y 5 quedan vacías si Movimiento aleatorio pasa cada vez a la casilla vecina y no gira en el sitio. Cada paso lleva a una casilla vecina; en un mapa ajedrezado es una casilla de otro color. Hay 6 pasos, un número par, por eso el robot termina en una casilla del mismo color que la salida.
+- La meta queda más a menudo a 2 casillas de la salida, menos a menudo a 4, y lo menos a menudo en la misma salida y a 6 casillas: más o menos 1 ejecución de cada 10, o menos. Es el cálculo para el caso en que los cuatro movimientos salen igual de a menudo.
+
+### Encuentra el error
+
+Un grupo no devolvía el robot a la salida y lo ejecutaba desde donde se había parado. (Salió un paseo de 60 pasos, no 10 paseos de 6. Los palitos ya cuentan otra cosa.)
+
+### Para los que terminan antes
+
+Tiren el dado 30 veces y pongan palitos para los números 1–6. ¿Salieron todos las mismas veces? (De media, cada número sale 5 veces, pero casi nunca sale exactamente 5 cada uno. En un experimento pequeño no salen las mismas veces, y es normal.)
+
+## Actividad 6.2. La espiral infinita
+
+**Dibujamos.** Una espiral cuadrada en A2. Crece hasta que alguien la detiene.
+
+### Objetivos
+
+**El niño sabe.** Detiene con una regla de parada un programa que no termina solo.
+
+**Novedad.**
+- La función se llama a sí misma y el programa no termina.
+- La regla de parada la comprueba una persona: el robot no sabe comprobarla.
+
+### Materiales
+
+Una hoja A2 por grupo (la segunda ejecución, en el reverso), regla, hoja «árbol de decisiones» para los que terminan antes.
+
+Fichas:
+- Función (dos);
+- Adelante (dos), Derecha, Pausa;
+- número 10;
+- aritmética +10.
+
+### Para imprimir
+
+- [Árbol de decisiones](/es/book-3/sheet-decision-tree), para los que terminan antes.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. El profesor ejecuta la espiral en el simulador y la detiene con el botón: «Hoy dibujamos esto. El programa no termina solo».
+2. Cuerpo, 3 min. «Da un paso y vuelve a decirte esto». ¿Cuándo hay que parar? ¿Quién lo decide?
+3. Predice, 7 min. El programa en la pizarra. ¿Dónde está la segunda Función? En la fila inferior: la función se llama a sí misma. Regla de parada: el Revisor está junto al borde lejano de la hoja y dice «borde», el Operador presiona ▶ durante la pausa. Apuesta: ¿cuántas llamadas hará el robot antes de llegar al borde de la hoja?
+4. Robot, 20 min. Ejecución 1 hasta el borde de la hoja, el Revisor cuenta las llamadas en voz alta. Ejecución 2 en el reverso, con otro Operador y la regla «exactamente 10 llamadas». El Medidor mide el último lado. Tarea propia: el grupo inventa su propia regla de parada y la prueba en un espacio libre del reverso.
+5. Muestra, 7 min. ¿Quién hizo más llamadas antes del borde y por qué? El profesor dibuja en la pizarra un árbol de decisiones: un rombo «¿El robot está en el borde de la hoja?», una flecha «sí» hacia «alto», una flecha «no» hacia «otra llamada». Así sería la regla si el robot supiera comprobarla. En el cuaderno: «Una función puede llamarse a sí misma. Entonces hace falta un alto, y lo decide una persona». Las hojas, al suelo.
+
+### Programa
+
+Salida: cruz en el centro de la hoja, el robot mira a la derecha.
+
+Notación: `F10 FN [F+10 R W FN]`, `W` es Pausa.
+
+Tablero: fila superior Adelante 10, Función. Fila inferior: Adelante +10, Derecha, Pausa, Función.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
+
+### Respuesta
+
+Es el caracol de 4.1 sin repetición: la función se llama a sí misma y cada lado es 10 mm más largo que el anterior. Después de 10 llamadas, el último lado mide 110 mm y el dibujo mide 100 × 110 mm. En A2, con la salida en el centro, las líneas llegan al borde en unas 40 llamadas. Pausa sin número espera 1 s: es el tiempo del Operador.
+
+### Encuentra el error
+
+Quitaron la Pausa de la función. (El robot dibuja sin pararse, el Operador no llega a presionar justo en la llamada 10 y la espiral sale más grande. La Pausa da a la persona tiempo para comprobar la regla.)
+
+### Para los que terminan antes
+
+Dibujen en la hoja el árbol de decisiones de su regla de parada, como en la pizarra: un rombo con la pregunta, flechas «sí» y «no».

@@ -1,0 +1,604 @@
+---
+title: "Capítulo 2. Polígonos y estrellas"
+description: "Libro 3. Actividades 2.1–2.4."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+## Actividad 2.1. Una familia de polígonos
+
+**Dibujamos.** Una fila de polígonos regulares, del triángulo al dodecágono. Las hojas se colocan en el suelo.
+
+### Objetivos
+
+**El niño sabe.** Escribe el programa de un polígono regular con dos parejas en la función y calcula el giro como 360 ÷ n.
+
+**Novedad.**
+- El robot recorre la figura y gira exactamente una vuelta. Por eso giro = 360 ÷ número de lados.
+- Si 360 no se divide entre el número de lados, la figura no se cerrará.
+
+### Materiales
+
+Una hoja A3 por figura, la tabla «lados, lado, giro, repeticiones».
+
+Fichas:
+- Función;
+- repeticiones × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Adelante, Derecha;
+- números 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- para «Encuentra el error» y «Para los que terminan antes»: × 7, × 10, × 18, números 20, 36.
+
+### Para imprimir
+
+- [Tabla de polígonos](/es/book-3/table-polygons).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre un triángulo, un cuadrado y un dodecágono ya hechos: «Hoy dibujamos toda la familia». El profesor da a cada grupo dos figuras de la tabla, de modo que no falte ninguna de las siete. Si hay menos de cuatro grupos, alguno recibe tres.
+2. Cuerpo, 3 min. Recorrer en el suelo un triángulo, después un cuadrado. ¿Cuántas veces hemos girado? ¿Cuántos grados en total?
+3. Predice, 7 min. El lado ya está en la tabla. Escribir el giro y el número de repeticiones de las figuras propias y dibujar las figuras a lápiz. Apuesta: ¿hacia dónde mirará el robot al final?
+4. Robot, 20 min. Cada grupo dibuja sus dos figuras. El Medidor comprueba si el robot volvió a la cruz.
+5. Muestra, 7 min. Las hojas, al suelo en fila, de 3 lados a 12. En el cuaderno: «Giro = 360 ÷ número de lados».
+
+### Programas
+
+Todas las figuras con la misma salida: hoja A3 con el lado largo hacia usted, la cruz a 10 cm del borde izquierdo y a 10 cm del borde inferior, el robot mira hacia arriba.
+
+#### Eneágono
+
+Notación: `FN ×9 [F50 R40]`.
+
+Tablero: fila superior Función × 9. Fila inferior: Adelante 50, Derecha 40.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triángulo
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 150, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Cuadrado
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha 90.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentágono
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 120, Derecha 72.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hexágono
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Octógono
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 60, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodecágono
+
+Tablero: fila superior Función × 12. Fila inferior: Adelante 50, Derecha 30.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Giro: triángulo 120, cuadrado 90, pentágono 72, hexágono 60, octógono 45, eneágono 40, dodecágono 30. Hay tantas repeticiones como lados. Al final el robot está en la cruz y mira hacia arriba, como en la salida: ha girado 360.
+
+### Encuentra el error
+
+Montaron un heptágono así: en la fila superior Función × 7, en la inferior Adelante 100, Derecha 50. (La figura no se cerró: 7 × 50 = 350, al robot le faltaron 10° de giro. La meta está a 20 mm de la cruz. Para el heptágono no hay un giro entero: 360 ÷ 7 = 51,4…)
+
+Tablero: fila superior Función × 7. Fila inferior: Adelante 100, Derecha 50.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Un polígono de 10 o de 18 lados. Primero montarlo en el simulador y comprobar si cabe en la hoja A3 con la misma salida.
+
+(10 lados: en la fila superior Función × 10, en la inferior Adelante 60, Derecha 36, 185 × 194 mm, cabe.)
+
+Tablero: fila superior Función × 10. Fila inferior: Adelante 60, Derecha 36.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 lados: en la fila superior Función × 18, en la inferior Adelante 40, Derecha 20, 227 × 230 mm. Baja 95 mm por debajo de la cruz y quedan 5 mm hasta el borde de la hoja: con esta salida no cabe. Subir la cruz a 13 cm del borde inferior.)
+
+Tablero: fila superior Función × 18. Fila inferior: Adelante 40, Derecha 20.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 2.2. Ángulo de la figura y giro: el panal
+
+**Dibujamos.** Un panal de cinco hexágonos.
+
+### Objetivos
+
+**El niño sabe.** Distingue el giro del robot y el ángulo de la figura y sabe que juntos suman 180.
+
+**Novedad.**
+- El giro del robot y el ángulo de la figura suman 180.
+- Una figura queda pegada a la vecina si la salida se pone en un vértice de la vecina.
+
+### Materiales
+
+Dos hojas A3 por grupo, transportador, regla, dos cuerdas, la tabla «giro, ángulo de la figura, suma».
+
+Fichas:
+- Función;
+- repeticiones × 3, × 6;
+- Adelante, Derecha;
+- números 50, 60, 100;
+- para «Encuentra el error» y «Para los que terminan antes»: × 8, números 45, 120.
+
+### Para imprimir
+
+- [Tabla de polígonos](/es/book-3/table-polygons).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre un panal ya hecho: «Hoy dibujamos un panal. Primero analizamos el programa de Tom».
+2. Cuerpo, 3 min. Un niño camina por un lado de un triángulo marcado en el suelo y gira en el vértice. Otro pone en el suelo dos cuerdas sobre los lados de ese ángulo. ¿El giro y el ángulo de la figura son lo mismo?
+3. Predice, 7 min. Tom quería un triángulo con ángulos de 60° y puso Derecha 60. ¿Qué dibujará el robot? Dibujarlo a lápiz, apuesta.
+4. Robot, 20 min. El programa de Tom. El Medidor mide con el transportador el ángulo del dibujo. Después el panal en la segunda hoja: un programa, cinco salidas. Si no da tiempo, todos dibujan tres celdas en fila, y la segunda fila la dibujan los que terminan antes.
+5. Muestra, 7 min. Rellenar la tabla para el triángulo, el cuadrado, el hexágono y el octógono de 2.1. En el cuaderno: «El giro del robot y el ángulo de la figura suman 180». El panal va a la exposición.
+
+### Programas
+
+#### El programa de Tom
+
+Notación: `FN ×3 [F100 R60]`. Salida: hoja A3 con el lado largo hacia usted, a 10 cm del borde izquierdo y a 10 cm del borde inferior, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Celda del panal
+
+Notación: `FN ×6 [F50 R60]`. El robot dibuja una celda a la derecha de la cruz y vuelve a la cruz. La celda tiene dos paredes verticales, la izquierda y la derecha. Primera salida: hoja A3 con el lado largo hacia usted, a 8 cm del borde izquierdo y a 13 cm del borde inferior, el robot mira hacia arriba.
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 50, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Salidas de las celdas, el robot siempre mira hacia arriba:
+- primera fila, tres celdas: la cruz siguiente está en el extremo inferior de la pared derecha de la celda anterior;
+- segunda fila, dos celdas: la cruz está 50 mm justo debajo de los vértices inferiores de la primera y la segunda celda.
+
+El robot no se coloca sobre una línea recién dibujada: mientras se seca, el Medidor mide el ángulo de la celda. La cruz se pone a ojo; un hueco o una superposición de 1–2 mm entre las celdas no importa.
+
+### Respuesta
+
+A Tom le salió medio hexágono: tres lados, con ángulos de 120° entre ellos. El robot giró 60, el ángulo de la figura es 180 − 60 = 120. Para un triángulo con ángulos de 60 hace falta un giro de 120. Tabla: triángulo 120 y 60, cuadrado 90 y 90, hexágono 60 y 120, octógono 45 y 135. En cada vértice del panal se juntan tres ángulos de 120°: 3 × 120 = 360, por eso las celdas encajan sin huecos.
+
+### Encuentra el error
+
+Para una celda con ángulos de 120° pusieron un giro de 120: en la fila superior Función × 6, en la inferior Adelante 50, Derecha 120. (Salió un triángulo pequeño, y el robot lo recorrió dos veces. El giro tiene que ser 180 − 120 = 60.)
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 50, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Ángulo de la figura 135°. ¿Qué giro hace falta y qué figura saldrá? Comprobarlo con el robot. (Giro 45, octógono. En la fila superior Función × 8, en la inferior Adelante 60, Derecha 45.)
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 60, Derecha 45.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 2.3. Estrellas
+
+**Dibujamos.** Una estrella de 5 puntas y una propia de 10 o 12 puntas. Se recortan y se cuelgan en la ventana.
+
+### Objetivos
+
+**El niño sabe.** Encuentra el giro de una estrella a partir del número de vueltas.
+
+**Novedad.**
+- Una estrella es una figura en la que el robot gira varias vueltas completas.
+- Giro de la estrella = 360 × vueltas ÷ puntas.
+
+### Materiales
+
+Dos hojas A3 por grupo, transportador, tijeras.
+
+Fichas:
+- Función;
+- repeticiones × 5, × 10, × 12;
+- Adelante, Derecha;
+- números 100, 108, 144, 150;
+- para «Encuentra el error»: número 72.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre una estrella de 5 puntas en una hoja y una de 8 puntas en el simulador: «Hoy dibujamos estrellas».
+2. Cuerpo, 3 min. Dibujar con el dedo en el aire una estrella de cinco puntas sin levantar la mano. ¿Cuántas veces hemos girado sobre nosotros mismos?
+3. Predice, 7 min. El robot giró 2 vueltas en 5 vértices. ¿Cuánto gira en cada vértice? Apuesta: ¿qué dibujará el robot si en la fila superior del tablero hay Función × 8 y en la inferior Adelante 150, Derecha 135?
+4. Robot, 20 min. La apuesta sobre la estrella de 8 puntas se comprueba en el simulador: ya la vieron en 0.3, y una clase que ha hecho el Libro 2 la dibujó. Con el robot, la estrella de 5 puntas. Mientras el robot avanza, el Revisor cuenta las vueltas. El robot sale con la nariz hacia la derecha. Cada vez que la nariz pasa por esa dirección al girar, se ha completado una vuelta. La última vuelta termina en la meta. Tarea propia: una estrella de 10 puntas en 3 vueltas o de 12 puntas en 5 vueltas. El grupo calcula el giro por su cuenta.
+5. Muestra, 7 min. Medir con el transportador el ángulo en el extremo de una punta de la estrella de cinco puntas. En el cuaderno: «Giro de la estrella = 360 × vueltas ÷ puntas». Recortar las estrellas aquí o en casa.
+
+### Programas
+
+Cada estrella en su propia hoja A3 con el lado largo hacia usted. Salida: a 8 cm del borde izquierdo y a 10 cm del borde superior, el robot mira a la derecha.
+
+#### 5 puntas
+
+Notación: `FN ×5 [F150 R144]`.
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 150, Derecha 144.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 puntas, solo en el simulador, para la apuesta
+
+Notación: `FN ×8 [F150 R135]`.
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Derecha 135.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Estrella propia, 10 puntas
+
+Notación: `FN ×10 [F150 R108]`.
+
+Tablero: fila superior Función × 10. Fila inferior: Adelante 150, Derecha 108.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Estrella propia, 12 puntas
+
+Notación: `FN ×12 [F100 R150]`.
+
+Tablero: fila superior Función × 12. Fila inferior: Adelante 100, Derecha 150.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+5 puntas: 720 ÷ 5 = 144, dos vueltas, la estrella mide 150 × 143 mm. 8 puntas: 8 × 135 = 1080, tres vueltas, 150 × 150 mm. 10 puntas: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 puntas: 360 × 5 ÷ 12 = 150, 100 × 100 mm. El ángulo en el extremo de una punta de la estrella de cinco puntas es 180 − 144 = 36°.
+
+### Encuentra el error
+
+Para la estrella de cinco puntas pusieron en la fila superior Función × 5, en la inferior Adelante 150, Derecha 72. (Salió un pentágono: 5 × 72 = 360, una vuelta, y la estrella necesita dos. Mide 243 × 231 mm y con esta salida se sale por el borde inferior de la hoja, por eso lo vemos en el simulador.)
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 150, Derecha 72.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Calcular el ángulo en el extremo de la punta de las estrellas de 8, 10 y 12 puntas; en la estrella propia, medirlo con el transportador. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## Actividad 2.4. Un móvil con un solo perímetro
+
+**Dibujamos.** Cinco figuras con un perímetro de 600 mm. Dos grupos las dibujan juntos, las recortan y montan un solo móvil.
+
+### Objetivos
+
+**El niño sabe.** Encuentra el lado de un polígono regular a partir del perímetro.
+
+**Novedad.**
+- Lado = perímetro ÷ número de lados.
+- Con el mismo perímetro, la figura con más lados tiene más espacio dentro.
+
+### Materiales
+
+Una hoja A3 por figura, la tabla del móvil del anexo, un hilo de 70 cm por grupo con dos marcas a 600 mm una de otra, tijeras, hilo y un palito para el móvil.
+
+Fichas:
+- Función;
+- repeticiones × 4, × 5, × 6, × 10, × 12;
+- Adelante, Derecha;
+- números 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- para «Para los que terminan antes»: número 144.
+
+### Para imprimir
+
+- [Tabla del móvil](/es/book-3/table-mobile).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Muestre el hilo de 600 mm y un móvil ya hecho o su imagen: «Hoy todas las figuras tienen el mismo contorno, 600 mm».
+2. Cuerpo, 3 min. Un niño sujeta el hilo de modo que las dos marcas coincidan. Los demás lo estiran con los dedos: primero un cuadrado, después un hexágono.
+3. Predice, 7 min. Encontrar el lado del cuadrado, el pentágono, el hexágono, el decágono y el dodecágono con un perímetro de 600. Calcular el giro como en 2.1. Apuesta: ¿qué figura tiene más espacio dentro?
+4. Robot, 20 min. Un móvil para dos grupos. El primer grupo dibuja el cuadrado de 150, el pentágono de 120 y el hexágono de 100; el segundo, el decágono de 60 y el dodecágono de 50. Cada figura en su propia hoja. El cuadrado se dibuja de nuevo: en 2.1 tenía 100 de lado. Las demás figuras que el grupo ya dibujó en 2.1 se toman de esa hoja: el programa y la salida son los mismos. Si el número de grupos es impar, un grupo dibuja las tres figuras del primer grupo y monta un móvil de tres. El Medidor pone el hilo de marca a marca sobre la línea de cada figura: ¿llega justo?
+5. Muestra, 7 min. Las hojas de los dos grupos, al suelo, del cuadrado al dodecágono; compararlas a ojo. En el cuaderno: «Lado = perímetro ÷ número de lados». Recortar las figuras y montar el móvil aquí o en casa.
+
+### Programas
+
+Salida: hoja A3 con el lado largo hacia usted, a 10 cm del borde izquierdo y a 10 cm del borde inferior, el robot mira hacia arriba.
+
+#### Cuadrado
+
+Tablero: fila superior Función × 4. Fila inferior: Adelante 150, Derecha 90.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentágono
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 120, Derecha 72.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hexágono
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Decágono
+
+Tablero: fila superior Función × 10. Fila inferior: Adelante 60, Derecha 36.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodecágono
+
+Tablero: fila superior Función × 12. Fila inferior: Adelante 50, Derecha 30.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Lados: 150, 120, 100, 60, 50. El hilo de 600 mm rodea cada figura justo. El dodecágono tiene más espacio dentro y el cuadrado menos. Un círculo con el mismo contorno tendría todavía más.
+
+### Encuentra el error
+
+Para el hexágono tomaron el lado del pentágono: en la fila superior Función × 6, en la inferior Adelante 120, Derecha 60. (La figura se cerró, pero el contorno es 6 × 120 = 720 mm: al hilo de 600 mm le faltan 120.)
+
+Tablero: fila superior Función × 6. Fila inferior: Adelante 120, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Sexta pieza colgante: una estrella de cinco puntas con una línea total de 600 mm. ¿Qué lado tiene? Salida como en 2.3. (600 ÷ 5 = 120. En la fila superior Función × 5, en la inferior Adelante 120, Derecha 144. La estrella mide 120 × 114 mm.)
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 120, Derecha 144.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,412 @@
+---
+title: "Capítulo 4. Memoria y aritmética"
+description: "Libro 3. Actividades 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Objetivo del capítulo: caracoles, espirales y cuatro cuadrados con una esquina común.
+
+Este capítulo trata de la memoria del tablero. Cada comando recuerda su último número, y la aritmética lo cambia.
+
+## Actividad 4.1. El caracol y la tabla de memoria
+
+**Dibujamos.** Un caracol cuadrado de 18 × 19 cm.
+
+### Objetivos
+
+**El niño sabe.** Anota en la tabla de memoria lo que recuerda cada comando después de cada pareja.
+
+**Novedad.**
+- La aritmética cambia el número de la memoria: Adelante +10 suma 10 a lo que recuerda Adelante y avanza el número nuevo.
+- El tablero recuerda el número también después del final del programa. Por eso se apaga antes de un programa nuevo.
+
+### Materiales
+
+Una hoja A3 por grupo, lápiz, regla. Tabla de memoria: la hoja de seguimiento, con las columnas «pareja», «qué hace», «Adelante recuerda», «Derecha recuerda», «qué se ha dibujado». Tarjeta «lo que recuerda el robot»: lo que recuerda cada comando después de encender el tablero.
+
+Fichas:
+- Función, repetición × 18;
+- Adelante (dos), Derecha;
+- número 10, aritmética +10;
+- para la tarea propia, además los números 5 y 20;
+- para los que terminan antes, además × 9 y +20.
+
+### Para imprimir
+
+- [Hoja de seguimiento](/es/book-3/sheet-trace).
+- [Tarjeta «lo que recuerda el robot»](/es/book-3/card-memory).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. Hojas y kits. El profesor muestra un caracol ya hecho: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. «La caja con un número»: un niño tiene una caja con una tarjeta 10. El profesor: «suma 10», otra vez, otra vez. ¿Qué hay en la caja?
+3. Predice, 7 min. Rellenar la tabla de memoria para las cinco primeras llamadas. Apuesta: ¿qué longitud tiene el último lado?
+4. Robot, 20 min. Ejecutar, medir el primer lado y el último, compararlos con la tabla. Los primeros 10 y 20 mm van en la misma dirección y se juntan en una sola línea de 30 mm. Tarea propia: cambiar el número de la primera pareja (5 o 20) y volver a predecir el último lado.
+5. Muestra, 7 min. En el cuaderno: «El número fija, la aritmética cambia, la ficha sin número toma el valor guardado». Las hojas al suelo.
+
+### Programa
+
+Salida: cruz en el centro de la hoja, el robot mira a la derecha.
+
+Notación: `F10 FN ×18 [F+10 R]`.
+
+Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante +10, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+Adelante recuerda 10, después 20, 30, 40 y así hasta 190. Derecha recuerda siempre 90: la aritmética solo está en Adelante. El último lado mide 190 mm, el caracol 180 × 190 mm. El primer lado en la hoja mide 30 mm: Adelante 10 y el primer Adelante +10 van en la misma dirección, y 10 y 20 se juntaron. Después del programa, Adelante recuerda 190. Si no se apaga el tablero, el programa siguiente con Adelante sin número avanzará 190, no 150. Tarea propia: con 5, el último lado mide 5 + 180 = 185 mm, el caracol 175 × 185 mm; con 20, el último lado mide 200 mm, el caracol 190 × 200 mm.
+
+### Encuentra el error
+
+En la función se olvidó el +10: en la fila inferior del tablero, Adelante, Derecha. (El caracol no crece, el dibujo mide 20 × 10 mm. Adelante sin número toma 10 de la fila superior, y el robot recorre una y otra vez un cuadradito de 10 mm.)
+
+Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+En la fila superior del tablero Adelante 10, Función × 9, en la inferior Adelante +20, Derecha. ¿Cuánto medirá el último lado? ¿En qué se diferencia este caracol del primero? (10 + 9 × 20 = 190 mm, como en el primero. Tiene la mitad de vueltas, y las líneas quedan más separadas. El dibujo mide 190 × 170 mm, la salida es la misma.)
+
+Tablero: fila superior Adelante 10, Función × 9. Fila inferior: Adelante +20, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 4.2. Caracoles y espiral estrellada
+
+**Dibujamos.** Un caracol triangular y una espiral estrellada.
+
+### Objetivos
+
+**El niño sabe.** Construye una espiral con aritmética en la función y explica cómo el orden de las parejas cambia el dibujo.
+
+**Novedad.**
+- El giro da la forma del caracol, y la aritmética da el crecimiento.
+- El orden de las parejas cambia el principio del dibujo y su orientación.
+
+### Materiales
+
+Dos hojas A3 por grupo, tabla de memoria. Un ordenador o una tableta con el simulador para las parejas intercambiadas.
+
+Fichas:
+- Función, repetición × 18;
+- Adelante (dos), Derecha;
+- números: 10, 120, 144; aritmética +10;
+- para «Encuentra el error» y para los que terminan antes, además: × 12, números 60, 72.
+
+### Para imprimir
+
+- [Hoja de seguimiento](/es/book-3/sheet-trace).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra las dos espirales: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. Recorrer el caracol en el suelo: 1 paso, giro, 2 pasos, giro, 3 pasos.
+3. Predice, 7 min. Caracol triangular: ¿qué giro necesita un triángulo? (120.) En la función Derecha 144, Adelante +10: ¿qué saldrá, una estrella, una espiral o las dos cosas? Apuesta.
+4. Robot, 20 min. El caracol triangular, después la espiral estrellada. Tarea propia: en el simulador, intercambiar las parejas de la función y encontrar qué ha cambiado.
+5. Muestra, 7 min. En el cuaderno: «El giro hace la forma, la aritmética hace el crecimiento». Las hojas al suelo.
+
+### Programas
+
+Salida: cruz en el centro de la hoja, el robot mira a la derecha.
+
+#### Caracol triangular
+
+Notación: `F10 FN ×18 [F+10 R120]`.
+
+Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante +10, Derecha 120.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Espiral estrellada
+
+Notación: `F10 FN ×18 [R144 F+10]`.
+
+Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Derecha 144, Adelante +10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Parejas intercambiadas, solo en el simulador
+
+Notación: `F10 FN ×18 [F+10 R144]`.
+
+Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante +10, Derecha 144.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+El caracol triangular mide 185 × 165 mm, el último lado 190. La espiral estrellada mide 160 × 181 mm: es una estrella en la que cada punta es 10 mm más larga que la anterior. Parejas intercambiadas: las dos primeras puntas, 10 y 20, se juntaron en una punta de 30 mm. Después las puntas son las mismas, 30, 40 y así hasta 190, solo que la estrella está girada. El dibujo mide 170 × 181 mm.
+
+### Encuentra el error
+
+En el caracol triangular pusieron Derecha 60: en el triángulo el ángulo es 60. (Salió un caracol hexagonal de 340 × 320 mm, que no cabe en una A3. El giro del robot y el ángulo de la figura suman 180, como en 2.2. Verlo en el simulador.)
+
+Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante +10, Derecha 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Caracol pentagonal: en la fila superior del tablero Función × 12, en la inferior Adelante +10, Derecha 72. (194 × 163 mm, el último lado 130.)
+
+Tablero: fila superior Adelante 10, Función × 12. Fila inferior: Adelante +10, Derecha 72.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 4.3. Sumar o duplicar
+
+**Dibujamos.** Dos espirales, «+50» y «*2», y la tabla de crecimiento.
+
+### Objetivos
+
+**El niño sabe.** Compara el crecimiento con dos reglas.
+
+**Novedad.**
+- La suma crece de forma regular; la duplicación crece despacio al principio y después adelanta.
+- El tablero cuenta hasta 5000. Si el resultado es mayor, la celda parpadea en rojo y el número no cambia.
+
+### Materiales
+
+Dos hojas A2 por grupo, la hoja «Tabla de las dos reglas» para 10 pasos. Si no hay A2, unir con cinta dos hojas A3 por los lados largos.
+
+Fichas:
+- Función, repetición × 6;
+- Adelante (dos), Derecha;
+- número 5; aritmética +50, *2;
+- para «Encuentra el error», además +2.
+
+### Para imprimir
+
+- [Tabla de las dos reglas](/es/book-3/table-two-rules).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra las dos espirales: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. Dos filas de niños; el primero de cada fila da 1 paso. En la primera fila, cada niño siguiente da 1 paso más; en la segunda, el doble. ¿Quién llega primero a la pared?
+3. Predice, 7 min. Una tabla de 10 pasos para «+50» y «*2», las dos empiezan en 5. Apuesta: ¿en qué paso la longitud será mayor que el lado corto de la A2 (420 mm)?
+4. Robot, 20 min. Cada programa en su propia hoja A2, con el lado corto hacia uno mismo; la salida se marca antes de ejecutar. Tarea propia: continuar «*2» en la tabla hasta que el número sea mayor que 5000. ¿Qué hará el tablero en ese paso?
+5. Muestra, 7 min. En el cuaderno: «La suma crece de forma regular, la duplicación acaba adelantando a cualquier suma». Las hojas al suelo.
+
+### Programas
+
+La salida es la misma en las dos hojas: cruz a 15 cm del borde izquierdo y a 15 cm del borde superior, el robot mira a la derecha.
+
+#### Duplicación
+
+Notación: `F5 FN ×6 [F*2 R]`.
+
+Tablero: fila superior Adelante 5, Función × 6. Fila inferior: Adelante *2, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Suma
+
+Notación: `F5 FN ×6 [F+50 R]`.
+
+Tablero: fila superior Adelante 5, Función × 6. Fila inferior: Adelante +50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+| Paso | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Mayor que 420 mm: la duplicación en el paso 7, la suma en el paso 9. En el robot hay 6 pasos: duplicación 160 × 320 mm, suma 255 × 305 mm. En el paso 10 sale 5120: el tablero parpadeará en rojo y dejará 2560.
+
+### Encuentra el error
+
+En la duplicación pusieron Adelante +2 en lugar de Adelante *2. (Salió un caracol diminuto de 16 × 17 mm: +2 suma 2, y *2 duplica.)
+
+Tablero: fila superior Adelante 5, Función × 6. Fila inferior: Adelante +2, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Continuar «+50» en la tabla hasta que el número sea mayor que 1000. ¿En qué paso? (En el paso 20: 5 + 20 × 50 = 1005.)
+
+## Actividad 4.4. Cuadrados anidados
+
+**Dibujamos.** Cuatro cuadrados con una esquina común, de 17, 19, 21 y 23 cm.
+
+### Objetivos
+
+**El niño sabe.** Usa la memoria entre pulsaciones de ▶ como contador.
+
+**Novedad.**
+- La memoria se conserva entre pulsaciones de ▶: cada pulsación empieza con lo que el tablero recordó la vez anterior.
+- Hoy el tablero se apaga una sola vez, al principio. Entre pulsaciones no se apaga y no se toca el robot.
+
+### Materiales
+
+Una hoja A3 por grupo, una tarjeta con el número 150 para el calentamiento.
+
+Fichas:
+- Función, repetición × 3;
+- Adelante (dos), Derecha (dos);
+- aritmética +20;
+- para los que terminan antes, además −20.
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra los cuatro cuadrados con una esquina común: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. «El contador»: un niño tiene una tarjeta 150. Con cada palmada suma 20 y dice el número.
+3. Predice, 7 min. Después de encender el tablero, Adelante recuerda 150. ¿Qué lado tiene el primer cuadrado? ¿Y el segundo, y el cuarto? Apuesta.
+4. Robot, 20 min. Apagar y encender el tablero. Presionar ▶ cuatro veces seguidas, sin apagar el tablero y sin tocar el robot. Medir los lados. Tarea propia: el lado del décimo cuadrado, en papel.
+5. Muestra, 7 min. En el cuaderno: «Lado del cuadrado n = 150 + 20 × n». Las hojas al suelo.
+
+### Programa
+
+Salida: cruz junto a la esquina inferior izquierda de la hoja, a 4 cm de los bordes, el robot mira hacia arriba. Presionar ▶ cuatro veces.
+
+Notación: `F+20 R FN ×3 [F R]`.
+
+Las imágenes muestran la primera pulsación. Haga las pulsaciones siguientes con el botón ▶ del simulador.
+
+Tablero: fila superior Adelante +20, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+170, 190, 210, 230 mm, el dibujo mide 230 × 230 mm. Después de cada cuadrado el robot está en la salida y mira hacia arriba, por eso el cuadrado siguiente empieza en la misma esquina. Décimo cuadrado: 150 + 20 × 10 = 350 mm.
+
+### Encuentra el error
+
+El Operador apagaba el tablero entre pulsaciones. (Los cuatro cuadrados miden 170 y quedaron uno encima de otro: después de encender, Adelante vuelve a recordar 150.)
+
+### Para los que terminan antes
+
+Programa nuevo: primero apagar y encender el tablero. En la fila superior del tablero, Adelante −20 en lugar de Adelante +20, ▶ cuatro veces. ¿Qué cuadrados saldrán? (130, 110, 90, 70: cada cuadrado es más pequeño que el anterior. ¿No se apagó el tablero? Entonces Adelante recuerda 230, y los cuadrados serán 210, 190, 170, 150.)
+
+Las imágenes muestran la primera pulsación.
+
+Tablero: fila superior Adelante −20, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

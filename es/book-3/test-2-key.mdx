@@ -1,0 +1,75 @@
+---
+title: "Respuestas de la prueba 2"
+description: "Libro 3, respuestas para el docente."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/test-2-key.pdf)
+
+Para el docente. Las imágenes vienen del simulador: el programa en el tablero y lo que dibujará el robot. El enlace ejecuta el mismo programa.
+
+### Tarea 1
+
+Adelante recuerda 50, 70, 140, 140, 140, 150.
+
+Tablero: fila superior Adelante 50, Adelante +20, Adelante *2, Izquierda, Adelante, Adelante +10.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 2
+
+Después de cada paso, «\*2» da 20, 40, 80, 160, 320, y «+50» da 60, 110, 160, 210, 260. En el 4.º paso «\*2» todavía va detrás (160 contra 210), en el 5.º va delante (320 contra 260). «\*2» adelantará a «+50» en el 5.º paso.
+
+### Tarea 3
+
+Las longitudes, a la mitad; los ángulos, iguales: `L30 F50 L120 F`. El último Adelante sin número repetirá 50.
+
+Tablero: fila superior Izquierda 30, Adelante 50, Izquierda 120, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Tarea 4
+
+En Logo: `repeat 5 [fd 100 rt 72]`.
+
+Tablero: fila superior Función × 5. Fila inferior: Adelante 100, Derecha 72.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Cómo evaluar
+
+Evalúe cada tarea en tres niveles, como en la tabla «El niño sabe» del [Anexo. Mapa del curso y materiales](/es/book-3/appendix):
+
+- **solo**: resolvió bien sin ayuda;
+- **con una pista**: resolvió bien después de una pregunta del docente;
+- **con ayuda**: resolvieron juntos con el docente.
+
+Cuente también otro programa, si es correcto. Compruébelo en el simulador.

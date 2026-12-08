@@ -1,0 +1,25 @@
+---
+title: "Tabla: tablero, notación, Logo, Python"
+description: "Libro 3, hoja de trabajo 15, actividad 7.4."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/table-languages.pdf)
+
+Actividad 7.4. Logo y Python: los mismos comandos en texto.
+
+| Tablero | Notación | Logo | Python turtle |
+|---|---|---|---|
+| Adelante 100 | `F100` | `fd 100` | `forward(100)` |
+| Atrás 50 | `B50` | `bk 50` | `back(50)` |
+| Izquierda 90 | `L90` | `lt 90` | `left(90)` |
+| Derecha 90 | `R90` | `rt 90` | `right(90)` |
+| Pausa | `W` | `wait 60` | `time.sleep(1)`, `import time` al principio del programa |
+| Movimiento aleatorio | `?` | no hay un solo comando | no hay un solo comando |
+| comando sin número | letra sin número: `F` | el valor de la variable | el valor de la variable |
+| Función × 4, en la fila inferior del tablero Adelante 100, Derecha | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, dentro `forward(100)` y `right(90)` |
+| Adelante +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, después `forward(a)` |
+| Adelante \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, después `forward(a)` |
+
+Un programa en Python empieza con la línea `from turtle import *`.

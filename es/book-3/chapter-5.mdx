@@ -1,0 +1,230 @@
+---
+title: "Capítulo 5. Letras inclinadas"
+description: "Libro 3. Actividades 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
+
+Objetivo del capítulo: las letras V y W, la X y una bandada de V grandes y pequeñas.
+
+## Actividad 5.1. La línea inclinada: V y W
+
+**Dibujamos.** La letra V, después una W hecha con dos V. Si hacen la 7.3, las dos letras entrarán en el cartel de la clase.
+
+### Objetivos
+
+**El niño sabe.** Explica por qué una línea inclinada es más larga que su altura; halla el giro como 180 − ángulo.
+
+**Novedad.**
+- Un palo inclinado de 100 mm solo sube 87 mm.
+- Giro del robot = 180 − el ángulo entre las líneas del dibujo.
+
+### Materiales
+
+Hoja cuadriculada de 1 cm con marco 100 × 87 para la V, una hoja A3 para la W, transportador, regla.
+
+Fichas:
+- Adelante (dos), Izquierda (dos);
+- números 30, 100 (dos), 120;
+- para «Encuentra el error» y para los que terminan antes: Derecha (dos), número 60.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm con marcos](/es/book-3/sheet-blank-1cm).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra la V y la W: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. Cruzar la clase de una esquina a la otra en línea recta y a lo largo de las paredes. ¿Qué camino es más corto?
+3. Predice, 7 min. En la hoja, trazar con el transportador un palo de 10 cm a 30° de la vertical y medir su altura. El ángulo entre los palos de la V es de 60°: ¿qué giro hay en la punta de abajo? Apuesta.
+4. Robot, 20 min. La V según el programa, en la hoja cuadriculada. Tarea propia: la W en A3. Antes de la primera ejecución, dibujar una segunda cruz 10 cm a la derecha de la primera, también con la flecha hacia abajo. La V termina justo en la segunda cruz. El robot no se cambia de sitio: se gira en el sitio hasta que mire hacia abajo y se ejecuta el mismo programa. Entre ejecuciones no hace falta apagar el tablero: todos los números están en el programa.
+5. Muestra, 7 min. En el cuaderno: «Una línea inclinada es más larga que su altura. Giro = 180 − ángulo». Las hojas, al suelo.
+
+### Programas
+
+#### V
+
+Salida: cruz en la esquina superior izquierda del marco, el robot mira hacia abajo.
+
+Notación: `L30 F100 L120 F100`.
+
+Tablero: fila superior Izquierda 30, Adelante 100, Izquierda 120, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, segunda ejecución
+
+El mismo programa. Salida: la segunda cruz, el robot mira hacia abajo.
+
+Tablero: fila superior Izquierda 30, Adelante 100, Izquierda 120, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="La W después de dos ejecuciones">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La V mide 100 × 87 mm: palos de 100 cada uno, altura 87. El ángulo entre los palos es de 60°, el giro es 180 − 60 = 120. La W hecha con dos V mide 200 × 87 mm.
+
+### Encuentra el error
+
+En la punta de abajo pusieron Izquierda 60, como el ángulo del dibujo. ¿Qué salió? (El segundo palo quedó en horizontal por la parte de abajo, el dibujo mide 150 × 87 mm.)
+
+Tablero: fila superior Izquierda 30, Adelante 100, Izquierda 60, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una V boca abajo, el tejado de una casa. Salida: cruz en la esquina inferior izquierda del marco, el robot mira hacia arriba. En la fila superior Derecha 30, Adelante 100, Derecha 120, Adelante 100. (100 × 87 mm.)
+
+Tablero: fila superior Derecha 30, Adelante 100, Derecha 120, Adelante 100.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Actividad 5.2. X y una letra a la mitad de tamaño
+
+**Dibujamos.** La letra X y una bandada de pájaros hecha con V grandes y pequeñas en una hoja A3. Si hacen la 7.3, las letras entrarán en el cartel de la clase.
+
+### Objetivos
+
+**El niño sabe.** Cambia la escala de un programa: divide las longitudes entre dos y deja los ángulos.
+
+**Novedad.**
+- Una ficha sin número repite el número que ya está en este programa.
+- Al hacer el dibujo más pequeño, las longitudes se dividen y los ángulos no cambian.
+
+### Materiales
+
+Hoja cuadriculada de 1 cm, hoja A3, transportador, regla.
+
+Fichas:
+- Adelante (dos), Atrás (dos), Izquierda (dos), Derecha (dos);
+- números 30, 50, 100 (dos), 120;
+- para «Encuentra el error»: números 15, 60.
+
+### Para imprimir
+
+- [Hoja cuadriculada de 1 cm con marcos](/es/book-3/sheet-blank-1cm).
+
+### Desarrollo de la actividad
+
+1. Inicio, 5 min. El profesor muestra la X y una bandada de V grandes y pequeñas: «Hoy dibujamos esto».
+2. Cuerpo, 3 min. Un niño alto y uno bajo hacen una V con los brazos. Sus brazos tienen longitudes distintas. ¿Y el ángulo entre los brazos?
+3. Predice, 7 min. X: ¿dónde está el robot después de Atrás 50? ¿Y después de Atrás sin número? Una V pequeña en un marco de 50 × 43: ¿qué números hay que cambiar? Apuesta: ¿los ángulos también se reducen a la mitad?
+4. Robot, 20 min. La X en la hoja cuadriculada. Después la bandada en A3: una V pequeña, al lado una V grande con el programa de 5.1, y después más V, grandes y pequeñas. Cada V tiene su cruz, con la flecha hacia abajo. Tarea propia: poner el transportador sobre una V grande y sobre una pequeña y comparar los ángulos.
+5. Muestra, 7 min. En el cuaderno: «Al hacer el dibujo más pequeño, las longitudes se dividen y los ángulos no cambian». Las bandadas, a la exposición.
+
+### Programas
+
+#### X
+
+Salida: cruz en la esquina inferior izquierda del marco, el robot mira hacia arriba.
+
+Notación: `R30 F100 B50 R120 B F`.
+
+Tablero: fila superior Derecha 30, Adelante 100, Atrás 50, Derecha 120, Atrás, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### V pequeña
+
+Salida: cruz en la esquina superior izquierda del marco, el robot mira hacia abajo.
+
+Notación: `L30 F50 L120 F`.
+
+Tablero: fila superior Izquierda 30, Adelante 50, Izquierda 120, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Respuesta
+
+La X mide 50 × 87 mm. Atrás 50 devuelve el robot al centro, Atrás sin número recorre los mismos 50 hasta la esquina superior izquierda, Adelante sin número recorre los mismos 100 y dibuja la segunda línea. La X es la mitad de ancha que la V: 50 × 87 frente a 100 × 87. La V pequeña mide 50 × 43 mm: 100 pasó a ser 50, los ángulos 30 y 120 se quedaron igual. El ángulo entre los palos es de 60° en las dos V, por eso los pájaros de la bandada se parecen, solo que los grandes son el doble de anchos.
+
+### Encuentra el error
+
+También redujeron los ángulos a la mitad: `L15 F50 L60 F`. ¿Qué salió? (La V se deshizo: el palo izquierdo es casi vertical y el derecho sale casi horizontal. El dibujo mide 61 × 61 mm en lugar de 50 × 43.)
+
+Tablero: fila superior Izquierda 15, Adelante 50, Izquierda 60, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Lo que dibujará el robot">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Para los que terminan antes
+
+Una W pequeña hecha con dos V pequeñas: la segunda cruz 5 cm a la derecha de la primera, con la flecha hacia abajo. La V pequeña termina en ella. Girar el robot en el sitio hasta que mire hacia abajo y ejecutar el mismo programa. (100 × 43 mm.)
+
+Tablero: fila superior Izquierda 30, Adelante 50, Izquierda 120, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="La W después de dos ejecuciones">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
