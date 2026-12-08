@@ -1,0 +1,604 @@
+---
+title: "Poglavlje 2. Mnogokuti i zvijezde"
+description: "Knjiga 3. Aktivnosti 2.1–2.4."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/book-3.pdf)
+
+## Aktivnost 2.1. Obitelj mnogokuta
+
+**Crtamo.** Niz pravilnih mnogokuta od trokuta do dvanaesterokuta. Listove slažemo na pod.
+
+### Ciljevi
+
+**Dijete zna.** Piše program pravilnog mnogokuta s dva para u funkciji i računa okret kao 360 ÷ n.
+
+**Novo.**
+- Robot obilazi lik i okrene se točno za jedan puni okret. Zato: okret = 360 ÷ broj stranica.
+- Ako 360 nije djeljiv brojem stranica, lik se neće zatvoriti.
+
+### Materijali
+
+List A3 po liku, tablica „broj stranica, stranica, okret, ponavljanja”.
+
+Žetoni:
+- Funkcija;
+- ponavljanja × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Naprijed, Desno;
+- brojevi 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- za „Pronađi pogrešku” i „Za one koji brže završe”: × 7, × 10, × 18, brojevi 20, 36.
+
+### Za ispis
+
+- [Tablica mnogokuta](/en-hr/book-3/table-polygons).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite gotov trokut, kvadrat i dvanaesterokut: „Danas crtamo cijelu obitelj”. Učitelj dijeli skupinama po dva lika iz tablice tako da se nijedan od sedam ne izgubi. Ako je skupina manje od četiri, neka skupina dobije tri.
+2. Tijelo, 3 min. Obiđite po podu trokut, zatim kvadrat. Koliko ste se puta okrenuli? Za koliko stupnjeva ukupno?
+3. Predvidi, 7 min. Stranica je već upisana u tablici. Upišite okret i broj ponavljanja za svoje likove, nacrtajte likove olovkom. Oklada: kamo će robot gledati na kraju?
+4. Robot, 20 min. Svaka skupina crta svoja dva lika. Mjeritelj provjerava je li se robot vratio na križ.
+5. Pokaži, 7 min. Listove na pod u red, od 3 stranice do 12. U bilježnicu: „Okret = 360 ÷ broj stranica”.
+
+### Programi
+
+Svi likovi kreću s istog starta: A3 dužom stranom prema sebi, križ 10 cm od lijevog i 10 cm od donjeg ruba, robot gleda prema gore.
+
+#### Deveterokut
+
+Zapis: `FN ×9 [F50 R40]`.
+
+Ploča: gornji red Funkcija × 9. Donji red: Naprijed 50, Desno 40.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Trokut
+
+Ploča: gornji red Funkcija × 3. Donji red: Naprijed 150, Desno 120.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Desno 90.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Peterokut
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 120, Desno 72.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Šesterokut
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Osmerokut
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 60, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dvanaesterokut
+
+Ploča: gornji red Funkcija × 12. Donji red: Naprijed 50, Desno 30.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Okret: trokut 120, kvadrat 90, peterokut 72, šesterokut 60, osmerokut 45, deveterokut 40, dvanaesterokut 30. Ponavljanja ima koliko i stranica. Na kraju robot stoji na križu i gleda prema gore, kao na startu: okrenuo se za 360.
+
+### Pronađi pogrešku
+
+Sedmerokut su složili ovako: u gornjem redu Funkcija × 7, u donjem Naprijed 100, Desno 50. (Lik se nije zatvorio: 7 × 50 = 350, robot se okrenuo 10° premalo. Cilj je 20 mm od križa. Za sedmerokut nema okreta u cijelim brojevima: 360 ÷ 7 = 51,4…)
+
+Ploča: gornji red Funkcija × 7. Donji red: Naprijed 100, Desno 50.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Mnogokut s 10 ili s 18 stranica. Najprije ga složite u simulatoru i provjerite stane li na A3 s istog starta.
+
+(10 stranica: u gornjem redu Funkcija × 10, u donjem Naprijed 60, Desno 36, 185 × 194 mm, stane.)
+
+Ploča: gornji red Funkcija × 10. Donji red: Naprijed 60, Desno 36.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 stranica: u gornjem redu Funkcija × 18, u donjem Naprijed 40, Desno 20, 227 × 230 mm. Spušta se 95 mm ispod križa, do ruba lista ostaje 5 mm: s ovog starta ne stane. Podignite križ na 13 cm od donjeg ruba.)
+
+Ploča: gornji red Funkcija × 18. Donji red: Naprijed 40, Desno 20.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 2.2. Kut lika i okret: saće
+
+**Crtamo.** Saće od pet šesterokuta.
+
+### Ciljevi
+
+**Dijete zna.** Razlikuje okret robota i kut lika i zna da zajedno daju 180.
+
+**Novo.**
+- Okret robota i kut lika zajedno daju 180.
+- Lik legne tik uz susjedni ako start stavite u vrh susjednog.
+
+### Materijali
+
+Dva lista A3 po skupini, kutomjer, ravnalo, dva užeta, tablica „okret, kut lika, zbroj”.
+
+Žetoni:
+- Funkcija;
+- ponavljanja × 3, × 6;
+- Naprijed, Desno;
+- brojevi 50, 60, 100;
+- za „Pronađi pogrešku” i „Za one koji brže završe”: × 8, brojevi 45, 120.
+
+### Za ispis
+
+- [Tablica mnogokuta](/en-hr/book-3/table-polygons).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite gotovo saće: „Danas crtamo saće. Najprije ćemo proučiti Tomov program”.
+2. Tijelo, 3 min. Jedno dijete hoda po stranici trokuta na podu i u kutu se okreće. Drugo stavlja na pod dva užeta po stranicama tog kuta. Jesu li okret i kut lika isto?
+3. Predvidi, 7 min. Tom je htio trokut s kutovima od 60° i stavio je Desno 60. Što će robot nacrtati? Nacrtajte olovkom, oklada.
+4. Robot, 20 min. Tomov program. Mjeritelj kutomjerom mjeri kut na crtežu. Zatim saće na drugom listu: jedan program, pet startova. Ako ne stignu, svi crtaju tri ćelije u redu, a drugi red crtaju brži.
+5. Pokaži, 7 min. Ispunite tablicu za trokut, kvadrat, šesterokut i osmerokut iz 2.1. U bilježnicu: „Okret robota i kut lika zajedno daju 180”. Saće ide na izložbu.
+
+### Programi
+
+#### Tomov program
+
+Zapis: `FN ×3 [F100 R60]`. Start: A3 dužom stranom prema sebi, 10 cm od lijevog i 10 cm od donjeg ruba, robot gleda prema gore.
+
+Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ćelija saća
+
+Zapis: `FN ×6 [F50 R60]`. Robot crta ćeliju desno od križa i vraća se na križ. Ćelija ima dvije okomite stijenke, lijevu i desnu. Prvi start: A3 dužom stranom prema sebi, 8 cm od lijevog i 13 cm od donjeg ruba, robot gleda prema gore.
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 50, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Startovi ćelija, robot uvijek gleda prema gore:
+- prvi red, tri ćelije: sljedeći križ je na donjem kraju desne stijenke prethodne ćelije;
+- drugi red, dvije ćelije: križ je 50 mm točno ispod donjih vrhova prve i druge ćelije.
+
+Robota ne stavljamo na svježu crtu: dok se suši, Mjeritelj mjeri kut ćelije. Križ stavljamo odoka, razmak ili preklop od 1–2 mm između ćelija nije strašan.
+
+### Odgovor
+
+Tomu je ispala polovina šesterokuta: tri stranice, a između njih kutovi od 120°. Robot se okrenuo za 60, kut lika je 180 − 60 = 120. Za trokut s kutovima od 60 treba okret 120. Tablica: trokut 120 i 60, kvadrat 90 i 90, šesterokut 60 i 120, osmerokut 45 i 135. U svakom vrhu saća sastaju se tri kuta od 120°: 3 × 120 = 360, zato ćelije liježu bez razmaka.
+
+### Pronađi pogrešku
+
+Za ćeliju s kutovima od 120° stavili su okret 120: u gornjem redu Funkcija × 6, u donjem Naprijed 50, Desno 120. (Ispao je mali trokut, robot ga je obišao dvaput. Okret mora biti 180 − 120 = 60.)
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 50, Desno 120.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Kut lika je 135°. Koji okret treba i koji će lik ispasti? Provjerite na robotu. (Okret 45, osmerokut. U gornjem redu Funkcija × 8, u donjem Naprijed 60, Desno 45.)
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 60, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 2.3. Zvijezde
+
+**Crtamo.** Zvijezdu s 5 krakova i vlastitu s 10 ili 12 krakova. Zvijezde se izrežu i objese na prozor.
+
+### Ciljevi
+
+**Dijete zna.** Pronalazi okret zvijezde preko broja punih okreta.
+
+**Novo.**
+- Zvijezda je lik u kojem se robot okrene za nekoliko punih okreta.
+- Okret zvijezde = 360 × puni okreti ÷ kraci.
+
+### Materijali
+
+Dva lista A3 po skupini, kutomjer, škare.
+
+Žetoni:
+- Funkcija;
+- ponavljanja × 5, × 10, × 12;
+- Naprijed, Desno;
+- brojevi 100, 108, 144, 150;
+- za „Pronađi pogrešku”: broj 72.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite zvijezdu s 5 krakova na listu i s 8 krakova u simulatoru: „Danas crtamo zvijezde”.
+2. Tijelo, 3 min. Prstom u zraku nacrtajte peterokraku zvijezdu bez podizanja ruke. Koliko ste se puta okrenuli oko sebe?
+3. Predvidi, 7 min. Robot se u 5 kutova okrenuo za 2 puna okreta. Koliki je okret u svakom kutu? Oklada: što će robot nacrtati ako je u gornjem redu ploče Funkcija × 8, a u donjem Naprijed 150, Desno 135?
+4. Robot, 20 min. Okladu za zvijezdu s 8 krakova provjerite u simulatoru: vidjeli su je već u 0.3, a razred koji je prošao Knjigu 2 već ju je crtao. Na robotu zvijezda s 5 krakova. Dok robot vozi, Kontrolor broji pune okrete. Robot kreće s nosom udesno. Svaki put kad nos u okretu prođe taj smjer, prošao je jedan puni okret. Zadnji puni okret završava na cilju. Vlastiti zadatak: zvijezda s 10 krakova u 3 puna okreta ili s 12 krakova u 5 punih okreta. Okret skupina računa sama.
+5. Pokaži, 7 min. Kutomjerom izmjerite kut na vrhu kraka peterokrake zvijezde. U bilježnicu: „Okret zvijezde = 360 × puni okreti ÷ kraci”. Zvijezde izrežite ovdje ili kod kuće.
+
+### Programi
+
+Svaka zvijezda na svom listu A3 dužom stranom prema sebi. Start: 8 cm od lijevog i 10 cm od gornjeg ruba, robot gleda udesno.
+
+#### 5 krakova
+
+Zapis: `FN ×5 [F150 R144]`.
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 150, Desno 144.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 krakova, samo u simulatoru, za okladu
+
+Zapis: `FN ×8 [F150 R135]`.
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 150, Desno 135.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vlastita, 10 krakova
+
+Zapis: `FN ×10 [F150 R108]`.
+
+Ploča: gornji red Funkcija × 10. Donji red: Naprijed 150, Desno 108.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vlastita, 12 krakova
+
+Zapis: `FN ×12 [F100 R150]`.
+
+Ploča: gornji red Funkcija × 12. Donji red: Naprijed 100, Desno 150.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+5 krakova: 720 ÷ 5 = 144, dva puna okreta, zvijezda 150 × 143 mm. 8 krakova: 8 × 135 = 1080, tri puna okreta, 150 × 150 mm. 10 krakova: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 krakova: 360 × 5 ÷ 12 = 150, 100 × 100 mm. Kut na vrhu kraka peterokrake zvijezde je 180 − 144 = 36°.
+
+### Pronađi pogrešku
+
+Za peterokraku zvijezdu stavili su u gornji red Funkcija × 5, u donji Naprijed 150, Desno 72. (Ispao je peterokut: 5 × 72 = 360, jedan puni okret, a zvijezdi trebaju dva. Velik je 243 × 231 mm i s ovog starta izlazi preko donjeg ruba lista, zato ga gledamo u simulatoru.)
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 150, Desno 72.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Izračunajte kut na vrhu kraka zvijezda s 8, 10 i 12 krakova, a kod svoje zvijezde izmjerite ga kutomjerom. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## Aktivnost 2.4. Mobil jednog opsega
+
+**Crtamo.** Pet likova s opsegom 600 mm. Dvije skupine crtaju ih zajedno, izrežu ih i slože jedan mobil.
+
+### Ciljevi
+
+**Dijete zna.** Iz opsega pronalazi stranicu pravilnog mnogokuta.
+
+**Novo.**
+- Stranica = opseg ÷ broj stranica.
+- Uz isti opseg više mjesta unutra ima lik s više stranica.
+
+### Materijali
+
+List A3 po liku, tablica mobila iz dodatka, konac od 70 cm po skupini s dvije oznake na razmaku od 600 mm, škare, konci i štapić za mobil.
+
+Žetoni:
+- Funkcija;
+- ponavljanja × 4, × 5, × 6, × 10, × 12;
+- Naprijed, Desno;
+- brojevi 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- za „Za one koji brže završe”: broj 144.
+
+### Za ispis
+
+- [Tablica mobila](/en-hr/book-3/table-mobile).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite konac od 600 mm i gotov mobil ili njegovu sliku: „Svi likovi danas imaju isti obilazak, 600 mm”.
+2. Tijelo, 3 min. Jedan drži konac tako da se dvije oznake poklope. Ostali ga razvlače prstima: najprije u kvadrat, zatim u šesterokut.
+3. Predvidi, 7 min. Pronađite stranicu kvadrata, peterokuta, šesterokuta, deseterokuta i dvanaesterokuta s opsegom 600. Okret izračunajte kao u 2.1. Oklada: koji lik ima najviše mjesta unutra?
+4. Robot, 20 min. Jedan mobil na dvije skupine. Prva skupina crta kvadrat 150, peterokut 120 i šesterokut 100, druga deseterokut 60 i dvanaesterokut 50. Svaki lik na svom listu. Kvadrat crtaju iznova: u 2.1 imao je stranicu 100. Ostale likove koje je skupina već nacrtala u 2.1 uzimaju s tog lista: program i start su isti. Ako je broj skupina neparan, jedna skupina crta tri lika prve skupine i slaže mobil od tri. Mjeritelj polaže konac od oznake do oznake po crti svakog lika: je li dovoljan točno?
+5. Pokaži, 7 min. Listove dviju skupina na pod od kvadrata do dvanaesterokuta, usporedite odoka. U bilježnicu: „Stranica = opseg ÷ broj stranica”. Likove izrežite i složite mobil ovdje ili kod kuće.
+
+### Programi
+
+Start: A3 dužom stranom prema sebi, 10 cm od lijevog i 10 cm od donjeg ruba, robot gleda prema gore.
+
+#### Kvadrat
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 150, Desno 90.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Peterokut
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 120, Desno 72.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Šesterokut
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Deseterokut
+
+Ploča: gornji red Funkcija × 10. Donji red: Naprijed 60, Desno 36.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dvanaesterokut
+
+Ploča: gornji red Funkcija × 12. Donji red: Naprijed 50, Desno 30.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Stranice 150, 120, 100, 60, 50. Konac od 600 mm točno obilazi svaki lik. Najviše mjesta ima dvanaesterokut, najmanje kvadrat. Krug iste duljine primio bi još više.
+
+### Pronađi pogrešku
+
+Za šesterokut su uzeli stranicu peterokuta: u gornjem redu Funkcija × 6, u donjem Naprijed 120, Desno 60. (Lik se zatvorio, ali obilazak je 6 × 120 = 720 mm: konac od 600 mm kraći je za 120.)
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 120, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Šesti privjesak: peterokraka zvijezda kojoj je cijela crta 600 mm. Kolika je stranica? Start kao u 2.3. (600 ÷ 5 = 120. U gornjem redu Funkcija × 5, u donjem Naprijed 120, Desno 144. Zvijezda 120 × 114 mm.)
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 120, Desno 144.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

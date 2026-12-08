@@ -1,0 +1,412 @@
+---
+title: "Poglavlje 4. Pamćenje i aritmetika"
+description: "Knjiga 3. Aktivnosti 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/book-3.pdf)
+
+Zadatak poglavlja: puževi, spirale i četiri kvadrata sa zajedničkim kutom.
+
+Ovo poglavlje govori o pamćenju ploče. Svaka naredba pamti svoj zadnji broj, a aritmetika ga mijenja.
+
+## Aktivnost 4.1. Puž i tablica pamćenja
+
+**Crtamo.** Kvadratnog puža 18 × 19 cm.
+
+### Ciljevi
+
+**Dijete zna.** Upisuje u tablicu pamćenja što pamti svaka naredba nakon svakog para.
+
+**Novo.**
+- Aritmetika mijenja broj u pamćenju: Naprijed +10 dodaje 10 broju koji pamti Naprijed i vozi novi broj.
+- Ploča pamti broj i nakon kraja programa. Zato je prije novog programa isključujemo.
+
+### Materijali
+
+List A3 po skupini, olovka, ravnalo. Tablica pamćenja: list praćenja sa stupcima „par”, „što radi”, „Naprijed pamti”, „Desno pamti”, „što je nacrtano”. Kartica „što robot pamti”: što pamti svaka naredba nakon uključivanja.
+
+Žetoni:
+- Funkcija, ponavljanje × 18;
+- Naprijed (dva), Desno;
+- broj 10, aritmetika +10;
+- za vlastiti zadatak još brojevi 5 i 20;
+- za one koji brže završe još × 9 i +20.
+
+### Za ispis
+
+- [List praćenja](/en-hr/book-3/sheet-trace).
+- [Kartica „što robot pamti”](/en-hr/book-3/card-memory).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti. Učitelj pokazuje gotovog puža: „Danas crtamo ovo”.
+2. Tijelo, 3 min. „Kutija s brojem”: dijete drži kutiju s karticom 10. Učitelj kaže „dodaj 10”, još jednom, još jednom. Što je u kutiji?
+3. Predvidi, 7 min. Ispunite tablicu pamćenja za prvih pet poziva. Oklada: koliko je duga zadnja stranica?
+4. Robot, 20 min. Pokrenite, izmjerite prvu i zadnju stranicu i usporedite ih s tablicom. Prvih 10 i 20 mm voze u istom smjeru i stapaju se u jednu crtu od 30 mm. Vlastiti zadatak: promijenite broj u prvom paru (5 ili 20) i ponovno predvidite zadnju stranicu.
+5. Pokaži, 7 min. U bilježnicu: „Broj postavlja, aritmetika mijenja, žeton bez broja uzima zapamćeni broj”. Listovi na pod.
+
+### Program
+
+Start: križ u sredini lista, robot gleda udesno.
+
+Zapis: `F10 FN ×18 [F+10 R]`.
+
+Ploča: gornji red Naprijed 10, Funkcija × 18. Donji red: Naprijed +10, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Naprijed pamti 10, zatim 20, 30, 40 i tako do 190. Desno cijelo vrijeme pamti 90: aritmetika stoji samo uz Naprijed. Zadnja stranica je 190 mm, puž 180 × 190 mm. Prva stranica na listu je 30 mm: Naprijed 10 i prvi Naprijed +10 voze u istom smjeru, pa su se 10 i 20 stopili. Nakon programa Naprijed pamti 190. Ako ploču niste isključili, sljedeći program s Naprijed bez broja prijeći će 190, a ne 150. Vlastiti zadatak: s 5 zadnja stranica je 5 + 180 = 185 mm, puž 175 × 185 mm; s 20 zadnja stranica je 200 mm, puž 190 × 200 mm.
+
+### Pronađi pogrešku
+
+U funkciji su zaboravili +10: u donjem redu ploče Naprijed, Desno. (Puž ne raste, crtež 20 × 10 mm. Naprijed bez broja uzima 10 iz gornjeg reda, robot uvijek iznova obilazi kvadratić od 10 mm.)
+
+Ploča: gornji red Naprijed 10, Funkcija × 18. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+U gornjem redu ploče Naprijed 10, Funkcija × 9, u donjem Naprijed +20, Desno. Kolika će biti zadnja stranica? Po čemu se ovaj puž razlikuje od prvog? (10 + 9 × 20 = 190 mm, kao kod prvog. Zavoja je upola manje, crte su rjeđe. Crtež 190 × 170 mm, start je isti.)
+
+Ploča: gornji red Naprijed 10, Funkcija × 9. Donji red: Naprijed +20, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 4.2. Puževi i zvjezdana spirala
+
+**Crtamo.** Trokutastog puža i zvjezdanu spiralu.
+
+### Ciljevi
+
+**Dijete zna.** Gradi spiralu aritmetikom u funkciji i objašnjava kako redoslijed parova mijenja crtež.
+
+**Novo.**
+- Oblik puža određuje okret, a rast određuje aritmetika.
+- Redoslijed parova mijenja početak crteža i to kako je crtež zakrenut.
+
+### Materijali
+
+Dva lista A3 po skupini, tablica pamćenja. Računalo ili tablet sa simulatorom za zamijenjene parove.
+
+Žetoni:
+- Funkcija, ponavljanje × 18;
+- Naprijed (dva), Desno;
+- brojevi: 10, 120, 144; aritmetika +10;
+- za „Pronađi pogrešku” i za one koji brže završe još: × 12, brojevi 60, 72.
+
+### Za ispis
+
+- [List praćenja](/en-hr/book-3/sheet-trace).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Učitelj pokazuje obje spirale: „Danas crtamo ovo”.
+2. Tijelo, 3 min. Prođite puža po podu: 1 korak, okret, 2 koraka, okret, 3 koraka.
+3. Predvidi, 7 min. Trokutasti puž: koji okret treba trokutu? (120.) U funkciji su Desno 144, Naprijed +10: što će ispasti, zvijezda, spirala ili oboje? Oklada.
+4. Robot, 20 min. Trokutasti puž, zatim zvjezdana spirala. Vlastiti zadatak: u simulatoru zamijenite parove funkcije i pronađite što se promijenilo.
+5. Pokaži, 7 min. U bilježnicu: „Okret daje oblik, aritmetika daje rast”. Listovi na pod.
+
+### Programi
+
+Start: križ u sredini lista, robot gleda udesno.
+
+#### Trokutasti puž
+
+Zapis: `F10 FN ×18 [F+10 R120]`.
+
+Ploča: gornji red Naprijed 10, Funkcija × 18. Donji red: Naprijed +10, Desno 120.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zvjezdana spirala
+
+Zapis: `F10 FN ×18 [R144 F+10]`.
+
+Ploča: gornji red Naprijed 10, Funkcija × 18. Donji red: Desno 144, Naprijed +10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zamijenjeni parovi, samo u simulatoru
+
+Zapis: `F10 FN ×18 [F+10 R144]`.
+
+Ploča: gornji red Naprijed 10, Funkcija × 18. Donji red: Naprijed +10, Desno 144.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Trokutasti puž 185 × 165 mm, zadnja stranica 190. Zvjezdana spirala 160 × 181 mm: zvijezda kojoj je svaki krak 10 mm dulji od prošlog. Zamijenjeni parovi: prva dva kraka, 10 i 20, stopila su se u jedan krak od 30 mm. Dalje su kraci isti, 30, 40 i tako do 190, samo je zvijezda zakrenuta. Crtež 170 × 181 mm.
+
+### Pronađi pogrešku
+
+U trokutastom pužu stavili su Desno 60: trokut ima kut 60. (Ispao je šesterokutni puž 340 × 320 mm, koji ne stane na A3. Okret robota i kut lika zajedno daju 180, kao u 2.2. Gledajte u simulatoru.)
+
+Ploča: gornji red Naprijed 10, Funkcija × 18. Donji red: Naprijed +10, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Peterokutni puž: u gornjem redu ploče Funkcija × 12, u donjem Naprijed +10, Desno 72. (194 × 163 mm, zadnja stranica 130.)
+
+Ploča: gornji red Naprijed 10, Funkcija × 12. Donji red: Naprijed +10, Desno 72.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 4.3. Dodavati ili udvostručivati
+
+**Crtamo.** Dvije spirale, „+50” i „*2”, i tablicu rasta.
+
+### Ciljevi
+
+**Dijete zna.** Uspoređuje rast po dva pravila.
+
+**Novo.**
+- Zbrajanje raste jednoliko, a udvostručivanje najprije sporo, zatim ga prestigne.
+- Ploča računa do 5000. Ako je rezultat veći, polje treperi crveno, a broj ostaje isti.
+
+### Materijali
+
+Dva lista A2 po skupini, list „Tablica dvaju pravila” za 10 koraka. Nemate A2: zalijepite dva lista A3 dužim stranama.
+
+Žetoni:
+- Funkcija, ponavljanje × 6;
+- Naprijed (dva), Desno;
+- broj 5; aritmetika +50, *2;
+- za „Pronađi pogrešku” još +2.
+
+### Za ispis
+
+- [Tablica dvaju pravila](/en-hr/book-3/table-two-rules).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Učitelj pokazuje obje spirale: „Danas crtamo ovo”.
+2. Tijelo, 3 min. Dva reda djece, prvi u svakom redu napravi 1 korak. U prvom redu svaki sljedeći napravi 1 korak više, a u drugom dvostruko više. Tko će prvi doći do zida?
+3. Predvidi, 7 min. Tablica za 10 koraka za „+50” i „*2”, obje počinju s 5. Oklada: u kojem će koraku duljina biti veća od kraće stranice A2 (420 mm)?
+4. Robot, 20 min. Svaki program na svom listu A2, list kraćom stranom prema sebi, start označite prije pokretanja. Vlastiti zadatak: nastavite „*2” u tablici dok broj ne bude veći od 5000. Što će ploča napraviti u tom koraku?
+5. Pokaži, 7 min. U bilježnicu: „Zbrajanje raste jednoliko, a udvostručivanje kasnije prestigne svako zbrajanje”. Listovi na pod.
+
+### Programi
+
+Start je isti na oba lista: križ 15 cm od lijevog i 15 cm od gornjeg ruba, robot gleda udesno.
+
+#### Udvostručivanje
+
+Zapis: `F5 FN ×6 [F*2 R]`.
+
+Ploča: gornji red Naprijed 5, Funkcija × 6. Donji red: Naprijed *2, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zbrajanje
+
+Zapis: `F5 FN ×6 [F+50 R]`.
+
+Ploča: gornji red Naprijed 5, Funkcija × 6. Donji red: Naprijed +50, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+| Korak | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Veće od 420 mm: udvostručivanje u 7. koraku, zbrajanje u 9. Na robotu je 6 koraka: udvostručivanje 160 × 320 mm, zbrajanje 255 × 305 mm. U 10. koraku ispada 5120: ploča će zatreperiti crveno i ostaviti 2560.
+
+### Pronađi pogrešku
+
+Kod udvostručivanja uzeli su Naprijed +2 umjesto Naprijed *2. (Ispao je sićušni puž 16 × 17 mm: +2 dodaje 2, a *2 udvostručuje.)
+
+Ploča: gornji red Naprijed 5, Funkcija × 6. Donji red: Naprijed +2, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Nastavite „+50” u tablici dok broj ne bude veći od 1000. U kojem koraku? (U 20.: 5 + 20 × 50 = 1005.)
+
+## Aktivnost 4.4. Ugniježđeni kvadrati
+
+**Crtamo.** Četiri kvadrata sa zajedničkim kutom, 17, 19, 21 i 23 cm.
+
+### Ciljevi
+
+**Dijete zna.** Koristi pamćenje između pritisaka na ▶ kao brojač.
+
+**Novo.**
+- Pamćenje ostaje između pritisaka na ▶: svaki pritisak počinje od onoga što je ploča zapamtila prošli put.
+- Danas se ploča isključuje jednom, na početku. Između pritisaka se ne isključuje i robota se ne dira.
+
+### Materijali
+
+List A3 po skupini, kartica s brojem 150 za zagrijavanje.
+
+Žetoni:
+- Funkcija, ponavljanje × 3;
+- Naprijed (dva), Desno (dva);
+- aritmetika +20;
+- za one koji brže završe još −20.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Učitelj pokazuje četiri kvadrata sa zajedničkim kutom: „Danas crtamo ovo”.
+2. Tijelo, 3 min. „Brojač”: dijete drži karticu 150. Na svaki pljesak dodaje 20 i kaže broj.
+3. Predvidi, 7 min. Nakon uključivanja Naprijed pamti 150. Kolika je stranica prvog kvadrata? Drugog, četvrtog? Oklada.
+4. Robot, 20 min. Isključite i uključite ploču. Pritisnite ▶ četiri puta zaredom, ploču ne isključujte, robota ne dirajte. Izmjerite stranice. Vlastiti zadatak: stranica desetog kvadrata na papiru.
+5. Pokaži, 7 min. U bilježnicu: „Stranica n-tog kvadrata = 150 + 20 × n”. Listovi na pod.
+
+### Program
+
+Start: križ uz donji lijevi kut lista, 4 cm od rubova, robot gleda prema gore. Pritisnite ▶ četiri puta.
+
+Zapis: `F+20 R FN ×3 [F R]`.
+
+Slike pokazuju prvi pritisak. Sljedeće pritiske napravite tipkom ▶ u simulatoru.
+
+Ploča: gornji red Naprijed +20, Desno, Funkcija × 3. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+170, 190, 210, 230 mm, crtež 230 × 230 mm. Nakon svakog kvadrata robot stoji na startu i gleda prema gore, zato sljedeći kvadrat polazi od istog kuta. Deseti kvadrat: 150 + 20 × 10 = 350 mm.
+
+### Pronađi pogrešku
+
+Operater je isključivao ploču između pritisaka. (Sva četiri kvadrata imaju po 170 i leže jedan na drugom: nakon uključivanja Naprijed opet pamti 150.)
+
+### Za one koji brže završe
+
+Novi program: najprije isključite i uključite ploču. U gornjem redu ploče Naprijed −20 umjesto Naprijed +20, ▶ četiri puta. Kakvi će biti kvadrati? (130, 110, 90, 70: svaki sljedeći kvadrat je manji. Ploču niste isključili? Tada Naprijed pamti 230, a kvadrati će biti 210, 190, 170, 150.)
+
+Slike pokazuju prvi pritisak.
+
+Ploča: gornji red Naprijed −20, Desno, Funkcija × 3. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

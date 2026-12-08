@@ -1,0 +1,25 @@
+---
+title: "Tablica ploča, zapis, Logo, Python"
+description: "Knjiga 3, radni list 15, aktivnost 7.4."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/table-languages.pdf)
+
+Aktivnost 7.4. Logo i Python: iste naredbe kao tekst.
+
+| Ploča | Zapis | Logo | Python turtle |
+|---|---|---|---|
+| Naprijed 100 | `F100` | `fd 100` | `forward(100)` |
+| Natrag 50 | `B50` | `bk 50` | `back(50)` |
+| Lijevo 90 | `L90` | `lt 90` | `left(90)` |
+| Desno 90 | `R90` | `rt 90` | `right(90)` |
+| Pauza | `W` | `wait 60` | `time.sleep(1)`, `import time` na početku programa |
+| Nasumično kretanje | `?` | nema jedne naredbe | nema jedne naredbe |
+| naredba bez broja | slovo bez broja: `F` | vrijednost iz varijable | vrijednost iz varijable |
+| Funkcija × 4, u donjem redu ploče Naprijed 100, Desno | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, unutra `forward(100)` i `right(90)` |
+| Naprijed +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, zatim `forward(a)` |
+| Naprijed \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, zatim `forward(a)` |
+
+Program u Pythonu počinje retkom `from turtle import *`.

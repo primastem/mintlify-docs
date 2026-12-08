@@ -1,0 +1,75 @@
+---
+title: "Rješenja provjere 2"
+description: "Knjiga 3, rješenja za učitelja."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/test-2-key.pdf)
+
+Za učitelja. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
+
+### Zadatak 1
+
+Naprijed pamti 50, 70, 140, 140, 140, 150.
+
+Ploča: gornji red Naprijed 50, Naprijed +20, Naprijed *2, Lijevo, Naprijed, Naprijed +10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 2
+
+Nakon svakog koraka „\*2” daje 20, 40, 80, 160, 320, a „+50” daje 60, 110, 160, 210, 260. Na 4. koraku „\*2” je još iza (160 prema 210), na 5. je ispred (320 prema 260). „\*2” prestiže „+50” na 5. koraku.
+
+### Zadatak 3
+
+Duljine na pola, kutovi isti: `L30 F50 L120 F`. Posljednji Naprijed bez broja ponovit će 50.
+
+Ploča: gornji red Lijevo 30, Naprijed 50, Lijevo 120, Naprijed.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Zadatak 4
+
+U Logu: `repeat 5 [fd 100 rt 72]`.
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 100, Desno 72.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Kako ocijeniti
+
+Svaki zadatak ocijenite prema tri razine, kao u tablici „Dijete zna” na stranici [Dodatak. Karta tečaja i materijali](/en-hr/book-3/appendix):
+
+- **samostalno**: točno riješeno bez natuknice;
+- **uz natuknicu**: točno riješeno nakon jednog pitanja učitelja;
+- **uz pomoć**: riješeno zajedno s učiteljem.
+
+Priznajte i drugačiji program ako je točan. Provjerite ga u simulatoru.

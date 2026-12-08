@@ -1,0 +1,341 @@
+---
+title: "Poglavlje 3. Krugovi i lukovi"
+description: "Knjiga 3. Aktivnosti 3.1–3.3."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/book-3.pdf)
+
+Zadatak poglavlja: dva kruga, duga od tri luka, list i vjetrenjača.
+
+## Aktivnost 3.1. Krug od malih koraka
+
+**Crtamo.** Dva kruga s istog križa: veliki i manji.
+
+### Ciljevi
+
+**Dijete zna.** Crta krug kao mnogokut s malim stranicama i uspoređuje opseg kruga s promjerom.
+
+**Novo.**
+- Robot vozi samo ravno, a krug nastaje od mnogo kratkih stranica.
+- Opseg kruga malo je veći od tri promjera.
+
+### Materijali
+
+List A2 po skupini, ravnalo.
+
+Žetoni:
+- Funkcija, ponavljanja × 18, × 36;
+- Naprijed, Desno;
+- brojevi 10, 20, 30, 50;
+- za one koji brže završe: × 72, brojevi 5, 15.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite gotov krug: „Robot vozi samo ravno. Danas će nacrtati krug”.
+2. Tijelo, 3 min. Prođite krug sitnim koracima i nakon svakog koraka se malo okrenite. Koliko koraka treba do starta?
+3. Predvidi, 7 min. Mnogokut s 36 stranica: koji okret? Stranica je 30, dakle opseg kruga je 36 × 30 = 1080 mm. Oklada: koliki će biti promjer?
+4. Robot, 20 min. Veliki krug, Mjeritelj mjeri promjer. Zatim manji krug s istog križa. Vlastiti zadatak: izračunajte opseg manjeg kruga prije pokretanja.
+5. Pokaži, 7 min. Opseg svakog kruga podijelite s njegovim promjerom. U bilježnicu: „Opseg kruga malo je veći od tri promjera”. Učitelju: djeca će taj broj upoznati u višim razredima kao π, riječ π ovdje ne uvodimo.
+
+### Programi
+
+Start: A2 dužom stranom prema sebi, križ 10 cm od lijevog i 19 cm od donjeg ruba, robot gleda prema gore.
+
+Oba kruga idu udesno od križa. Veliki krug diže se 186 mm iznad križa i spušta 156 mm ispod njega. Drugi krug crtajte kad se crta prvog osuši.
+
+#### Veliki krug
+
+Zapis: `FN ×36 [F30 R10]`.
+
+Ploča: gornji red Funkcija × 36. Donji red: Naprijed 30, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n010&s=l1047402&r=129-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Manji krug
+
+Start je isti.
+
+Zapis: `FN ×18 [F50 R20]`.
+
+Ploča: gornji red Funkcija × 18. Donji red: Naprijed 50, Desno 20.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n050,crig.n020&s=l1047402&r=158-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Okret 360 ÷ 36 = 10. Veliki krug ima promjer 343 mm i opseg 1080: 1080 ÷ 343 ≈ 3,1. Manji krug ima promjer 284–288 mm, ovisno o tome kako prislonite ravnalo, a opseg 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+
+### Pronađi pogrešku
+
+Za veliki krug u gornji red stavili su Funkcija × 36, a u donji Naprijed 30, Desno 20. Što je ispalo? (36 × 20 = 720: robot je dva puta obišao manji krug, 170 × 173 mm.)
+
+Ploča: gornji red Funkcija × 36. Donji red: Naprijed 30, Desno 20.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n020&s=l1047402&r=215-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Krug od 72 koraka: u gornjem redu Funkcija × 72, u donjem Naprijed 15, Desno 5. Je li veći od velikog kruga, manji ili isti? Provjerite u simulatoru ili na poleđini lista. (Isti: 72 × 15 = 1080, promjer 344 mm. Koraci su sitniji, zato je krug glađi.)
+
+Ploča: gornji red Funkcija × 72. Donji red: Naprijed 15, Desno 5.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r072&fn=cfor.n015,crig.n005&s=l1047402&r=128-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 3.2. Lukovi i duga
+
+**Crtamo.** Dugu od tri luka sa zajedničkim središtem na listu A2.
+
+### Ciljevi
+
+**Dijete zna.** Brojem ponavljanja dobiva luk koji je željeni dio kruga.
+
+**Novo.**
+- Luk je dio ponavljanja kruga: pola ponavljanja daje polukrug.
+
+### Materijali
+
+List A2 po skupini, ravnalo, bojice.
+
+Žetoni:
+- Funkcija, ponavljanje × 18;
+- Naprijed, Desno (dva);
+- brojevi 5, 10, 20, 30, 40;
+- za one koji brže završe: broj 15.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite gotovu dugu: „Danas crtamo dugu od tri luka”.
+2. Tijelo, 3 min. Prođite pola kruga sitnim koracima. Kamo gledate na kraju?
+3. Predvidi, 7 min. Cijeli krug je 36 ponavljanja. Koliko ponavljanja treba za pola? Za četvrtinu? Za koliko će se stupnjeva robot okrenuti? Oklada: koliko će širok biti srednji luk? Natuknica: promjer velikog kruga iz 3.1.
+4. Robot, 20 min. Srednji luk, zatim mali i veliki. Prije svakog luka Mjeritelj stavlja križ prema oznakama na listu.
+5. Pokaži, 7 min. U bilježnicu: „Pola kruga je pola ponavljanja i okret za 180°”. Obojite dugu i stavite je na izložbu.
+
+### Programi
+
+Oznake na listu: A2 dužom stranom prema sebi, crta olovkom 8 cm od donjeg ruba, a na njoj oznaka središta na sredini lista. Križevi svih lukova stoje na toj crti lijevo od središta. Između susjednih lukova je 57 mm.
+
+#### Srednji luk
+
+Start: križ 172 mm lijevo od središta, robot gleda prema gore.
+
+Zapis: `R5 FN ×18 [F30 R10]`.
+
+Ploča: gornji red Desno 5, Funkcija × 18. Donji red: Naprijed 30, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=128-386-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Mali luk
+
+Gornji red kao kod srednjeg luka. Start: križ 115 mm lijevo od središta, robot gleda prema gore.
+
+Ploča: gornji red Desno 5, Funkcija × 18. Donji red: Naprijed 20, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Veliki luk
+
+Gornji red kao kod srednjeg luka. Start: križ 230 mm lijevo od središta, robot gleda prema gore.
+
+Ploča: gornji red Desno 5, Funkcija × 18. Donji red: Naprijed 40, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Pola kruga je 18 ponavljanja, okret 18 × 10 = 180. Četvrtina je 9 ponavljanja, 90. Lukovi su široki 229, 344 i 459 mm, a visoki 115, 172 i 229 mm. Veliki luk ne bi stao na A3 (420 mm), zato je duga na A2. Desno 5 na početku stavlja oba kraja luka na istu crtu. Nakon luka robot gleda gotovo prema dolje.
+
+### Pronađi pogrešku
+
+Srednji luk složili su bez Desno 5: u gornjem redu Funkcija × 18, u donjem Naprijed 30, Desno 10. Što je ispalo? (Desni kraj luka ispao je 30 mm više od lijevog, luk je legao koso.)
+
+Ploča: gornji red Funkcija × 18. Donji red: Naprijed 30, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Četvrti luk unutar duge, sa stranicom 15. Gdje staviti križ? U gornjem redu Desno 5, Funkcija × 18, u donjem Naprijed 15, Desno 10. (Luk je širok 172 mm, križ je 86 mm lijevo od središta.)
+
+Ploča: gornji red Desno 5, Funkcija × 18. Donji red: Naprijed 15, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 3.3. List i vjetrenjača od lukova
+
+**Crtamo.** List u 2 pritiska na ▶ i vjetrenjaču od 8 lukova u 8 pritisaka.
+
+### Ciljevi
+
+**Dijete zna.** Koristi novi pritisak na ▶ kao ponavljanje cijelog programa.
+
+**Novo.**
+- ▶ još jednom je ponavljanje koje radi Operater: robot crta isti program s mjesta na kojem stoji.
+- Između pritisaka za isti program ploča se ne isključuje i robota se ne dira.
+
+### Materijali
+
+List A3 po skupini, za one koji brže završe još jedan.
+
+Žetoni:
+- Funkcija, ponavljanje × 9;
+- Naprijed, Desno (dva);
+- brojevi 10, 20, 90, 135;
+- za one koji brže završe: broj 180.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Pokažite gotovu vjetrenjaču: „Danas jedan crtež u osam pritisaka”.
+2. Tijelo, 3 min. Prođite luk od četvrtine kruga, na vrhu se okrenite i prođite luk natrag.
+3. Predvidi, 7 min. Jedan pritisak: luk od 90° i okret za 90. Za koliko se robot okrenuo u jednom pritisku? U dva? Nacrtajte list olovkom. Oklada: u koliko će se pritisaka zatvoriti vjetrenjača koja na kraju ima Desno 135?
+4. Robot, 20 min. List: ▶ dva puta. Zatim vjetrenjača: ▶ osam puta. Skupina pritišće ▶ redom, u skupini od četvero svatko dva puta. Pritisnite kad je robot završio i ploča odsvirala melodiju. Ako skupine ne stignu, vjetrenjaču crtaju samo oni koji brže završe, a ostali crtaju list.
+5. Pokaži, 7 min. U bilježnicu: „▶ još jednom je ponavljanje koje radim sam”. Vjetrenjače idu na izložbu.
+
+### Programi
+
+Oba crteža su na istom listu A3, dužom stranom prema sebi. Prije vjetrenjače isključite i uključite ploču, kao prije svakog novog programa. U simulatoru pritisnite ▶ isto toliko puta.
+
+#### List
+
+Start: 6 cm od lijevog i 5 cm od donjeg ruba, robot gleda prema gore. ▶ dva puta.
+
+Zapis: `FN ×9 R90 [F20 R10]`.
+
+Ploča: gornji red Funkcija × 9, Desno 90. Donji red: Naprijed 20, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vjetrenjača
+
+Donji red kao kod lista. Start: 26 cm od lijevog i 5 cm od donjeg ruba, robot gleda prema gore. ▶ osam puta.
+
+Zapis: `FN ×9 R135 [F20 R10]`.
+
+Ploča: gornji red Funkcija × 9, Desno 135. Donji red: Naprijed 20, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+U jednom pritisku robot se okrene za 90 + 90 = 180, u dva za 360: list se zatvorio, 104 × 124 mm. Kod vjetrenjače u jednom pritisku 90 + 135 = 225. 8 × 225 = 1800, to je pet punih okreta: vjetrenjača se zatvorila u osmom pritisku, 168 × 168 mm.
+
+### Pronađi pogrešku
+
+Vjetrenjaču su pokrenuli osam puta, a na kraju gornjeg reda ostalo je Desno 90. (To je program lista: svih osam pritisaka crta isti list preko prvog.)
+
+### Za one koji brže završe
+
+Koji okret staviti na kraj umjesto 135 da se lik zatvori u 4 pritiska? Natuknica: 4 × (90 + okret) djeljivo je s 360. Start na sredini novog lista A3, 3 cm od donjeg ruba. (Desno 180: 4 × 270 = 1080, tri puna okreta. Ispada zvijezda od četiri luka, 229 × 229 mm, koja se diže 229 mm iznad križa. U gornjem redu Funkcija × 9, Desno 180, u donjem Naprijed 20, Desno 10. I uz Desno 90 zbroj je djeljiv, ali to je list, a on se zatvorio već u drugom pritisku. Desno 360 daje krug 229 × 229 mm, koji ide niže i desno od križa i s tog starta ne stane: gledamo ga u simulatoru.)
+
+Ploča: gornji red Funkcija × 9, Desno 180. Donji red: Naprijed 20, Desno 10.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

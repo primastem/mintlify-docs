@@ -1,0 +1,248 @@
+---
+title: "Poglavlje 1. Stupnjevi"
+description: "Knjiga 3. Aktivnosti 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/book-3.pdf)
+
+Zadatak poglavlja: brojčanik od 12 zraka i lepeza od 7 zraka.
+
+Tko je prošao Knjigu 2, zna 90, 180, 45 i 360 kao imena okreta. Sada saznajemo što su ti brojevi.
+
+## Aktivnost 1.1. Stupanj: jež-brojčanik
+
+**Crtamo.** Brojčanik od 12 zraka, uz zrake su upisani sati od 1 do 12.
+
+### Ciljevi
+
+**Dijete zna.** Pronalazi okret koji dijeli puni okret na n jednakih dijelova.
+
+**Novo.**
+- 1° je 1/360 punog okreta.
+- Okret za n zraka = 360 ÷ n.
+
+### Materijali
+
+List A3 po skupini.
+
+Žetoni:
+- Funkcija, ponavljanja × 5, × 6, × 8, × 10, × 12;
+- Naprijed, Natrag, Desno;
+- brojevi 30, 36, 40, 60, 72, 100 (dva).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listove na stol, križ starta u sredini. Pokažite gotov brojčanik.
+2. Tijelo, 3 min. Okrenite se za četvrtinu, za pola okreta, za puni okret. Koliko je to „sati” na brojčaniku?
+3. Predvidi, 7 min. Puni okret je 360°. Koliko stupnjeva ima jedan sat? A četvrtina? Oklada: koliko će zraka program nacrtati?
+4. Robot, 20 min. Brojčanik. Označite zrake: prva zraka prema gore je 12. Vlastiti zadatak na poleđini: jež od 10 ili od 5 zraka. Koji broj staviti u par s Desno? Zapišite račun.
+5. Pokaži, 7 min. U bilježnicu: „Okret za n zraka = 360 ÷ n”. Brojčanici na pod.
+
+### Programi
+
+#### Brojčanik
+
+Start: sredina lista, robot gleda prema gore.
+
+Zapis: `FN ×12 [F100 B100 R30]`.
+
+Ploča: gornji red Funkcija × 12. Donji red: Naprijed 100, Natrag 100, Desno 30.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vlastiti zadatak, 10 zraka
+
+Start kao kod brojčanika.
+
+Zapis: `FN ×10 [F100 B100 R36]`.
+
+Ploča: gornji red Funkcija × 10. Donji red: Naprijed 100, Natrag 100, Desno 36.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vlastiti zadatak, 5 zraka
+
+Start kao kod brojčanika.
+
+Zapis: `FN ×5 [F100 B100 R72]`.
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 100, Natrag 100, Desno 72.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+12 zraka od po 100 mm, crtež 200 × 200. Jedan sat je 360 ÷ 12 = 30°, četvrtina 90° = 3 sata. 10 zraka: 360 ÷ 10 = 36, Desno 36, Funkcija × 10. 5 zraka: 360 ÷ 5 = 72, Desno 72, Funkcija × 5.
+
+### Pronađi pogrešku
+
+Za 8 zraka stavili su Desno 40 i Funkcija × 8. Što je ispalo? (8 × 40 = 320, do punog okreta nedostaje 40°. Jedan razmak između zraka dvostruko je širi od ostalih.)
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 40.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Pahuljica od 6 zraka, grančice na zrakama docrtajte rukom. (360 ÷ 6 = 60.)
+
+Zapis: `FN ×6 [F100 B100 R60]`.
+
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Natrag 100, Desno 60.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 1.2. Kutomjer i lepeza
+
+**Crtamo.** Lepezu od 7 zraka. Kod kuće se list može presaviti kao harmonika po zrakama.
+
+### Ciljevi
+
+**Dijete zna.** Kutomjerom mjeri kut koji je robot nacrtao i zbraja susjedne kutove.
+
+**Novo.**
+- Kutomjer: središte na vrh kuta, nulu na prvu zraku.
+- Kutovi se zbrajaju: 30 + 30 + 30 = 90. Ispruženi kut je 180°.
+
+### Materijali
+
+List A4 i list A3 po skupini, kutomjer i ravnalo po paru djece.
+
+Žetoni:
+- Funkcija, ponavljanja × 5, × 6, × 7;
+- Naprijed (2), Natrag, Lijevo, Desno;
+- brojevi 30, 45, 50, 90, 100, 150;
+- za vlastiti kut brojevi 20, 40, 60, 120, 135.
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listove na stol. Pokažite gotovu lepezu.
+2. Tijelo, 3 min. Ruke kao kazaljke: šiljasti kut, pravi, tupi, ispruženi.
+3. Predvidi, 7 min. Kako prisloniti kutomjer. Oklada: koliki je kut između prve i zadnje zrake lepeze?
+4. Robot, 20 min. Kut na A4, izmjerite ga kutomjerom. Vlastiti zadatak: zamijenite 50 s 20, 40, 60, 120 ili 135, a kut mjeri susjedna skupina. Zatim lepeza na A3, izmjerite kut između susjednih zraka.
+5. Pokaži, 7 min. U bilježnicu: „Šiljasti je manji od 90, pravi je 90, tupi je veći od 90 i manji od 180”. Uz svaku zraku lepeze napišite koliko je stupnjeva od lijeve zrake.
+
+### Programi
+
+#### Kut
+
+Start: na sredini lista, 10 cm od donjeg ruba, robot gleda prema gore.
+
+Zapis: `F150 B R50 F100`.
+
+Ploča: gornji red Naprijed 150, Natrag, Desno 50, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Lepeza
+
+Start: sredina dužeg ruba lista, 5 cm od ruba, robot gleda prema gore.
+
+Zapis: `L90 FN ×7 [F150 B R30]`.
+
+Ploča: gornji red Lijevo 90, Funkcija × 7. Donji red: Naprijed 150, Natrag, Desno 30.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Između zraka je 50°. Robot se po prvoj zraci vratio u vrh, zato je njegov okret jednak kutu između zraka. Razliku do 2° smatramo podudaranjem: kutomjer i robot nisu točni. Lepeza: zrake su na 0, 30, 60, 90, 120, 150, 180 od lijeve, crtež 300 × 150 mm. Između prve i zadnje zrake je 6 × 30 = 180°.
+
+### Pronađi pogrešku
+
+U lepezi su stavili Funkcija × 6. Što je ispalo? (Nema zadnje zrake, one udesno. Od prve do zadnje zrake je 150°, a ne 180.)
+
+Ploča: gornji red Lijevo 90, Funkcija × 6. Donji red: Naprijed 150, Natrag, Desno 30.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Lepeza sa zrakama svakih 45°. Koliko će biti zraka? (5: na 0, 45, 90, 135, 180.)
+
+Ploča: gornji red Lijevo 90, Funkcija × 5. Donji red: Naprijed 150, Natrag, Desno 45.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

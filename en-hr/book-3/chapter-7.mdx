@@ -1,0 +1,355 @@
+---
+title: "Poglavlje 7. Projekti"
+description: "Knjiga 3. Aktivnosti 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/book-3.pdf)
+
+Zadatak poglavlja: kuća i ulica razreda, zalijepljena kocka, plakat od slova i stranica u bilježnici.
+
+Flomaster se ne podiže: između pokretanja robota prenose rukama držeći ga za kućište. Svaki projekt počinje planom na papiru: svaki dio ima start, strelicu i broj pokretanja. Plan zapisuju na listu [List plana projekta](/en-hr/book-3/sheet-plan).
+
+## Aktivnost 7.1. Grad od kućica
+
+**Crtamo.** Kuću na listu A3. Listovi razreda u redu na podu, to je ulica.
+
+### Ciljevi
+
+**Dijete zna.** Mijenja veličinu cijelog crteža jednim brojem u prvom paru.
+
+**Novo.**
+- Veličinu kuće određuje jedan broj: žetoni bez broja ponavljaju brojeve iz istog programa.
+- Start pod 30° prema predlošku.
+
+### Materijali
+
+List A3 za kuću, predložak starta 30° (kutić sa strelicom), list s mrežom 1 cm.
+
+Žetoni:
+- Funkcija, ponavljanje × 3;
+- Naprijed (četiri), Lijevo, Desno (dva);
+- brojevi 100, 120;
+- za drugu kuću 150, 90, 60 ili 50.
+
+### Za ispis
+
+- [Predložak starta 30°](/en-hr/book-3/template-start-30).
+- [List s mrežom 1 cm s okvirom](/en-hr/book-3/sheet-blank-1cm).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti. Učitelj pokazuje gotovu kuću: „Danas crtamo ovo”. Plan ulice na školskoj ploči: koja skupina crta drugu kuću i koje veličine.
+2. Tijelo, 3 min. Dijete-robot prolazi krov po podu: korak, okret za trećinu okreta, korak, još trećina, korak. Gdje stoji i kamo gleda?
+3. Predvidi, 7 min. Programer čita program naglas. Koji par određuje veličinu kuće? Oklada: hoće li se Desno bez broja u četvrtom paru okrenuti za 90 ili za 120? Kuću nacrtajte olovkom na listu s mrežom.
+4. Robot, 20 min. List A3 uspravno, križ 20 cm od gornjeg ruba i 7 cm od lijevog. Kutić predloška stavljaju na križ, robot gleda prema njegovoj strelici. Crtaju kuću 100. Vlastiti zadatak: druga kuća druge veličine na novom listu, mijenja se samo prvi par.
+5. Pokaži, 7 min. Listovi u redu na podu: ulica. U bilježnicu: „Jedan broj u prvom paru mijenja cijelu kuću”.
+
+### Programi
+
+Start: gornji lijevi kut zidova, robot gleda prema gore i 30° udesno.
+
+#### Kuća 100
+
+Zapis: `F100 R120 F R F FN ×3 [L F]`.
+
+Robot crta lijevu stranu krova, desnu stranu krova, donji rub krova, zatim zidove.
+
+Ploča: gornji red Naprijed 100, Desno 120, Naprijed, Desno, Naprijed, Funkcija × 3. Donji red: Lijevo, Naprijed.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kuća 150
+
+U prvom paru Naprijed 150.
+
+Ploča: gornji red Naprijed 150, Desno 120, Naprijed, Desno, Naprijed, Funkcija × 3. Donji red: Lijevo, Naprijed.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Odgovor
+
+Naprijed bez broja ponavlja broj iz prvog para, Desno bez broja ponavlja 120 iz drugog. Zato nakon desne strane krova robot vozi točno po donjem rubu krova. Žetona Lijevo prije funkcije u programu nema, zato se okreće za četvrtinu. Kuća 100 zauzima 100 × 187 mm, kuća 150 zauzima 150 × 280 mm, kuća 90 zauzima 90 × 168, kuća 60 zauzima 60 × 112, kuća 50 zauzima 50 × 93. Robot završava u gornjem desnom kutu zidova i gleda prema gore.
+
+### Pronađi pogrešku
+
+U četvrti par stavili su Desno 90 umjesto Desno bez broja. (Donji rub krova otišao je ukoso, zidovi su legli krivo, crtež 150 × 223 mm umjesto 100 × 187.)
+
+Ploča: gornji red Naprijed 100, Desno 120, Naprijed, Desno 90, Naprijed, Funkcija × 3. Donji red: Lijevo, Naprijed.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Koliko dužina robot crta u kući i koliko njih uzima duljinu iz pamćenja? (Šest dužina: tri u krovu, tri u zidovima. Broj stoji samo u prvoj, ostalih pet ga ponavlja.)
+
+## Aktivnost 7.2. Mreža kocke
+
+**Crtamo.** Mrežu kocke na listu A2. Od nje lijepimo kocku s bridom 10 cm.
+
+### Ciljevi
+
+**Dijete zna.** Sastavlja plan startova: jedan program, nekoliko pokretanja s različitih mjesta.
+
+**Novo.**
+- Plan startova: svako pokretanje ima svoj križ, strelicu i broj.
+
+### Materijali
+
+List papira A2 po skupini, list s mrežom 1 cm, škare, ljepljiva traka.
+
+Žetoni:
+- Funkcija, ponavljanje × 4;
+- Naprijed, Desno;
+- broj 100.
+
+### Za ispis
+
+- [List s mrežom 1 cm s okvirom](/en-hr/book-3/sheet-blank-1cm).
+- [Plan startova za mrežu kocke](/en-hr/book-3/plan-net).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti. Učitelj pokazuje zalijepljenu kocku i rasklapa je u križ od šest kvadrata: „Danas crtamo ovo”.
+2. Tijelo, 3 min. Dijete-robot obilazi kvadrat na podu. Gdje je na kraju i kamo gleda? (Ondje gdje je počelo i u istom smjeru.)
+3. Predvidi, 7 min. Na listu s mrežom 1 cm kvadratić je kvadrat od 10 cm. Nacrtajte križ: stupac od četiri kvadrata i po jedan kvadrat lijevo i desno od drugog odozgo. U donjem lijevom kutu svakog kvadrata križ sa strelicom prema gore i broj pokretanja. Oklada: hoće li se kocka složiti?
+4. Robot, 20 min. Križeve prenose na list prema tablici u nastavku. Šest pokretanja po brojevima, između njih Operater prenosi robota držeći ga za kućište. Ploču između pokretanja ne isključuju: program ne mijenja pamćenje, i svako pokretanje crta isti kvadrat. Vlastiti zadatak: Programer na listu s mrežom crta drugu mrežu kocke, a skupina je crta na poleđini ako stigne.
+5. Pokaži, 7 min. Izrežite po obrubu, presavijte po unutarnjim linijama, zalijepite ljepljivom trakom. U bilježnicu: „Jedan program, šest startova. Što će ispasti, odlučuje plan”. Kocke na stol.
+
+### Program
+
+Start: donji lijevi kut kvadrata, robot gleda prema gore.
+
+Zapis: `FN ×4 [F100 R]`.
+
+Kvadrat se slaže gore i desno od križa, robot završava na startu i gleda prema gore.
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Križevi na listu A2 uspravno, sve strelice gledaju prema gore:
+
+| Pokretanje | Kvadrat | Od lijevog ruba | Od donjeg ruba |
+|---|---|---|---|
+| 1 | donji u stupcu | 16 cm | 10 cm |
+| 2 | drugi odozdo | 16 cm | 20 cm |
+| 3 | drugi odozgo | 16 cm | 30 cm |
+| 4 | gornji | 16 cm | 40 cm |
+| 5 | lijevo od drugog odozgo | 6 cm | 30 cm |
+| 6 | desno od drugog odozgo | 26 cm | 30 cm |
+
+### Odgovor
+
+Šest kvadrata 100 × 100 mm u obliku križa, cijela mreža 300 × 400 mm. To je jedna od 11 mreža kocke. Kocka s bridom 10 cm.
+
+### Pronađi pogrešku
+
+Na startu 4 robot je gledao udesno, a ne prema gore. (Kvadrat je legao dolje i desno od križa, točno na kvadrat 3. Na listu je pet kvadrata, kocka se ne može složiti.)
+
+### Za one koji brže završe
+
+Mala kocka s bridom 5 cm: u donjem redu ploče Naprijed 50. Kako se mijenja plan startova? (Sve udaljenosti između križeva upola su manje, dovoljan je list A3.)
+
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 50, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 7.3. Razredni plakat
+
+**Crtamo.** Razredni plakat: natpis od slova, svako slovo na svom listu.
+
+### Ciljevi
+
+**Dijete zna.** Crta svoj dio zajedničkog rada prema planu i spaja ga s dijelovima drugih.
+
+**Novo.** Ništa, ovo je projekt.
+
+### Materijali
+
+List A4 za svako slovo, kartice slova (font Knjige 2 i V, W, X iz 5.1 i 5.2), duga traka papira ili zid, ljepljiva traka.
+
+Žetoni:
+- prema karticama slova.
+
+### Za ispis
+
+- [Kartice slova](/en-hr/book-3/cards-font).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Listovi i kompleti. Učitelj pokazuje gotovo slovo na listu, s crtom olovkom po dnu slova. Razred bira natpis od slova A B C F G H I J L M O P S T U V W X i brojki 0 1 2 4 5 6 7 8 9, na primjer LOGO, MATH, MAGIC ili WOW. Jedno dijete odgovara za jedno slovo.
+2. Tijelo, 3 min. Djeca staju u red redoslijedom slova natpisa.
+3. Predvidi, 7 min. Plan na školskoj ploči: slovo, skupina, broj pokretanja. Svatko na svom listu stavlja križ i strelicu prema kartici i crta slovo olovkom.
+4. Robot, 20 min. Slova prema planu, jedno slovo na list. Nakon pokretanja Mjeritelj olovkom povlači crtu po dnu slova preko cijelog lista.
+5. Pokaži, 7 min. Listove lijepe u red tako da se donje crte poklope. V, W i X niži su od ostalih za 13 mm (87 mm prema 100): dno im je na istoj crti, a vrh niže. U bilježnicu: „Veliki rad dijeli se na dijelove, a dijelovi se spajaju po zajedničkoj crti”. Plakat na zid.
+
+### Programi
+
+Novih nema: programi slova nalaze se na karticama slova.
+
+### Odgovor
+
+Sva slova stoje na jednoj donjoj crti. Vrh slova V, W i X je 13 mm niže, tako i treba biti.
+
+### Pronađi pogrešku
+
+Kod slova L robot je na startu gledao prema gore, a na kartici je strelica prema dolje. (Slovo je ispalo naopako.)
+
+Ploča: gornji red Naprijed 100, Lijevo, Naprijed 100.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Za one koji brže završe
+
+Zvjezdica na kraju natpisa, veličine slova: `FN ×5 [F100 R144]`, kao zvijezda iz 2.3 sa stranicom 100. (Zvijezda 100 × 95 mm.)
+
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 100, Desno 144.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivnost 7.4. Isti program kao tekst
+
+**Crtamo.** Stranicu u bilježnici: jedan program na ploči, u zapisu, u Logu i u Pythonu.
+
+### Ciljevi
+
+**Dijete zna.** Prevodi program s ploče u Logo i Python i natrag.
+
+**Novo.**
+- Logo i Python: iste naredbe kao tekst.
+- U tekstu svaka naredba ima broj, a pamćenje ploče piše se varijablom: `a = a + 10` radi isto što i Naprijed +10.
+
+### Materijali
+
+Tablica „ploča, zapis, Logo, Python”, bilježnica. Ako postoji, računalo ili tablet s okruženjem Logo ili Python turtle. Primjeri za učitelja nalaze se na stranici [PrimaSTEM i LOGO](/en-hr/logo).
+
+| Ploča | Zapis | Logo | Python turtle |
+|---|---|---|---|
+| Naprijed 100 | `F100` | `fd 100` | `forward(100)` |
+| Natrag 50 | `B50` | `bk 50` | `back(50)` |
+| Lijevo 90 | `L90` | `lt 90` | `left(90)` |
+| Desno 90 | `R90` | `rt 90` | `right(90)` |
+| Funkcija × 4, u donjem redu ploče Naprijed 100, Desno | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, unutra `forward(100)` i `right(90)` |
+| Naprijed +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, zatim `forward(a)` |
+
+Program u Pythonu počinje retkom `from turtle import *`. Cijela tablica s Pauzom, `F*2` i naredbom bez broja nalazi se na listu [Tablica ploča, zapis, Logo, Python](/en-hr/book-3/table-languages).
+
+Žetoni:
+- nisu potrebni;
+- bez računala: jedan komplet po skupini za provjeru.
+
+### Za ispis
+
+- [Tablica ploča, zapis, Logo, Python](/en-hr/book-3/table-languages).
+
+### Tijek aktivnosti
+
+1. Početak, 5 min. Učitelj na školskoj ploči piše kvadrat na tri načina: ploča, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Što se podudara?
+2. Tijelo, 3 min. „Kornjača”: jedan naglas čita tekst u Logu, drugi korača i okreće se.
+3. Predvidi, 7 min. Prevedite u Logo i Python kvadrat i peterokraku zvijezdu iz 2.3.
+4. Računalo ili papir, 20 min. Prevedite krug iz 3.1 i puža iz 4.1, pokrenite ih u okruženju. Što je ispalo isto, a što drukčije? Bez računala: zamijenite bilježnice, susjed prema tekstu slaže kvadrat ili zvijezdu na ploči i pokreće robota. Je li se crtež poklopio?
+5. Pokaži, 7 min. U bilježnicu: „Ploča, zapis i tekst jedan su program. Mijenja se samo način zapisa”.
+
+### Programi
+
+Novih nema: kvadrat, zvijezda 2.3, krug 3.1, puž 4.1.
+
+### Odgovor
+
+Kvadrat: `repeat 4 [fd 100 rt 90]`. Zvijezda: `repeat 5 [fd 150 rt 144]`. Krug: `repeat 36 [fd 30 rt 10]`. Puž u Logu: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Puž u Pythonu:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+Prvi `fd :a` i prvi `forward(a)` odgovaraju gornjem paru Naprijed 10, a njega je lako izgubiti. U tekstu se olovka može podići (`pu` i `pd`, `penup()` i `pendown()`), a kod robota se flomaster ne podiže.
+
+### Pronađi pogrešku
+
+Kvadrat su preveli ovako: `repeat 4 [fd 100 rt]`. (Logo javlja pogrešku: ne zna za koliko se okrenuti. Na ploči se Desno bez broja okreće za četvrtinu, a u tekstu se broj piše uvijek.)
+
+### Za one koji brže završe
+
+Beskonačna spirala iz 6.2 u Logu: procedura koja poziva samu sebe. Gdje je u njoj pravilo zaustavljanja?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(Pravila zaustavljanja nema. Zaustaviti se može samo tipkom stop u okruženju, kao što Operater zaustavlja robota.)
