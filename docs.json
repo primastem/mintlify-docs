@@ -1480,6 +1480,46 @@
                   }
                 ]
               },
+              {
+                "group": "ブック3",
+                "icon": "book",
+                "root": "jp/book-3/book-3",
+                "pages": [
+                  "jp/book-3/chapter-0",
+                  "jp/book-3/chapter-1",
+                  "jp/book-3/chapter-2",
+                  "jp/book-3/chapter-3",
+                  "jp/book-3/test-1",
+                  "jp/book-3/test-1-key",
+                  "jp/book-3/chapter-4",
+                  "jp/book-3/chapter-5",
+                  "jp/book-3/chapter-6",
+                  "jp/book-3/chapter-7",
+                  "jp/book-3/test-2",
+                  "jp/book-3/test-2-key",
+                  "jp/book-3/appendix",
+                  {
+                    "group": "ワークシート",
+                    "pages": [
+                      "jp/book-3/card-contract",
+                      "jp/book-3/card-shorthand",
+                      "jp/book-3/table-polygons",
+                      "jp/book-3/table-mobile",
+                      "jp/book-3/card-memory",
+                      "jp/book-3/sheet-trace",
+                      "jp/book-3/table-two-rules",
+                      "jp/book-3/sheet-blank-1cm",
+                      "jp/book-3/sheet-count",
+                      "jp/book-3/sheet-decision-tree",
+                      "jp/book-3/template-start-30",
+                      "jp/book-3/plan-net",
+                      "jp/book-3/sheet-plan",
+                      "jp/book-3/cards-font",
+                      "jp/book-3/table-languages"
+                    ]
+                  }
+                ]
+              },
               "jp/mathdrawings",
               "jp/cognitive",
               "jp/resources"
