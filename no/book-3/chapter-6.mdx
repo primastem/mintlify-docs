@@ -1,0 +1,126 @@
+---
+title: "Kapittel 6. Tilfeldighet og uendelighet"
+description: "Bok 3. Aktivitetene 6.1–6.2."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
+
+Målet med kapitlet: klassens diagram «hvor robotens tur endte» og en kvadratisk spiral som vokser til noen stopper den.
+
+Ordet «sannsynlighet» innfører vi ikke. Vi sier «forsøk», «oftere», «sjeldnere», «like ofte» og teller.
+
+## Aktivitet 6.1. Tilfeldig tur og terning
+
+**Vi tegner.** Klassens diagram «hvor robotens tur endte». Det henger på veggen ved siden av tegningene.
+
+### Mål
+
+**Barnet kan.** Gjennomfører et forsøk, teller resultatene med tellestreker og trekker en konklusjon fra opptellingen.
+
+**Nytt.**
+- Forsøk: én kjøring sier ingenting, mange kjøringer viser hva som skjer oftere.
+- Søylediagram fra opptellingen.
+
+### Materialer
+
+Kartet 6 × 6 fra Bok 1 med ruter på 15 cm på gulvet (eller et likt rutenett av maskeringstape), en vanlig terning per gruppe, telleark med søylene 0, 1, 2, 3, 4, 5, 6 og «utenfor kartet», et stort ark til klassens diagram. Ta tusjen ut av roboten: vi tegner ikke på kartet.
+
+Brikker:
+- Tilfeldig bevegelse;
+- gjentakelse × 6.
+
+### For utskrift
+
+- [Telleark](/no/book-3/sheet-count).
+
+### Gjennomføring
+
+1. Start, 5 min. Kart og sett. Læreren viser et tomt telleark: «Roboten tar 6 tilfeldige steg. Hvor havner den? I dag gir klassen svaret».
+2. Kropp, 3 min. Et barn spiller robot og står på en rute på kartet, naboen kaster terningen: 1 er et steg fremover, 2 et steg bakover, 3 en sving til venstre og et steg, 4 en sving til høyre og et steg, 5 og 6 kast en gang til. Hvor er barnet etter 6 trekk?
+3. Forutsi, 7 min. Målet teller vi i ruter fra start langs rutenettet, uten diagonaler: hvor mange til siden og hvor mange opp eller ned. Gjetning: hvilken søyle på arket blir høyest?
+4. Robot, 20 min. 10 kjøringer per gruppe. Etter hver kjøring teller Måleren rutene, Kontrolløren setter en tellestrek, Programmereren setter roboten tilbake på start. Kontrollpanelet slås ikke av mellom kjøringene: hukommelsen er ikke med i dette programmet. Egen oppgave: 10 kjøringer til med start i et hjørne av kartet. Hvor mange ganger kjørte roboten utenfor kartet?
+5. Vis, 7 min. Gruppene skriver tellestrekene på tavla, klassen legger dem sammen og tegner diagrammet på det store arket. I skriveboken: «Én kjøring sier ingenting. Mange kjøringer viser hva som skjer oftere». Diagrammet på veggen.
+
+### Program
+
+Start: en rute nær midten av kartet, roboten ser oppover.
+
+Kortskrift: `? ×6`, tegnet `?` betyr tilfeldig bevegelse.
+
+Kontrollpanel: øverste rad Tilfeldig bevegelse × 6.
+
+Hver kjøring går sin egen vei.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+
+### Svar
+
+Det finnes ikke noe ferdig svar, dette er et forsøk. Vanligvis ser man to ting.
+- Søylene 1, 3 og 5 er tomme hvis Tilfeldig bevegelse hver gang flytter roboten til en naborute og ikke snurrer på stedet. Hvert steg fører til en naborute, og på et kart i sjakkmønster har den ruten den andre fargen. Det er 6 steg, et partall, derfor slutter roboten på en rute med samme farge som start.
+- Oftest er målet 2 ruter fra start, sjeldnere 4, sjeldnest på selve starten og 6 ruter unna: omtrent 1 kjøring av 10 eller færre. Dette er utregningen for tilfellet der alle fire trekkene kommer like ofte.
+
+### Finn feilen
+
+Gruppen satte ikke roboten tilbake på start og kjørte den fra der den stoppet. (Det ble én tur på 60 steg, ikke 10 turer på 6. Tellestrekene teller da noe annet.)
+
+### For de som blir raskt ferdige
+
+Kast terningen 30 ganger og sett tellestreker for tallene 1–6. Kom alle tallene like ofte? (I gjennomsnitt kommer hvert tall 5 ganger, men nøyaktig 5 for hvert skjer nesten aldri. I et lite forsøk blir det ikke likt, og det er normalt.)
+
+## Aktivitet 6.2. Den uendelige spiralen
+
+**Vi tegner.** En kvadratisk spiral på A2. Den vokser til noen stopper den.
+
+### Mål
+
+**Barnet kan.** Stopper et program som ikke slutter av seg selv, etter en stoppregel.
+
+**Nytt.**
+- Funksjonen kaller seg selv, og programmet slutter ikke.
+- Et menneske sjekker stoppregelen: roboten kan ikke sjekke.
+
+### Materialer
+
+Et A2-ark per gruppe (den andre kjøringen på baksiden), linjal, arket «beslutningstre» for de som blir raskt ferdige.
+
+Brikker:
+- Funksjon (to);
+- Fremover (to), Høyre, Pause;
+- tallet 10;
+- aritmetikk +10.
+
+### For utskrift
+
+- [Beslutningstre](/no/book-3/sheet-decision-tree), for de som blir raskt ferdige.
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Læreren kjører spiralen i simulatoren og stopper den med knappen: «I dag tegner vi dette. Programmet slutter ikke av seg selv».
+2. Kropp, 3 min. «Ta et steg og si dette til deg selv en gang til». Når skal du stoppe? Hvem bestemmer?
+3. Forutsi, 7 min. Programmet på tavla. Hvor er den andre Funksjon? Den er i nederste rad: funksjonen kaller seg selv. Stoppregel: Kontrolløren står ved den fjerneste kanten av arket og sier «kant», Operatøren trykker ▶ under pausen. Gjetning: hvor mange kall rekker roboten før kanten av arket?
+4. Robot, 20 min. Kjøring 1 til kanten av arket, Kontrolløren teller kallene høyt. Kjøring 2 på baksiden, en annen Operatør, regelen «nøyaktig 10 kall». Måleren måler den siste siden. Egen oppgave: gruppen finner på sin egen stoppregel og prøver den på et ledig sted på baksiden.
+5. Vis, 7 min. Hvem fikk flest kall før kanten, og hvorfor? Læreren tegner et beslutningstre på tavla: en rombe «Er roboten ved kanten av arket?», en pil «ja» til «stopp», en pil «nei» til «ett kall til». Slik ville regelen sett ut hvis roboten kunne sjekke. I skriveboken: «En funksjon kan kalle seg selv. Da trengs det et stopp, og det bestemmer et menneske». Arkene på gulvet.
+
+### Program
+
+Start: kors midt på arket, roboten ser til høyre.
+
+Kortskrift: `F10 FN [F+10 R W FN]`, `W` er Pause.
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon. Nederste rad: Fremover +10, Høyre, Pause, Funksjon.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
+
+### Svar
+
+Dette er sneglen fra 4.1 uten gjentakelse: funksjonen kaller seg selv, og hver side er 10 mm lengre enn den forrige. Etter 10 kall er den siste siden 110 mm, tegningen er 100 × 110 mm. På A2 med start i midten når linjene kanten etter omtrent 40 kall. Pause uten tall venter 1 s: det er Operatørens tid.
+
+### Finn feilen
+
+Noen tok Pause ut av funksjonen. (Roboten tegner uten stopp, Operatøren rekker ikke å trykke nøyaktig ved det 10. kallet, og spiralen blir større. Pausen gir mennesket tid til å sjekke regelen.)
+
+### For de som blir raskt ferdige
+
+Tegn på arket et beslutningstre for deres egen stoppregel, som på tavla: spørsmålsrombe, piler «ja» og «nei».

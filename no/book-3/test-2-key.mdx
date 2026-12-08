@@ -1,0 +1,75 @@
+---
+title: "Fasit til prøve 2"
+description: "Bok 3, svar til læreren."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/test-2-key.pdf)
+
+Til læreren. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+
+### Oppgave 1
+
+Fremover husker 50, 70, 140, 140, 140, 150.
+
+Kontrollpanel: øverste rad Fremover 50, Fremover +20, Fremover *2, Venstre, Fremover, Fremover +10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 2
+
+Etter hvert steg gir «\*2» 20, 40, 80, 160, 320, og «+50» gir 60, 110, 160, 210, 260. På steg 4 ligger «\*2» fortsatt bak (160 mot 210), på steg 5 ligger det foran (320 mot 260). «\*2» går forbi «+50» på steg 5.
+
+### Oppgave 3
+
+Lengdene halveres, vinklene er de samme: `L30 F50 L120 F`. Den siste Fremover uten tall gjentar 50.
+
+Kontrollpanel: øverste rad Venstre 30, Fremover 50, Venstre 120, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Oppgave 4
+
+I Logo: `repeat 5 [fd 100 rt 72]`.
+
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 100, Høyre 72.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Slik vurderer du
+
+Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-3/appendix):
+
+- **selv**: løste riktig uten hint;
+- **med et hint**: løste riktig etter ett spørsmål fra læreren;
+- **med hjelp**: løste sammen med læreren.
+
+Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.

@@ -1,0 +1,341 @@
+---
+title: "Kapittel 3. Sirkler og buer"
+description: "Bok 3. Aktivitetene 3.1–3.3."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
+
+Målet med kapitlet: to sirkler, en regnbue av tre buer, et blad og en vindmølle.
+
+## Aktivitet 3.1. En sirkel av små steg
+
+**Vi tegner.** To sirkler fra samme kors: en stor og en mindre.
+
+### Mål
+
+**Barnet kan.** Tegner en sirkel som en mangekant med små sider og sammenligner lengden rundt sirkelen med diameteren.
+
+**Nytt.**
+- Roboten kjører bare rett frem, og sirkelen blir laget av mange korte sider.
+- Lengden rundt sirkelen er litt mer enn tre ganger diameteren.
+
+### Materialer
+
+Et A2-ark per gruppe, linjal.
+
+Brikker:
+- Funksjon, gjentakelser × 18, × 36;
+- Fremover, Høyre;
+- tallene 10, 20, 30, 50;
+- for de som blir raskt ferdige: × 72, tallene 5, 15.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis en ferdig sirkel: «Roboten kjører bare rett frem. I dag tegner den en sirkel».
+2. Kropp, 3 min. Gå rundt i en sirkel med små steg, og snu dere litt etter hvert steg. Hvor mange steg tar det tilbake til start?
+3. Forutsi, 7 min. En mangekant med 36 sider: hvilken sving? Siden er 30, altså er lengden rundt sirkelen 36 × 30 = 1080 mm. Gjetning: hvor stor blir diameteren?
+4. Robot, 20 min. Den store sirkelen, Måleren måler diameteren. Så en mindre sirkel fra det samme korset. Egen oppgave: regn ut lengden rundt den mindre sirkelen før kjøringen.
+5. Vis, 7 min. Del lengden rundt hver sirkel på diameteren til sirkelen. I skriveboken: «Lengden rundt sirkelen er litt mer enn tre ganger diameteren». Til læreren: dette tallet møter barna på ungdomsskolen som π, ordet π innfører vi ikke her.
+
+### Programmer
+
+Start: A2 med den lange siden mot deg, korset 10 cm fra venstre og 19 cm fra nederste kant, roboten ser oppover.
+
+Begge sirklene går til høyre for korset. Den store sirkelen går 186 mm opp over korset og 156 mm ned under det. Den andre sirkelen tegnes når streken fra den første har tørket.
+
+#### Stor sirkel
+
+Kortskrift: `FN ×36 [F30 R10]`.
+
+Kontrollpanel: øverste rad Funksjon × 36. Nederste rad: Fremover 30, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n010&s=l1047402&r=129-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Mindre sirkel
+
+Samme start.
+
+Kortskrift: `FN ×18 [F50 R20]`.
+
+Kontrollpanel: øverste rad Funksjon × 18. Nederste rad: Fremover 50, Høyre 20.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n050,crig.n020&s=l1047402&r=158-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Sving 360 ÷ 36 = 10. Den store sirkelen er 343 mm i diameter, lengden er 1080: 1080 ÷ 343 ≈ 3,1. Den mindre sirkelen er 284–288 mm, avhengig av hvordan du legger linjalen, lengden er 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+
+### Finn feilen
+
+Til den store sirkelen la noen Funksjon × 36 i øverste rad og Fremover 30, Høyre 20 i nederste. Hva ble det? (36 × 20 = 720: roboten gikk to ganger rundt en mindre sirkel, 170 × 173 mm.)
+
+Kontrollpanel: øverste rad Funksjon × 36. Nederste rad: Fremover 30, Høyre 20.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n020&s=l1047402&r=215-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En sirkel av 72 steg: i øverste rad Funksjon × 72, i nederste Fremover 15, Høyre 5. Er den større enn den store sirkelen, mindre eller like stor? Sjekk i simulatoren eller på baksiden av arket. (Like stor: 72 × 15 = 1080, diameteren er 344 mm. Stegene er mindre, derfor blir sirkelen jevnere.)
+
+Kontrollpanel: øverste rad Funksjon × 72. Nederste rad: Fremover 15, Høyre 5.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r072&fn=cfor.n015,crig.n005&s=l1047402&r=128-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 3.2. Buer og en regnbue
+
+**Vi tegner.** En regnbue av tre buer med felles sentrum på et A2-ark.
+
+### Mål
+
+**Barnet kan.** Lager en bue som er en bestemt del av sirkelen, ved å velge antall gjentakelser.
+
+**Nytt.**
+- En bue er en del av gjentakelsene i sirkelen: halvparten av gjentakelsene gir en halvsirkel.
+
+### Materialer
+
+Et A2-ark per gruppe, linjal, fargeblyanter.
+
+Brikker:
+- Funksjon, gjentakelse × 18;
+- Fremover, Høyre (to);
+- tallene 5, 10, 20, 30, 40;
+- for de som blir raskt ferdige: tallet 15.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis en ferdig regnbue: «I dag tegner vi en regnbue av tre buer».
+2. Kropp, 3 min. Gå en halvsirkel med små steg. Hvor ser dere på slutten?
+3. Forutsi, 7 min. En hel sirkel er 36 gjentakelser. Hvor mange gjentakelser trengs for en halv sirkel? For en kvart? Hvor mange grader svinger roboten? Gjetning: hvor bred blir den middels buen? Hint: diameteren til den store sirkelen fra 3.1.
+4. Robot, 20 min. Den middels buen, så den lille og den store. Før hver bue setter Måleren et kors etter oppmerkingen.
+5. Vis, 7 min. I skriveboken: «En halvsirkel er halvparten av gjentakelsene og en sving på 180°». Fargelegg regnbuen, den går til utstillingen.
+
+### Programmer
+
+Oppmerking: A2 med den lange siden mot deg, en blyantstrek 8 cm fra nederste kant, med et merke for sentrum midt på arket. Korsene for alle buene står på denne streken, til venstre for sentrum. Mellom to buer ved siden av hverandre er det 57 mm.
+
+#### Middels bue
+
+Start: korset 172 mm til venstre for sentrum, roboten ser oppover.
+
+Kortskrift: `R5 FN ×18 [F30 R10]`.
+
+Kontrollpanel: øverste rad Høyre 5, Funksjon × 18. Nederste rad: Fremover 30, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=128-386-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Liten bue
+
+Øverste rad som for den middels buen. Start: korset 115 mm til venstre for sentrum, roboten ser oppover.
+
+Kontrollpanel: øverste rad Høyre 5, Funksjon × 18. Nederste rad: Fremover 20, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stor bue
+
+Øverste rad som for den middels buen. Start: korset 230 mm til venstre for sentrum, roboten ser oppover.
+
+Kontrollpanel: øverste rad Høyre 5, Funksjon × 18. Nederste rad: Fremover 40, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+En halvsirkel er 18 gjentakelser, svingen er 18 × 10 = 180. En kvart er 9 gjentakelser, 90. Buene er 229, 344 og 459 mm brede og 115, 172 og 229 mm høye. Den store buen ville ikke fått plass på A3 (420 mm), derfor er regnbuen på A2. Høyre 5 i begynnelsen legger begge endene av buen på samme linje. Etter buen ser roboten nesten nedover.
+
+### Finn feilen
+
+Noen la den middels buen uten Høyre 5: i øverste rad Funksjon × 18, i nederste Fremover 30, Høyre 10. Hva ble det? (Den høyre enden av buen havnet 30 mm høyere enn den venstre, buen ble skjev.)
+
+Kontrollpanel: øverste rad Funksjon × 18. Nederste rad: Fremover 30, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En fjerde bue inne i regnbuen med side 15. Hvor skal korset stå? I øverste rad Høyre 5, Funksjon × 18, i nederste Fremover 15, Høyre 10. (Buen er 172 mm bred, korset står 86 mm til venstre for sentrum.)
+
+Kontrollpanel: øverste rad Høyre 5, Funksjon × 18. Nederste rad: Fremover 15, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 3.3. Et blad og en vindmølle av buer
+
+**Vi tegner.** Et blad med 2 trykk på ▶ og en vindmølle av 8 buer med 8 trykk.
+
+### Mål
+
+**Barnet kan.** Bruker et nytt trykk på ▶ som en gjentakelse av hele programmet.
+
+**Nytt.**
+- ▶ en gang til er en gjentakelse som Operatøren gjør: roboten tegner det samme programmet fra stedet der den står.
+- Mellom trykkene i samme program slår vi ikke av kontrollpanelet og rører ikke roboten.
+
+### Materialer
+
+Et A3-ark per gruppe, ett til for de som blir raskt ferdige.
+
+Brikker:
+- Funksjon, gjentakelse × 9;
+- Fremover, Høyre (to);
+- tallene 10, 20, 90, 135;
+- for de som blir raskt ferdige: tallet 180.
+
+### Gjennomføring
+
+1. Start, 5 min. Vis en ferdig vindmølle: «I dag lager vi én tegning med åtte trykk».
+2. Kropp, 3 min. Gå en bue på en kvart sirkel, snu dere på spissen, gå buen tilbake.
+3. Forutsi, 7 min. Ett trykk: en bue på 90° og en sving på 90. Hvor mye har roboten svingt etter ett trykk? Etter to? Tegn bladet med blyant. Gjetning: etter hvor mange trykk lukker vindmøllen seg, med Høyre 135 på slutten?
+4. Robot, 20 min. Bladet: ▶ to ganger. Så vindmøllen: ▶ åtte ganger. Gruppen trykker ▶ etter tur, i en gruppe på fire trykker hver to ganger. Trykk når roboten er ferdig og kontrollpanelet har spilt en melodi. Hvis gruppene ikke rekker det, tegner bare de som blir raskt ferdige vindmøllen, de andre tegner bladet.
+5. Vis, 7 min. I skriveboken: «▶ en gang til er en gjentakelse som jeg gjør selv». Vindmøllene går til utstillingen.
+
+### Programmer
+
+Begge tegningene på ett A3-ark med den lange siden mot deg. Før vindmøllen slår dere kontrollpanelet av og på, som før ethvert nytt program. I simulatoren trykker dere ▶ like mange ganger.
+
+#### Blad
+
+Start: 6 cm fra venstre og 5 cm fra nederste kant, roboten ser oppover. ▶ to ganger.
+
+Kortskrift: `FN ×9 R90 [F20 R10]`.
+
+Kontrollpanel: øverste rad Funksjon × 9, Høyre 90. Nederste rad: Fremover 20, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vindmølle
+
+Nederste rad som for bladet. Start: 26 cm fra venstre og 5 cm fra nederste kant, roboten ser oppover. ▶ åtte ganger.
+
+Kortskrift: `FN ×9 R135 [F20 R10]`.
+
+Kontrollpanel: øverste rad Funksjon × 9, Høyre 135. Nederste rad: Fremover 20, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Med ett trykk svinger roboten 90 + 90 = 180, med to 360: bladet lukket seg, 104 × 124 mm. I vindmøllen er det 90 + 135 = 225 per trykk. 8 × 225 = 1800, det er fem omdreininger: vindmøllen lukket seg på det åttende trykket, 168 × 168 mm.
+
+### Finn feilen
+
+Vindmøllen ble kjørt åtte ganger, men på slutten av øverste rad lå det fortsatt Høyre 90. (Det er programmet for bladet: alle åtte trykkene tegner det samme bladet oppå det første.)
+
+### For de som blir raskt ferdige
+
+Hvilken sving skal ligge på slutten i stedet for 135, for at figuren skal lukke seg etter 4 trykk? Hint: 4 × (90 + sving) er delelig med 360. Start midt på et nytt A3-ark, 3 cm fra nederste kant. (Høyre 180: 4 × 270 = 1080, tre omdreininger. Det blir en stjerne av fire buer, 229 × 229 mm, den går 229 mm opp over korset. I øverste rad Funksjon × 9, Høyre 180, i nederste Fremover 20, Høyre 10. Høyre 90 går også opp, men det er bladet, det lukket seg allerede på det andre trykket. Høyre 360 gir en sirkel på 229 × 229 mm, den går ned og til høyre for korset og får ikke plass med denne starten: se i simulatoren.)
+
+Kontrollpanel: øverste rad Funksjon × 9, Høyre 180. Nederste rad: Fremover 20, Høyre 10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

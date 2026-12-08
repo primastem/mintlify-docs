@@ -1,0 +1,363 @@
+---
+title: "Kapittel 0. Funksjonen og kortskrift"
+description: "Bok 3. Aktivitetene 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
+
+En klasse uten Bok 2 tar 0.1–0.3. En klasse som har gjennomført Bok 2, begynner med 0.3.
+
+## Aktivitet 0.1. Kvadrat og pinnsvin
+
+For en klasse uten Bok 2.
+
+**Vi tegner.** Et kvadrat og et pinnsvin med åtte stråler.
+
+### Mål
+
+**Barnet kan.** Setter sammen et program av par og en funksjon og forutsier hvor mange ganger roboten gjentar nederste rad.
+
+**Nytt.**
+- Par: en kommando og én verdi. Funksjon × 8 kjører nederste rad 8 ganger.
+- 45 er halvparten av en kvart omdreining.
+
+### Materialer
+
+Et A4-ark og et A3-ark per gruppe, tape.
+
+Brikker:
+- Funksjon; gjentakelser × 4, × 6, × 8;
+- Fremover, Bakover, Høyre;
+- tall: 45, 100 (to), 150.
+
+### Gjennomføring
+
+1. Start, 5 min. Arkene på bordet, tape i hjørnene. Vis det ferdige kvadratet og pinnsvinet.
+2. Kropp, 3 min. Et barn går kvadratet på gulvet: steg, sving til høyre. Klassen teller hvor mange ganger barnet gjorde det.
+3. Forutsi, 7 min. Læreren viser kontrollpanelet for kvadratet: øverste rad kaller nederste. Gjetning: hvor mange stråler har pinnsvinet, og hvor peker den første strålen?
+4. Robot, 20 min. Kvadratet på A4, så pinnsvinet på A3. Egen oppgave: et kvadrat med side 150 på baksiden av A4-arket, bytt én brikke.
+5. Vis, 7 min. I skriveboken: «Funksjon × 8 kjører nederste rad 8 ganger». Pinnsvinene på gulvet.
+
+### Programmer
+
+#### Kvadrat
+
+Start: nedre venstre hjørne av kvadratet, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pinnsvin
+
+Start: midt på arket, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen oppgave, kvadrat 150
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 150, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Kvadratet er 100 × 100 mm, roboten er tilbake på start og ser oppover. Pinnsvinet: 8 stråler på 100 mm, tegningen er 200 × 200, den første strålen peker oppover. Både 4 kvarte og 8 åttedels omdreininger blir en hel omdreining. Kvadrat 150: bytt 100 med 150.
+
+### Finn feilen
+
+I pinnsvinet la noen Funksjon × 6 i øverste rad. Hva ble det? (Et pinnsvin uten to stråler: strålen til venstre og strålen opp til venstre mangler. Roboten sluttet og så til venstre.)
+
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Et pinnsvin med fire stråler. Hvilke to brikker må byttes? (× 8 med × 4, og ta bort 45 ved Høyre.)
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Bakover 100, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 0.2. Funksjonsavtale: F og H
+
+For en klasse uten Bok 2.
+
+**Vi tegner.** Bokstavene F og H, hver på sitt ark.
+
+### Mål
+
+**Barnet kan.** Fyller ut funksjonsavtalen: hvor roboten står og hvor den ser før kallet og etter.
+
+**Nytt.**
+- Funksjonsavtale: hvor roboten er før kallet og etter.
+- Funksjonen kan kalles på to steder i programmet.
+
+### Materialer
+
+To A4-ark per gruppe, en ramme 100 × 100 mm med blyant, avtalekort «før: … etter: …».
+
+Brikker:
+- Funksjon (to); gjentakelser × 2, × 3;
+- Fremover (tre), Bakover, Venstre, Høyre;
+- tall: 40, 50, 60, 100 (to).
+
+### For utskrift
+
+- [Kort for funksjonsavtale](/no/book-3/card-contract).
+
+### Gjennomføring
+
+1. Start, 5 min. Arkene på bordet, rammer og startkors med blyant. Vis de ferdige F og H.
+2. Kropp, 3 min. «Tann»: armen til høyre, tilbake, ett steg ned. To ganger. Hvor står barnet, og hvor ser det etter hver tann?
+3. Forutsi, 7 min. Avtalen for tannen i F på kortet. Gjetning: hvor slutter roboten H, og hvor kommer den til å se?
+4. Robot, 20 min. F, så H. Mens roboten kjører, teller Programmereren kallene høyt. Egen oppgave: gjør F om til en kam, bytt én brikke.
+5. Vis, 7 min. I skriveboken: «Avtale: hvor roboten er før funksjonen og hvor den er etter». Bokstavene på gulvet.
+
+### Programmer
+
+#### F
+
+Start: øverst på stolpen, roboten ser til høyre.
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Start: venstre stolpe, 60 mm fra bunnen, roboten ser oppover.
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egen oppgave, kam
+
+Nederste rad som i F.
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Avtalen for tannen: før kallet står roboten på stolpen og ser til høyre, etter kallet er den 50 mm lenger ned og ser til høyre igjen. Derfor kan tannen gjentas. F: 100 × 100 mm. H: funksjonen tegner en stolpe og fører roboten tilbake dit den var, og den ser oppover. Høyre, Fremover 100, Venstre tegner tverrstreken og setter roboten på begynnelsen av den andre stolpen. Mål på den høyre stolpen, 60 mm fra bunnen, roboten ser oppover. Kammen: 100 × 150, tre tenner.
+
+### Finn feilen
+
+I funksjonen for F mangler det siste paret Venstre. Hva ble det? (Avtalen er brutt: etter den første tannen ser roboten nedover. Stolpen ble forlenget til 150 mm, og den andre tannen stikker ut til venstre.)
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Hvor mange par ville H ta uten funksjon? (9 par, men øverste rad har 6 plasser.)
+
+## Aktivitet 0.3. Kortskrift
+
+**Vi tegner.** En stjerne eller en bokstav etter kortskriften som en annen gruppe har sendt.
+
+### Mål
+
+**Barnet kan.** Oversetter et program fra kontrollpanelet til kortskrift og tilbake.
+
+**Nytt.**
+- Kortskrift: F, B, L, R og FN ×N, nederste rad i hakeparentes.
+
+| Kontrollpanel | Kortskrift | Eksempel |
+|---|---|---|
+| Fremover, Bakover, Venstre, Høyre | F, B, L, R | `F100`, `R45` |
+| kommando uten tall | bokstav uten tall | `R` = en kvart omdreining |
+| Funksjon med gjentakelse | FN ×N | `FN ×4` |
+| nederste rad | i hakeparentes | `FN ×4 [F100 R]` |
+
+Vi valgte bokstavene fra de engelske kommandoene med vilje: Logo (`fd`, `bk`, `lt`, `rt`) og Python (`forward`, `back`, `left`, `right`) har de samme kommandoene.
+
+### Materialer
+
+Skrivebok, A4-ark, kort med kortskriften for stjernen og U, simulatoren på tavla.
+
+Brikker:
+- Funksjon; gjentakelser × 3, × 8;
+- Fremover, Venstre, Høyre;
+- tall: 100, 135, 150;
+- til «Finn feilen» og til de som blir raskt ferdige i tillegg: en Funksjon til, to Fremover, Bakover, en Høyre til, tallene 40, 45, 60 og en 100 til.
+
+### For utskrift
+
+- [Kortskriftkort](/no/book-3/card-shorthand).
+
+### Gjennomføring
+
+1. Start, 5 min. På tavla stjernen og kortskriften for den: `FN ×8 [F150 R135]`.
+2. Kropp, 3 min. Læreren leser `FN ×4 [F R]`, klassen går et kvadrat.
+3. Forutsi, 7 min. Skriv kvadratet, pinnsvinet, F og H fra 0.1 og 0.2 i kortskrift. En klasse som har gjennomført Bok 2, tar de samme tegningene fra Bok 2.
+4. Robot, 20 min. Gruppen får et kort med kortskrift, uten bilde av kontrollpanelet. Sett sammen, gjetning, kjøring. Egen oppgave: skriv ditt eget program i kortskrift for nabogruppen og sett sammen programmet fra deres kortskrift.
+5. Vis, 7 min. I skriveboken: «Kortskrift er kortere enn bildet av kontrollpanelet, parentesene viser nederste rad».
+
+### Programmer
+
+#### Stjerne
+
+Start: roboten ser til høyre.
+
+Kortskrift: `FN ×8 [F150 R135]`.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 150, Høyre 135.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Start: øverst på venstre stolpe, roboten ser nedover.
+
+Kortskrift: `FN ×3 [F100 L]`.
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Venstre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Kvadrat `FN ×4 [F100 R]`. Pinnsvin `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Stjernen er åttetakket, 150 × 150 mm. U 100 × 100.
+
+### Finn feilen
+
+Naboene sendte kortskriften for H: `FN R F100 R FN [F40 B100 F60]`. Hvor er feilen? (Den andre R skal være L. Den høyre stolpen ble 20 mm høyere enn den venstre, og roboten sluttet og så nedover.) Nederste rad som i H.
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Høyre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Læreren gir bare tegningen av en åttekant. Mål siden, tell vinklene og skriv kortskriften. (`FN ×8 [F60 R45]`: siden er 60 mm, 8 vinkler.)
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

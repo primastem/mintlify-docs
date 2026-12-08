@@ -1,0 +1,412 @@
+---
+title: "Kapittel 4. Hukommelse og aritmetikk"
+description: "Bok 3. Aktivitetene 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
+
+Målet med kapitlet: snegler, spiraler og fire kvadrater med et felles hjørne.
+
+Dette kapitlet handler om kontrollpanelets hukommelse. Hver kommando husker sitt siste tall, og aritmetikk endrer det.
+
+## Aktivitet 4.1. Sneglen og hukommelsestabellen
+
+**Vi tegner.** En kvadratisk snegle på 18 × 19 cm.
+
+### Mål
+
+**Barnet kan.** Skriver i hukommelsestabellen hva hver kommando husker etter hvert par.
+
+**Nytt.**
+- Aritmetikk endrer tallet i hukommelsen: Fremover +10 legger 10 til det Fremover husker, og kjører det nye tallet.
+- Kontrollpanelet husker tallet også etter at programmet er ferdig. Derfor slås det av før et nytt program.
+
+### Materialer
+
+Et A3-ark per gruppe, blyant, linjal. Hukommelsestabell: sporingsark med kolonnene «par», «hva den gjør», «Fremover husker», «Høyre husker», «hva som er tegnet». Kortet «Hva roboten husker»: hva hver kommando husker etter at kontrollpanelet er slått på.
+
+Brikker:
+- Funksjon, gjentakelse × 18;
+- Fremover (to), Høyre;
+- tallet 10, aritmetikk +10;
+- til egen oppgave også tallene 5 og 20;
+- for de som blir raskt ferdige også × 9 og +20.
+
+### For utskrift
+
+- [Sporingsark](/no/book-3/sheet-trace).
+- [Kortet «Hva roboten husker»](/no/book-3/card-memory).
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Læreren viser en ferdig snegle: «I dag tegner vi dette».
+2. Kropp, 3 min. «Boksen med tallet»: et barn har en boks med kortet 10. Læreren: «legg til 10», en gang til, en gang til. Hva er i boksen?
+3. Forutsi, 7 min. Fyll ut hukommelsestabellen for de fem første kallene. Gjetning: hvor lang er den siste siden?
+4. Robot, 20 min. Kjør, mål den første og den siste siden, sammenlign med tabellen. De første 10 og 20 mm går i samme retning og blir én strek på 30 mm. Egen oppgave: bytt tallet i det første paret (5 eller 20) og forutsi den siste siden igjen.
+5. Vis, 7 min. I skriveboken: «Et tall setter verdien, aritmetikk endrer den, en brikke uten tall tar den lagrede verdien». Legg arkene på gulvet.
+
+### Program
+
+Start: korset midt på arket, roboten ser til høyre.
+
+Kortskrift: `F10 FN ×18 [F+10 R]`.
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 18. Nederste rad: Fremover +10, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Fremover husker 10, så 20, 30, 40 og videre til 190. Høyre husker 90 hele tiden: aritmetikken står bare på Fremover. Den siste siden er 190 mm, sneglen er 180 × 190 mm. Den første siden på arket er 30 mm: Fremover 10 og den første Fremover +10 kjører i samme retning, 10 og 20 ble til én strek. Etter programmet husker Fremover 190. Hvis kontrollpanelet ikke blir slått av, kjører neste program med Fremover uten tall 190, ikke 150. Egen oppgave: med 5 er den siste siden 5 + 180 = 185 mm, sneglen 175 × 185 mm; med 20 er den siste siden 200 mm, sneglen 190 × 200 mm.
+
+### Finn feilen
+
+Noen glemte +10 i funksjonen: i nederste rad på kontrollpanelet ligger Fremover, Høyre. (Sneglen vokser ikke, tegningen er 20 × 10 mm. Fremover uten tall tar 10 fra øverste rad, og roboten tegner det lille kvadratet på 10 mm om og om igjen.)
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 18. Nederste rad: Fremover, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+I øverste rad på kontrollpanelet Fremover 10, Funksjon × 9, i nederste Fremover +20, Høyre. Hvor lang blir den siste siden? Hva skiller denne sneglen fra den første? (10 + 9 × 20 = 190 mm, som i den første. Halvparten så mange runder, strekene ligger lenger fra hverandre. Tegningen er 190 × 170 mm, samme start.)
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 9. Nederste rad: Fremover +20, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 4.2. Snegler og en stjernespiral
+
+**Vi tegner.** En trekantet snegle og en stjernespiral.
+
+### Mål
+
+**Barnet kan.** Bygger en spiral med aritmetikk i funksjonen og forklarer hvordan rekkefølgen på parene endrer tegningen.
+
+**Nytt.**
+- Svingen bestemmer formen på sneglen, aritmetikken bestemmer veksten.
+- Rekkefølgen på parene endrer begynnelsen av tegningen og hvordan den er dreid.
+
+### Materialer
+
+To A3-ark per gruppe, hukommelsestabell. En datamaskin eller et nettbrett med simulatoren for å bytte om parene.
+
+Brikker:
+- Funksjon, gjentakelse × 18;
+- Fremover (to), Høyre;
+- tall: 10, 120, 144; aritmetikk +10;
+- til «Finn feilen» og for de som blir raskt ferdige også: × 12, tallene 60, 72.
+
+### For utskrift
+
+- [Sporingsark](/no/book-3/sheet-trace).
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser begge spiralene: «I dag tegner vi dette».
+2. Kropp, 3 min. Gå sneglen på gulvet: 1 steg, sving, 2 steg, sving, 3 steg.
+3. Forutsi, 7 min. Trekantet snegle: hvilken sving trenger en trekant? (120.) I funksjonen Høyre 144, Fremover +10: hva blir det, en stjerne, en spiral eller begge deler? Gjetning.
+4. Robot, 20 min. Den trekantede sneglen, så stjernespiralen. Egen oppgave: bytt om parene i funksjonen i simulatoren og finn ut hva som endret seg.
+5. Vis, 7 min. I skriveboken: «Svingen lager formen, aritmetikken lager veksten». Legg arkene på gulvet.
+
+### Programmer
+
+Start: korset midt på arket, roboten ser til høyre.
+
+#### Trekantet snegle
+
+Kortskrift: `F10 FN ×18 [F+10 R120]`.
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 18. Nederste rad: Fremover +10, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stjernespiral
+
+Kortskrift: `F10 FN ×18 [R144 F+10]`.
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 18. Nederste rad: Høyre 144, Fremover +10.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Parene byttet om, bare i simulatoren
+
+Kortskrift: `F10 FN ×18 [F+10 R144]`.
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 18. Nederste rad: Fremover +10, Høyre 144.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Den trekantede sneglen er 185 × 165 mm, den siste siden er 190. Stjernespiralen er 160 × 181 mm: en stjerne der hver takk er 10 mm lengre enn den forrige. Parene byttet om: de to første takkene, 10 og 20, ble til én takk på 30 mm. Videre er takkene de samme, 30, 40 og videre til 190, bare stjernen er dreid. Tegningen er 170 × 181 mm.
+
+### Finn feilen
+
+I den trekantede sneglen la noen Høyre 60: i en trekant er vinkelen 60. (Det ble en sekskantet snegle på 340 × 320 mm, den får ikke plass på A3. Robotens sving og figurens vinkel blir 180 til sammen, som i 2.2. Se i simulatoren.)
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 18. Nederste rad: Fremover +10, Høyre 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Femkantet snegle: i øverste rad på kontrollpanelet Funksjon × 12, i nederste Fremover +10, Høyre 72. (194 × 163 mm, den siste siden er 130.)
+
+Kontrollpanel: øverste rad Fremover 10, Funksjon × 12. Nederste rad: Fremover +10, Høyre 72.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 4.3. Legge til eller doble
+
+**Vi tegner.** To spiraler, «+50» og «*2», og en veksttabell.
+
+### Mål
+
+**Barnet kan.** Sammenligner veksten etter to regler.
+
+**Nytt.**
+- Addisjon vokser jevnt, dobling vokser først sakte, så går den forbi.
+- Kontrollpanelet regner til 5000. Hvis svaret er større, blinker cellen rødt, og tallet forblir som før.
+
+### Materialer
+
+To A2-ark per gruppe, arket «Tabell for to regler» med 10 steg. Har dere ikke A2: tape sammen to A3-ark langs de lange sidene.
+
+Brikker:
+- Funksjon, gjentakelse × 6;
+- Fremover (to), Høyre;
+- tallet 5; aritmetikk +50, *2;
+- til «Finn feilen» også +2.
+
+### For utskrift
+
+- [Tabell for to regler](/no/book-3/table-two-rules).
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser begge spiralene: «I dag tegner vi dette».
+2. Kropp, 3 min. To rekker med barn, den første i hver rekke tar 1 steg. I den første rekken tar hver neste 1 steg mer, i den andre dobbelt så mange. Hvem når veggen først?
+3. Forutsi, 7 min. En tabell med 10 steg for «+50» og «*2», begge begynner med 5. Gjetning: på hvilket steg blir lengden større enn den korte siden av A2 (420 mm)?
+4. Robot, 20 min. Hvert program på sitt eget A2-ark, med den korte siden mot deg, starten merkes før kjøringen. Egen oppgave: fortsett «*2» i tabellen til tallet blir større enn 5000. Hva gjør kontrollpanelet på dette steget?
+5. Vis, 7 min. I skriveboken: «Addisjon vokser jevnt, dobling går til slutt forbi enhver addisjon». Legg arkene på gulvet.
+
+### Programmer
+
+Starten er den samme på begge arkene: korset 15 cm fra venstre og 15 cm fra øverste kant, roboten ser til høyre.
+
+#### Dobling
+
+Kortskrift: `F5 FN ×6 [F*2 R]`.
+
+Kontrollpanel: øverste rad Fremover 5, Funksjon × 6. Nederste rad: Fremover *2, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Addisjon
+
+Kortskrift: `F5 FN ×6 [F+50 R]`.
+
+Kontrollpanel: øverste rad Fremover 5, Funksjon × 6. Nederste rad: Fremover +50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+| Steg | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Større enn 420 mm: dobling på det 7. steget, addisjon på det 9. På roboten er det 6 steg: dobling 160 × 320 mm, addisjon 255 × 305 mm. På det 10. steget blir det 5120: kontrollpanelet blinker rødt og beholder 2560.
+
+### Finn feilen
+
+I doblingen tok noen Fremover +2 i stedet for Fremover *2. (Det ble en bitteliten snegle på 16 × 17 mm: +2 legger til 2, mens *2 dobler.)
+
+Kontrollpanel: øverste rad Fremover 5, Funksjon × 6. Nederste rad: Fremover +2, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Fortsett «+50» i tabellen til tallet blir større enn 1000. På hvilket steg? (På det 20.: 5 + 20 × 50 = 1005.)
+
+## Aktivitet 4.4. Kvadrater inni hverandre
+
+**Vi tegner.** Fire kvadrater med et felles hjørne, 17, 19, 21 og 23 cm.
+
+### Mål
+
+**Barnet kan.** Bruker hukommelsen mellom trykk på ▶ som en teller.
+
+**Nytt.**
+- Hukommelsen lever videre mellom trykk på ▶: hvert trykk begynner med det kontrollpanelet husket forrige gang.
+- I dag slås kontrollpanelet av bare én gang, i begynnelsen. Mellom trykkene slås det ikke av, og ingen rører roboten.
+
+### Materialer
+
+Et A3-ark per gruppe, et kort med tallet 150 til oppvarmingen.
+
+Brikker:
+- Funksjon, gjentakelse × 3;
+- Fremover (to), Høyre (to);
+- aritmetikk +20;
+- for de som blir raskt ferdige også −20.
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser fire kvadrater med et felles hjørne: «I dag tegner vi dette».
+2. Kropp, 3 min. «Telleren»: et barn har kortet 150. For hvert klapp legger barnet til 20 og sier tallet.
+3. Forutsi, 7 min. Etter at kontrollpanelet er slått på, husker Fremover 150. Hvor lang er siden i det første kvadratet? I det andre, i det fjerde? Gjetning.
+4. Robot, 20 min. Slå kontrollpanelet av og på. Trykk ▶ fire ganger etter hverandre, ikke slå av kontrollpanelet, ikke rør roboten. Mål sidene. Egen oppgave: siden i det tiende kvadratet, på papir.
+5. Vis, 7 min. I skriveboken: «Siden i det n-te kvadratet = 150 + 20 × n». Legg arkene på gulvet.
+
+### Program
+
+Start: korset ved nedre venstre hjørne av arket, 4 cm fra kantene, roboten ser oppover. Trykk ▶ fire ganger.
+
+Kortskrift: `F+20 R FN ×3 [F R]`.
+
+Bildene viser det første trykket. De neste trykkene gjør du med knappen ▶ i simulatoren.
+
+Kontrollpanel: øverste rad Fremover +20, Høyre, Funksjon × 3. Nederste rad: Fremover, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+170, 190, 210, 230 mm, tegningen er 230 × 230 mm. Etter hvert kvadrat står roboten på starten og ser oppover, derfor begynner neste kvadrat i det samme hjørnet. Det tiende kvadratet: 150 + 20 × 10 = 350 mm.
+
+### Finn feilen
+
+Operatøren slo av kontrollpanelet mellom trykkene. (Alle fire kvadratene ble 170 og la seg oppå hverandre: etter påslåing husker Fremover 150 igjen.)
+
+### For de som blir raskt ferdige
+
+Nytt program: slå først kontrollpanelet av og på. I øverste rad på kontrollpanelet Fremover −20 i stedet for Fremover +20, ▶ fire ganger. Hvilke kvadrater blir det? (130, 110, 90, 70: hvert neste kvadrat er mindre. Glemte dere å slå av kontrollpanelet? Da husker Fremover 230, og kvadratene blir 210, 190, 170, 150.)
+
+Bildene viser det første trykket.
+
+Kontrollpanel: øverste rad Fremover −20, Høyre, Funksjon × 3. Nederste rad: Fremover, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,355 @@
+---
+title: "Kapittel 7. Prosjekter"
+description: "Bok 3. Aktivitetene 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
+
+Målet med kapitlet: et hus og klassens gate, en sammentapet kube, en plakat av bokstaver og en side i skriveboken.
+
+Tusjen løftes ikke: mellom kjøringene flyttes roboten for hånd, og man holder den i kroppen. Hvert prosjekt begynner med en plan på papir: hver del har en start, en pil og et kjøringsnummer. Planen skrives på arket [Planark for prosjektet](/no/book-3/sheet-plan).
+
+## Aktivitet 7.1. En by av hus
+
+**Vi tegner.** Et hus på et A3-ark. Klassens ark på rad på gulvet, det er gaten.
+
+### Mål
+
+**Barnet kan.** Endrer størrelsen på hele tegningen med ett tall i det første paret.
+
+**Nytt.**
+- Ett tall bestemmer størrelsen på huset: brikker uten tall gjentar tall fra det samme programmet.
+- Start i 30° etter malen.
+
+### Materialer
+
+Et A3-ark per hus, startmal 30° (hjørnebit med pil), rutenett 1 cm.
+
+Brikker:
+- Funksjon, gjentakelse × 3;
+- Fremover (fire), Venstre, Høyre (to);
+- tallene 100, 120;
+- til det andre huset 150, 90, 60 eller 50.
+
+### For utskrift
+
+- [Startmal 30°](/no/book-3/template-start-30).
+- [Rutenett 1 cm med rammer](/no/book-3/sheet-blank-1cm).
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Læreren viser et ferdig hus: «I dag tegner vi dette». Planen for gaten på tavla: hvilken gruppe tegner det andre huset, og i hvilken størrelse.
+2. Kropp, 3 min. Et barn spiller robot og går taket på gulvet: et steg, en sving på en tredjedel av en omdreining, et steg, en tredjedel til, et steg. Hvor står barnet, og hvor ser det?
+3. Forutsi, 7 min. Programmereren leser programmet høyt. Hvilket par bestemmer størrelsen på huset? Gjetning: svinger Høyre uten tall i det fjerde paret 90 eller 120? Huset med blyant på rutenettet.
+4. Robot, 20 min. A3-arket stående, korset 20 cm fra øvre kant og 7 cm fra venstre. Hjørnet på malen legges på korset, roboten ser langs pilen på malen. Dere tegner hus 100. Egen oppgave: et andre hus i en annen størrelse på et nytt ark, bare det første paret endres.
+5. Vis, 7 min. Arkene på rad på gulvet: en gate. I skriveboken: «Ett tall i det første paret endrer hele huset».
+
+### Programmer
+
+Start: øvre venstre hjørne av veggene, roboten ser oppover og 30° til høyre.
+
+#### Hus 100
+
+Kortskrift: `F100 R120 F R F FN ×3 [L F]`.
+
+Roboten tegner venstre takflate, høyre takflate, bunnen av taket, så veggene.
+
+Kontrollpanel: øverste rad Fremover 100, Høyre 120, Fremover, Høyre, Fremover, Funksjon × 3. Nederste rad: Venstre, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hus 150
+
+I det første paret Fremover 150.
+
+Kontrollpanel: øverste rad Fremover 150, Høyre 120, Fremover, Høyre, Fremover, Funksjon × 3. Nederste rad: Venstre, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+Fremover uten tall gjentar tallet fra det første paret, Høyre uten tall gjentar 120 fra det andre. Derfor kjører roboten etter høyre takflate nøyaktig langs bunnen av taket. Venstre finnes ikke i programmet før funksjonen, så den svinger en kvart omdreining. Hus 100 tar 100 × 187 mm, hus 150 tar 150 × 280 mm, hus 90 tar 90 × 168, hus 60 tar 60 × 112, hus 50 tar 50 × 93. Roboten slutter i øvre høyre hjørne av veggene og ser oppover.
+
+### Finn feilen
+
+I det fjerde paret la noen Høyre 90 i stedet for Høyre uten tall. (Bunnen av taket gikk på skrå, veggene ble skjeve, tegningen er 150 × 223 mm i stedet for 100 × 187.)
+
+Kontrollpanel: øverste rad Fremover 100, Høyre 120, Fremover, Høyre 90, Fremover, Funksjon × 3. Nederste rad: Venstre, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+Hvor mange streker tegner roboten i huset, og hvor mange av dem tar lengden fra hukommelsen? (Seks streker: tre i taket, tre i veggene. Tallet står bare i den første, de andre fem gjentar det.)
+
+## Aktivitet 7.2. Kubens utbretting
+
+**Vi tegner.** Kubens utbretting på et A2-ark. Av den taper vi sammen en kube med kant på 10 cm.
+
+### Mål
+
+**Barnet kan.** Lager en startplan: ett program, flere kjøringer fra forskjellige steder.
+
+**Nytt.**
+- Startplan: hver kjøring har sitt eget kors, sin egen pil og sitt eget nummer.
+
+### Materialer
+
+Et A2-papirark per gruppe, rutenett 1 cm, saks, tape.
+
+Brikker:
+- Funksjon, gjentakelse × 4;
+- Fremover, Høyre;
+- tallet 100.
+
+### For utskrift
+
+- [Rutenett 1 cm med rammer](/no/book-3/sheet-blank-1cm).
+- [Startplan for utbrettingen](/no/book-3/plan-net).
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Læreren viser en sammentapet kube og bretter den ut til et kors av seks kvadrater: «I dag tegner vi dette».
+2. Kropp, 3 min. Et barn spiller robot og går rundt et kvadrat på gulvet. Hvor er barnet til slutt, og hvor ser det? (Der det begynte, og samme vei.)
+3. Forutsi, 7 min. På rutenettet 1 cm er en rute et kvadrat på 10 cm. Tegn korset: en søyle av fire kvadrater og ett kvadrat til venstre og ett til høyre for det andre ovenfra. I nedre venstre hjørne av hvert kvadrat et kors med pil oppover og kjøringsnummeret. Gjetning: blir det en kube?
+4. Robot, 20 min. Korsene overføres til arket etter tabellen nedenfor. Seks kjøringer i nummerrekkefølge, mellom dem flytter Operatøren roboten og holder den i kroppen. Kontrollpanelet slås ikke av mellom kjøringene: programmet endrer ikke hukommelsen, og hver kjøring tegner det samme kvadratet. Egen oppgave: Programmereren tegner en annen utbretting av kuben på rutenettet, og gruppen tegner den på baksiden hvis de rekker det.
+5. Vis, 7 min. Klipp ut langs kanten, brett langs de indre linjene, tape sammen. I skriveboken: «Ett program, seks starter. Hva som blir resultatet, bestemmer planen». Kubene på bordet.
+
+### Program
+
+Start: nedre venstre hjørne av kvadratet, roboten ser oppover.
+
+Kortskrift: `FN ×4 [F100 R]`.
+
+Kvadratet legger seg oppover og til høyre for korset, roboten slutter på start og ser oppover.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Korsene på A2-arket stående, alle pilene oppover:
+
+| Kjøring | Kvadrat | Fra venstre kant | Fra nedre kant |
+|---|---|---|---|
+| 1 | nederst i søylen | 16 cm | 10 cm |
+| 2 | nummer to nedenfra | 16 cm | 20 cm |
+| 3 | nummer to ovenfra | 16 cm | 30 cm |
+| 4 | øverst | 16 cm | 40 cm |
+| 5 | til venstre for nummer to ovenfra | 6 cm | 30 cm |
+| 6 | til høyre for nummer to ovenfra | 26 cm | 30 cm |
+
+### Svar
+
+Seks kvadrater på 100 × 100 mm i et kors, hele utbrettingen er 300 × 400 mm. Dette er én av 11 utbrettinger av kuben. En kube med kant på 10 cm.
+
+### Finn feilen
+
+Ved start 4 så roboten til høyre, ikke oppover. (Kvadratet havnet nedover og til høyre for korset, rett oppå kvadrat 3. Det er fem kvadrater på arket, kuben kan ikke brettes.)
+
+### For de som blir raskt ferdige
+
+En liten kube med kant på 5 cm: i nederste rad på kontrollpanelet Fremover 50. Hvordan endrer startplanen seg? (Alle avstandene mellom korsene blir halvparten så store, et A3-ark er nok.)
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 7.3. Klasseplakat
+
+**Vi tegner.** Klasseplakaten: en setning av bokstaver, hver bokstav på sitt eget ark.
+
+### Mål
+
+**Barnet kan.** Tegner sin del av et felles arbeid etter planen og setter den sammen med delene til de andre.
+
+**Nytt.** Ingenting, dette er et prosjekt.
+
+### Materialer
+
+Et A4-ark per bokstav, bokstavkort (skriften i Bok 2 og V, W, X fra 5.1 og 5.2), en lang papirstrimmel eller en vegg, tape.
+
+Brikker:
+- etter bokstavkortene.
+
+### For utskrift
+
+- [Bokstavkort](/no/book-3/cards-font).
+
+### Gjennomføring
+
+1. Start, 5 min. Ark og sett. Læreren viser en ferdig bokstav på et ark med en blyantlinje langs bunnen. Klassen velger en setning av bokstavene A B C F G H I J L M O P S T U V W X og sifrene 0 1 2 4 5 6 7 8 9, for eksempel LOGO, MATH, MAGIC eller WOW. Ett barn har ansvar for én bokstav.
+2. Kropp, 3 min. Barna stiller seg på rad i samme rekkefølge som bokstavene i setningen.
+3. Forutsi, 7 min. Planen på tavla: bokstav, gruppe, kjøringsnummer. Hver tegner et kors og en pil på sitt ark etter kortet og tegner bokstaven med blyant.
+4. Robot, 20 min. Bokstavene etter planen, én bokstav per ark. Etter kjøringen trekker Måleren en blyantlinje langs bunnen av bokstaven over hele arket.
+5. Vis, 7 min. Arkene tapes sammen på rad slik at grunnlinjene møtes. V, W og X er 13 mm lavere enn de andre (87 mm mot 100): bunnen er på samme linje, toppen er lavere. I skriveboken: «Et stort arbeid deles i deler, og delene møtes langs en felles linje». Plakaten på veggen.
+
+### Programmer
+
+Ingen nye: programmene for bokstavene står på bokstavkortene.
+
+### Svar
+
+Alle bokstavene står på samme grunnlinje. Toppen av V, W og X er 13 mm lavere, og slik skal det være.
+
+### Finn feilen
+
+For bokstaven L så roboten oppover ved start, men på kortet peker pilen nedover. (Bokstaven ble opp ned.)
+
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En liten stjerne på slutten av setningen, like stor som en bokstav: `FN ×5 [F100 R144]`, som stjernen fra 2.3 med side 100. (Stjernen er 100 × 95 mm.)
+
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 100, Høyre 144.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 7.4. Det samme programmet som tekst
+
+**Vi tegner.** En side i skriveboken: ett program på kontrollpanelet, i kortskrift, i Logo og i Python.
+
+### Mål
+
+**Barnet kan.** Oversetter et program fra kontrollpanelet til Logo og Python og tilbake.
+
+**Nytt.**
+- Logo og Python: de samme kommandoene som tekst.
+- I teksten har hver kommando et tall, og kontrollpanelets hukommelse skrives som en variabel: `a = a + 10` gjør det samme som Fremover +10.
+
+### Materialer
+
+Tabellen «kontrollpanel, kortskrift, Logo, Python», skrivebok. Hvis dere har det: en datamaskin eller et nettbrett med et Logo- eller Python turtle-miljø. Eksempler for læreren finnes på siden [PrimaSTEM og LOGO](/no/logo).
+
+| Kontrollpanel | Kortskrift | Logo | Python turtle |
+|---|---|---|---|
+| Fremover 100 | `F100` | `fd 100` | `forward(100)` |
+| Bakover 50 | `B50` | `bk 50` | `back(50)` |
+| Venstre 90 | `L90` | `lt 90` | `left(90)` |
+| Høyre 90 | `R90` | `rt 90` | `right(90)` |
+| Funksjon × 4, i nederste rad på kontrollpanelet Fremover 100, Høyre | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, inni `forward(100)` og `right(90)` |
+| Fremover +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, så `forward(a)` |
+
+Et Python-program begynner med linjen `from turtle import *`. Den fullstendige tabellen med Pause, `F*2` og kommando uten tall står på arket [Tabell kontrollpanel, kortskrift, Logo, Python](/no/book-3/table-languages).
+
+Brikker:
+- trengs ikke;
+- uten datamaskiner: ett sett per gruppe til kontroll.
+
+### For utskrift
+
+- [Tabell kontrollpanel, kortskrift, Logo, Python](/no/book-3/table-languages).
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren skriver kvadratet på tavla på tre måter: kontrollpanel, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Hva er likt?
+2. Kropp, 3 min. «Skilpadde»: én leser Logo-teksten høyt, en annen går og snur seg.
+3. Forutsi, 7 min. Oversett kvadratet og den femtakkede stjernen fra 2.3 til Logo og Python.
+4. Datamaskin eller papir, 20 min. Oversett sirkelen fra 3.1 og sneglen fra 4.1, kjør dem i miljøet. Hva ble likt, hva ble annerledes? Uten datamaskiner: bytt skrivebøker, naboen legger kvadratet eller stjernen på kontrollpanelet etter teksten og kjører roboten. Ble tegningen lik?
+5. Vis, 7 min. I skriveboken: «Kontrollpanel, kortskrift og tekst er ett program. Bare måten å skrive det på endres».
+
+### Programmer
+
+Ingen nye: kvadratet, stjernen 2.3, sirkelen 3.1, sneglen 4.1.
+
+### Svar
+
+Kvadrat: `repeat 4 [fd 100 rt 90]`. Stjerne: `repeat 5 [fd 150 rt 144]`. Sirkel: `repeat 36 [fd 30 rt 10]`. Sneglen i Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Sneglen i Python:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+Den første `fd :a` og den første `forward(a)` er det øverste paret Fremover 10, og det er lett å miste. I tekst kan du løfte pennen (`pu` og `pd`, `penup()` og `pendown()`), robotens tusj kan ikke løftes.
+
+### Finn feilen
+
+Kvadratet ble oversatt slik: `repeat 4 [fd 100 rt]`. (Logo skriver en feilmelding: den vet ikke hvor mye den skal svinge. På kontrollpanelet svinger Høyre uten tall en kvart omdreining, i tekst står tallet alltid.)
+
+### For de som blir raskt ferdige
+
+Den uendelige spiralen fra 6.2 i Logo: en prosedyre som kaller seg selv. Hvor er stoppregelen i den?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(Det finnes ingen stoppregel. Du kan bare stoppe den med stoppknappen i miljøet, slik Operatøren stopper roboten.)

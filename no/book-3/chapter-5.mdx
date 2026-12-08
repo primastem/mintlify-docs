@@ -1,0 +1,230 @@
+---
+title: "Kapittel 5. Skrå bokstaver"
+description: "Bok 3. Aktivitetene 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
+
+Målet med kapitlet: bokstavene V og W, X og en fugleflokk av store og små V-er.
+
+## Aktivitet 5.1. Skrå linje: V og W
+
+**Vi tegner.** Bokstaven V, så W av to V-er. Hvis dere gjennomfører 7.3, kommer begge bokstavene med på klasseplakaten.
+
+### Mål
+
+**Barnet kan.** Forklarer hvorfor en skrå linje er lengre enn høyden sin; finner svingen som 180 − vinkel.
+
+**Nytt.**
+- Et skrått bein på 100 mm når bare 87 mm i høyden.
+- Robotens sving = 180 − vinkelen mellom linjene på tegningen.
+
+### Materialer
+
+Rutenett 1 cm med ramme 100 × 87 for V, et A3-ark for W, gradskive, linjal.
+
+Brikker:
+- Fremover (to), Venstre (to);
+- tallene 30, 100 (to), 120;
+- til «Finn feilen» og for de som blir raskt ferdige: Høyre (to), tallet 60.
+
+### For utskrift
+
+- [Rutenett 1 cm med rammer](/no/book-3/sheet-blank-1cm).
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser V og W: «I dag tegner vi dette».
+2. Kropp, 3 min. Gå over klasserommet fra hjørne til hjørne, rett over og langs veggene. Hva er kortest?
+3. Forutsi, 7 min. Tegn med gradskiven på rutenettet et bein på 10 cm, 30° fra loddrett, og mål høyden. Vinkelen mellom beina i V er 60°: hvilken sving blir det i bunnen? Gjetning.
+4. Robot, 20 min. V etter programmet på rutenettet. Egen oppgave: W på A3. Før den første kjøringen tegner dere et andre kors 10 cm til høyre for det første, også med pilen nedover. V slutter nøyaktig på det andre korset. Roboten flyttes ikke: den snus på stedet med nesen nedover, og det samme programmet kjøres. Kontrollpanelet trenger ikke å slås av mellom kjøringene: alle tallene står i programmet.
+5. Vis, 7 min. I skriveboken: «En skrå linje er lengre enn høyden sin. Sving = 180 − vinkel». Arkene på gulvet.
+
+### Programmer
+
+#### V
+
+Start: kors i øvre venstre hjørne av rammen, roboten ser nedover.
+
+Kortskrift: `L30 F100 L120 F100`.
+
+Kontrollpanel: øverste rad Venstre 30, Fremover 100, Venstre 120, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, andre kjøring
+
+Det samme programmet. Start: det andre korset, roboten ser nedover.
+
+Kontrollpanel: øverste rad Venstre 30, Fremover 100, Venstre 120, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W etter to kjøringer">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+V er 100 × 87 mm: beina er 100 hver, høyden er 87. Vinkelen mellom beina er 60°, svingen er 180 − 60 = 120. W av to V-er er 200 × 87 mm.
+
+### Finn feilen
+
+I bunnen la noen Venstre 60, som vinkelen på tegningen. Hva ble det? (Det andre beinet ble liggende vannrett langs bunnen, tegningen er 150 × 87 mm.)
+
+Kontrollpanel: øverste rad Venstre 30, Fremover 100, Venstre 60, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+V opp ned, taket på et hus. Start: kors i nedre venstre hjørne av rammen, roboten ser oppover. I øverste rad Høyre 30, Fremover 100, Høyre 120, Fremover 100. (100 × 87 mm.)
+
+Kontrollpanel: øverste rad Høyre 30, Fremover 100, Høyre 120, Fremover 100.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivitet 5.2. X og en bokstav som er halvparten så stor
+
+**Vi tegner.** Bokstaven X og en fugleflokk av store og små V-er på et A3-ark. Hvis dere gjennomfører 7.3, kommer bokstavene med på klasseplakaten.
+
+### Mål
+
+**Barnet kan.** Skalerer et program: deler lengdene på to og lar vinklene være som de er.
+
+**Nytt.**
+- En brikke uten tall gjentar et tall som allerede står i dette programmet.
+- Når tegningen blir mindre, blir lengdene mindre, og vinklene blir de samme.
+
+### Materialer
+
+Rutenett 1 cm, et A3-ark, gradskive, linjal.
+
+Brikker:
+- Fremover (to), Bakover (to), Venstre (to), Høyre (to);
+- tallene 30, 50, 100 (to), 120;
+- til «Finn feilen»: tallene 15, 60.
+
+### For utskrift
+
+- [Rutenett 1 cm med rammer](/no/book-3/sheet-blank-1cm).
+
+### Gjennomføring
+
+1. Start, 5 min. Læreren viser X og en flokk av store og små V-er: «I dag tegner vi dette».
+2. Kropp, 3 min. Et høyt og et lavt barn viser en V med armene. Armene deres er ikke like lange. Og vinkelen mellom armene?
+3. Forutsi, 7 min. X: hvor er roboten etter Bakover 50? Etter Bakover uten tall? En liten V i rammen 50 × 43: hvilke tall endrer dere? Gjetning: skal vinklene også bli halvparten så store?
+4. Robot, 20 min. X på rutenettet. Så flokken på A3: en liten V, ved siden av en stor V etter programmet i 5.1, så flere V-er, store og små. Hver V har sitt eget kors, pilen nedover. Egen oppgave: legg gradskiven på en stor og en liten V og sammenlign vinklene.
+5. Vis, 7 min. I skriveboken: «Når tegningen blir mindre, deles lengdene, og vinklene endres ikke». Flokkene går til utstillingen.
+
+### Programmer
+
+#### X
+
+Start: kors i nedre venstre hjørne av rammen, roboten ser oppover.
+
+Kortskrift: `R30 F100 B50 R120 B F`.
+
+Kontrollpanel: øverste rad Høyre 30, Fremover 100, Bakover 50, Høyre 120, Bakover, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Liten V
+
+Start: kors i øvre venstre hjørne av rammen, roboten ser nedover.
+
+Kortskrift: `L30 F50 L120 F`.
+
+Kontrollpanel: øverste rad Venstre 30, Fremover 50, Venstre 120, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Svar
+
+X er 50 × 87 mm. Bakover 50 fører roboten tilbake til midten, Bakover uten tall kjører de samme 50 til øvre venstre hjørne, Fremover uten tall kjører de samme 100 og tegner den andre linjen. X er halvparten så bred som V: 50 × 87 mot 100 × 87. Den lille V-en er 50 × 43 mm: 100 ble 50, vinklene 30 og 120 ble de samme. Begge V-ene har 60° mellom beina, derfor ligner fuglene i flokken på hverandre, bare de store er dobbelt så brede.
+
+### Finn feilen
+
+Noen gjorde også vinklene halvparten så store: `L15 F50 L60 F`. Hva ble det? (V-en falt fra hverandre: det venstre beinet er nesten loddrett, det høyre går nesten vannrett. Tegningen er 61 × 61 mm i stedet for 50 × 43.)
+
+Kontrollpanel: øverste rad Venstre 15, Fremover 50, Venstre 60, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### For de som blir raskt ferdige
+
+En liten W av to små V-er: det andre korset 5 cm til høyre for det første, pilen nedover. Den lille V-en slutter på det. Snu roboten på stedet med nesen nedover og kjør det samme programmet. (100 × 43 mm.)
+
+Kontrollpanel: øverste rad Venstre 30, Fremover 50, Venstre 120, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W etter to kjøringer">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
