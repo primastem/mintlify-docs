@@ -694,6 +694,46 @@
                   }
                 ]
               },
+              {
+                "group": "Libro 3",
+                "icon": "book",
+                "root": "it/book-3/book-3",
+                "pages": [
+                  "it/book-3/chapter-0",
+                  "it/book-3/chapter-1",
+                  "it/book-3/chapter-2",
+                  "it/book-3/chapter-3",
+                  "it/book-3/test-1",
+                  "it/book-3/test-1-key",
+                  "it/book-3/chapter-4",
+                  "it/book-3/chapter-5",
+                  "it/book-3/chapter-6",
+                  "it/book-3/chapter-7",
+                  "it/book-3/test-2",
+                  "it/book-3/test-2-key",
+                  "it/book-3/appendix",
+                  {
+                    "group": "Schede di lavoro",
+                    "pages": [
+                      "it/book-3/card-contract",
+                      "it/book-3/card-shorthand",
+                      "it/book-3/table-polygons",
+                      "it/book-3/table-mobile",
+                      "it/book-3/card-memory",
+                      "it/book-3/sheet-trace",
+                      "it/book-3/table-two-rules",
+                      "it/book-3/sheet-blank-1cm",
+                      "it/book-3/sheet-count",
+                      "it/book-3/sheet-decision-tree",
+                      "it/book-3/template-start-30",
+                      "it/book-3/plan-net",
+                      "it/book-3/sheet-plan",
+                      "it/book-3/cards-font",
+                      "it/book-3/table-languages"
+                    ]
+                  }
+                ]
+              },
               "it/mathdrawings",
               "it/cognitive",
               "it/resources"
