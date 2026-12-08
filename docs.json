@@ -1389,6 +1389,46 @@
                   }
                 ]
               },
+              {
+                "group": "3 knyga",
+                "icon": "book",
+                "root": "en-lt/book-3/book-3",
+                "pages": [
+                  "en-lt/book-3/chapter-0",
+                  "en-lt/book-3/chapter-1",
+                  "en-lt/book-3/chapter-2",
+                  "en-lt/book-3/chapter-3",
+                  "en-lt/book-3/test-1",
+                  "en-lt/book-3/test-1-key",
+                  "en-lt/book-3/chapter-4",
+                  "en-lt/book-3/chapter-5",
+                  "en-lt/book-3/chapter-6",
+                  "en-lt/book-3/chapter-7",
+                  "en-lt/book-3/test-2",
+                  "en-lt/book-3/test-2-key",
+                  "en-lt/book-3/appendix",
+                  {
+                    "group": "Darbo lapai",
+                    "pages": [
+                      "en-lt/book-3/card-contract",
+                      "en-lt/book-3/card-shorthand",
+                      "en-lt/book-3/table-polygons",
+                      "en-lt/book-3/table-mobile",
+                      "en-lt/book-3/card-memory",
+                      "en-lt/book-3/sheet-trace",
+                      "en-lt/book-3/table-two-rules",
+                      "en-lt/book-3/sheet-blank-1cm",
+                      "en-lt/book-3/sheet-count",
+                      "en-lt/book-3/sheet-decision-tree",
+                      "en-lt/book-3/template-start-30",
+                      "en-lt/book-3/plan-net",
+                      "en-lt/book-3/sheet-plan",
+                      "en-lt/book-3/cards-font",
+                      "en-lt/book-3/table-languages"
+                    ]
+                  }
+                ]
+              },
               "en-lt/mathdrawings",
               "en-lt/cognitive",
               "en-lt/resources"
