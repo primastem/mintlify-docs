@@ -1,0 +1,412 @@
+---
+title: "Kapitel 4. Gedächtnis und Arithmetik"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+Ziel des Kapitels: Schnecken, Spiralen und vier Quadrate mit einer gemeinsamen Ecke.
+
+In diesem Kapitel geht es um das Gedächtnis des Steuerboards. Jeder Befehl merkt sich seine letzte Zahl, die Arithmetik ändert sie.
+
+## Aktivität 4.1. Die Schnecke und die Gedächtnistabelle
+
+**Wir zeichnen.** Eine quadratische Schnecke, 18 × 19 cm.
+
+### Ziele
+
+**Das Kind kann.** Trägt in die Gedächtnistabelle ein, was sich jeder Befehl nach jedem Paar merkt.
+
+**Neu.**
+- Die Arithmetik ändert die Zahl im Gedächtnis: Vorwärts +10 addiert 10 zu der Zahl, die sich Vorwärts merkt, und fährt die neue Zahl.
+- Das Steuerboard merkt sich die Zahl auch nach dem Ende des Programms. Deshalb schaltet man es vor einem neuen Programm aus.
+
+### Material
+
+Ein A3-Blatt pro Gruppe, Bleistift, Lineal. Gedächtnistabelle: die Ablauftabelle mit den Spalten „Paar“, „was er tut“, „Vorwärts merkt sich“, „Rechts merkt sich“, „was gezeichnet ist“. Karte „Was sich der Roboter merkt“: was sich jeder Befehl nach dem Einschalten merkt.
+
+Tokens:
+- Funktion, Wiederholung × 18;
+- Vorwärts (zwei), Rechts;
+- Zahl 10, Arithmetik +10;
+- für die eigene Aufgabe noch die Zahlen 5 und 20;
+- für Schnelle noch × 9 und +20.
+
+### Zum Ausdrucken
+
+- [Ablauftabelle](/de/book-3/sheet-trace).
+- [Karte „Was sich der Roboter merkt“](/de/book-3/card-memory).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Die Lehrkraft zeigt eine fertige Schnecke: „Heute zeichnen wir das“.
+2. Körper, 3 Min. „Zahlenkiste“: Ein Kind hat eine Kiste mit der Karte 10. Die Lehrkraft: „addiere 10“, noch einmal, noch einmal. Was ist in der Kiste?
+3. Vorhersage, 7 Min. Die Gedächtnistabelle für die ersten fünf Aufrufe ausfüllen. Tipp: Wie lang ist die letzte Seite?
+4. Roboter, 20 Min. Starten, die erste und die letzte Seite messen, mit der Tabelle vergleichen. Die ersten 10 und 20 mm gehen in dieselbe Richtung und verschmelzen zu einer Linie von 30 mm. Eigene Aufgabe: die Zahl im ersten Paar ändern (5 oder 20) und die letzte Seite wieder vorhersagen.
+5. Vorführung, 7 Min. Ins Heft: „Die Zahl legt fest, die Arithmetik ändert, der Token ohne Zahl nimmt die gespeicherte Zahl“. Die Blätter auf den Boden.
+
+### Programm
+
+Start: Kreuz in der Mitte des Blatts, der Roboter schaut nach rechts.
+
+Kurzschreibweise: `F10 FN ×18 [F+10 R]`.
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 18. Untere Reihe: Vorwärts +10, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Vorwärts merkt sich 10, dann 20, 30, 40 und so weiter bis 190. Rechts merkt sich die ganze Zeit 90: Die Arithmetik steht nur bei Vorwärts. Die letzte Seite ist 190 mm, die Schnecke 180 × 190 mm. Die erste Seite auf dem Blatt ist 30 mm: Vorwärts 10 und das erste Vorwärts +10 fahren in dieselbe Richtung, 10 und 20 sind verschmolzen. Nach dem Programm merkt sich Vorwärts 190. Wird das Steuerboard nicht ausgeschaltet, fährt das nächste Programm mit Vorwärts ohne Zahl 190 statt 150. Eigene Aufgabe: Mit 5 ist die letzte Seite 5 + 180 = 185 mm, die Schnecke 175 × 185 mm; mit 20 ist die letzte Seite 200 mm, die Schnecke 190 × 200 mm.
+
+### Finde den Fehler
+
+Jemand hat in der Funktion +10 vergessen: in der unteren Reihe des Steuerboards Vorwärts, Rechts. (Die Schnecke wächst nicht, die Zeichnung ist 20 × 10 mm. Vorwärts ohne Zahl nimmt 10 aus der oberen Reihe, der Roboter fährt immer wieder ein Quadrat mit 10 mm ab.)
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 18. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+In der oberen Reihe des Steuerboards Vorwärts 10, Funktion × 9, in der unteren Vorwärts +20, Rechts. Wie lang wird die letzte Seite? Was ist bei dieser Schnecke anders als bei der ersten? (10 + 9 × 20 = 190 mm, wie bei der ersten. Sie hat halb so viele Windungen, die Linien liegen weiter auseinander. Zeichnung 190 × 170 mm, derselbe Start.)
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 9. Untere Reihe: Vorwärts +20, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 4.2. Schnecken und eine Sternspirale
+
+**Wir zeichnen.** Eine dreieckige Schnecke und eine Sternspirale.
+
+### Ziele
+
+**Das Kind kann.** Baut eine Spirale mit Arithmetik in der Funktion und erklärt, wie die Reihenfolge der Paare die Zeichnung ändert.
+
+**Neu.**
+- Die Form der Schnecke bestimmt die Drehung, das Wachstum bestimmt die Arithmetik.
+- Die Reihenfolge der Paare ändert den Anfang der Zeichnung und ihre Drehung.
+
+### Material
+
+Zwei A3-Blätter pro Gruppe, Gedächtnistabelle. Ein Computer oder Tablet mit dem Simulator für die vertauschten Paare.
+
+Tokens:
+- Funktion, Wiederholung × 18;
+- Vorwärts (zwei), Rechts;
+- Zahlen: 10, 120, 144; Arithmetik +10;
+- für „Finde den Fehler“ und für Schnelle noch: × 12, Zahlen 60, 72.
+
+### Zum Ausdrucken
+
+- [Ablauftabelle](/de/book-3/sheet-trace).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Die Lehrkraft zeigt beide Spiralen: „Heute zeichnen wir das“.
+2. Körper, 3 Min. Die Schnecke auf dem Boden abgehen: 1 Schritt, Drehung, 2 Schritte, Drehung, 3 Schritte.
+3. Vorhersage, 7 Min. Dreieckige Schnecke: Welche Drehung braucht das Dreieck? (120.) In der Funktion Rechts 144, Vorwärts +10: Was kommt heraus, ein Stern, eine Spirale oder beides? Tipp.
+4. Roboter, 20 Min. Die dreieckige Schnecke, dann die Sternspirale. Eigene Aufgabe: im Simulator die Paare der Funktion vertauschen und herausfinden, was sich geändert hat.
+5. Vorführung, 7 Min. Ins Heft: „Die Drehung macht die Form, die Arithmetik macht das Wachstum“. Die Blätter auf den Boden.
+
+### Programme
+
+Start: Kreuz in der Mitte des Blatts, der Roboter schaut nach rechts.
+
+#### Dreieckige Schnecke
+
+Kurzschreibweise: `F10 FN ×18 [F+10 R120]`.
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 18. Untere Reihe: Vorwärts +10, Rechts 120.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sternspirale
+
+Kurzschreibweise: `F10 FN ×18 [R144 F+10]`.
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 18. Untere Reihe: Rechts 144, Vorwärts +10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vertauschte Paare, nur im Simulator
+
+Kurzschreibweise: `F10 FN ×18 [F+10 R144]`.
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 18. Untere Reihe: Vorwärts +10, Rechts 144.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Dreieckige Schnecke 185 × 165 mm, letzte Seite 190. Sternspirale 160 × 181 mm: ein Stern, bei dem jede Zacke 10 mm länger ist als die vorige. Vertauschte Paare: Die ersten zwei Zacken, 10 und 20, sind zu einer Zacke von 30 mm verschmolzen. Danach sind die Zacken dieselben, 30, 40 und so weiter bis 190, nur ist der Stern gedreht. Zeichnung 170 × 181 mm.
+
+### Finde den Fehler
+
+In der dreieckigen Schnecke hat jemand Rechts 60 gelegt, weil der Winkel im Dreieck 60 ist. (Herausgekommen ist eine sechseckige Schnecke 340 × 320 mm, sie passt nicht auf A3. Die Drehung des Roboters und der Winkel der Figur ergeben zusammen 180, wie in 2.2. Im Simulator ansehen.)
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 18. Untere Reihe: Vorwärts +10, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Fünfeckige Schnecke: in der oberen Reihe des Steuerboards Funktion × 12, in der unteren Vorwärts +10, Rechts 72. (194 × 163 mm, letzte Seite 130.)
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion × 12. Untere Reihe: Vorwärts +10, Rechts 72.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 4.3. Addieren oder verdoppeln
+
+**Wir zeichnen.** Zwei Spiralen, „+50“ und „*2“, und eine Wachstumstabelle.
+
+### Ziele
+
+**Das Kind kann.** Vergleicht das Wachstum nach zwei Regeln.
+
+**Neu.**
+- Die Addition wächst gleichmäßig, die Verdopplung zuerst langsam, dann überholt sie.
+- Das Steuerboard rechnet bis 5000. Ist das Ergebnis größer, blinkt die Zelle rot und die Zahl bleibt unverändert.
+
+### Material
+
+Zwei A2-Blätter pro Gruppe, das Blatt „Tabelle der zwei Regeln“ für 10 Schritte. Kein A2: zwei A3-Blätter an den langen Seiten zusammenkleben.
+
+Tokens:
+- Funktion, Wiederholung × 6;
+- Vorwärts (zwei), Rechts;
+- Zahl 5; Arithmetik +50, *2;
+- für „Finde den Fehler“ noch +2.
+
+### Zum Ausdrucken
+
+- [Tabelle der zwei Regeln](/de/book-3/table-two-rules).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Die Lehrkraft zeigt beide Spiralen: „Heute zeichnen wir das“.
+2. Körper, 3 Min. Zwei Reihen Kinder, das erste Kind in jeder Reihe macht 1 Schritt. In der ersten Reihe macht jedes nächste Kind 1 Schritt mehr, in der zweiten doppelt so viele. Wer stößt zuerst an die Wand?
+3. Vorhersage, 7 Min. Eine Tabelle für 10 Schritte für „+50“ und „*2“, beide beginnen mit 5. Tipp: Bei welchem Schritt wird die Länge größer als die kurze Seite von A2 (420 mm)?
+4. Roboter, 20 Min. Jedes Programm auf einem eigenen A2-Blatt, das Blatt liegt mit der kurzen Seite zum Kind, den Start vor dem Losfahren markieren. Eigene Aufgabe: „*2“ in der Tabelle fortsetzen, bis die Zahl größer als 5000 ist. Was macht das Steuerboard bei diesem Schritt?
+5. Vorführung, 7 Min. Ins Heft: „Die Addition wächst gleichmäßig, die Verdopplung überholt später jede Addition“. Die Blätter auf den Boden.
+
+### Programme
+
+Auf beiden Blättern derselbe Start: Kreuz 15 cm vom linken und 15 cm vom oberen Rand, der Roboter schaut nach rechts.
+
+#### Verdopplung
+
+Kurzschreibweise: `F5 FN ×6 [F*2 R]`.
+
+Steuerboard: obere Reihe Vorwärts 5, Funktion × 6. Untere Reihe: Vorwärts *2, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Addition
+
+Kurzschreibweise: `F5 FN ×6 [F+50 R]`.
+
+Steuerboard: obere Reihe Vorwärts 5, Funktion × 6. Untere Reihe: Vorwärts +50, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+| Schritt | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Größer als 420 mm: die Verdopplung beim 7. Schritt, die Addition beim 9. Mit dem Roboter 6 Schritte: Verdopplung 160 × 320 mm, Addition 255 × 305 mm. Beim 10. Schritt kommt 5120 heraus: Das Steuerboard blinkt rot und behält 2560.
+
+### Finde den Fehler
+
+Bei der Verdopplung hat jemand Vorwärts +2 statt Vorwärts *2 genommen. (Herausgekommen ist eine winzige Schnecke 16 × 17 mm: +2 addiert 2, *2 verdoppelt.)
+
+Steuerboard: obere Reihe Vorwärts 5, Funktion × 6. Untere Reihe: Vorwärts +2, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+„+50“ in der Tabelle fortsetzen, bis die Zahl größer als 1000 ist. Bei welchem Schritt? (Beim 20.: 5 + 20 × 50 = 1005.)
+
+## Aktivität 4.4. Verschachtelte Quadrate
+
+**Wir zeichnen.** Vier Quadrate mit einer gemeinsamen Ecke, 17, 19, 21 und 23 cm.
+
+### Ziele
+
+**Das Kind kann.** Nutzt das Gedächtnis zwischen den Drücken auf ▶ als Zähler.
+
+**Neu.**
+- Das Gedächtnis bleibt zwischen den Drücken auf ▶ erhalten: Jeder Druck beginnt mit dem, was sich das Steuerboard beim letzten Mal gemerkt hat.
+- Heute wird das Steuerboard nur einmal ausgeschaltet, am Anfang. Zwischen den Drücken schaltet man es nicht aus und fasst den Roboter nicht an.
+
+### Material
+
+Ein A3-Blatt pro Gruppe, eine Karte mit der Zahl 150 zum Aufwärmen.
+
+Tokens:
+- Funktion, Wiederholung × 3;
+- Vorwärts (zwei), Rechts (zwei);
+- Arithmetik +20;
+- für Schnelle noch −20.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Die Lehrkraft zeigt vier Quadrate mit einer gemeinsamen Ecke: „Heute zeichnen wir das“.
+2. Körper, 3 Min. „Zähler“: Ein Kind hat die Karte 150. Bei jedem Klatschen addiert es 20 und sagt die Zahl.
+3. Vorhersage, 7 Min. Nach dem Einschalten merkt sich Vorwärts 150. Welche Seite hat das erste Quadrat? Das zweite, das vierte? Tipp.
+4. Roboter, 20 Min. Das Steuerboard aus- und wieder einschalten. ▶ viermal hintereinander drücken, das Steuerboard nicht ausschalten, den Roboter nicht anfassen. Die Seiten messen. Eigene Aufgabe: die Seite des zehnten Quadrats auf Papier.
+5. Vorführung, 7 Min. Ins Heft: „Seite des n-ten Quadrats = 150 + 20 × n“. Die Blätter auf den Boden.
+
+### Programm
+
+Start: Kreuz an der unteren linken Ecke des Blatts, 4 cm von den Rändern, der Roboter schaut nach oben. ▶ viermal drücken.
+
+Kurzschreibweise: `F+20 R FN ×3 [F R]`.
+
+Die Bilder zeigen den ersten Druck. Die nächsten Drücke machen Sie mit der Taste ▶ im Simulator.
+
+Steuerboard: obere Reihe Vorwärts +20, Rechts, Funktion × 3. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+170, 190, 210, 230 mm, Zeichnung 230 × 230 mm. Nach jedem Quadrat steht der Roboter am Start und schaut nach oben, deshalb beginnt das nächste Quadrat an derselben Ecke. Zehntes Quadrat: 150 + 20 × 10 = 350 mm.
+
+### Finde den Fehler
+
+Der Bediener hat das Steuerboard zwischen den Drücken ausgeschaltet. (Alle vier Quadrate haben die Seite 170 und liegen übereinander: Nach dem Einschalten merkt sich Vorwärts wieder 150.)
+
+### Für Schnelle
+
+Ein neues Programm: zuerst das Steuerboard aus- und wieder einschalten. In der oberen Reihe des Steuerboards Vorwärts −20 statt Vorwärts +20, ▶ viermal. Welche Quadrate kommen heraus? (130, 110, 90, 70: Jedes nächste Quadrat ist kleiner. Das Steuerboard nicht ausgeschaltet? Dann merkt sich Vorwärts 230, und die Quadrate werden 210, 190, 170, 150.)
+
+Die Bilder zeigen den ersten Druck.
+
+Steuerboard: obere Reihe Vorwärts −20, Rechts, Funktion × 3. Untere Reihe: Vorwärts, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

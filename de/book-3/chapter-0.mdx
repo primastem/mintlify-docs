@@ -1,0 +1,363 @@
+---
+title: "Kapitel 0. Die Funktion und die Kurzschreibweise"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+Eine Klasse ohne Buch 2 macht 0.1–0.3. Eine Klasse nach Buch 2 beginnt mit 0.3.
+
+## Aktivität 0.1. Quadrat und Igel
+
+Für eine Klasse ohne Buch 2.
+
+**Wir zeichnen.** Ein Quadrat und einen Igel mit acht Strahlen.
+
+### Ziele
+
+**Das Kind kann.** Ein Programm aus Paaren und einer Funktion legen und vorhersagen, wie oft der Roboter die untere Reihe wiederholt.
+
+**Neu.**
+- Paar: ein Befehl und ein Wert. Funktion × 8 führt die untere Reihe 8-mal aus.
+- 45 ist ein halbes Viertel einer Drehung.
+
+### Material
+
+Ein A4-Blatt und ein A3-Blatt pro Gruppe, Klebeband.
+
+Tokens:
+- Funktion; Wiederholungen × 4, × 6, × 8;
+- Vorwärts, Rückwärts, Rechts;
+- Zahlen: 45, 100 (zwei), 150.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter auf den Tisch, die Ecken mit Klebeband festkleben. Das fertige Quadrat und den Igel zeigen.
+2. Körper, 3 Min. Ein Kind geht das Quadrat auf dem Boden ab: Schritt, Drehung nach rechts. Die Klasse zählt, wie oft es das gemacht hat.
+3. Vorhersage, 7 Min. Die Lehrkraft zeigt das Steuerboard des Quadrats: Die obere Reihe ruft die untere auf. Tipp: Wie viele Strahlen hat der Igel, und wohin zeigt der erste Strahl?
+4. Roboter, 20 Min. Das Quadrat auf A4, dann der Igel auf A3. Eigene Aufgabe: ein Quadrat mit der Seite 150 auf der Rückseite des A4-Blatts, einen Token ändern.
+5. Vorführung, 7 Min. Ins Heft: „Funktion × 8 führt die untere Reihe 8-mal aus.“ Die Igel auf den Boden.
+
+### Programme
+
+#### Quadrat
+
+Start: untere linke Ecke des Quadrats, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Igel
+
+Start: Mitte des Blatts, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigene Aufgabe, Quadrat 150
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 150, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Quadrat 100 × 100 mm, der Roboter ist zum Start zurückgekehrt und schaut nach oben. Igel: 8 Strahlen zu je 100 mm, Zeichnung 200 × 200, der erste Strahl zeigt nach oben. 4 Viertel und 8 Achtel ergeben eine volle Drehung. Quadrat 150: 100 durch 150 ersetzen.
+
+### Finde den Fehler
+
+Beim Igel hat jemand in der oberen Reihe Funktion × 6 gelegt. Was ist herausgekommen? (Ein Igel ohne zwei Strahlen: Es fehlen der Strahl nach links und der Strahl nach links oben. Der Roboter schaut am Ende nach links.)
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Igel mit vier Strahlen. Welche zwei Tokens muss man ändern? (× 8 durch × 4 ersetzen, bei Rechts die 45 wegnehmen.)
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 0.2. Funktionsvereinbarung: F und H
+
+Für eine Klasse ohne Buch 2.
+
+**Wir zeichnen.** Die Buchstaben F und H, jeden auf einem eigenen Blatt.
+
+### Ziele
+
+**Das Kind kann.** Die Funktionsvereinbarung ausfüllen: wo der Roboter vor dem Aufruf und danach steht und wohin er schaut.
+
+**Neu.**
+- Funktionsvereinbarung: wo der Roboter vor dem Aufruf und danach ist.
+- Eine Funktion kann man an zwei Stellen im Programm aufrufen.
+
+### Material
+
+Zwei A4-Blätter pro Gruppe, ein Rahmen 100 × 100 mm mit Bleistift, die Karte Funktionsvereinbarung „Vorher: … Nachher: …“.
+
+Tokens:
+- Funktion (zwei); Wiederholungen × 2, × 3;
+- Vorwärts (drei), Rückwärts, Links, Rechts;
+- Zahlen: 40, 50, 60, 100 (zwei).
+
+### Zum Ausdrucken
+
+- [Karte Funktionsvereinbarung](/de/book-3/card-contract).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter auf den Tisch, Rahmen und Startkreuze mit Bleistift. Das fertige F und H zeigen.
+2. Körper, 3 Min. „Zahn“: Arm nach rechts, zurück, Schritt nach unten. Zweimal. Wo steht das Kind nach jedem Zahn, und wohin schaut es?
+3. Vorhersage, 7 Min. Die Vereinbarung für den Zahn von F auf der Karte. Tipp: Wo endet der Roboter bei H, und wohin schaut er dann?
+4. Roboter, 20 Min. F, dann H. Während der Roboter fährt, zählt der Programmierer die Aufrufe laut. Eigene Aufgabe: aus F einen Kamm machen, einen Token ändern.
+5. Vorführung, 7 Min. Ins Heft: „Vereinbarung: wo der Roboter vor der Funktion ist und wo danach.“ Die Buchstaben auf den Boden.
+
+### Programme
+
+#### F
+
+Start: oben am Stamm, der Roboter schaut nach rechts.
+
+Steuerboard: obere Reihe Funktion × 2. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 50, Links.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Start: linker Stamm, 60 mm vom unteren Ende, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Funktion, Rechts, Vorwärts 100, Links, Funktion. Untere Reihe: Vorwärts 40, Rückwärts 100, Vorwärts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigene Aufgabe, Kamm
+
+Untere Reihe wie bei F.
+
+Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 50, Links.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Vereinbarung für den Zahn: Vor dem Aufruf steht der Roboter am Stamm und schaut nach rechts, nach dem Aufruf ist er 50 mm tiefer und schaut wieder nach rechts. Deshalb kann man den Zahn wiederholen. F: 100 × 100 mm. H: Die Funktion zeichnet einen Stamm und bringt den Roboter dahin zurück, wo er war, mit Blick nach oben. Rechts, Vorwärts 100, Links zeichnet den Querstrich und setzt den Roboter an den Anfang des zweiten Stamms. Ziel am rechten Stamm, 60 mm vom unteren Ende, mit Blick nach oben. Kamm: 100 × 150, drei Zähne.
+
+### Finde den Fehler
+
+In der Funktion für F fehlt das letzte Paar Links. Was ist herausgekommen? (Die Vereinbarung ist gebrochen: Nach dem ersten Zahn schaut der Roboter nach unten. Der Stamm ist auf 150 mm gewachsen, der zweite Zahn steht nach links ab.)
+
+Steuerboard: obere Reihe Funktion × 2. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 50.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Wie viele Paare bräuchte H ohne Funktion? (9 Paare, die obere Reihe hat aber nur 6 Plätze.)
+
+## Aktivität 0.3. Kurzschreibweise
+
+**Wir zeichnen.** Einen Stern oder einen Buchstaben nach der Kurzschreibweise, die eine andere Gruppe geschickt hat.
+
+### Ziele
+
+**Das Kind kann.** Ein Programm vom Steuerboard in Kurzschreibweise übertragen und zurück.
+
+**Neu.**
+- Kurzschreibweise: F, B, L, R und FN ×N, die untere Reihe in eckigen Klammern.
+
+| Steuerboard | Kurzschreibweise | Beispiel |
+|---|---|---|
+| Vorwärts, Rückwärts, Links, Rechts | F, B, L, R | `F100`, `R45` |
+| Befehl ohne Zahl | Buchstabe ohne Zahl | `R` = Drehung um ein Viertel |
+| Funktion mit Wiederholung | FN ×N | `FN ×4` |
+| untere Reihe | in eckigen Klammern | `FN ×4 [F100 R]` |
+
+Die Buchstaben kommen aus den englischen Wörtern forward, back, left, right. Das haben wir mit Absicht so gewählt: Logo (`fd`, `bk`, `lt`, `rt`) und Python (`forward`, `back`, `left`, `right`) haben dieselben Befehle.
+
+### Material
+
+Heft, A4-Blätter, Karten mit der Kurzschreibweise des Sterns und des U, Simulator an der Tafel.
+
+Tokens:
+- Funktion; Wiederholungen × 3, × 8;
+- Vorwärts, Links, Rechts;
+- Zahlen: 100, 135, 150;
+- für „Finde den Fehler“ und für Schnelle zusätzlich: eine zweite Funktion, zwei Vorwärts, Rückwärts, ein zweites Rechts, die Zahlen 40, 45, 60 und eine zweite 100.
+
+### Zum Ausdrucken
+
+- [Karte Kurzschreibweise](/de/book-3/card-shorthand).
+
+### Ablauf
+
+1. Einstieg, 5 Min. An der Tafel der Stern und seine Kurzschreibweise `FN ×8 [F150 R135]`.
+2. Körper, 3 Min. Die Lehrkraft liest `FN ×4 [F R]` vor, die Klasse geht das Quadrat ab.
+3. Vorhersage, 7 Min. Quadrat, Igel, F und H aus 0.1 und 0.2 in Kurzschreibweise schreiben. Eine Klasse nach Buch 2 nimmt dieselben Zeichnungen aus Buch 2.
+4. Roboter, 20 Min. Die Gruppe bekommt eine Karte mit der Kurzschreibweise, ein Bild des Steuerboards ist nicht darauf. Legen, Tipp, Start. Eigene Aufgabe: das eigene Programm für die Nachbargruppe in Kurzschreibweise schreiben und deren Kurzschreibweise legen.
+5. Vorführung, 7 Min. Ins Heft: „Die Kurzschreibweise ist kürzer als das Bild des Steuerboards, die Klammern zeigen die untere Reihe.“
+
+### Programme
+
+#### Stern
+
+Start: Der Roboter schaut nach rechts.
+
+Kurzschreibweise: `FN ×8 [F150 R135]`.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 150, Rechts 135.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Start: oben am linken Stamm, der Roboter schaut nach unten.
+
+Kurzschreibweise: `FN ×3 [F100 L]`.
+
+Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 100, Links.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Quadrat `FN ×4 [F100 R]`. Igel `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Achtzackiger Stern, 150 × 150 mm. U 100 × 100.
+
+### Finde den Fehler
+
+Die Nachbarn haben die Kurzschreibweise von H geschickt: `FN R F100 R FN [F40 B100 F60]`. Wo ist der Fehler? (Das zweite R muss ein L sein. Der rechte Stamm steht 20 mm höher als der linke, der Roboter schaut am Ende nach unten.) Untere Reihe wie bei H.
+
+Steuerboard: obere Reihe Funktion, Rechts, Vorwärts 100, Rechts, Funktion. Untere Reihe: Vorwärts 40, Rückwärts 100, Vorwärts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Die Lehrkraft gibt nur die Zeichnung eines Achtecks aus. Die Seite messen, die Ecken zählen und die Kurzschreibweise schreiben. (`FN ×8 [F60 R45]`: Seite 60 mm, 8 Ecken.)
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 60, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,341 @@
+---
+title: "Kapitel 3. Kreise und Bögen"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 3.1–3.3."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+Ziel des Kapitels: zwei Kreise, ein Regenbogen aus drei Bögen, ein Laubblatt und ein Windrad.
+
+## Aktivität 3.1. Ein Kreis aus kleinen Schritten
+
+**Wir zeichnen.** Zwei Kreise vom selben Kreuz aus: einen großen und einen kleineren.
+
+### Ziele
+
+**Das Kind kann.** Zeichnet einen Kreis als Vieleck mit kleinen Seiten und vergleicht den Umfang des Kreises mit dem Durchmesser.
+
+**Neu.**
+- Der Roboter fährt nur geradeaus, und der Kreis entsteht aus vielen kurzen Seiten.
+- Der Umfang des Kreises ist etwas mehr als drei Durchmesser.
+
+### Material
+
+Ein A2-Blatt pro Gruppe, Lineal.
+
+Tokens:
+- Funktion, Wiederholungen × 18, × 36;
+- Vorwärts, Rechts;
+- Zahlen 10, 20, 30, 50;
+- für Schnelle: × 72, Zahlen 5, 15.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie einen fertigen Kreis: „Der Roboter fährt nur geradeaus. Heute zeichnet er einen Kreis“.
+2. Körper, 3 Min. In kleinen Schritten einen Kreis gehen, nach jedem Schritt ein wenig drehen. Wie viele Schritte sind es bis zum Start?
+3. Vorhersage, 7 Min. Ein Vieleck mit 36 Seiten: Welche Drehung? Die Seite ist 30, also ist der Umfang des Kreises 36 × 30 = 1080 mm. Tipp: Welchen Durchmesser bekommt der Kreis?
+4. Roboter, 20 Min. Der große Kreis, der Messer misst den Durchmesser. Dann ein kleinerer Kreis vom selben Kreuz aus. Eigene Aufgabe: den Umfang des kleineren Kreises vor dem Start ausrechnen.
+5. Vorführung, 7 Min. Den Umfang jedes Kreises durch seinen Durchmesser teilen. Ins Heft: „Der Umfang des Kreises ist etwas mehr als drei Durchmesser“. Für die Lehrkraft: Diese Zahl lernen die Kinder in der weiterführenden Schule als π kennen, das Wort π führen wir hier nicht ein.
+
+### Programme
+
+Start: A2 liegt mit der langen Seite zum Kind, das Kreuz 10 cm vom linken und 19 cm vom unteren Rand, der Roboter schaut nach oben.
+
+Beide Kreise liegen rechts vom Kreuz. Der große Kreis reicht 186 mm über das Kreuz und 156 mm unter das Kreuz. Den zweiten Kreis zeichnen die Kinder, wenn die Linie des ersten trocken ist.
+
+#### Großer Kreis
+
+Kurzschreibweise: `FN ×36 [F30 R10]`.
+
+Steuerboard: obere Reihe Funktion × 36. Untere Reihe: Vorwärts 30, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n010&s=l1047402&r=129-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kleinerer Kreis
+
+Derselbe Start.
+
+Kurzschreibweise: `FN ×18 [F50 R20]`.
+
+Steuerboard: obere Reihe Funktion × 18. Untere Reihe: Vorwärts 50, Rechts 20.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n050,crig.n020&s=l1047402&r=158-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Drehung 360 ÷ 36 = 10. Der große Kreis hat 343 mm Durchmesser, Umfang 1080: 1080 ÷ 343 ≈ 3,1. Der kleinere Kreis hat 284–288 mm, je nachdem, wie man das Lineal anlegt, Umfang 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+
+### Finde den Fehler
+
+Für den großen Kreis hat jemand in die obere Reihe Funktion × 36 gelegt, in die untere Vorwärts 30, Rechts 20. Was ist herausgekommen? (36 × 20 = 720: Der Roboter ist zweimal einen kleineren Kreis abgefahren, 170 × 173 mm.)
+
+Steuerboard: obere Reihe Funktion × 36. Untere Reihe: Vorwärts 30, Rechts 20.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n020&s=l1047402&r=215-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Kreis aus 72 Schritten: in der oberen Reihe Funktion × 72, in der unteren Vorwärts 15, Rechts 5. Ist er größer als der große Kreis, kleiner oder gleich groß? Im Simulator oder auf der Rückseite des Blatts prüfen. (Gleich groß: 72 × 15 = 1080, Durchmesser 344 mm. Die Schritte sind kleiner, deshalb ist der Kreis runder.)
+
+Steuerboard: obere Reihe Funktion × 72. Untere Reihe: Vorwärts 15, Rechts 5.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r072&fn=cfor.n015,crig.n005&s=l1047402&r=128-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 3.2. Bögen und ein Regenbogen
+
+**Wir zeichnen.** Einen Regenbogen aus drei Bögen mit gemeinsamem Mittelpunkt auf einem A2-Blatt.
+
+### Ziele
+
+**Das Kind kann.** Bekommt über die Zahl der Wiederholungen einen Bogen, der den gewünschten Teil des Kreises bildet.
+
+**Neu.**
+- Ein Bogen ist ein Teil der Wiederholungen eines Kreises: Die Hälfte der Wiederholungen ergibt einen Halbkreis.
+
+### Material
+
+Ein A2-Blatt pro Gruppe, Lineal, Buntstifte.
+
+Tokens:
+- Funktion, Wiederholung × 18;
+- Vorwärts, Rechts (zwei);
+- Zahlen 5, 10, 20, 30, 40;
+- für Schnelle: Zahl 15.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie einen fertigen Regenbogen: „Heute zeichnen wir einen Regenbogen aus drei Bögen“.
+2. Körper, 3 Min. In kleinen Schritten einen Halbkreis gehen. Wohin schaut ihr am Ende?
+3. Vorhersage, 7 Min. Ein ganzer Kreis sind 36 Wiederholungen. Wie viele Wiederholungen braucht ein Halbkreis? Ein Viertel? Um wie viel Grad dreht sich der Roboter? Tipp: Wie breit wird der mittlere Bogen? Hinweis: der Durchmesser des großen Kreises aus 3.1.
+4. Roboter, 20 Min. Der mittlere Bogen, dann der kleine und der große. Vor jedem Bogen setzt der Messer das Kreuz nach den Markierungen.
+5. Vorführung, 7 Min. Ins Heft: „Ein Halbkreis ist die Hälfte der Wiederholungen und eine Drehung um 180°“. Den Regenbogen ausmalen, er kommt in die Ausstellung.
+
+### Programme
+
+Markierungen: A2 liegt mit der langen Seite zum Kind, eine Bleistiftlinie 8 cm vom unteren Rand, darauf in der Mitte des Blatts eine Marke für den Mittelpunkt. Die Kreuze aller Bögen liegen auf dieser Linie links vom Mittelpunkt. Zwischen benachbarten Bögen sind 57 mm.
+
+#### Mittlerer Bogen
+
+Start: Kreuz 172 mm links vom Mittelpunkt, der Roboter schaut nach oben.
+
+Kurzschreibweise: `R5 FN ×18 [F30 R10]`.
+
+Steuerboard: obere Reihe Rechts 5, Funktion × 18. Untere Reihe: Vorwärts 30, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=128-386-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kleiner Bogen
+
+Obere Reihe wie beim mittleren Bogen. Start: Kreuz 115 mm links vom Mittelpunkt, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Rechts 5, Funktion × 18. Untere Reihe: Vorwärts 20, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Großer Bogen
+
+Obere Reihe wie beim mittleren Bogen. Start: Kreuz 230 mm links vom Mittelpunkt, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Rechts 5, Funktion × 18. Untere Reihe: Vorwärts 40, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Ein Halbkreis sind 18 Wiederholungen, Drehung 18 × 10 = 180. Ein Viertel sind 9 Wiederholungen, 90. Die Bögen sind 229, 344 und 459 mm breit und 115, 172 und 229 mm hoch. Der große würde nicht auf A3 (420 mm) passen, deshalb ist der Regenbogen auf A2. Rechts 5 am Anfang legt beide Enden des Bogens auf eine Linie. Nach dem Bogen schaut der Roboter fast nach unten.
+
+### Finde den Fehler
+
+Den mittleren Bogen hat jemand ohne Rechts 5 gelegt: in der oberen Reihe Funktion × 18, in der unteren Vorwärts 30, Rechts 10. Was ist herausgekommen? (Das rechte Ende des Bogens liegt 30 mm höher als das linke, der Bogen liegt schief.)
+
+Steuerboard: obere Reihe Funktion × 18. Untere Reihe: Vorwärts 30, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein vierter Bogen innerhalb des Regenbogens mit der Seite 15. Wohin kommt das Kreuz? In der oberen Reihe Rechts 5, Funktion × 18, in der unteren Vorwärts 15, Rechts 10. (Der Bogen ist 172 mm breit, das Kreuz liegt 86 mm links vom Mittelpunkt.)
+
+Steuerboard: obere Reihe Rechts 5, Funktion × 18. Untere Reihe: Vorwärts 15, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 3.3. Laubblatt und Windrad aus Bögen
+
+**Wir zeichnen.** Ein Laubblatt mit 2 Drücken auf ▶ und ein Windrad aus 8 Bögen mit 8 Drücken.
+
+### Ziele
+
+**Das Kind kann.** Nutzt einen neuen Druck auf ▶ als Wiederholung des ganzen Programms.
+
+**Neu.**
+- ▶ noch einmal ist eine Wiederholung, die der Bediener macht: Der Roboter zeichnet dasselbe Programm von der Stelle aus, an der er steht.
+- Zwischen den Drücken für ein Programm schaltet man das Steuerboard nicht aus und fasst den Roboter nicht an.
+
+### Material
+
+Ein A3-Blatt pro Gruppe, für Schnelle noch eins.
+
+Tokens:
+- Funktion, Wiederholung × 9;
+- Vorwärts, Rechts (zwei);
+- Zahlen 10, 20, 90, 135;
+- für Schnelle: Zahl 180.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie ein fertiges Windrad: „Heute eine Zeichnung mit acht Drücken“.
+2. Körper, 3 Min. Einen Bogen über ein Viertel des Kreises gehen, sich an der Spitze drehen, den Bogen zurückgehen.
+3. Vorhersage, 7 Min. Ein Druck: ein Bogen über 90° und eine Drehung um 90. Um wie viel hat sich der Roboter bei einem Druck gedreht? Bei zwei? Das Laubblatt mit Bleistift zeichnen. Tipp: Nach wie vielen Drücken schließt sich das Windrad, bei dem am Ende Rechts 135 steht?
+4. Roboter, 20 Min. Laubblatt: ▶ zweimal. Dann das Windrad: ▶ achtmal. Die Gruppe drückt ▶ der Reihe nach, in einer Vierergruppe jedes Kind zweimal. Erst drücken, wenn der Roboter fertig ist und das Steuerboard die Melodie gespielt hat. Wenn die Gruppen nicht fertig werden, zeichnen nur die Schnellen das Windrad, die anderen zeichnen das Laubblatt.
+5. Vorführung, 7 Min. Ins Heft: „▶ noch einmal ist eine Wiederholung, die ich selbst mache“. Die Windräder kommen in die Ausstellung.
+
+### Programme
+
+Beide Zeichnungen auf einem A3-Blatt, das mit der langen Seite zum Kind liegt. Vor dem Windrad wird das Steuerboard aus- und wieder eingeschaltet, wie vor jedem neuen Programm. Im Simulator drückt man ▶ genauso oft.
+
+#### Laubblatt
+
+Start: 6 cm vom linken und 5 cm vom unteren Rand, der Roboter schaut nach oben. ▶ zweimal.
+
+Kurzschreibweise: `FN ×9 R90 [F20 R10]`.
+
+Steuerboard: obere Reihe Funktion × 9, Rechts 90. Untere Reihe: Vorwärts 20, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Windrad
+
+Untere Reihe wie beim Laubblatt. Start: 26 cm vom linken und 5 cm vom unteren Rand, der Roboter schaut nach oben. ▶ achtmal.
+
+Kurzschreibweise: `FN ×9 R135 [F20 R10]`.
+
+Steuerboard: obere Reihe Funktion × 9, Rechts 135. Untere Reihe: Vorwärts 20, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Bei einem Druck dreht sich der Roboter um 90 + 90 = 180, bei zwei um 360: Das Laubblatt hat sich geschlossen, 104 × 124 mm. Beim Windrad sind es pro Druck 90 + 135 = 225. 8 × 225 = 1800, das sind fünf volle Drehungen: Das Windrad hat sich beim achten Druck geschlossen, 168 × 168 mm.
+
+### Finde den Fehler
+
+Das Windrad wurde achtmal gestartet, aber am Ende der oberen Reihe lag noch Rechts 90. (Das ist das Programm des Laubblatts: Alle acht Drücke zeichnen dasselbe Laubblatt über das erste.)
+
+### Für Schnelle
+
+Welche Drehung kommt am Ende statt 135 hin, damit sich die Figur nach 4 Drücken schließt? Hinweis: 4 × (90 + Drehung) ist durch 360 teilbar. Start in der Mitte eines neuen A3-Blatts, 3 cm vom unteren Rand. (Rechts 180: 4 × 270 = 1080, drei volle Drehungen. Es entsteht ein Stern aus vier Bögen, 229 × 229 mm, er reicht 229 mm über das Kreuz. In der oberen Reihe Funktion × 9, Rechts 180, in der unteren Vorwärts 20, Rechts 10. Rechts 90 ist auch teilbar, aber das ist das Laubblatt, es hat sich schon beim zweiten Druck geschlossen. Rechts 360 ergibt einen Kreis 229 × 229 mm, er reicht unter das Kreuz und nach rechts und passt von diesem Start aus nicht: Wir sehen es uns im Simulator an.)
+
+Steuerboard: obere Reihe Funktion × 9, Rechts 180. Untere Reihe: Vorwärts 20, Rechts 10.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

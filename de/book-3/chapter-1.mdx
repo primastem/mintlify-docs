@@ -1,0 +1,248 @@
+---
+title: "Kapitel 1. Grad"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+Ziel des Kapitels: ein Zifferblatt mit 12 Strahlen und ein Fächer mit 7 Strahlen.
+
+Wer Buch 2 durchgearbeitet hat, kennt 90, 180, 45 und 360 als Namen von Drehungen. Jetzt lernen wir, was diese Zahlen bedeuten.
+
+## Aktivität 1.1. Grad: der Zifferblatt-Igel
+
+**Wir zeichnen.** Ein Zifferblatt mit 12 Strahlen, an den Strahlen stehen die Stunden von 1 bis 12.
+
+### Ziele
+
+**Das Kind kann.** Findet die Drehung, die eine volle Drehung in n gleiche Teile teilt.
+
+**Neu.**
+- 1° ist 1/360 einer vollen Drehung.
+- Drehung für n Strahlen = 360 ÷ n.
+
+### Material
+
+Ein A3-Blatt pro Gruppe.
+
+Tokens:
+- Funktion, Wiederholungen × 5, × 6, × 8, × 10, × 12;
+- Vorwärts, Rückwärts, Rechts;
+- Zahlen 30, 36, 40, 60, 72, 100 (zwei).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter auf den Tisch, das Startkreuz in der Mitte. Zeigen Sie ein fertiges Zifferblatt.
+2. Körper, 3 Min. Sich um ein Viertel drehen, um eine halbe Drehung, um eine volle Drehung. Wie viele „Stunden“ auf dem Zifferblatt sind das?
+3. Vorhersage, 7 Min. Eine volle Drehung hat 360°. Wie viel Grad hat eine Stunde? Ein Viertel? Tipp: Wie viele Strahlen zeichnet das Programm?
+4. Roboter, 20 Min. Zifferblatt. Die Strahlen beschriften: Der erste Strahl nach oben ist die 12. Eigene Aufgabe auf der Rückseite: ein Igel mit 10 oder mit 5 Strahlen. Welche Zahl kommt ins Paar mit Rechts? Die Rechnung aufschreiben.
+5. Vorführung, 7 Min. Ins Heft: „Drehung für n Strahlen = 360 ÷ n“. Die Zifferblätter auf den Boden.
+
+### Programme
+
+#### Zifferblatt
+
+Start: Mitte des Blatts, der Roboter schaut nach oben.
+
+Kurzschreibweise: `FN ×12 [F100 B100 R30]`.
+
+Steuerboard: obere Reihe Funktion × 12. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 30.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigene Aufgabe, 10 Strahlen
+
+Start wie beim Zifferblatt.
+
+Kurzschreibweise: `FN ×10 [F100 B100 R36]`.
+
+Steuerboard: obere Reihe Funktion × 10. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 36.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigene Aufgabe, 5 Strahlen
+
+Start wie beim Zifferblatt.
+
+Kurzschreibweise: `FN ×5 [F100 B100 R72]`.
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 72.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+12 Strahlen zu 100 mm, Zeichnung 200 × 200. Eine Stunde: 360 ÷ 12 = 30°, ein Viertel: 90° = 3 Stunden. 10 Strahlen: 360 ÷ 10 = 36, Rechts 36, Funktion × 10. 5 Strahlen: 360 ÷ 5 = 72, Rechts 72, Funktion × 5.
+
+### Finde den Fehler
+
+Für 8 Strahlen hat jemand Rechts 40 und Funktion × 8 gelegt. Was ist herausgekommen? (8 × 40 = 320, bis zur vollen Drehung fehlen 40°. Eine Lücke zwischen den Strahlen ist doppelt so breit wie die anderen.)
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 40.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Eine Schneeflocke mit 6 Strahlen, die Zweige an den Strahlen von Hand dazuzeichnen. (360 ÷ 6 = 60.)
+
+Kurzschreibweise: `FN ×6 [F100 B100 R60]`.
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 1.2. Winkelmesser und Fächer
+
+**Wir zeichnen.** Einen Fächer mit 7 Strahlen. Zu Hause kann man das Blatt entlang der Strahlen wie eine Ziehharmonika falten.
+
+### Ziele
+
+**Das Kind kann.** Misst mit dem Winkelmesser den Winkel, den der Roboter gezeichnet hat, und addiert benachbarte Winkel.
+
+**Neu.**
+- Winkelmesser: die Mitte auf den Scheitel des Winkels, die Null auf den ersten Strahl.
+- Winkel kann man addieren: 30 + 30 + 30 = 90. Ein gestreckter Winkel hat 180°.
+
+### Material
+
+Ein A4-Blatt und ein A3-Blatt pro Gruppe, ein Winkelmesser und ein Lineal für zwei Kinder.
+
+Tokens:
+- Funktion, Wiederholungen × 5, × 6, × 7;
+- Vorwärts (2), Rückwärts, Links, Rechts;
+- Zahlen 30, 45, 50, 90, 100, 150;
+- für den eigenen Winkel die Zahlen 20, 40, 60, 120, 135.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter auf den Tisch. Zeigen Sie einen fertigen Fächer.
+2. Körper, 3 Min. Die Arme sind Uhrzeiger: spitzer Winkel, rechter, stumpfer, gestreckter.
+3. Vorhersage, 7 Min. Wie man den Winkelmesser anlegt. Tipp: Welcher Winkel liegt zwischen dem ersten und dem letzten Strahl des Fächers?
+4. Roboter, 20 Min. Ein Winkel auf A4, mit dem Winkelmesser messen. Eigene Aufgabe: 50 durch 20, 40, 60, 120 oder 135 ersetzen, den Winkel misst die Nachbargruppe. Dann der Fächer auf A3, den Winkel zwischen benachbarten Strahlen messen.
+5. Vorführung, 7 Min. Ins Heft: „Ein spitzer Winkel ist kleiner als 90, ein rechter ist 90, ein stumpfer ist größer als 90 und kleiner als 180“. An jeden Strahl des Fächers schreiben, wie viel Grad er vom linken Strahl entfernt ist.
+
+### Programme
+
+#### Winkel
+
+Start: in der Mitte des Blatts, 10 cm vom unteren Rand, der Roboter schaut nach oben.
+
+Kurzschreibweise: `F150 B R50 F100`.
+
+Steuerboard: obere Reihe Vorwärts 150, Rückwärts, Rechts 50, Vorwärts 100.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Fächer
+
+Start: Mitte der langen Seite des Blatts, 5 cm vom Rand, der Roboter schaut nach oben.
+
+Kurzschreibweise: `L90 FN ×7 [F150 B R30]`.
+
+Steuerboard: obere Reihe Links 90, Funktion × 7. Untere Reihe: Vorwärts 150, Rückwärts, Rechts 30.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Zwischen den Strahlen liegen 50°. Der Roboter ist auf dem ersten Strahl zum Scheitel zurückgefahren, deshalb ist seine Drehung gleich dem Winkel zwischen den Strahlen. Einen Unterschied bis 2° zählen wir als Übereinstimmung: Winkelmesser und Roboter sind nicht genau. Fächer: Strahlen bei 0, 30, 60, 90, 120, 150, 180 vom linken aus, Zeichnung 300 × 150 mm. Zwischen dem ersten und dem letzten Strahl liegen 6 × 30 = 180°.
+
+### Finde den Fehler
+
+Im Fächer hat jemand Funktion × 6 gelegt. Was ist herausgekommen? (Der letzte Strahl fehlt, der nach rechts. Vom ersten bis zum letzten Strahl sind es 150°, nicht 180.)
+
+Steuerboard: obere Reihe Links 90, Funktion × 6. Untere Reihe: Vorwärts 150, Rückwärts, Rechts 30.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Fächer mit Strahlen im Abstand von 45°. Wie viele Strahlen hat er? (5: bei 0, 45, 90, 135, 180.)
+
+Steuerboard: obere Reihe Links 90, Funktion × 5. Untere Reihe: Vorwärts 150, Rückwärts, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

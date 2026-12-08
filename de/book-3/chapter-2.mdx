@@ -1,0 +1,604 @@
+---
+title: "Kapitel 2. Vielecke und Sterne"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 2.1–2.4."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+## Aktivität 2.1. Die Familie der Vielecke
+
+**Wir zeichnen.** Eine Reihe regelmäßiger Vielecke vom Dreieck bis zum Zwölfeck. Die Blätter legen wir auf dem Boden aus.
+
+### Ziele
+
+**Das Kind kann.** Schreibt das Programm eines regelmäßigen Vielecks mit zwei Paaren in der Funktion und rechnet die Drehung als 360 ÷ n.
+
+**Neu.**
+- Der Roboter fährt um die Figur herum und dreht sich dabei genau um eine volle Drehung. Deshalb gilt: Drehung = 360 ÷ Anzahl der Seiten.
+- Ist 360 nicht durch die Anzahl der Seiten teilbar, schließt sich die Figur nicht.
+
+### Material
+
+Ein A3-Blatt pro Figur, Tabelle „Seiten, Seite, Drehung, Wiederholungen“.
+
+Tokens:
+- Funktion;
+- Wiederholungen × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Vorwärts, Rechts;
+- Zahlen 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- für „Finde den Fehler“ und „Für Schnelle“: × 7, × 10, × 18, Zahlen 20, 36.
+
+### Zum Ausdrucken
+
+- [Tabelle der Vielecke](/de/book-3/table-polygons).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie ein fertiges Dreieck, Quadrat und Zwölfeck: „Heute zeichnen wir die ganze Familie“. Die Lehrkraft gibt jeder Gruppe zwei Figuren aus der Tabelle, so dass keine der sieben verloren geht. Bei weniger als vier Gruppen bekommen manche Gruppen drei.
+2. Körper, 3 Min. Auf dem Boden ein Dreieck abgehen, dann ein Quadrat. Wie oft haben wir uns gedreht? Um wie viel Grad insgesamt?
+3. Vorhersage, 7 Min. Die Seite steht schon in der Tabelle. Drehung und Zahl der Wiederholungen für die eigenen Figuren eintragen, die Figuren mit Bleistift zeichnen. Tipp: Wohin schaut der Roboter am Ende?
+4. Roboter, 20 Min. Jede Gruppe zeichnet ihre zwei Figuren. Der Messer prüft, ob der Roboter zum Kreuz zurückgekehrt ist.
+5. Vorführung, 7 Min. Die Blätter in einer Reihe auf den Boden, von 3 Seiten bis 12. Ins Heft: „Drehung = 360 ÷ Anzahl der Seiten“.
+
+### Programme
+
+Alle Figuren vom selben Start: A3, die lange Seite zu Ihnen, das Kreuz 10 cm vom linken und 10 cm vom unteren Rand, der Roboter schaut nach oben.
+
+#### Neuneck
+
+Kurzschreibweise: `FN ×9 [F50 R40]`.
+
+Steuerboard: obere Reihe Funktion × 9. Untere Reihe: Vorwärts 50, Rechts 40.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dreieck
+
+Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 150, Rechts 120.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Quadrat
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Rechts 90.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Fünfeck
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 120, Rechts 72.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sechseck
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 100, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Achteck
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 60, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zwölfeck
+
+Steuerboard: obere Reihe Funktion × 12. Untere Reihe: Vorwärts 50, Rechts 30.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Drehung: Dreieck 120, Quadrat 90, Fünfeck 72, Sechseck 60, Achteck 45, Neuneck 40, Zwölfeck 30. Es gibt so viele Wiederholungen wie Seiten. Am Ende steht der Roboter auf dem Kreuz und schaut nach oben, wie beim Start: Er hat sich um 360 gedreht.
+
+### Finde den Fehler
+
+Ein Siebeneck wurde so gelegt: in der oberen Reihe Funktion × 7, in der unteren Vorwärts 100, Rechts 50. (Die Figur hat sich nicht geschlossen: 7 × 50 = 350, der Roboter hat sich 10° zu wenig gedreht. Das Ziel liegt 20 mm vom Kreuz entfernt. Eine ganze Zahl für die Drehung beim Siebeneck gibt es nicht: 360 ÷ 7 = 51,4…)
+
+Steuerboard: obere Reihe Funktion × 7. Untere Reihe: Vorwärts 100, Rechts 50.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Vieleck mit 10 oder mit 18 Seiten. Zuerst im Simulator zusammenstellen und prüfen, ob es vom selben Start aus auf A3 passt.
+
+(10 Seiten: in der oberen Reihe Funktion × 10, in der unteren Vorwärts 60, Rechts 36, 185 × 194 mm, es passt.)
+
+Steuerboard: obere Reihe Funktion × 10. Untere Reihe: Vorwärts 60, Rechts 36.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 Seiten: in der oberen Reihe Funktion × 18, in der unteren Vorwärts 40, Rechts 20, 227 × 230 mm. Es reicht 95 mm unter das Kreuz, bis zum Blattrand bleiben 5 mm: Von diesem Start aus passt es nicht. Das Kreuz auf 13 cm vom unteren Rand hochsetzen.)
+
+Steuerboard: obere Reihe Funktion × 18. Untere Reihe: Vorwärts 40, Rechts 20.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 2.2. Winkel der Figur und Drehung: Bienenwaben
+
+**Wir zeichnen.** Bienenwaben aus fünf Sechsecken.
+
+### Ziele
+
+**Das Kind kann.** Unterscheidet die Drehung des Roboters und den Winkel der Figur und weiß, dass sie zusammen 180 ergeben.
+
+**Neu.**
+- Die Drehung des Roboters und der Winkel der Figur ergeben zusammen 180.
+- Eine Figur liegt dicht an der Nachbarfigur, wenn der Start in eine Ecke der Nachbarfigur gesetzt wird.
+
+### Material
+
+Zwei A3-Blätter pro Gruppe, Winkelmesser, Lineal, zwei Schnüre, Tabelle „Drehung, Winkel der Figur, Summe“.
+
+Tokens:
+- Funktion;
+- Wiederholungen × 3, × 6;
+- Vorwärts, Rechts;
+- Zahlen 50, 60, 100;
+- für „Finde den Fehler“ und „Für Schnelle“: × 8, Zahlen 45, 120.
+
+### Zum Ausdrucken
+
+- [Tabelle der Vielecke](/de/book-3/table-polygons).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie fertige Bienenwaben: „Heute zeichnen wir Bienenwaben. Zuerst sehen wir uns Toms Programm an“.
+2. Körper, 3 Min. Ein Kind geht auf dem Boden eine Seite eines Dreiecks entlang und dreht sich an der Ecke. Ein zweites Kind legt zwei Schnüre entlang der Seiten dieses Winkels auf den Boden. Sind die Drehung und der Winkel der Figur dasselbe?
+3. Vorhersage, 7 Min. Tom wollte ein Dreieck mit Winkeln von je 60° und hat Rechts 60 gelegt. Was zeichnet der Roboter? Mit Bleistift zeichnen, Tipp.
+4. Roboter, 20 Min. Toms Programm. Der Messer misst den Winkel auf der Zeichnung mit dem Winkelmesser. Dann die Bienenwaben auf dem zweiten Blatt: ein Programm, fünf Starts. Reicht die Zeit nicht, zeichnen alle drei Waben in einer Reihe, die zweite Reihe zeichnen die Schnellen.
+5. Vorführung, 7 Min. Die Tabelle für Dreieck, Quadrat, Sechseck und Achteck aus 2.1 ausfüllen. Ins Heft: „Die Drehung des Roboters und der Winkel der Figur ergeben zusammen 180“. Die Bienenwaben kommen in die Ausstellung.
+
+### Programme
+
+#### Toms Programm
+
+Kurzschreibweise: `FN ×3 [F100 R60]`. Start: A3, die lange Seite zu Ihnen, 10 cm vom linken und 10 cm vom unteren Rand, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 100, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Wabe
+
+Kurzschreibweise: `FN ×6 [F50 R60]`. Der Roboter zeichnet eine Wabe rechts vom Kreuz und kehrt zum Kreuz zurück. Die Wabe hat zwei senkrechte Wände, eine linke und eine rechte. Erster Start: A3, die lange Seite zu Ihnen, 8 cm vom linken und 13 cm vom unteren Rand, der Roboter schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 50, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Starts der Waben, der Roboter schaut immer nach oben:
+- erste Reihe, drei Waben: das nächste Kreuz am unteren Ende der rechten Wand der vorigen Wabe;
+- zweite Reihe, zwei Waben: das Kreuz 50 mm genau unter den unteren Ecken der ersten und der zweiten Wabe.
+
+Den Roboter nicht auf eine frische Linie stellen: Während sie trocknet, misst der Messer den Winkel der Wabe. Das Kreuz wird nach Augenmaß gesetzt, eine Lücke oder Überlappung von 1–2 mm zwischen den Waben ist nicht schlimm.
+
+### Antwort
+
+Bei Tom ist ein halbes Sechseck herausgekommen: drei Seiten, dazwischen Winkel von je 120°. Der Roboter hat sich um 60 gedreht, der Winkel der Figur ist 180 − 60 = 120. Für ein Dreieck mit Winkeln von je 60 braucht man die Drehung 120. Tabelle: Dreieck 120 und 60, Quadrat 90 und 90, Sechseck 60 und 120, Achteck 45 und 135. In jeder Ecke der Bienenwaben treffen drei Winkel von je 120° zusammen: 3 × 120 = 360, deshalb liegen die Waben ohne Lücken aneinander.
+
+### Finde den Fehler
+
+Für eine Wabe mit Winkeln von 120° hat jemand die Drehung 120 gelegt: in der oberen Reihe Funktion × 6, in der unteren Vorwärts 50, Rechts 120. (Herausgekommen ist ein kleines Dreieck, der Roboter ist es zweimal abgefahren. Die Drehung muss 180 − 120 = 60 sein.)
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 50, Rechts 120.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Der Winkel der Figur ist 135°. Welche Drehung braucht man, und welche Figur kommt heraus? Mit dem Roboter prüfen. (Drehung 45, ein Achteck. In der oberen Reihe Funktion × 8, in der unteren Vorwärts 60, Rechts 45.)
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 60, Rechts 45.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 2.3. Sterne
+
+**Wir zeichnen.** Einen Stern mit 5 Zacken und einen eigenen mit 10 oder 12 Zacken. Die Kinder schneiden sie aus und hängen sie ans Fenster.
+
+### Ziele
+
+**Das Kind kann.** Findet die Drehung beim Stern über die Zahl der vollen Drehungen.
+
+**Neu.**
+- Ein Stern ist eine Figur, bei der sich der Roboter um mehrere volle Drehungen dreht.
+- Drehung beim Stern = 360 × volle Drehungen ÷ Zacken.
+
+### Material
+
+Zwei A3-Blätter pro Gruppe, Winkelmesser, Schere.
+
+Tokens:
+- Funktion;
+- Wiederholungen × 5, × 10, × 12;
+- Vorwärts, Rechts;
+- Zahlen 100, 108, 144, 150;
+- für „Finde den Fehler“: Zahl 72.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie einen Stern mit 5 Zacken auf dem Blatt und einen mit 8 Zacken im Simulator: „Heute zeichnen wir Sterne“.
+2. Körper, 3 Min. Mit dem Finger einen fünfzackigen Stern in die Luft zeichnen, ohne die Hand abzusetzen. Wie oft haben wir uns um uns selbst gedreht?
+3. Vorhersage, 7 Min. Der Roboter hat sich bei 5 Ecken um 2 volle Drehungen gedreht. Wie groß ist die Drehung an jeder Ecke? Tipp: Was zeichnet der Roboter, wenn in der oberen Reihe des Steuerboards Funktion × 8 liegt und in der unteren Vorwärts 150, Rechts 135?
+4. Roboter, 20 Min. Den Tipp zum Stern mit 8 Zacken im Simulator prüfen: Die Kinder haben ihn schon in 0.3 gesehen, und die Klasse hat ihn nach Buch 2 gezeichnet. Mit dem Roboter den Stern mit 5 Zacken. Während der Roboter fährt, zählt der Prüfer die vollen Drehungen. Der Roboter startet mit der Nase nach rechts. Jedes Mal, wenn die Nase bei einer Drehung an dieser Richtung vorbeikommt, ist eine volle Drehung vorbei. Die letzte volle Drehung endet am Ziel. Eigene Aufgabe: ein Stern mit 10 Zacken in 3 vollen Drehungen oder mit 12 Zacken in 5 vollen Drehungen. Die Drehung rechnet die Gruppe selbst aus.
+5. Vorführung, 7 Min. Mit dem Winkelmesser den Winkel an der Spitze einer Zacke des fünfzackigen Sterns messen. Ins Heft: „Drehung beim Stern = 360 × volle Drehungen ÷ Zacken“. Die Sterne hier oder zu Hause ausschneiden.
+
+### Programme
+
+Jeder Stern auf einem eigenen A3-Blatt, die lange Seite zu Ihnen. Start: 8 cm vom linken und 10 cm vom oberen Rand, der Roboter schaut nach rechts.
+
+#### 5 Zacken
+
+Kurzschreibweise: `FN ×5 [F150 R144]`.
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 150, Rechts 144.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 Zacken, nur im Simulator, für den Tipp
+
+Kurzschreibweise: `FN ×8 [F150 R135]`.
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 150, Rechts 135.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigener Stern, 10 Zacken
+
+Kurzschreibweise: `FN ×10 [F150 R108]`.
+
+Steuerboard: obere Reihe Funktion × 10. Untere Reihe: Vorwärts 150, Rechts 108.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigener Stern, 12 Zacken
+
+Kurzschreibweise: `FN ×12 [F100 R150]`.
+
+Steuerboard: obere Reihe Funktion × 12. Untere Reihe: Vorwärts 100, Rechts 150.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+5 Zacken: 720 ÷ 5 = 144, zwei volle Drehungen, Stern 150 × 143 mm. 8 Zacken: 8 × 135 = 1080, drei volle Drehungen, 150 × 150 mm. 10 Zacken: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 Zacken: 360 × 5 ÷ 12 = 150, 100 × 100 mm. Der Winkel an der Spitze einer Zacke des fünfzackigen Sterns ist 180 − 144 = 36°.
+
+### Finde den Fehler
+
+Für den fünfzackigen Stern hat jemand in die obere Reihe Funktion × 5 gelegt, in die untere Vorwärts 150, Rechts 72. (Herausgekommen ist ein Fünfeck: 5 × 72 = 360, eine volle Drehung, der Stern braucht aber zwei. Das Fünfeck ist 243 × 231 mm groß und geht von diesem Start aus über den unteren Blattrand hinaus, deshalb sehen wir es im Simulator an.)
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 150, Rechts 72.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Den Winkel an der Spitze einer Zacke bei den Sternen mit 8, 10 und 12 Zacken ausrechnen, beim eigenen Stern mit dem Winkelmesser messen. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## Aktivität 2.4. Ein Mobile mit einem Umfang
+
+**Wir zeichnen.** Fünf Figuren mit dem Umfang 600 mm. Zwei Gruppen zeichnen sie zusammen, schneiden sie aus und bauen ein gemeinsames Mobile.
+
+### Ziele
+
+**Das Kind kann.** Findet die Seite eines regelmäßigen Vielecks aus dem Umfang.
+
+**Neu.**
+- Seite = Umfang ÷ Anzahl der Seiten.
+- Bei gleichem Umfang hat die Figur mit mehr Seiten innen mehr Platz.
+
+### Material
+
+Ein A3-Blatt pro Figur, die Tabelle für das Mobile aus dem Anhang, ein Faden von 70 cm pro Gruppe mit zwei Markierungen im Abstand von 600 mm, Schere, Fäden und ein Stab für das Mobile.
+
+Tokens:
+- Funktion;
+- Wiederholungen × 4, × 5, × 6, × 10, × 12;
+- Vorwärts, Rechts;
+- Zahlen 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- für „Für Schnelle“: Zahl 144.
+
+### Zum Ausdrucken
+
+- [Tabelle für das Mobile](/de/book-3/table-mobile).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Zeigen Sie den Faden mit 600 mm und ein fertiges Mobile oder ein Bild davon: „Alle Figuren haben heute denselben Umfang, 600 mm“.
+2. Körper, 3 Min. Ein Kind hält den Faden so, dass die beiden Markierungen aufeinanderliegen. Die anderen spannen ihn mit den Fingern: zuerst zu einem Quadrat, dann zu einem Sechseck.
+3. Vorhersage, 7 Min. Die Seite von Quadrat, Fünfeck, Sechseck, Zehneck und Zwölfeck mit dem Umfang 600 finden. Die Drehung wie in 2.1 ausrechnen. Tipp: Welche Figur hat innen am meisten Platz?
+4. Roboter, 20 Min. Ein Mobile für zwei Gruppen. Die erste Gruppe zeichnet das Quadrat 150, das Fünfeck 120 und das Sechseck 100, die zweite das Zehneck 60 und das Zwölfeck 50. Jede Figur auf einem eigenen Blatt. Das Quadrat wird neu gezeichnet: In 2.1 hatte es die Seite 100. Die anderen Figuren, die die Gruppe schon in 2.1 gezeichnet hat, nimmt sie von diesem Blatt: Programm und Start sind gleich. Bei einer ungeraden Zahl von Gruppen zeichnet eine Gruppe die drei Figuren der ersten Gruppe und baut ein Mobile aus drei Figuren. Der Messer legt den Faden von Markierung zu Markierung auf die Linie jeder Figur: Reicht er genau?
+5. Vorführung, 7 Min. Die Blätter beider Gruppen auf den Boden, vom Quadrat bis zum Zwölfeck, nach Augenmaß vergleichen. Ins Heft: „Seite = Umfang ÷ Anzahl der Seiten“. Die Figuren hier oder zu Hause ausschneiden und das Mobile bauen.
+
+### Programme
+
+Start: A3, die lange Seite zu Ihnen, 10 cm vom linken und 10 cm vom unteren Rand, der Roboter schaut nach oben.
+
+#### Quadrat
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 150, Rechts 90.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Fünfeck
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 120, Rechts 72.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sechseck
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 100, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zehneck
+
+Steuerboard: obere Reihe Funktion × 10. Untere Reihe: Vorwärts 60, Rechts 36.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zwölfeck
+
+Steuerboard: obere Reihe Funktion × 12. Untere Reihe: Vorwärts 50, Rechts 30.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Seiten 150, 120, 100, 60, 50. Der Faden von 600 mm geht genau einmal um jede Figur herum. Am meisten Platz hat das Zwölfeck, am wenigsten das Quadrat. Ein Kreis mit derselben Länge hätte noch mehr Platz.
+
+### Finde den Fehler
+
+Für das Sechseck hat jemand die Seite des Fünfecks genommen: in der oberen Reihe Funktion × 6, in der unteren Vorwärts 120, Rechts 60. (Die Figur hat sich geschlossen, aber der Umfang ist 6 × 120 = 720 mm: Dem Faden von 600 mm fehlen 120.)
+
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 120, Rechts 60.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Der sechste Anhänger: ein fünfzackiger Stern, dessen ganze Linie 600 mm lang ist. Welche Seite hat er? Start wie in 2.3. (600 ÷ 5 = 120. In der oberen Reihe Funktion × 5, in der unteren Vorwärts 120, Rechts 144. Stern 120 × 114 mm.)
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 120, Rechts 144.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

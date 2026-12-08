@@ -1,0 +1,126 @@
+---
+title: "Kapitel 6. Zufall und Unendlichkeit"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 6.1–6.2."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+Ziel des Kapitels: ein Klassendiagramm „Wo der Spaziergang des Roboters endete“ und eine Quadratspirale, die wächst, bis man sie anhält.
+
+Das Wort „Wahrscheinlichkeit“ führen wir nicht ein. Wir sagen „Experiment“, „öfter“, „seltener“, „gleich oft“ und zählen.
+
+## Aktivität 6.1. Zufallsspaziergang und Würfel
+
+**Wir zeichnen.** Ein Klassendiagramm „Wo der Spaziergang des Roboters endete“. Es hängt an der Wand neben den Zeichnungen.
+
+### Ziele
+
+**Das Kind kann.** Ein Experiment durchführen, die Ergebnisse mit Strichen zählen und aus der Zählung einen Schluss ziehen.
+
+**Neu.**
+- Experiment: Ein Start sagt nichts, viele Starts zeigen, was öfter vorkommt.
+- Säulendiagramm aus der Zählung.
+
+### Material
+
+Die Karte 6 × 6 aus Buch 1 mit Feldern von 15 cm auf dem Boden (oder ein gleiches Raster aus Malerkrepp), ein gewöhnlicher Würfel pro Gruppe, Strichliste mit den Säulen 0, 1, 2, 3, 4, 5, 6 und „außerhalb der Karte“, ein großes Blatt für das Klassendiagramm. Den Marker aus dem Roboter nehmen: Auf der Karte zeichnen wir nicht.
+
+Tokens:
+- Zufällige Bewegung;
+- Wiederholung × 6.
+
+### Zum Ausdrucken
+
+- [Strichliste](/de/book-3/sheet-count).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Karten und Sets. Die Lehrkraft zeigt eine leere Strichliste: „Der Roboter macht 6 zufällige Schritte. Wo landet er? Heute gibt die Klasse die Antwort“.
+2. Körper, 3 Min. Ein Kind als Roboter steht auf einem Feld der Karte, der Nachbar würfelt: 1 ein Schritt vorwärts, 2 ein Schritt rückwärts, 3 Drehung nach links und ein Schritt, 4 Drehung nach rechts und ein Schritt, 5 und 6 noch einmal würfeln. Wo ist es nach 6 Zügen?
+3. Vorhersage, 7 Min. Das Ziel zählen wir in Feldern vom Start entlang dem Raster, ohne Diagonalen: wie viele zur Seite und wie viele nach oben oder unten. Tipp: Welche Säule der Strichliste wird am höchsten?
+4. Roboter, 20 Min. 10 Starts pro Gruppe. Nach jedem Start zählt der Messer die Felder, der Prüfer macht einen Strich, der Programmierer stellt den Roboter zurück auf den Start. Zwischen den Starts wird das Steuerboard nicht ausgeschaltet: Das Gedächtnis spielt in diesem Programm keine Rolle. Eigene Aufgabe: noch 10 Starts von einem Start in der Ecke der Karte. Wie oft ist der Roboter über den Kartenrand gefahren?
+5. Vorführung, 7 Min. Die Gruppen schreiben ihre Striche an die Tafel, die Klasse zählt sie zusammen und zeichnet das Diagramm auf das große Blatt. Ins Heft: „Ein Start sagt nichts. Viele Starts zeigen, was öfter vorkommt“. Das Diagramm an die Wand.
+
+### Programm
+
+Start: ein Feld nahe der Mitte der Karte, der Roboter schaut nach oben.
+
+Kurzschreibweise: `? ×6`, das Zeichen `?` bedeutet Zufällige Bewegung.
+
+Steuerboard: obere Reihe Zufällige Bewegung × 6.
+
+Jeder Start verläuft anders.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+
+### Antwort
+
+Eine fertige Antwort gibt es nicht, das ist ein Experiment. Meist sieht man zwei Dinge.
+- Die Säulen 1, 3 und 5 bleiben leer, wenn Zufällige Bewegung jedes Mal auf ein Nachbarfeld fährt und sich nicht auf der Stelle dreht. Jeder Schritt führt auf ein Nachbarfeld, auf der Schachbrettkarte ist das ein Feld der anderen Farbe. Es sind 6 Schritte, das ist eine gerade Zahl, deshalb endet der Roboter auf einem Feld derselben Farbe wie der Start.
+- Am häufigsten liegt das Ziel 2 Felder vom Start entfernt, seltener 4, am seltensten genau auf dem Start und 6 Felder entfernt: etwa 1 Start von 10 oder weniger. Das ist die Rechnung für den Fall, dass alle vier Züge gleich oft vorkommen.
+
+### Finde den Fehler
+
+Eine Gruppe hat den Roboter nicht auf den Start zurückgestellt und ihn dort gestartet, wo er stehen geblieben war. (Es kam ein Spaziergang mit 60 Schritten heraus, nicht 10 Spaziergänge mit je 6. Die Striche zählen dann etwas anderes.)
+
+### Für Schnelle
+
+Würfeln Sie 30-mal und machen Sie Striche zu den Zahlen 1–6. Ist jede Zahl gleich oft gefallen? (Im Durchschnitt fällt jede Zahl 5-mal, aber genau 5-mal für jede Zahl kommt fast nie vor. In einem kleinen Experiment kommt nicht alles gleich oft, das ist normal.)
+
+## Aktivität 6.2. Die endlose Spirale
+
+**Wir zeichnen.** Eine Quadratspirale auf A2. Sie wächst, bis man sie anhält.
+
+### Ziele
+
+**Das Kind kann.** Ein Programm, das von selbst nicht endet, nach einer Stoppregel anhalten.
+
+**Neu.**
+- Die Funktion ruft sich selbst auf, und das Programm endet nicht.
+- Die Stoppregel prüft ein Mensch: Der Roboter kann nicht prüfen.
+
+### Material
+
+Ein A2-Blatt pro Gruppe (der zweite Start auf der Rückseite), Lineal, das Blatt „Entscheidungsbaum“ für Schnelle.
+
+Tokens:
+- Funktion (zwei);
+- Vorwärts (zwei), Rechts, Pause;
+- Zahl 10;
+- Arithmetik +10.
+
+### Zum Ausdrucken
+
+- [Entscheidungsbaum](/de/book-3/sheet-decision-tree), für Schnelle.
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Die Lehrkraft startet die Spirale im Simulator und hält sie mit dem Knopf an: „Heute zeichnen wir das. Von selbst endet das Programm nicht“.
+2. Körper, 3 Min. „Mach einen Schritt und sag dir das noch einmal.“ Wann hört man auf? Wer entscheidet?
+3. Vorhersage, 7 Min. Das Programm steht an der Tafel. Wo ist die zweite Funktion? Sie liegt in der unteren Reihe: Die Funktion ruft sich selbst auf. Stoppregel: Der Prüfer steht am hinteren Rand des Blatts und sagt „Rand“, der Bediener drückt ▶ während der Pause. Tipp: Wie viele Aufrufe schafft der Roboter bis zum Blattrand?
+4. Roboter, 20 Min. Start 1 bis zum Blattrand, der Prüfer zählt die Aufrufe laut. Start 2 auf der Rückseite, ein anderer Bediener, Regel „genau 10 Aufrufe“. Der Messer misst die letzte Seite. Eigene Aufgabe: Die Gruppe denkt sich eine eigene Stoppregel aus und probiert sie auf dem freien Platz der Rückseite aus.
+5. Vorführung, 7 Min. Wer hat mehr Aufrufe bis zum Rand und warum? Die Lehrkraft zeichnet an der Tafel einen Entscheidungsbaum: eine Raute „Ist der Roboter am Blattrand?“, ein Pfeil „ja“ zu „Stopp“, ein Pfeil „nein“ zu „noch ein Aufruf“. So sähe die Regel aus, wenn der Roboter prüfen könnte. Ins Heft: „Eine Funktion kann sich selbst aufrufen. Dann braucht es einen Stopp, und darüber entscheidet ein Mensch“. Die Blätter auf den Boden.
+
+### Programm
+
+Start: Kreuz in der Mitte des Blatts, der Roboter schaut nach rechts.
+
+Kurzschreibweise: `F10 FN [F+10 R W FN]`, `W` ist Pause.
+
+Steuerboard: obere Reihe Vorwärts 10, Funktion. Untere Reihe: Vorwärts +10, Rechts, Pause, Funktion.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
+
+### Antwort
+
+Das ist die Schnecke aus 4.1 ohne Wiederholung: Die Funktion ruft sich selbst auf, und jede Seite ist 10 mm länger als die vorige. Nach 10 Aufrufen ist die letzte Seite 110 mm lang, die Zeichnung 100 × 110 mm. Auf A2 erreichen die Linien vom Start in der Mitte den Rand nach etwa 40 Aufrufen. Pause ohne Zahl wartet 1 s: Das ist die Zeit für den Bediener.
+
+### Finde den Fehler
+
+Jemand hat die Pause aus der Funktion genommen. (Der Roboter zeichnet ohne Halt, der Bediener schafft es nicht, genau beim 10. Aufruf zu drücken, und die Spirale wird größer. Die Pause gibt dem Menschen Zeit, die Regel zu prüfen.)
+
+### Für Schnelle
+
+Zeichnen Sie auf dem Blatt einen Entscheidungsbaum für Ihre eigene Stoppregel, wie an der Tafel: eine Raute mit Frage, Pfeile „ja“ und „nein“.

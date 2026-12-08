@@ -1,0 +1,355 @@
+---
+title: "Kapitel 7. Projekte"
+description: "Leitfaden zum Lernen mit PrimaSTEM. Buch 3. Aktivitäten 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
+
+Ziel des Kapitels: Haus und Straße der Klasse, ein geklebter Würfel, ein Plakat aus Buchstaben und eine Heftseite.
+
+Der Marker lässt sich nicht heben: Zwischen den Starts trägt man den Roboter mit der Hand am Gehäuse weiter. Jedes Projekt beginnt mit einem Plan auf Papier: Jedes Teil hat einen Start, einen Pfeil und eine Startnummer. Der Plan kommt auf das [Planblatt für das Projekt](/de/book-3/sheet-plan).
+
+## Aktivität 7.1. Eine Stadt aus Häusern
+
+**Wir zeichnen.** Ein Haus auf einem A3-Blatt. Die Blätter der Klasse liegen in einer Reihe auf dem Boden, das ist die Straße.
+
+### Ziele
+
+**Das Kind kann.** Die Größe der ganzen Zeichnung mit einer Zahl im ersten Paar ändern.
+
+**Neu.**
+- Die Größe des Hauses legt eine Zahl fest: Tokens ohne Zahl wiederholen Zahlen aus demselben Programm.
+- Start unter 30° mit der Schablone.
+
+### Material
+
+Ein A3-Blatt pro Haus, Startschablone 30° (Winkelstück mit Pfeil), Rasterblatt 1 cm.
+
+Tokens:
+- Funktion, Wiederholung × 3;
+- Vorwärts (vier), Links, Rechts (zwei);
+- Zahlen 100, 120;
+- für das zweite Haus 150, 90, 60 oder 50.
+
+### Zum Ausdrucken
+
+- [Startschablone 30°](/de/book-3/template-start-30).
+- [Rasterblatt 1 cm mit Rahmen](/de/book-3/sheet-blank-1cm).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Die Lehrkraft zeigt ein fertiges Haus: „Heute zeichnen wir das“. Der Plan der Straße steht an der Tafel: welche Gruppe das zweite Haus in welcher Größe zeichnet.
+2. Körper, 3 Min. Ein Kind als Roboter geht das Dach auf dem Boden ab: Schritt, Drehung um ein Drittel einer Drehung, Schritt, noch ein Drittel, Schritt. Wo steht es und wohin schaut es?
+3. Vorhersage, 7 Min. Der Programmierer liest das Programm laut vor. Welches Paar legt die Größe des Hauses fest? Tipp: Dreht Rechts ohne Zahl im vierten Paar um 90 oder um 120? Das Haus mit Bleistift auf das Rasterblatt zeichnen.
+4. Roboter, 20 Min. Das A3-Blatt hochkant, das Kreuz 20 cm vom oberen Rand und 7 cm vom linken. Die Ecke der Schablone auf das Kreuz legen, der Roboter schaut in Richtung ihres Pfeils. Das Haus 100 zeichnen. Eigene Aufgabe: ein zweites Haus in einer anderen Größe auf einem neuen Blatt, nur das erste Paar ändern.
+5. Vorführung, 7 Min. Die Blätter in einer Reihe auf den Boden: die Straße. Ins Heft: „Eine Zahl im ersten Paar ändert das ganze Haus“.
+
+### Programme
+
+Start: obere linke Ecke der Wände, der Roboter schaut nach oben und 30° nach rechts.
+
+#### Haus 100
+
+Kurzschreibweise: `F100 R120 F R F FN ×3 [L F]`.
+
+Der Roboter zeichnet die linke Dachseite, die rechte Dachseite, die Unterkante des Dachs, dann die Wände.
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts 120, Vorwärts, Rechts, Vorwärts, Funktion × 3. Untere Reihe: Links, Vorwärts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Haus 150
+
+Im ersten Paar Vorwärts 150.
+
+Steuerboard: obere Reihe Vorwärts 150, Rechts 120, Vorwärts, Rechts, Vorwärts, Funktion × 3. Untere Reihe: Links, Vorwärts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwort
+
+Vorwärts ohne Zahl wiederholt die Zahl aus dem ersten Paar, Rechts ohne Zahl wiederholt die 120 aus dem zweiten. Deshalb fährt der Roboter nach der rechten Dachseite genau an der Unterkante des Dachs entlang. Links kommt vor der Funktion im Programm nicht vor, es dreht um ein Viertel. Haus 100: 100 × 187 mm, Haus 150: 150 × 280 mm, Haus 90: 90 × 168, Haus 60: 60 × 112, Haus 50: 50 × 93. Der Roboter endet in der oberen rechten Ecke der Wände und schaut nach oben.
+
+### Finde den Fehler
+
+Im vierten Paar hat jemand Rechts 90 statt Rechts ohne Zahl gelegt. (Die Unterkante des Dachs verläuft schräg, die Wände stehen schief, Zeichnung 150 × 223 mm statt 100 × 187.)
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts 120, Vorwärts, Rechts 90, Vorwärts, Funktion × 3. Untere Reihe: Links, Vorwärts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Wie viele Strecken zeichnet der Roboter beim Haus, und wie viele davon nehmen die Länge aus dem Gedächtnis? (Sechs Strecken: drei im Dach, drei in den Wänden. Eine Zahl steht nur bei der ersten, die anderen fünf wiederholen sie.)
+
+## Aktivität 7.2. Würfelnetz
+
+**Wir zeichnen.** Ein Würfelnetz auf einem A2-Blatt. Daraus kleben wir einen Würfel mit einer Kante von 10 cm.
+
+### Ziele
+
+**Das Kind kann.** Einen Startplan aufstellen: ein Programm, mehrere Starts von verschiedenen Stellen.
+
+**Neu.**
+- Startplan: Jeder Start hat sein eigenes Kreuz, seinen Pfeil und seine Nummer.
+
+### Material
+
+Ein A2-Papierblatt pro Gruppe, Rasterblatt 1 cm, Schere, Klebeband.
+
+Tokens:
+- Funktion, Wiederholung × 4;
+- Vorwärts, Rechts;
+- Zahl 100.
+
+### Zum Ausdrucken
+
+- [Rasterblatt 1 cm mit Rahmen](/de/book-3/sheet-blank-1cm).
+- [Startplan für das Würfelnetz](/de/book-3/plan-net).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Die Lehrkraft zeigt einen geklebten Würfel und klappt ihn zu einem Kreuz aus sechs Quadraten auf: „Heute zeichnen wir das“.
+2. Körper, 3 Min. Ein Kind als Roboter geht ein Quadrat auf dem Boden ab. Wo ist es am Ende und wohin schaut es? (Dort, wo es angefangen hat, und in dieselbe Richtung.)
+3. Vorhersage, 7 Min. Auf dem Rasterblatt 1 cm ist ein Kästchen ein Quadrat von 10 cm. Das Kreuz zeichnen: eine Spalte aus vier Quadraten und je ein Quadrat links und rechts vom zweiten von oben. In die untere linke Ecke jedes Quadrats ein Kreuz mit Pfeil nach oben und die Startnummer. Tipp: Lässt sich der Würfel falten?
+4. Roboter, 20 Min. Die Kreuze nach der Tabelle unten auf das Blatt übertragen. Sechs Starts nach Nummern, dazwischen trägt der Bediener den Roboter am Gehäuse weiter. Zwischen den Starts wird das Steuerboard nicht ausgeschaltet: Das Programm ändert das Gedächtnis nicht, und jeder Start zeichnet dasselbe Quadrat. Eigene Aufgabe: Der Programmierer zeichnet auf dem Rasterblatt ein anderes Würfelnetz, die Gruppe zeichnet es auf der Rückseite, wenn die Zeit reicht.
+5. Vorführung, 7 Min. An der Außenlinie ausschneiden, an den inneren Linien falten, mit Klebeband zusammenkleben. Ins Heft: „Ein Programm, sechs Starts. Was herauskommt, entscheidet der Plan“. Die Würfel auf den Tisch.
+
+### Programm
+
+Start: untere linke Ecke des Quadrats, der Roboter schaut nach oben.
+
+Kurzschreibweise: `FN ×4 [F100 R]`.
+
+Das Quadrat liegt oberhalb und rechts vom Kreuz, der Roboter endet auf dem Start und schaut nach oben.
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Die Kreuze auf dem A2-Blatt hochkant, alle Pfeile zeigen nach oben:
+
+| Start | Quadrat | Vom linken Rand | Vom unteren Rand |
+|---|---|---|---|
+| 1 | unteres in der Spalte | 16 cm | 10 cm |
+| 2 | zweites von unten | 16 cm | 20 cm |
+| 3 | zweites von oben | 16 cm | 30 cm |
+| 4 | oberes | 16 cm | 40 cm |
+| 5 | links vom zweiten von oben | 6 cm | 30 cm |
+| 6 | rechts vom zweiten von oben | 26 cm | 30 cm |
+
+### Antwort
+
+Sechs Quadrate 100 × 100 mm als Kreuz, das ganze Netz 300 × 400 mm. Das ist eines der 11 Würfelnetze. Würfel mit einer Kante von 10 cm.
+
+### Finde den Fehler
+
+Bei Start 4 schaute der Roboter nach rechts, nicht nach oben. (Das Quadrat liegt unterhalb und rechts vom Kreuz, genau auf Quadrat 3. Auf dem Blatt sind nur fünf Quadrate, der Würfel lässt sich nicht falten.)
+
+### Für Schnelle
+
+Ein kleiner Würfel mit einer Kante von 5 cm: in der unteren Reihe des Steuerboards Vorwärts 50. Wie ändert sich der Startplan? (Alle Abstände zwischen den Kreuzen sind halb so groß, ein A3-Blatt reicht.)
+
+Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 50, Rechts.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 7.3. Klassenplakat
+
+**Wir zeichnen.** Ein Klassenplakat: einen Schriftzug aus Buchstaben, jeder Buchstabe auf einem eigenen Blatt.
+
+### Ziele
+
+**Das Kind kann.** Seinen Teil einer gemeinsamen Arbeit nach Plan zeichnen und ihn an die Teile der anderen anschließen.
+
+**Neu.** Nichts, das ist ein Projekt.
+
+### Material
+
+Ein A4-Blatt pro Buchstabe, Buchstabenkarten (die Schrift von Buch 2 und V, W, X aus 5.1 und 5.2), ein langer Papierstreifen oder eine Wand, Klebeband.
+
+Tokens:
+- nach den Buchstabenkarten.
+
+### Zum Ausdrucken
+
+- [Buchstabenkarten](/de/book-3/cards-font).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Blätter und Sets. Die Lehrkraft zeigt einen fertigen Buchstaben auf einem Blatt mit einer Bleistiftlinie an der Unterkante. Die Klasse wählt einen Schriftzug aus den Buchstaben A B C F G H I J L M O P S T U V W X und den Ziffern 0 1 2 4 5 6 7 8 9, zum Beispiel LOGO, MATH, MAGIC oder WOW. Ein Kind ist für einen Buchstaben zuständig.
+2. Körper, 3 Min. Die Kinder stellen sich in der Reihenfolge der Buchstaben des Schriftzugs in eine Reihe.
+3. Vorhersage, 7 Min. Der Plan an der Tafel: Buchstabe, Gruppe, Startnummer. Jedes Kind setzt auf seinem Blatt Kreuz und Pfeil nach der Karte und zeichnet den Buchstaben mit Bleistift.
+4. Roboter, 20 Min. Die Buchstaben nach Plan, ein Buchstabe pro Blatt. Nach dem Start zieht der Messer mit Bleistift eine Linie an der Unterkante des Buchstabens über das ganze Blatt.
+5. Vorführung, 7 Min. Die Blätter so in einer Reihe zusammenkleben, dass die Grundlinien übereinstimmen. V, W und X sind 13 mm niedriger als die anderen (87 mm gegen 100): Unten stehen sie auf derselben Linie, oben enden sie tiefer. Ins Heft: „Eine große Arbeit teilt man in Teile, die Teile treffen sich an einer gemeinsamen Linie“. Das Plakat an die Wand.
+
+### Programme
+
+Keine neuen: Die Programme der Buchstaben stehen auf den Buchstabenkarten.
+
+### Antwort
+
+Alle Buchstaben stehen auf einer Grundlinie. Oben enden V, W und X 13 mm tiefer, so soll es sein.
+
+### Finde den Fehler
+
+Beim Buchstaben L schaute der Roboter am Start nach oben, auf der Karte zeigt der Pfeil aber nach unten. (Der Buchstabe steht auf dem Kopf.)
+
+Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 100.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Für Schnelle
+
+Ein Sternchen am Ende des Schriftzugs, so groß wie ein Buchstabe: `FN ×5 [F100 R144]`, wie der Stern aus 2.3 mit der Seite 100. (Stern 100 × 95 mm.)
+
+Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 100, Rechts 144.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Aktivität 7.4. Dasselbe Programm als Text
+
+**Wir zeichnen.** Eine Heftseite: ein Programm auf dem Steuerboard, in Kurzschreibweise, in Logo und in Python.
+
+### Ziele
+
+**Das Kind kann.** Ein Programm des Steuerboards in Logo und Python übertragen und zurück.
+
+**Neu.**
+- Logo und Python: dieselben Befehle als Text.
+- Im Text hat jeder Befehl eine Zahl, und das Gedächtnis des Steuerboards schreibt man als Variable: `a = a + 10` macht dasselbe wie Vorwärts +10.
+
+### Material
+
+Tabelle „Steuerboard, Kurzschreibweise, Logo, Python“, Heft. Wenn vorhanden, ein Computer oder Tablet mit einer Logo- oder Python-turtle-Umgebung. Beispiele für die Lehrkraft auf der Seite [PrimaSTEM und LOGO](/de/logo).
+
+| Steuerboard | Kurzschreibweise | Logo | Python turtle |
+|---|---|---|---|
+| Vorwärts 100 | `F100` | `fd 100` | `forward(100)` |
+| Rückwärts 50 | `B50` | `bk 50` | `back(50)` |
+| Links 90 | `L90` | `lt 90` | `left(90)` |
+| Rechts 90 | `R90` | `rt 90` | `right(90)` |
+| Funktion × 4, in der unteren Reihe des Steuerboards Vorwärts 100, Rechts | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, darin `forward(100)` und `right(90)` |
+| Vorwärts +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, dann `forward(a)` |
+
+Ein Python-Programm beginnt mit der Zeile `from turtle import *`. Die vollständige Tabelle mit Pause, `F*2` und Befehl ohne Zahl steht auf dem Blatt [Tabelle Steuerboard, Kurzschreibweise, Logo, Python](/de/book-3/table-languages).
+
+Tokens:
+- keine nötig;
+- ohne Computer: ein Set pro Gruppe zum Prüfen.
+
+### Zum Ausdrucken
+
+- [Tabelle Steuerboard, Kurzschreibweise, Logo, Python](/de/book-3/table-languages).
+
+### Ablauf
+
+1. Einstieg, 5 Min. Die Lehrkraft schreibt das Quadrat auf drei Arten an die Tafel: Steuerboard, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Was stimmt überein?
+2. Körper, 3 Min. „Schildkröte“: Ein Kind liest den Logo-Text laut vor, ein anderes geht und dreht sich.
+3. Vorhersage, 7 Min. Das Quadrat und den fünfzackigen Stern aus 2.3 in Logo und Python übertragen.
+4. Computer oder Papier, 20 Min. Den Kreis aus 3.1 und die Schnecke aus 4.1 übertragen und in der Umgebung starten. Was ist gleich herausgekommen, was anders? Ohne Computer: die Hefte tauschen, der Nachbar legt das Quadrat oder den Stern nach dem Text auf das Steuerboard und startet den Roboter. Stimmt die Zeichnung überein?
+5. Vorführung, 7 Min. Ins Heft: „Steuerboard, Kurzschreibweise und Text sind ein Programm. Nur die Schreibweise ändert sich“.
+
+### Programme
+
+Keine neuen: Quadrat, Stern 2.3, Kreis 3.1, Schnecke 4.1.
+
+### Antwort
+
+Quadrat: `repeat 4 [fd 100 rt 90]`. Stern: `repeat 5 [fd 150 rt 144]`. Kreis: `repeat 36 [fd 30 rt 10]`. Schnecke in Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Schnecke in Python:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+Das erste `fd :a` und das erste `forward(a)` sind das Paar Vorwärts 10 in der oberen Reihe, man verliert es leicht. Im Text kann man den Stift heben (`pu` und `pd`, `penup()` und `pendown()`), beim Roboter lässt sich der Marker nicht heben.
+
+### Finde den Fehler
+
+Jemand hat das Quadrat so übertragen: `repeat 4 [fd 100 rt]`. (Logo meldet einen Fehler: Es weiß nicht, um wie viel es drehen soll. Auf dem Steuerboard dreht Rechts ohne Zahl um ein Viertel, im Text steht immer eine Zahl.)
+
+### Für Schnelle
+
+Die endlose Spirale aus 6.2 in Logo: eine Prozedur, die sich selbst aufruft. Wo ist darin die Stoppregel?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(Es gibt keine Stoppregel. Anhalten kann man nur mit dem Stopp-Knopf der Umgebung, so wie der Bediener den Roboter anhält.)
