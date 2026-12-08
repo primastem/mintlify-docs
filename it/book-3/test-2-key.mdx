@@ -1,0 +1,75 @@
+---
+title: "Soluzioni della verifica 2"
+description: "Libro 3, risposte per l'insegnante."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/test-2-key.pdf)
+
+Per l'insegnante. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
+
+### Esercizio 1
+
+Avanti ricorda 50, 70, 140, 140, 140, 150.
+
+Pulsantiera: riga in alto Avanti 50, Avanti +20, Avanti *2, Sinistra, Avanti, Avanti +10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 2
+
+Dopo ogni passo "\*2" dà 20, 40, 80, 160, 320, e "+50" dà 60, 110, 160, 210, 260. Al 4° passo "\*2" è ancora indietro (160 contro 210), al 5° è avanti (320 contro 260). "\*2" supera "+50" al 5° passo.
+
+### Esercizio 3
+
+Lunghezze a metà, angoli uguali: `L30 F50 L120 F`. L'ultimo Avanti senza numero ripete il 50.
+
+Pulsantiera: riga in alto Sinistra 30, Avanti 50, Sinistra 120, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 4
+
+In Logo: `repeat 5 [fd 100 rt 72]`.
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 100, Destra 72.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Come valutare
+
+Valuti ogni esercizio su tre livelli, come nella tabella "Il bambino sa" nell'[Appendice. Mappa del corso e materiali](/it/book-3/appendix):
+
+- **da solo**: ha risolto bene senza suggerimenti;
+- **con un suggerimento**: ha risolto bene dopo una domanda dell'insegnante;
+- **con aiuto**: hanno risolto insieme all'insegnante.
+
+Consideri valido anche un altro programma, se è giusto. Lo controlli nel simulatore.

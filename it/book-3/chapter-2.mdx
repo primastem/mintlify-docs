@@ -1,0 +1,604 @@
+---
+title: "Capitolo 2. Poligoni e stelle"
+description: "Libro 3. Attività 2.1–2.4."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+## Attività 2.1. La famiglia dei poligoni
+
+**Disegniamo.** Una fila di poligoni regolari dal triangolo al dodecagono. I fogli si dispongono sul pavimento.
+
+### Obiettivi
+
+**Il bambino sa.** Scrive il programma di un poligono regolare con due coppie nella funzione e calcola la rotazione come 360 ÷ n.
+
+**Novità.**
+- Il robot percorre la figura e gira esattamente di un giro. Per questo rotazione = 360 ÷ numero di lati.
+- Se 360 non si divide per il numero di lati, la figura non si chiude.
+
+### Materiali
+
+Un foglio A3 per figura, la tabella "lati, lato, rotazione, ripetizioni".
+
+Tessere:
+- Funzione;
+- ripetizioni × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Avanti, Destra;
+- numeri 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- per "Trova l'errore" e "Per chi finisce prima": × 7, × 10, × 18, numeri 20, 36.
+
+### Da stampare
+
+- [Tabella dei poligoni](/it/book-3/table-polygons).
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostrare triangolo, quadrato e dodecagono già pronti: "Oggi disegniamo tutta la famiglia". L'insegnante dà a ogni gruppo due figure della tabella, in modo che nessuna delle sette resti fuori. Se i gruppi sono meno di quattro, a qualcuno ne toccano tre.
+2. Corpo, 3 min. Percorrere sul pavimento un triangolo, poi un quadrato. Quante volte ci siamo girati? Di quanti gradi in tutto?
+3. Prevedi, 7 min. Il lato è già nella tabella. Scrivere la rotazione e il numero di ripetizioni per le proprie figure, disegnare le figure a matita. Ipotesi: dove guarderà il robot alla fine?
+4. Robot, 20 min. Ogni gruppo disegna le sue due figure. Il Misuratore controlla se il robot è tornato sulla croce.
+5. Mostra, 7 min. I fogli sul pavimento in fila, da 3 lati a 12. Nel quaderno: "Rotazione = 360 ÷ numero di lati".
+
+### Programmi
+
+Tutte le figure dalla stessa partenza: A3 con il lato lungo verso di sé, croce a 10 cm dal bordo sinistro e a 10 cm dal bordo inferiore, il robot guarda in alto.
+
+#### Ennagono
+
+Scrittura breve: `FN ×9 [F50 R40]`.
+
+Pulsantiera: riga in alto Funzione × 9. Riga in basso: Avanti 50, Destra 40.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Triangolo
+
+Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 150, Destra 120.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Quadrato
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Destra 90.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentagono
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 120, Destra 72.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Esagono
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ottagono
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 60, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodecagono
+
+Pulsantiera: riga in alto Funzione × 12. Riga in basso: Avanti 50, Destra 30.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Rotazione: triangolo 120, quadrato 90, pentagono 72, esagono 60, ottagono 45, ennagono 40, dodecagono 30. Le ripetizioni sono tante quanti i lati. Alla fine il robot è sulla croce e guarda in alto, come alla partenza: ha girato di 360.
+
+### Trova l'errore
+
+L'ettagono l'hanno costruito così: nella riga in alto Funzione × 7, in quella in basso Avanti 100, Destra 50. (La figura non si è chiusa: 7 × 50 = 350, il robot ha girato 10° in meno. Arrivo a 20 mm dalla croce. Per l'ettagono non esiste una rotazione intera: 360 ÷ 7 = 51,4…)
+
+Pulsantiera: riga in alto Funzione × 7. Riga in basso: Avanti 100, Destra 50.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un poligono di 10 o di 18 lati. Prima costruirlo nel simulatore e controllare se sta sull'A3 dalla stessa partenza.
+
+(10 lati: nella riga in alto Funzione × 10, in quella in basso Avanti 60, Destra 36, 185 × 194 mm, ci sta.)
+
+Pulsantiera: riga in alto Funzione × 10. Riga in basso: Avanti 60, Destra 36.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 lati: nella riga in alto Funzione × 18, in quella in basso Avanti 40, Destra 20, 227 × 230 mm. Scende 95 mm sotto la croce, fino al bordo del foglio restano 5 mm: da questa partenza non ci sta. Alzare la croce a 13 cm dal bordo inferiore.)
+
+Pulsantiera: riga in alto Funzione × 18. Riga in basso: Avanti 40, Destra 20.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 2.2. Angolo della figura e rotazione: il nido d'ape
+
+**Disegniamo.** Un nido d'ape di cinque esagoni.
+
+### Obiettivi
+
+**Il bambino sa.** Distingue la rotazione del robot dall'angolo della figura e sa che insieme fanno 180.
+
+**Novità.**
+- La rotazione del robot e l'angolo della figura insieme fanno 180.
+- Una figura si attacca alla figura vicina se la partenza è sul vertice della figura vicina.
+
+### Materiali
+
+Due fogli A3 per gruppo, goniometro, righello, due corde, la tabella "rotazione, angolo della figura, somma".
+
+Tessere:
+- Funzione;
+- ripetizioni × 3, × 6;
+- Avanti, Destra;
+- numeri 50, 60, 100;
+- per "Trova l'errore" e "Per chi finisce prima": × 8, numeri 45, 120.
+
+### Da stampare
+
+- [Tabella dei poligoni](/it/book-3/table-polygons).
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostrare il nido d'ape già pronto: "Oggi disegniamo un nido d'ape. Prima esaminiamo il programma di Tom".
+2. Corpo, 3 min. Un bambino cammina lungo un lato di un triangolo sul pavimento e all'angolo si gira. Un secondo bambino mette sul pavimento due corde lungo i lati di quest'angolo. La rotazione e l'angolo della figura sono la stessa cosa?
+3. Prevedi, 7 min. Tom voleva un triangolo con angoli di 60° e ha messo Destra 60. Cosa disegnerà il robot? Disegnarlo a matita, ipotesi.
+4. Robot, 20 min. Il programma di Tom. Il Misuratore misura con il goniometro l'angolo sul disegno. Poi il nido d'ape sul secondo foglio: un programma, cinque partenze. Se non c'è tempo, tutti fanno tre celle in fila, la seconda fila la disegna chi finisce prima.
+5. Mostra, 7 min. Compilare la tabella per triangolo, quadrato, esagono e ottagono della 2.1. Nel quaderno: "La rotazione del robot e l'angolo della figura insieme fanno 180". Il nido d'ape va alla mostra.
+
+### Programmi
+
+#### Il programma di Tom
+
+Scrittura breve: `FN ×3 [F100 R60]`. Partenza: A3 con il lato lungo verso di sé, a 10 cm dal bordo sinistro e a 10 cm dal bordo inferiore, il robot guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Cella del nido d'ape
+
+Scrittura breve: `FN ×6 [F50 R60]`. Il robot disegna la cella a destra della croce e torna sulla croce. La cella ha due lati verticali, quello sinistro e quello destro. Prima partenza: A3 con il lato lungo verso di sé, a 8 cm dal bordo sinistro e a 13 cm dal bordo inferiore, il robot guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 50, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Partenze delle celle, il robot guarda sempre in alto:
+- prima fila, tre celle: la croce successiva è all'estremità inferiore del lato destro della cella precedente;
+- seconda fila, due celle: la croce è 50 mm esattamente sotto i vertici inferiori della prima e della seconda cella.
+
+Il robot non si mette su una linea fresca: mentre si asciuga, il Misuratore misura l'angolo della cella. La croce si mette a occhio, uno spazio o una sovrapposizione di 1–2 mm tra le celle non è un problema.
+
+### Risposta
+
+A Tom è venuta metà di un esagono: tre lati, tra loro angoli di 120°. Il robot ha girato di 60, l'angolo della figura è 180 − 60 = 120. Per un triangolo con angoli di 60 serve la rotazione 120. Tabella: triangolo 120 e 60, quadrato 90 e 90, esagono 60 e 120, ottagono 45 e 135. In ogni vertice del nido d'ape si incontrano tre angoli di 120°: 3 × 120 = 360, per questo le celle si accostano senza spazi.
+
+### Trova l'errore
+
+Per una cella con angoli di 120° hanno messo la rotazione 120: nella riga in alto Funzione × 6, in quella in basso Avanti 50, Destra 120. (È venuto fuori un piccolo triangolo, il robot lo ha percorso due volte. La rotazione deve essere 180 − 120 = 60.)
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 50, Destra 120.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Angolo della figura 135°. Che rotazione serve e che figura verrà fuori? Controllare con il robot. (Rotazione 45, ottagono. Nella riga in alto Funzione × 8, in quella in basso Avanti 60, Destra 45.)
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 60, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 2.3. Stelle
+
+**Disegniamo.** Una stella a 5 punte e una stella personale a 10 o 12 punte. Le stelle si ritagliano e si appendono alla finestra.
+
+### Obiettivi
+
+**Il bambino sa.** Trova la rotazione della stella dal numero di giri.
+
+**Novità.**
+- La stella è una figura in cui il robot gira di più giri completi.
+- Rotazione della stella = 360 × giri ÷ punte.
+
+### Materiali
+
+Due fogli A3 per gruppo, goniometro, forbici.
+
+Tessere:
+- Funzione;
+- ripetizioni × 5, × 10, × 12;
+- Avanti, Destra;
+- numeri 100, 108, 144, 150;
+- per "Trova l'errore": numero 72.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostrare la stella a 5 punte sul foglio e quella a 8 punte nel simulatore: "Oggi disegniamo stelle".
+2. Corpo, 3 min. Disegnare con il dito nell'aria una stella a cinque punte, senza staccare la mano. Quante volte ci siamo girati su noi stessi?
+3. Prevedi, 7 min. Il robot ha girato di 2 giri in 5 angoli. Che rotazione c'è a ogni angolo? Ipotesi: cosa disegnerà il robot se nella riga in alto della pulsantiera c'è Funzione × 8 e in quella in basso Avanti 150, Destra 135?
+4. Robot, 20 min. Controllare nel simulatore l'ipotesi sulla stella a 8 punte: l'hanno già vista nella 0.3, e la classe l'ha disegnata dopo il Libro 2. Con il robot la stella a 5 punte. Mentre il robot si muove, il Controllore conta i giri. Il robot parte con il muso verso destra. Ogni volta che il muso, girando, passa per questa direzione, è passato un giro. L'ultimo giro finisce all'arrivo. Compito personale: una stella a 10 punte in 3 giri o a 12 punte in 5 giri. La rotazione la calcola il gruppo da solo.
+5. Mostra, 7 min. Misurare con il goniometro l'angolo sulla punta della stella a cinque punte. Nel quaderno: "Rotazione della stella = 360 × giri ÷ punte". Ritagliare le stelle qui o a casa.
+
+### Programmi
+
+Ogni stella sul proprio A3 con il lato lungo verso di sé. Partenza: a 8 cm dal bordo sinistro e a 10 cm dal bordo superiore, il robot guarda a destra.
+
+#### 5 punte
+
+Scrittura breve: `FN ×5 [F150 R144]`.
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 150, Destra 144.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 punte, solo nel simulatore, per l'ipotesi
+
+Scrittura breve: `FN ×8 [F150 R135]`.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 150, Destra 135.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stella personale, 10 punte
+
+Scrittura breve: `FN ×10 [F150 R108]`.
+
+Pulsantiera: riga in alto Funzione × 10. Riga in basso: Avanti 150, Destra 108.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Stella personale, 12 punte
+
+Scrittura breve: `FN ×12 [F100 R150]`.
+
+Pulsantiera: riga in alto Funzione × 12. Riga in basso: Avanti 100, Destra 150.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+5 punte: 720 ÷ 5 = 144, due giri, stella 150 × 143 mm. 8 punte: 8 × 135 = 1080, tre giri, 150 × 150 mm. 10 punte: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 punte: 360 × 5 ÷ 12 = 150, 100 × 100 mm. L'angolo sulla punta della stella a cinque punte è 180 − 144 = 36°.
+
+### Trova l'errore
+
+Per la stella a cinque punte hanno messo nella riga in alto Funzione × 5, in quella in basso Avanti 150, Destra 72. (È venuto fuori un pentagono: 5 × 72 = 360, un giro, ma la stella ne vuole due. È 243 × 231 mm e da questa partenza esce dal bordo inferiore del foglio, per questo lo guardiamo nel simulatore.)
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 150, Destra 72.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Calcolare l'angolo sulla punta delle stelle a 8, 10 e 12 punte, sulla propria stella misurarlo con il goniometro. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## Attività 2.4. Un mobile con lo stesso perimetro
+
+**Disegniamo.** Cinque figure con il perimetro di 600 mm. Due gruppi le disegnano insieme, le ritagliano e montano un solo mobile.
+
+### Obiettivi
+
+**Il bambino sa.** Trova il lato di un poligono regolare dal perimetro.
+
+**Novità.**
+- Lato = perimetro ÷ numero di lati.
+- A parità di perimetro, ha più spazio dentro la figura con più lati.
+
+### Materiali
+
+Un foglio A3 per figura, la tabella del mobile dall'appendice, un filo di 70 cm per gruppo con due segni a 600 mm l'uno dall'altro, forbici, fili e un bastoncino per il mobile.
+
+Tessere:
+- Funzione;
+- ripetizioni × 4, × 5, × 6, × 10, × 12;
+- Avanti, Destra;
+- numeri 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- per "Per chi finisce prima": numero 144.
+
+### Da stampare
+
+- [Tabella del mobile](/it/book-3/table-mobile).
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostrare il filo da 600 mm e il mobile già pronto o una sua immagine: "Oggi tutte le figure hanno lo stesso contorno, 600 mm".
+2. Corpo, 3 min. Uno tiene il filo in modo che i due segni combacino. Gli altri lo tendono con le dita: prima un quadrato, poi un esagono.
+3. Prevedi, 7 min. Trovare il lato del quadrato, del pentagono, dell'esagono, del decagono e del dodecagono con perimetro 600. Calcolare la rotazione come nella 2.1. Ipotesi: quale figura ha più spazio dentro?
+4. Robot, 20 min. Un mobile per due gruppi. Il primo gruppo disegna il quadrato 150, il pentagono 120 e l'esagono 100, il secondo il decagono 60 e il dodecagono 50. Ogni figura sul proprio foglio. Il quadrato si disegna di nuovo: nella 2.1 aveva il lato 100. Le altre figure che il gruppo ha già disegnato nella 2.1 si prendono da quel foglio: il programma e la partenza sono gli stessi. Se il numero dei gruppi è dispari, un gruppo disegna le tre figure del primo gruppo e monta un mobile di tre pezzi. Il Misuratore mette il filo da segno a segno lungo la linea di ogni figura: basta esattamente?
+5. Mostra, 7 min. I fogli dei due gruppi sul pavimento dal quadrato al dodecagono, confrontare a occhio. Nel quaderno: "Lato = perimetro ÷ numero di lati". Ritagliare le figure e montare il mobile qui o a casa.
+
+### Programmi
+
+Partenza: A3 con il lato lungo verso di sé, a 10 cm dal bordo sinistro e a 10 cm dal bordo inferiore, il robot guarda in alto.
+
+#### Quadrato
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 150, Destra 90.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentagono
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 120, Destra 72.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Esagono
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Decagono
+
+Pulsantiera: riga in alto Funzione × 10. Riga in basso: Avanti 60, Destra 36.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dodecagono
+
+Pulsantiera: riga in alto Funzione × 12. Riga in basso: Avanti 50, Destra 30.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Lati 150, 120, 100, 60, 50. Il filo da 600 mm gira esattamente intorno a ogni figura. Il dodecagono ha più spazio di tutti, il quadrato meno di tutti. Un cerchio con la stessa lunghezza conterrebbe ancora di più.
+
+### Trova l'errore
+
+Per l'esagono hanno preso il lato del pentagono: nella riga in alto Funzione × 6, in quella in basso Avanti 120, Destra 60. (La figura si è chiusa, ma il contorno è 6 × 120 = 720 mm: al filo da 600 mm mancano 120.)
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 120, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Sesto pezzo del mobile: una stella a cinque punte con tutta la linea lunga 600 mm. Che lato ha? Partenza come nella 2.3. (600 ÷ 5 = 120. Nella riga in alto Funzione × 5, in quella in basso Avanti 120, Destra 144. Stella 120 × 114 mm.)
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 120, Destra 144.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

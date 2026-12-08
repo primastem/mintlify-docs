@@ -1,0 +1,341 @@
+---
+title: "Capitolo 3. Cerchi e archi"
+description: "Libro 3. Attività 3.1–3.3."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Il compito del capitolo: due cerchi, un arcobaleno di tre archi, una foglia e una girandola.
+
+## Attività 3.1. Un cerchio di piccoli passi
+
+**Disegniamo.** Due cerchi dalla stessa croce: uno grande e uno più piccolo.
+
+### Obiettivi
+
+**Il bambino sa.** Disegna un cerchio come un poligono con lati piccoli e confronta la lunghezza del cerchio con il diametro.
+
+**Novità.**
+- Il robot va solo dritto, e il cerchio viene fuori da tanti lati corti.
+- La lunghezza del cerchio è poco più di tre diametri.
+
+### Materiali
+
+Un foglio A2 per gruppo, righello.
+
+Tessere:
+- Funzione, ripetizioni × 18, × 36;
+- Avanti, Destra;
+- numeri 10, 20, 30, 50;
+- per chi finisce prima: × 72, numeri 5, 15.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostri un cerchio finito: "Il robot va solo dritto. Oggi disegnerà un cerchio".
+2. Corpo, 3 min. Camminare in cerchio a piccoli passi, dopo ogni passo girarsi un po'. Quanti passi fino alla partenza?
+3. Prevedi, 7 min. Un poligono di 36 lati: quale rotazione? Il lato è 30, quindi la lunghezza del cerchio è 36 × 30 = 1080 mm. Ipotesi: quale sarà il diametro?
+4. Robot, 20 min. Cerchio grande, il Misuratore misura il diametro. Poi un cerchio più piccolo dalla stessa croce. Compito personale: calcolare la lunghezza del cerchio più piccolo prima dell'avvio.
+5. Mostra, 7 min. Dividere la lunghezza di ogni cerchio per il suo diametro. Nel quaderno: "La lunghezza del cerchio è poco più di tre diametri". Per l'insegnante: alla scuola media i bambini incontreranno questo numero come π, qui la parola π non si introduce.
+
+### Programmi
+
+Partenza: A2 con il lato lungo verso di sé, croce a 10 cm dal bordo sinistro e a 19 cm dal bordo inferiore, il robot guarda in alto.
+
+Entrambi i cerchi vanno a destra della croce. Il cerchio grande sale 186 mm sopra la croce e scende 156 mm sotto. Il secondo cerchio si disegna quando la linea del primo è asciutta.
+
+#### Cerchio grande
+
+Scrittura breve: `FN ×36 [F30 R10]`.
+
+Pulsantiera: riga in alto Funzione × 36. Riga in basso: Avanti 30, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n010&s=l1047402&r=129-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Cerchio più piccolo
+
+La partenza è la stessa.
+
+Scrittura breve: `FN ×18 [F50 R20]`.
+
+Pulsantiera: riga in alto Funzione × 18. Riga in basso: Avanti 50, Destra 20.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n050,crig.n020&s=l1047402&r=158-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Rotazione 360 ÷ 36 = 10. Il cerchio grande ha un diametro di 343 mm, la lunghezza è 1080: 1080 ÷ 343 ≈ 3,1. Il cerchio più piccolo 284–288 mm, a seconda di come si appoggia il righello, la lunghezza è 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+
+### Trova l'errore
+
+Per il cerchio grande hanno messo nella riga in alto Funzione × 36, in quella in basso Avanti 30, Destra 20. Cosa è venuto fuori? (36 × 20 = 720: il robot ha fatto due volte il giro di un cerchio più piccolo, 170 × 173 mm.)
+
+Pulsantiera: riga in alto Funzione × 36. Riga in basso: Avanti 30, Destra 20.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n030,crig.n020&s=l1047402&r=215-315-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un cerchio di 72 passi: nella riga in alto Funzione × 72, in quella in basso Avanti 15, Destra 5. È più grande del cerchio grande, più piccolo o uguale? Controllare nel simulatore o sul retro del foglio. (Uguale: 72 × 15 = 1080, diametro 344 mm. I passi sono più piccoli, per questo il cerchio è più regolare.)
+
+Pulsantiera: riga in alto Funzione × 72. Riga in basso: Avanti 15, Destra 5.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r072&fn=cfor.n015,crig.n005&s=l1047402&r=128-308-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 3.2. Archi e arcobaleno
+
+**Disegniamo.** Un arcobaleno di tre archi con un centro in comune su un foglio A2.
+
+### Obiettivi
+
+**Il bambino sa.** Ottiene un arco della parte di cerchio che serve con il numero di ripetizioni.
+
+**Novità.**
+- L'arco è una parte delle ripetizioni del cerchio: metà delle ripetizioni dà mezzo cerchio.
+
+### Materiali
+
+Un foglio A2 per gruppo, righello, matite colorate.
+
+Tessere:
+- Funzione, ripetizione × 18;
+- Avanti, Destra (due);
+- numeri 5, 10, 20, 30, 40;
+- per chi finisce prima: numero 15.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostri un arcobaleno finito: "Oggi disegniamo un arcobaleno di tre archi".
+2. Corpo, 3 min. Percorrere mezzo cerchio a piccoli passi. Dove guardate alla fine?
+3. Prevedi, 7 min. Un cerchio intero sono 36 ripetizioni. Quante ripetizioni per la metà? Per un quarto? Di quanti gradi ruota il robot? Ipotesi: quanto sarà largo l'arco medio? Suggerimento: il diametro del cerchio grande della 3.1.
+4. Robot, 20 min. Arco medio, poi l'arco piccolo e l'arco grande. Prima di ogni arco il Misuratore mette la croce secondo i segni sul foglio.
+5. Mostra, 7 min. Nel quaderno: "Mezzo cerchio è metà delle ripetizioni e una rotazione di 180°". Colorare l'arcobaleno, poi alla mostra.
+
+### Programmi
+
+Segni sul foglio: A2 con il lato lungo verso di sé, una linea a matita a 8 cm dal bordo inferiore, sulla linea il segno del centro a metà del foglio. Le croci di tutti gli archi stanno su questa linea, a sinistra del centro. Tra due archi vicini ci sono 57 mm.
+
+#### Arco medio
+
+Partenza: croce 172 mm a sinistra del centro, il robot guarda in alto.
+
+Scrittura breve: `R5 FN ×18 [F30 R10]`.
+
+Pulsantiera: riga in alto Destra 5, Funzione × 18. Riga in basso: Avanti 30, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=128-386-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Arco piccolo
+
+La riga in alto è come per l'arco medio. Partenza: croce 115 mm a sinistra del centro, il robot guarda in alto.
+
+Pulsantiera: riga in alto Destra 5, Funzione × 18. Riga in basso: Avanti 20, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Arco grande
+
+La riga in alto è come per l'arco medio. Partenza: croce 230 mm a sinistra del centro, il robot guarda in alto.
+
+Pulsantiera: riga in alto Destra 5, Funzione × 18. Riga in basso: Avanti 40, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Mezzo cerchio sono 18 ripetizioni, rotazione 18 × 10 = 180. Un quarto sono 9 ripetizioni, 90. Archi larghi 229, 344 e 459 mm, alti 115, 172 e 229 mm. L'arco grande non starebbe su un A3 (420 mm), per questo l'arcobaleno è su un A2. Destra 5 all'inizio mette le due estremità dell'arco sulla stessa linea. Dopo l'arco il robot guarda quasi in basso.
+
+### Trova l'errore
+
+Hanno costruito l'arco medio senza Destra 5: nella riga in alto Funzione × 18, in quella in basso Avanti 30, Destra 10. Cosa è venuto fuori? (L'estremità destra dell'arco è 30 mm più in alto di quella sinistra, l'arco è storto.)
+
+Pulsantiera: riga in alto Funzione × 18. Riga in basso: Avanti 30, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un quarto arco dentro l'arcobaleno, con lato 15. Dove mettere la croce? Nella riga in alto Destra 5, Funzione × 18, in quella in basso Avanti 15, Destra 10. (Arco largo 172 mm, croce 86 mm a sinistra del centro.)
+
+Pulsantiera: riga in alto Destra 5, Funzione × 18. Riga in basso: Avanti 15, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 3.3. Foglia e girandola di archi
+
+**Disegniamo.** Una foglia con 2 pressioni di ▶ e una girandola di 8 archi con 8 pressioni.
+
+### Obiettivi
+
+**Il bambino sa.** Usa una nuova pressione di ▶ come ripetizione di tutto il programma.
+
+**Novità.**
+- ▶ di nuovo è una ripetizione che fa l'Operatore: il robot disegna lo stesso programma dal punto in cui si trova.
+- Tra le pressioni dello stesso programma la pulsantiera non si spegne e il robot non si tocca.
+
+### Materiali
+
+Un foglio A3 per gruppo, per chi finisce prima un altro.
+
+Tessere:
+- Funzione, ripetizione × 9;
+- Avanti, Destra (due);
+- numeri 10, 20, 90, 135;
+- per chi finisce prima: numero 180.
+
+### Svolgimento
+
+1. Inizio, 5 min. Mostri una girandola finita: "Oggi un disegno con otto pressioni".
+2. Corpo, 3 min. Percorrere un arco di un quarto di cerchio, sulla punta girarsi, ripercorrere l'arco all'indietro.
+3. Prevedi, 7 min. Una pressione: un arco di 90° e una rotazione di 90. Di quanto ruota il robot con una pressione? Con due? Disegnare la foglia a matita. Ipotesi: con quante pressioni si chiude la girandola, dove alla fine c'è Destra 135?
+4. Robot, 20 min. Foglia: ▶ due volte. Poi la girandola: ▶ otto volte. Il gruppo preme ▶ a turno, in un gruppo di quattro ognuno due volte. Premere quando il robot ha finito e la pulsantiera ha suonato la melodia. Se i gruppi non fanno in tempo, la girandola la disegna solo chi finisce prima, gli altri disegnano la foglia.
+5. Mostra, 7 min. Nel quaderno: "▶ di nuovo è una ripetizione che faccio io". Le girandole vanno alla mostra.
+
+### Programmi
+
+Entrambi i disegni su un solo A3 con il lato lungo verso di sé. Prima della girandola si spegne e si riaccende la pulsantiera, come prima di ogni nuovo programma. Nel simulatore si preme ▶ lo stesso numero di volte.
+
+#### Foglia
+
+Partenza: a 6 cm dal bordo sinistro e a 5 cm dal bordo inferiore, il robot guarda in alto. ▶ due volte.
+
+Scrittura breve: `FN ×9 R90 [F20 R10]`.
+
+Pulsantiera: riga in alto Funzione × 9, Destra 90. Riga in basso: Avanti 20, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Girandola
+
+La riga in basso è come per la foglia. Partenza: a 26 cm dal bordo sinistro e a 5 cm dal bordo inferiore, il robot guarda in alto. ▶ otto volte.
+
+Scrittura breve: `FN ×9 R135 [F20 R10]`.
+
+Pulsantiera: riga in alto Funzione × 9, Destra 135. Riga in basso: Avanti 20, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Con una pressione il robot ruota di 90 + 90 = 180, con due di 360: la foglia si è chiusa, 104 × 124 mm. Nella girandola a ogni pressione 90 + 135 = 225. 8 × 225 = 1800, sono cinque giri: la girandola si è chiusa all'ottava pressione, 168 × 168 mm.
+
+### Trova l'errore
+
+Hanno avviato la girandola otto volte, ma alla fine della riga in alto è rimasto Destra 90. (È il programma della foglia: tutte e otto le pressioni disegnano la stessa foglia sopra la prima.)
+
+### Per chi finisce prima
+
+Quale rotazione mettere alla fine al posto di 135 perché la figura si chiuda con 4 pressioni? Suggerimento: 4 × (90 + rotazione) è divisibile per 360. Partenza a metà di un nuovo A3, a 3 cm dal bordo inferiore. (Destra 180: 4 × 270 = 1080, tre giri. Viene fuori una stella di quattro archi, 229 × 229 mm, che sale 229 mm sopra la croce. Nella riga in alto Funzione × 9, Destra 180, in quella in basso Avanti 20, Destra 10. Anche con Destra 90 il conto è divisibile, ma è la foglia, che si è chiusa già alla seconda pressione. Destra 360 dà un cerchio di 229 × 229 mm, che va sotto e a destra della croce e da questa partenza non ci sta: lo guardiamo nel simulatore.)
+
+Pulsantiera: riga in alto Funzione × 9, Destra 180. Riga in basso: Avanti 20, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,62 @@
+---
+title: "Soluzioni della verifica 1"
+description: "Libro 3, risposte per l'insegnante."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/test-1-key.pdf)
+
+Per l'insegnante. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
+
+### Esercizio 1
+
+Esagono 60, ottagono 45, stella a 5 punte 144.
+
+### Esercizio 2
+
+L'angolo della figura è 120. La rotazione del robot e l'angolo della figura insieme fanno 180: 180 − 60 = 120.
+
+### Esercizio 3
+
+Scrittura breve: `L90 FN ×7 [F150 B R30]`. Il disegno si chiama ventaglio. Tra i raggi ci sono 30°, i raggi sono 7, per questo tra il primo e l'ultimo raggio ci sono 180°.
+
+Pulsantiera: riga in alto Sinistra 90, Funzione × 7. Riga in basso: Avanti 150, Indietro, Destra 30.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Esercizio 4
+
+Il programma `FN ×18 [F30 R10]` disegna mezzo cerchio. Il robot gira di 18 × 10 = 180 gradi.
+
+Pulsantiera: riga in alto Funzione × 18. Riga in basso: Avanti 30, Destra 10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Come valutare
+
+Valuti ogni esercizio su tre livelli, come nella tabella "Il bambino sa" nell'[Appendice. Mappa del corso e materiali](/it/book-3/appendix):
+
+- **da solo**: ha risolto bene senza suggerimenti;
+- **con un suggerimento**: ha risolto bene dopo una domanda dell'insegnante;
+- **con aiuto**: hanno risolto insieme all'insegnante.
+
+Consideri valido anche un altro programma, se è giusto. Lo controlli nel simulatore.

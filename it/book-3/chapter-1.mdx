@@ -1,0 +1,248 @@
+---
+title: "Capitolo 1. Gradi"
+description: "Libro 3. Attività 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Il compito del capitolo: un quadrante dell'orologio di 12 raggi e un ventaglio di 7 raggi.
+
+Chi ha fatto il Libro 2 conosce 90, 180, 45 e 360 come nomi delle rotazioni. Ora scopriamo che numeri sono.
+
+## Attività 1.1. Il grado: il riccio-orologio
+
+**Disegniamo.** Un quadrante dell'orologio di 12 raggi, accanto ai raggi sono scritte le ore da 1 a 12.
+
+### Obiettivi
+
+**Il bambino sa.** Trova la rotazione che divide il giro in n parti uguali.
+
+**Novità.**
+- 1° è 1/360 di un giro completo.
+- Rotazione per n raggi = 360 ÷ n.
+
+### Materiali
+
+Un foglio A3 per gruppo.
+
+Tessere:
+- Funzione, ripetizioni × 5, × 6, × 8, × 10, × 12;
+- Avanti, Indietro, Destra;
+- numeri 30, 36, 40, 60, 72, 100 (due).
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli sul tavolo, croce di partenza al centro. Mostrare il quadrante già pronto.
+2. Corpo, 3 min. Girarsi di un quarto di giro, di mezzo giro, di un giro completo. Quante "ore" sono sul quadrante?
+3. Prevedi, 7 min. Il giro completo è 360°. Quanti gradi ci sono in un'ora? In un quarto? Ipotesi: quanti raggi disegnerà il programma?
+4. Robot, 20 min. Il quadrante. Scrivere le ore sui raggi: il primo raggio, verso l'alto, è il 12. Compito personale sul retro: un riccio di 10 o di 5 raggi. Quale numero mettere nella coppia con Destra? Scrivere il calcolo.
+5. Mostra, 7 min. Nel quaderno: "Rotazione per n raggi = 360 ÷ n". I quadranti sul pavimento.
+
+### Programmi
+
+#### Quadrante dell'orologio
+
+Partenza: centro del foglio, il robot guarda in alto.
+
+Scrittura breve: `FN ×12 [F100 B100 R30]`.
+
+Pulsantiera: riga in alto Funzione × 12. Riga in basso: Avanti 100, Indietro 100, Destra 30.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Compito personale, 10 raggi
+
+Partenza come nel quadrante.
+
+Scrittura breve: `FN ×10 [F100 B100 R36]`.
+
+Pulsantiera: riga in alto Funzione × 10. Riga in basso: Avanti 100, Indietro 100, Destra 36.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Compito personale, 5 raggi
+
+Partenza come nel quadrante.
+
+Scrittura breve: `FN ×5 [F100 B100 R72]`.
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 100, Indietro 100, Destra 72.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+12 raggi da 100 mm, disegno 200 × 200. Un'ora è 360 ÷ 12 = 30°, un quarto è 90° = 3 ore. 10 raggi: 360 ÷ 10 = 36, Destra 36, Funzione × 10. 5 raggi: 360 ÷ 5 = 72, Destra 72, Funzione × 5.
+
+### Trova l'errore
+
+Per 8 raggi hanno messo Destra 40 e Funzione × 8. Cosa è venuto fuori? (8 × 40 = 320, al giro completo mancano 40°. Uno spazio tra i raggi è largo il doppio degli altri.)
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 40.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un fiocco di neve di 6 raggi, i rametti sui raggi si aggiungono a mano. (360 ÷ 6 = 60.)
+
+Scrittura breve: `FN ×6 [F100 B100 R60]`.
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Indietro 100, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 1.2. Goniometro e ventaglio
+
+**Disegniamo.** Un ventaglio di 7 raggi. A casa il foglio si può piegare a fisarmonica lungo i raggi.
+
+### Obiettivi
+
+**Il bambino sa.** Misura con il goniometro l'angolo disegnato dal robot e somma angoli vicini.
+
+**Novità.**
+- Goniometro: il centro sul vertice dell'angolo, lo zero sul primo raggio.
+- Gli angoli si sommano: 30 + 30 + 30 = 90. L'angolo piatto è 180°.
+
+### Materiali
+
+Un foglio A4 e un foglio A3 per gruppo, un goniometro e un righello ogni due bambini.
+
+Tessere:
+- Funzione, ripetizioni × 5, × 6, × 7;
+- Avanti (2), Indietro, Sinistra, Destra;
+- numeri 30, 45, 50, 90, 100, 150;
+- per l'angolo personale i numeri 20, 40, 60, 120, 135.
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli sul tavolo. Mostrare il ventaglio già pronto.
+2. Corpo, 3 min. Braccia come lancette: angolo acuto, retto, ottuso, piatto.
+3. Prevedi, 7 min. Come appoggiare il goniometro. Ipotesi: che angolo c'è tra il primo e l'ultimo raggio del ventaglio?
+4. Robot, 20 min. L'angolo sull'A4, misurarlo con il goniometro. Compito personale: sostituire 50 con 20, 40, 60, 120 o 135, l'angolo lo misura il gruppo vicino. Poi il ventaglio sull'A3, misurare l'angolo tra due raggi vicini.
+5. Mostra, 7 min. Nel quaderno: "L'acuto è meno di 90, il retto è 90, l'ottuso è più di 90 e meno di 180". Scrivere accanto a ogni raggio del ventaglio quanti gradi lo separano dal raggio sinistro.
+
+### Programmi
+
+#### Angolo
+
+Partenza: a metà del foglio, a 10 cm dal bordo inferiore, il robot guarda in alto.
+
+Scrittura breve: `F150 B R50 F100`.
+
+Pulsantiera: riga in alto Avanti 150, Indietro, Destra 50, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ventaglio
+
+Partenza: metà del lato lungo del foglio, a 5 cm dal bordo, il robot guarda in alto.
+
+Scrittura breve: `L90 FN ×7 [F150 B R30]`.
+
+Pulsantiera: riga in alto Sinistra 90, Funzione × 7. Riga in basso: Avanti 150, Indietro, Destra 30.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Tra i raggi ci sono 50°. Il robot è tornato al vertice lungo il primo raggio, per questo la sua rotazione è uguale all'angolo tra i raggi. Una differenza fino a 2° la consideriamo una coincidenza: il goniometro e il robot non sono precisi. Ventaglio: raggi a 0, 30, 60, 90, 120, 150, 180 dal raggio sinistro, disegno 300 × 150 mm. Tra il primo e l'ultimo raggio 6 × 30 = 180°.
+
+### Trova l'errore
+
+Nel ventaglio hanno messo Funzione × 6. Cosa è venuto fuori? (Manca l'ultimo raggio, quello a destra. Dal primo raggio all'ultimo ci sono 150°, non 180.)
+
+Pulsantiera: riga in alto Sinistra 90, Funzione × 6. Riga in basso: Avanti 150, Indietro, Destra 30.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un ventaglio ogni 45°. Quanti raggi avrà? (5: a 0, 45, 90, 135, 180.)
+
+Pulsantiera: riga in alto Sinistra 90, Funzione × 5. Riga in basso: Avanti 150, Indietro, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

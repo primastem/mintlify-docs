@@ -1,0 +1,355 @@
+---
+title: "Capitolo 7. Progetti"
+description: "Libro 3. Attività 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Il compito del capitolo: la casa e la strada della classe, un cubo incollato, un cartellone di lettere e una pagina del quaderno.
+
+Il pennarello non si alza: tra un avvio e l'altro il robot si sposta a mano, tenendolo per il corpo. Ogni progetto comincia con un piano su carta: ogni parte ha la sua partenza, la sua freccia e il suo numero dell'avvio. Il piano si scrive sul [Foglio del piano del progetto](/it/book-3/sheet-plan).
+
+## Attività 7.1. Una città di casette
+
+**Disegniamo.** Una casa su un foglio A3. I fogli della classe in fila sul pavimento sono la strada.
+
+### Obiettivi
+
+**Il bambino sa.** Cambia la grandezza di tutto il disegno con un solo numero nella prima coppia.
+
+**Novità.**
+- La grandezza della casa la decide un solo numero: le tessere senza numero ripetono i numeri dello stesso programma.
+- Partenza a 30° con la sagoma.
+
+### Materiali
+
+Un foglio A3 per ogni casa, sagoma di partenza a 30° (angolino con la freccia), foglio con griglia da 1 cm.
+
+Tessere:
+- Funzione, ripetizione × 3;
+- Avanti (quattro), Sinistra, Destra (due);
+- numeri 100, 120;
+- per la seconda casa 150, 90, 60 o 50.
+
+### Da stampare
+
+- [Sagoma di partenza a 30°](/it/book-3/template-start-30).
+- [Foglio con griglia da 1 cm e cornice](/it/book-3/sheet-blank-1cm).
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. L'insegnante mostra una casa finita: "Oggi disegniamo questo". Il piano della strada alla lavagna: quale gruppo disegna la seconda casa e di che grandezza.
+2. Corpo, 3 min. Un bambino-robot percorre il tetto sul pavimento: passo, rotazione di un terzo di giro, passo, un altro terzo, passo. Dove si trova e dove guarda?
+3. Prevedi, 7 min. Il Programmatore legge il programma ad alta voce. Quale coppia decide la grandezza della casa? Ipotesi: Destra senza numero nella quarta coppia girerà di 90 o di 120? La casa a matita sul foglio con griglia.
+4. Robot, 20 min. Foglio A3 in verticale, croce a 20 cm dal bordo superiore e a 7 cm da quello sinistro. L'angolino della sagoma si mette sulla croce, il robot guarda lungo la sua freccia. Si disegna la casa 100. Compito personale: una seconda casa di un'altra grandezza su un foglio nuovo, si cambia solo la prima coppia.
+5. Mostra, 7 min. Fogli in fila sul pavimento: la strada. Nel quaderno: "Un solo numero nella prima coppia cambia tutta la casa".
+
+### Programmi
+
+Partenza: angolo in alto a sinistra delle pareti, il robot guarda in alto e 30° a destra.
+
+#### Casa 100
+
+Scrittura breve: `F100 R120 F R F FN ×3 [L F]`.
+
+Il robot disegna il lato sinistro del tetto, il lato destro del tetto, la base del tetto, poi le pareti.
+
+Pulsantiera: riga in alto Avanti 100, Destra 120, Avanti, Destra, Avanti, Funzione × 3. Riga in basso: Sinistra, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Casa 150
+
+Nella prima coppia Avanti 150.
+
+Pulsantiera: riga in alto Avanti 150, Destra 120, Avanti, Destra, Avanti, Funzione × 3. Riga in basso: Sinistra, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Avanti senza numero ripete il numero della prima coppia, Destra senza numero ripete il 120 della seconda. Per questo dopo il lato destro del tetto il robot va esattamente lungo la base del tetto. Prima della funzione nel programma non c'è nessun Sinistra, quindi gira di un quarto di giro. La casa 100 occupa 100 × 187 mm, la casa 150 occupa 150 × 280 mm, la casa 90 occupa 90 × 168, la casa 60 occupa 60 × 112, la casa 50 occupa 50 × 93. Il robot finisce nell'angolo in alto a destra delle pareti e guarda in alto.
+
+### Trova l'errore
+
+Nella quarta coppia hanno messo Destra 90 invece di Destra senza numero. (La base del tetto è andata di sbieco, le pareti sono storte, disegno 150 × 223 mm invece di 100 × 187.)
+
+Pulsantiera: riga in alto Avanti 100, Destra 120, Avanti, Destra 90, Avanti, Funzione × 3. Riga in basso: Sinistra, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Quanti segmenti disegna il robot nella casa, e quanti prendono la lunghezza dalla memoria? (Sei segmenti: tre nel tetto, tre nelle pareti. Il numero c'è solo nel primo, gli altri cinque lo ripetono.)
+
+## Attività 7.2. Lo sviluppo del cubo
+
+**Disegniamo.** Lo sviluppo del cubo su un foglio A2. Da questo incolliamo un cubo con lo spigolo di 10 cm.
+
+### Obiettivi
+
+**Il bambino sa.** Fa un piano delle partenze: un programma, più avvii da posti diversi.
+
+**Novità.**
+- Piano delle partenze: ogni avvio ha la sua croce, la sua freccia e il suo numero.
+
+### Materiali
+
+Un foglio di carta A2 per gruppo, foglio con griglia da 1 cm, forbici, nastro adesivo.
+
+Tessere:
+- Funzione, ripetizione × 4;
+- Avanti, Destra;
+- numero 100.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm e cornice](/it/book-3/sheet-blank-1cm).
+- [Piano delle partenze per lo sviluppo del cubo](/it/book-3/plan-net).
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. L'insegnante mostra un cubo incollato e lo apre in una croce di sei quadrati: "Oggi disegniamo questo".
+2. Corpo, 3 min. Un bambino-robot percorre un quadrato sul pavimento. Dove si trova alla fine e dove guarda? (Dove ha cominciato, e nella stessa direzione.)
+3. Prevedi, 7 min. Sul foglio con griglia da 1 cm un quadretto è un quadrato di 10 cm. Disegnare la croce: una colonna di quattro quadrati e un quadrato a sinistra e uno a destra del secondo dall'alto. Nell'angolo in basso a sinistra di ogni quadrato una croce con la freccia in alto e il numero dell'avvio. Ipotesi: si riesce a piegare un cubo?
+4. Robot, 20 min. Le croci si riportano sul foglio secondo la tabella qui sotto. Sei avvii in ordine di numero, tra un avvio e l'altro l'Operatore sposta il robot tenendolo per il corpo. Tra gli avvii la pulsantiera resta accesa: il programma non cambia la memoria, e ogni avvio disegna lo stesso quadrato. Compito personale: il Programmatore disegna sul foglio con griglia un altro sviluppo del cubo, il gruppo lo disegna sul retro, se fa in tempo.
+5. Mostra, 7 min. Ritagliare lungo il contorno, piegare lungo le linee interne, unire con il nastro adesivo. Nel quaderno: "Un programma, sei partenze. Cosa viene fuori lo decide il piano". I cubi vanno sul tavolo.
+
+### Programma
+
+Partenza: angolo in basso a sinistra del quadrato, il robot guarda in alto.
+
+Scrittura breve: `FN ×4 [F100 R]`.
+
+Il quadrato si forma in alto e a destra della croce, il robot finisce sulla partenza e guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Croci sul foglio A2 in verticale, tutte con la freccia in alto:
+
+| Avvio | Quadrato | Dal bordo sinistro | Dal bordo inferiore |
+|---|---|---|---|
+| 1 | il più basso della colonna | 16 cm | 10 cm |
+| 2 | il secondo dal basso | 16 cm | 20 cm |
+| 3 | il secondo dall'alto | 16 cm | 30 cm |
+| 4 | il più alto | 16 cm | 40 cm |
+| 5 | a sinistra del secondo dall'alto | 6 cm | 30 cm |
+| 6 | a destra del secondo dall'alto | 26 cm | 30 cm |
+
+### Risposta
+
+Sei quadrati 100 × 100 mm a croce, tutto lo sviluppo è 300 × 400 mm. È uno degli 11 sviluppi del cubo. Cubo con lo spigolo di 10 cm.
+
+### Trova l'errore
+
+Alla partenza 4 il robot guardava a destra, non in alto. (Il quadrato si è formato in basso e a destra della croce, proprio sopra il quadrato 3. Sul foglio i quadrati sono cinque, il cubo non si riesce a piegare.)
+
+### Per chi finisce prima
+
+Un cubetto con lo spigolo di 5 cm: nella riga in basso della pulsantiera Avanti 50. Come cambia il piano delle partenze? (Tutte le distanze tra le croci sono la metà, basta un foglio A3.)
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 50, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 7.3. Il cartellone della classe
+
+**Disegniamo.** Il cartellone della classe: una frase fatta di lettere, ogni lettera sul suo foglio.
+
+### Obiettivi
+
+**Il bambino sa.** Disegna la sua parte del lavoro comune secondo il piano e la unisce alle parti degli altri.
+
+**Novità.** Nessuna, è un progetto.
+
+### Materiali
+
+Un foglio A4 per ogni lettera, schede delle lettere (il font del Libro 2 e V, W, X della 5.1 e della 5.2), una lunga striscia di carta o una parete, nastro adesivo.
+
+Tessere:
+- secondo le schede delle lettere.
+
+### Da stampare
+
+- [Schede delle lettere](/it/book-3/cards-font).
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. L'insegnante mostra una lettera finita su un foglio con una linea a matita lungo la base. La classe sceglie una frase con le lettere A B C F G H I J L M O P S T U V W X e le cifre 0 1 2 4 5 6 7 8 9, per esempio LOGO, MATH, MAGIC o WOW. Ogni bambino è responsabile di una lettera.
+2. Corpo, 3 min. I bambini si mettono in fila nell'ordine delle lettere della frase.
+3. Prevedi, 7 min. Il piano alla lavagna: lettera, gruppo, numero dell'avvio. Ognuno mette sul suo foglio la croce e la freccia come sulla scheda e disegna la lettera a matita.
+4. Robot, 20 min. Le lettere secondo il piano, una lettera per foglio. Dopo l'avvio il Misuratore traccia a matita una linea lungo la base della lettera per tutto il foglio.
+5. Mostra, 7 min. I fogli si incollano in fila in modo che le linee di base coincidano. V, W e X sono 13 mm più basse delle altre (87 mm contro 100): la base è sulla stessa linea, la cima è più in basso. Nel quaderno: "Un grande lavoro si divide in parti, le parti si uniscono lungo una linea comune". Il cartellone va al muro.
+
+### Programmi
+
+Nessuno nuovo: i programmi delle lettere sono sulle schede delle lettere.
+
+### Risposta
+
+Tutte le lettere stanno su una sola linea di base. La cima di V, W e X è 13 mm più in basso, ed è giusto così.
+
+### Trova l'errore
+
+Per la lettera L alla partenza il robot guardava in alto, ma sulla scheda la freccia è in basso. (La lettera è venuta capovolta.)
+
+Pulsantiera: riga in alto Avanti 100, Sinistra, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Una stellina alla fine della frase, grande come una lettera: `FN ×5 [F100 R144]`, come la stella della 2.3 con lato 100. (Stella 100 × 95 mm.)
+
+Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 100, Destra 144.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 7.4. Lo stesso programma come testo
+
+**Disegniamo.** Una pagina del quaderno: un programma sulla pulsantiera, in scrittura breve, in Logo e in Python.
+
+### Obiettivi
+
+**Il bambino sa.** Traduce un programma della pulsantiera in Logo e Python e viceversa.
+
+**Novità.**
+- Logo e Python: gli stessi comandi come testo.
+- Nel testo ogni comando ha un numero, e la memoria della pulsantiera si scrive con una variabile: `a = a + 10` fa la stessa cosa di Avanti +10.
+
+### Materiali
+
+La tabella "pulsantiera, scrittura breve, Logo, Python", il quaderno. Se c'è, un computer o un tablet con un ambiente Logo o Python turtle. Esempi per l'insegnante nella pagina [PrimaSTEM e LOGO](/it/logo).
+
+| Pulsantiera | Scrittura breve | Logo | Python turtle |
+|---|---|---|---|
+| Avanti 100 | `F100` | `fd 100` | `forward(100)` |
+| Indietro 50 | `B50` | `bk 50` | `back(50)` |
+| Sinistra 90 | `L90` | `lt 90` | `left(90)` |
+| Destra 90 | `R90` | `rt 90` | `right(90)` |
+| Funzione × 4, nella riga in basso della pulsantiera Avanti 100, Destra | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, dentro `forward(100)` e `right(90)` |
+| Avanti +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, poi `forward(a)` |
+
+Il programma in Python comincia con la riga `from turtle import *`. La tabella completa con la Pausa, `F*2` e il comando senza numero è sul foglio [Tabella pulsantiera, scrittura breve, Logo, Python](/it/book-3/table-languages).
+
+Tessere:
+- non servono;
+- senza computer: un kit per gruppo per controllare.
+
+### Da stampare
+
+- [Tabella pulsantiera, scrittura breve, Logo, Python](/it/book-3/table-languages).
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante scrive alla lavagna il quadrato in tre modi: pulsantiera, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Cosa coincide?
+2. Corpo, 3 min. "Tartaruga": uno legge ad alta voce il testo Logo, l'altro cammina e gira.
+3. Prevedi, 7 min. Tradurre in Logo e Python il quadrato e la stella a cinque punte della 2.3.
+4. Computer o carta, 20 min. Tradurre il cerchio della 3.1 e la chiocciola della 4.1, avviarli nell'ambiente. Cosa è venuto uguale, cosa diverso? Senza computer: scambiarsi i quaderni, il vicino compone il quadrato o la stella sulla pulsantiera seguendo il testo e avvia il robot. Il disegno coincide?
+5. Mostra, 7 min. Nel quaderno: "Pulsantiera, scrittura breve e testo sono un solo programma. Cambia solo il modo di scriverlo".
+
+### Programmi
+
+Nessuno nuovo: quadrato, stella 2.3, cerchio 3.1, chiocciola 4.1.
+
+### Risposta
+
+Quadrato: `repeat 4 [fd 100 rt 90]`. Stella: `repeat 5 [fd 150 rt 144]`. Cerchio: `repeat 36 [fd 30 rt 10]`. Chiocciola in Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Chiocciola in Python:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+Il primo `fd :a` e il primo `forward(a)` sono la coppia Avanti 10 della riga in alto, è facile perderla. Nel testo la penna si può sollevare (`pu` e `pd`, `penup()` e `pendown()`), il pennarello del robot non si alza.
+
+### Trova l'errore
+
+Hanno tradotto il quadrato così: `repeat 4 [fd 100 rt]`. (Logo dà un errore: non sa di quanto girare. Sulla pulsantiera Destra senza numero gira di un quarto di giro, nel testo il numero si scrive sempre.)
+
+### Per chi finisce prima
+
+La spirale infinita della 6.2 in Logo: una procedura che chiama sé stessa. Dov'è la regola di arresto?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(La regola di arresto non c'è. Si può fermare solo con il pulsante stop dell'ambiente, come l'Operatore ferma il robot.)

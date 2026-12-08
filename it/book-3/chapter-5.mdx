@@ -1,0 +1,230 @@
+---
+title: "Capitolo 5. Lettere inclinate"
+description: "Libro 3. Attività 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Il compito del capitolo: le lettere V e W, la X e uno stormo di V grandi e piccole.
+
+## Attività 5.1. La linea inclinata: V e W
+
+**Disegniamo.** La lettera V, poi la W fatta di due V. Se svolge l'attività 7.3, tutte e due le lettere andranno nel cartellone della classe.
+
+### Obiettivi
+
+**Il bambino sa.** Spiega perché una linea inclinata è più lunga della sua altezza; trova la rotazione come 180 − angolo.
+
+**Novità.**
+- Una gamba inclinata di 100 mm sale solo di 87 mm.
+- Rotazione del robot = 180 − angolo tra le linee del disegno.
+
+### Materiali
+
+Foglio con griglia da 1 cm con la cornice 100 × 87 per la V, un foglio A3 per la W, goniometro, righello.
+
+Tessere:
+- Avanti (due), Sinistra (due);
+- numeri 30, 100 (due), 120;
+- per "Trova l'errore" e per chi finisce prima: Destra (due), numero 60.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm e cornice](/it/book-3/sheet-blank-1cm).
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante mostra la V e la W: "Oggi disegniamo questo".
+2. Corpo, 3 min. Attraversare la classe da un angolo all'altro in linea retta e lungo le pareti. Quale strada è più corta?
+3. Prevedi, 7 min. Sul foglio tracciare con il goniometro una gamba di 10 cm a 30° dalla verticale e misurarne l'altezza. L'angolo tra le gambe della V è 60°: che rotazione serve sul fondo? Ipotesi.
+4. Robot, 20 min. La V secondo il programma, sul foglio. Compito personale: la W su A3. Prima del primo avvio disegnare una seconda croce 10 cm più a destra della prima, anche lei con la freccia in basso. La V finisce esattamente sulla seconda croce. Il robot non si sposta: lo si gira sul posto con il muso in basso e si avvia lo stesso programma. Tra un avvio e l'altro la pulsantiera può restare accesa: tutti i numeri sono nel programma.
+5. Mostra, 7 min. Nel quaderno: "Una linea inclinata è più lunga della sua altezza. Rotazione = 180 − angolo". Fogli sul pavimento.
+
+### Programmi
+
+#### V
+
+Partenza: croce nell'angolo in alto a sinistra della cornice, il robot guarda in basso.
+
+Scrittura breve: `L30 F100 L120 F100`.
+
+Pulsantiera: riga in alto Sinistra 30, Avanti 100, Sinistra 120, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, secondo avvio
+
+Lo stesso programma. Partenza: la seconda croce, il robot guarda in basso.
+
+Pulsantiera: riga in alto Sinistra 30, Avanti 100, Sinistra 120, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W dopo due avvii">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+V 100 × 87 mm: gambe di 100 ciascuna, altezza 87. L'angolo tra le gambe è 60°, la rotazione è 180 − 60 = 120. La W fatta di due V è 200 × 87 mm.
+
+### Trova l'errore
+
+Sul fondo hanno messo Sinistra 60, come l'angolo del disegno. Cosa è venuto fuori? (La seconda gamba è andata in orizzontale lungo il fondo, disegno 150 × 87 mm.)
+
+Pulsantiera: riga in alto Sinistra 30, Avanti 100, Sinistra 60, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+La V capovolta, il tetto di una casetta. Partenza: croce nell'angolo in basso a sinistra della cornice, il robot guarda in alto. Nella riga in alto Destra 30, Avanti 100, Destra 120, Avanti 100. (100 × 87 mm.)
+
+Pulsantiera: riga in alto Destra 30, Avanti 100, Destra 120, Avanti 100.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 5.2. X e una lettera grande la metà
+
+**Disegniamo.** La lettera X e uno stormo di uccelli fatto di V grandi e piccole su un foglio A3. Se svolge l'attività 7.3, le lettere andranno nel cartellone della classe.
+
+### Obiettivi
+
+**Il bambino sa.** Cambia la scala di un programma: divide a metà le lunghezze, lascia gli angoli.
+
+**Novità.**
+- La tessera senza numero ripete un numero che c'è già in questo programma.
+- Quando rimpiccioliamo, le lunghezze si dividono, gli angoli no.
+
+### Materiali
+
+Foglio con griglia da 1 cm, un foglio A3, goniometro, righello.
+
+Tessere:
+- Avanti (due), Indietro (due), Sinistra (due), Destra (due);
+- numeri 30, 50, 100 (due), 120;
+- per "Trova l'errore": numeri 15, 60.
+
+### Da stampare
+
+- [Foglio con griglia da 1 cm e cornice](/it/book-3/sheet-blank-1cm).
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante mostra la X e lo stormo di V grandi e piccole: "Oggi disegniamo questo".
+2. Corpo, 3 min. Un bambino alto e uno basso mostrano una V con le braccia. Le loro braccia hanno lunghezze diverse. E l'angolo tra le braccia?
+3. Prevedi, 7 min. X: dov'è il robot dopo Indietro 50? E dopo Indietro senza numero? V piccola nella cornice 50 × 43: quali numeri cambiare? Ipotesi: bisogna dimezzare anche gli angoli?
+4. Robot, 20 min. La X sul foglio. Poi lo stormo su A3: una V piccola, accanto una V grande con il programma della 5.1, poi altre V, grandi e piccole. Ogni V ha la sua croce, freccia in basso. Compito personale: appoggiare il goniometro alla V grande e a quella piccola e confrontare gli angoli.
+5. Mostra, 7 min. Nel quaderno: "Quando rimpiccioliamo, le lunghezze si dividono, gli angoli non cambiano". Gli stormi vanno alla mostra.
+
+### Programmi
+
+#### X
+
+Partenza: croce nell'angolo in basso a sinistra della cornice, il robot guarda in alto.
+
+Scrittura breve: `R30 F100 B50 R120 B F`.
+
+Pulsantiera: riga in alto Destra 30, Avanti 100, Indietro 50, Destra 120, Indietro, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### V piccola
+
+Partenza: croce nell'angolo in alto a sinistra della cornice, il robot guarda in basso.
+
+Scrittura breve: `L30 F50 L120 F`.
+
+Pulsantiera: riga in alto Sinistra 30, Avanti 50, Sinistra 120, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+X 50 × 87 mm. Indietro 50 riporta il robot al centro, Indietro senza numero percorre gli stessi 50 fino all'angolo in alto a sinistra, Avanti senza numero percorre gli stessi 100 e disegna la seconda linea. La X è larga la metà della V: 50 × 87 contro 100 × 87. V piccola 50 × 43 mm: 100 è diventato 50, gli angoli 30 e 120 sono rimasti. L'angolo tra le gambe è 60° in tutte e due le V, per questo gli uccelli dello stormo si somigliano, solo quelli grandi sono larghi il doppio.
+
+### Trova l'errore
+
+Hanno dimezzato anche gli angoli: `L15 F50 L60 F`. Cosa è venuto fuori? (La V si è sfasciata: la gamba sinistra è quasi verticale, la destra va quasi in orizzontale. Disegno 61 × 61 mm invece di 50 × 43.)
+
+Pulsantiera: riga in alto Sinistra 15, Avanti 50, Sinistra 60, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Una W piccola fatta di due V piccole: la seconda croce 5 cm più a destra della prima, freccia in basso. La V piccola finisce su questa croce. Girare il robot sul posto con il muso in basso e avviare lo stesso programma. (100 × 43 mm.)
+
+Pulsantiera: riga in alto Sinistra 30, Avanti 50, Sinistra 120, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W dopo due avvii">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

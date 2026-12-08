@@ -1,0 +1,412 @@
+---
+title: "Capitolo 4. Memoria e aritmetica"
+description: "Libro 3. Attività 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Il compito del capitolo: chiocciole, spirali e quattro quadrati con un angolo in comune.
+
+Questo capitolo parla della memoria della pulsantiera. Ogni comando ricorda il suo ultimo numero, l'aritmetica lo cambia.
+
+## Attività 4.1. La chiocciola e la tabella della memoria
+
+**Disegniamo.** Una chiocciola quadrata di 18 × 19 cm.
+
+### Obiettivi
+
+**Il bambino sa.** Scrive nella tabella della memoria cosa ricorda ogni comando dopo ogni coppia.
+
+**Novità.**
+- L'aritmetica cambia il numero in memoria: Avanti +10 aggiunge 10 a quello che ricorda Avanti e percorre il nuovo numero.
+- La pulsantiera ricorda il numero anche dopo la fine del programma. Per questo prima di un nuovo programma si spegne.
+
+### Materiali
+
+Un foglio A3 per gruppo, matita, righello. Tabella della memoria: foglio di traccia, colonne "coppia", "cosa fa", "Avanti ricorda", "Destra ricorda", "cosa è disegnato". Scheda "Cosa ricorda il robot": cosa ricorda ogni comando dopo l'accensione.
+
+Tessere:
+- Funzione, ripetizione × 18;
+- Avanti (due), Destra;
+- numero 10, aritmetica +10;
+- per il compito personale anche i numeri 5 e 20;
+- per chi finisce prima anche × 9 e +20.
+
+### Da stampare
+
+- [Foglio di traccia](/it/book-3/sheet-trace).
+- [Scheda «Cosa ricorda il robot»](/it/book-3/card-memory).
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. L'insegnante mostra la chiocciola finita: "Oggi disegniamo questo".
+2. Corpo, 3 min. "La scatola con il numero": un bambino ha una scatola con dentro un cartoncino 10. L'insegnante: "aggiungi 10", ancora, ancora. Cosa c'è nella scatola?
+3. Prevedi, 7 min. Compilare la tabella della memoria per le prime cinque chiamate. Ipotesi: quanto è lungo l'ultimo lato?
+4. Robot, 20 min. Avviare, misurare il primo e l'ultimo lato, confrontarli con la tabella. I primi 10 e 20 mm vanno nella stessa direzione e si uniscono in una sola linea di 30 mm. Compito personale: cambiare il numero nella prima coppia (5 o 20) e prevedere di nuovo l'ultimo lato.
+5. Mostra, 7 min. Nel quaderno: "Il numero imposta, l'aritmetica cambia, la tessera senza numero prende il numero memorizzato". Fogli sul pavimento.
+
+### Programma
+
+Partenza: croce al centro del foglio, il robot guarda a destra.
+
+Scrittura breve: `F10 FN ×18 [F+10 R]`.
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 18. Riga in basso: Avanti +10, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Avanti ricorda 10, poi 20, 30, 40 e così via fino a 190. Destra ricorda sempre 90: l'aritmetica c'è solo su Avanti. L'ultimo lato è 190 mm, la chiocciola 180 × 190 mm. Il primo lato sul foglio è 30 mm: Avanti 10 e il primo Avanti +10 vanno nella stessa direzione, 10 e 20 si sono uniti. Dopo il programma Avanti ricorda 190. Se non si spegne la pulsantiera, il programma successivo con Avanti senza numero percorre 190, non 150. Compito personale: con 5 l'ultimo lato è 5 + 180 = 185 mm, chiocciola 175 × 185 mm; con 20 l'ultimo lato è 200 mm, chiocciola 190 × 200 mm.
+
+### Trova l'errore
+
+Nella funzione hanno dimenticato +10: nella riga in basso della pulsantiera Avanti, Destra. (La chiocciola non cresce, disegno 20 × 10 mm. Avanti senza numero prende 10 dalla riga in alto, il robot ripassa ogni volta un quadratino di 10 mm.)
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 18. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Nella riga in alto della pulsantiera Avanti 10, Funzione × 9, in quella in basso Avanti +20, Destra. Quale sarà l'ultimo lato? In cosa questa chiocciola è diversa dalla prima? (10 + 9 × 20 = 190 mm, come nella prima. Le spire sono la metà, le linee sono più distanti tra loro. Disegno 190 × 170 mm, la partenza è la stessa.)
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 9. Riga in basso: Avanti +20, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 4.2. Chiocciole e spirale stellata
+
+**Disegniamo.** Una chiocciola triangolare e una spirale stellata.
+
+### Obiettivi
+
+**Il bambino sa.** Costruisce una spirale con l'aritmetica nella funzione e spiega come l'ordine delle coppie cambia il disegno.
+
+**Novità.**
+- La forma della chiocciola la decide la rotazione, la crescita la decide l'aritmetica.
+- L'ordine delle coppie cambia l'inizio del disegno e quanto è girato.
+
+### Materiali
+
+Due fogli A3 per gruppo, tabella della memoria. Un computer o un tablet con il simulatore per le coppie scambiate.
+
+Tessere:
+- Funzione, ripetizione × 18;
+- Avanti (due), Destra;
+- numeri: 10, 120, 144; aritmetica +10;
+- per "Trova l'errore" e per chi finisce prima anche: × 12, numeri 60, 72.
+
+### Da stampare
+
+- [Foglio di traccia](/it/book-3/sheet-trace).
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante mostra le due spirali: "Oggi disegniamo questo".
+2. Corpo, 3 min. Percorrere la chiocciola sul pavimento: 1 passo, rotazione, 2 passi, rotazione, 3 passi.
+3. Prevedi, 7 min. Chiocciola triangolare: quale rotazione serve al triangolo? (120.) Nella funzione Destra 144, Avanti +10: cosa viene fuori, una stella, una spirale o tutte e due? Ipotesi.
+4. Robot, 20 min. Chiocciola triangolare, poi spirale stellata. Compito personale: nel simulatore scambiare le coppie della funzione e trovare cosa è cambiato.
+5. Mostra, 7 min. Nel quaderno: "La rotazione fa la forma, l'aritmetica fa la crescita". Fogli sul pavimento.
+
+### Programmi
+
+Partenza: croce al centro del foglio, il robot guarda a destra.
+
+#### Chiocciola triangolare
+
+Scrittura breve: `F10 FN ×18 [F+10 R120]`.
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 18. Riga in basso: Avanti +10, Destra 120.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Spirale stellata
+
+Scrittura breve: `F10 FN ×18 [R144 F+10]`.
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 18. Riga in basso: Destra 144, Avanti +10.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Coppie scambiate, solo nel simulatore
+
+Scrittura breve: `F10 FN ×18 [F+10 R144]`.
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 18. Riga in basso: Avanti +10, Destra 144.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Chiocciola triangolare 185 × 165 mm, ultimo lato 190. Spirale stellata 160 × 181 mm: una stella in cui ogni punta è 10 mm più lunga della precedente. Coppie scambiate: le prime due punte, 10 e 20, si sono unite in una sola punta di 30 mm. Poi le punte sono le stesse, 30, 40 e così via fino a 190, solo la stella è girata. Disegno 170 × 181 mm.
+
+### Trova l'errore
+
+Nella chiocciola triangolare hanno messo Destra 60: nel triangolo l'angolo è 60. (È venuta fuori una chiocciola esagonale di 340 × 320 mm, che non sta su un A3. La rotazione del robot e l'angolo della figura insieme fanno 180, come nella 2.2. Guardarla nel simulatore.)
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 18. Riga in basso: Avanti +10, Destra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Chiocciola pentagonale: nella riga in alto della pulsantiera Funzione × 12, in quella in basso Avanti +10, Destra 72. (194 × 163 mm, ultimo lato 130.)
+
+Pulsantiera: riga in alto Avanti 10, Funzione × 12. Riga in basso: Avanti +10, Destra 72.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 4.3. Aggiungere o raddoppiare
+
+**Disegniamo.** Due spirali, "+50" e "*2", e la tabella della crescita.
+
+### Obiettivi
+
+**Il bambino sa.** Confronta la crescita con due regole.
+
+**Novità.**
+- L'addizione cresce in modo regolare, il raddoppio prima lentamente, poi la supera.
+- La pulsantiera conta fino a 5000. Se il risultato è più grande, la cella lampeggia in rosso e il numero resta quello di prima.
+
+### Materiali
+
+Due fogli A2 per gruppo, il foglio "Tabella delle due regole" per 10 passi. Senza A2: unire due fogli A3 lungo i lati lunghi.
+
+Tessere:
+- Funzione, ripetizione × 6;
+- Avanti (due), Destra;
+- numero 5; aritmetica +50, *2;
+- per "Trova l'errore" anche +2.
+
+### Da stampare
+
+- [Tabella delle due regole](/it/book-3/table-two-rules).
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante mostra le due spirali: "Oggi disegniamo questo".
+2. Corpo, 3 min. Due file di bambini, il primo di ogni fila fa 1 passo. Nella prima fila ognuno fa 1 passo in più del precedente, nella seconda il doppio. Chi arriva prima al muro?
+3. Prevedi, 7 min. Tabella di 10 passi per "+50" e "*2", tutte e due partono da 5. Ipotesi: a quale passo la lunghezza supera il lato corto dell'A2 (420 mm)?
+4. Robot, 20 min. Ogni programma sul suo foglio A2, il foglio con il lato corto verso di sé, la partenza si segna prima dell'avvio. Compito personale: continuare "*2" nella tabella finché il numero supera 5000. Cosa fa la pulsantiera a questo passo?
+5. Mostra, 7 min. Nel quaderno: "L'addizione cresce in modo regolare, il raddoppio poi supera qualsiasi addizione". Fogli sul pavimento.
+
+### Programmi
+
+La partenza è la stessa su entrambi i fogli: croce a 15 cm dal bordo sinistro e a 15 cm dal bordo superiore, il robot guarda a destra.
+
+#### Raddoppio
+
+Scrittura breve: `F5 FN ×6 [F*2 R]`.
+
+Pulsantiera: riga in alto Avanti 5, Funzione × 6. Riga in basso: Avanti *2, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Addizione
+
+Scrittura breve: `F5 FN ×6 [F+50 R]`.
+
+Pulsantiera: riga in alto Avanti 5, Funzione × 6. Riga in basso: Avanti +50, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+| Passo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Più di 420 mm: il raddoppio al 7° passo, l'addizione al 9°. Sul robot 6 passi: raddoppio 160 × 320 mm, addizione 255 × 305 mm. Al 10° passo viene fuori 5120: la pulsantiera lampeggia in rosso e lascia 2560.
+
+### Trova l'errore
+
+Nel raddoppio hanno preso Avanti +2 invece di Avanti *2. (È venuta fuori una chiocciola minuscola di 16 × 17 mm: +2 aggiunge 2, invece *2 raddoppia.)
+
+Pulsantiera: riga in alto Avanti 5, Funzione × 6. Riga in basso: Avanti +2, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Continuare "+50" nella tabella finché il numero supera 1000. A quale passo? (Al 20°: 5 + 20 × 50 = 1005.)
+
+## Attività 4.4. Quadrati annidati
+
+**Disegniamo.** Quattro quadrati con un angolo in comune, di 17, 19, 21 e 23 cm.
+
+### Obiettivi
+
+**Il bambino sa.** Usa la memoria tra le pressioni di ▶ come contatore.
+
+**Novità.**
+- La memoria resta tra le pressioni di ▶: ogni pressione parte da quello che la pulsantiera ha memorizzato la volta prima.
+- Oggi la pulsantiera si spegne una volta sola, all'inizio. Tra le pressioni non si spegne e il robot non si tocca.
+
+### Materiali
+
+Un foglio A3 per gruppo, un cartoncino con il numero 150 per il riscaldamento.
+
+Tessere:
+- Funzione, ripetizione × 3;
+- Avanti (due), Destra (due);
+- aritmetica +20;
+- per chi finisce prima anche −20.
+
+### Svolgimento
+
+1. Inizio, 5 min. L'insegnante mostra i quattro quadrati con un angolo in comune: "Oggi disegniamo questo".
+2. Corpo, 3 min. "Il contatore": un bambino ha il cartoncino 150. A ogni battito di mani aggiunge 20 e dice il numero.
+3. Prevedi, 7 min. Dopo l'accensione Avanti ricorda 150. Che lato ha il primo quadrato? E il secondo, il quarto? Ipotesi.
+4. Robot, 20 min. Spegnere e riaccendere la pulsantiera. Premere ▶ quattro volte di seguito, senza spegnere la pulsantiera e senza toccare il robot. Misurare i lati. Compito personale: il lato del decimo quadrato, sulla carta.
+5. Mostra, 7 min. Nel quaderno: "Il lato dell'n-esimo quadrato = 150 + 20 × n". Fogli sul pavimento.
+
+### Programma
+
+Partenza: croce vicino all'angolo in basso a sinistra del foglio, a 4 cm dai bordi, il robot guarda in alto. Premere ▶ quattro volte.
+
+Scrittura breve: `F+20 R FN ×3 [F R]`.
+
+Le immagini mostrano la prima pressione. Faccia le pressioni successive con il tasto ▶ nel simulatore.
+
+Pulsantiera: riga in alto Avanti +20, Destra, Funzione × 3. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+170, 190, 210, 230 mm, disegno 230 × 230 mm. Dopo ogni quadrato il robot è sulla partenza e guarda in alto, per questo il quadrato successivo parte dallo stesso angolo. Decimo quadrato: 150 + 20 × 10 = 350 mm.
+
+### Trova l'errore
+
+L'Operatore spegneva la pulsantiera tra una pressione e l'altra. (Tutti e quattro i quadrati sono di 170 e si sono sovrapposti: dopo l'accensione Avanti ricorda di nuovo 150.)
+
+### Per chi finisce prima
+
+Nuovo programma: prima spegnere e riaccendere la pulsantiera. Nella riga in alto della pulsantiera Avanti −20 invece di Avanti +20, ▶ quattro volte. Che quadrati vengono fuori? (130, 110, 90, 70: ogni quadrato è più piccolo del precedente. La pulsantiera non è stata spenta? Allora Avanti ricorda 230, e i quadrati verranno 210, 190, 170, 150.)
+
+Le immagini mostrano la prima pressione.
+
+Pulsantiera: riga in alto Avanti −20, Destra, Funzione × 3. Riga in basso: Avanti, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

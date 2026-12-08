@@ -1,0 +1,126 @@
+---
+title: "Capitolo 6. Caso e infinito"
+description: "Libro 3. Attività 6.1–6.2."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Il compito del capitolo: l'istogramma della classe "dove è finita la passeggiata del robot" e una spirale quadrata che cresce finché qualcuno non la ferma.
+
+La parola "probabilità" non la introduciamo. Diciamo "esperimento", "più spesso", "meno spesso", "lo stesso numero di volte" e contiamo.
+
+## Attività 6.1. Passeggiata casuale e dado
+
+**Disegniamo.** L'istogramma della classe "dove è finita la passeggiata del robot". Resta appeso al muro accanto ai disegni.
+
+### Obiettivi
+
+**Il bambino sa.** Fa un esperimento, conta i risultati con le tacche e trae una conclusione dal conteggio.
+
+**Novità.**
+- Esperimento: un avvio non dice niente, molti avvii mostrano cosa succede più spesso.
+- Istogramma dal conteggio.
+
+### Materiali
+
+La mappa 6 × 6 del Libro 1 con celle da 15 cm sul pavimento (o la stessa griglia fatta con il nastro carta), un normale dado per gruppo, foglio di conteggio con le colonne 0, 1, 2, 3, 4, 5, 6 e "fuori dalla mappa", un grande foglio per l'istogramma della classe. Tolga il pennarello dal robot: sulla mappa non si disegna.
+
+Tessere:
+- Movimento casuale;
+- ripetizione × 6.
+
+### Da stampare
+
+- [Foglio di conteggio](/it/book-3/sheet-count).
+
+### Svolgimento
+
+1. Inizio, 5 min. Mappe e kit. L'insegnante mostra il foglio di conteggio vuoto: "Il robot farà 6 passi casuali. Dove si troverà? Oggi la risposta la dà la classe".
+2. Corpo, 3 min. Un bambino-robot sta su una cella della mappa, il vicino lancia il dado: 1 un passo avanti, 2 un passo indietro, 3 rotazione a sinistra e un passo, 4 rotazione a destra e un passo, 5 e 6 si lancia di nuovo. Dove si trova dopo 6 mosse?
+3. Prevedi, 7 min. L'arrivo si conta in celle dalla partenza lungo la griglia, senza diagonali: quante di lato e quante in alto o in basso. Ipotesi: quale colonna del foglio verrà più alta?
+4. Robot, 20 min. 10 avvii per gruppo. Dopo ogni avvio il Misuratore conta le celle, il Controllore segna una tacca, il Programmatore riporta il robot alla partenza. Tra un avvio e l'altro la pulsantiera resta accesa: in questo programma la memoria non conta. Compito personale: altri 10 avvii con la partenza in un angolo della mappa. Quante volte il robot è uscito dalla mappa?
+5. Mostra, 7 min. I gruppi scrivono le tacche alla lavagna, la classe le somma e disegna l'istogramma sul grande foglio. Nel quaderno: "Un avvio non dice niente. Molti avvii mostrano cosa succede più spesso". L'istogramma va al muro.
+
+### Programma
+
+Partenza: una cella vicino al centro della mappa, il robot guarda in alto.
+
+Scrittura breve: `? ×6`, il segno `?` significa movimento casuale.
+
+Pulsantiera: riga in alto Movimento casuale × 6.
+
+Ogni avvio va a modo suo.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+
+### Risposta
+
+Una risposta pronta non c'è, è un esperimento. Di solito si vedono due cose.
+- Le colonne 1, 3 e 5 sono vuote, se Movimento casuale ogni volta va in una cella vicina e non gira sul posto. Ogni passo porta in una cella vicina: su una mappa a scacchiera è una cella dell'altro colore. I passi sono 6, un numero pari, per questo il robot finisce su una cella dello stesso colore della partenza.
+- Più spesso di tutto l'arrivo è a 2 celle dalla partenza, meno spesso a 4, meno spesso di tutto sulla partenza stessa e a 6 celle: circa 1 avvio su 10 o meno. È il calcolo per il caso in cui tutte e quattro le mosse escono lo stesso numero di volte.
+
+### Trova l'errore
+
+Il gruppo non riportava il robot alla partenza e lo avviava dal punto in cui si era fermato. (È venuta fuori una sola passeggiata di 60 passi, non 10 passeggiate di 6. Le tacche ora contano un'altra cosa.)
+
+### Per chi finisce prima
+
+Lanciate il dado 30 volte e segnate le tacche per i numeri 1–6. I numeri sono usciti lo stesso numero di volte? (In media ogni numero esce 5 volte, ma esattamente 5 per ciascuno non capita quasi mai. In un piccolo esperimento non viene lo stesso numero di volte, ed è normale.)
+
+## Attività 6.2. La spirale infinita
+
+**Disegniamo.** Una spirale quadrata su A2. Cresce finché qualcuno non la ferma.
+
+### Obiettivi
+
+**Il bambino sa.** Ferma con una regola di arresto un programma che da solo non finisce.
+
+**Novità.**
+- La funzione chiama sé stessa, e il programma non finisce.
+- La regola di arresto la controlla una persona: il robot non sa controllare.
+
+### Materiali
+
+Un foglio A2 per gruppo (il secondo avvio sul retro), righello, foglio "albero delle decisioni" per chi finisce prima.
+
+Tessere:
+- Funzione (due);
+- Avanti (due), Destra, Pausa;
+- numero 10;
+- aritmetica +10.
+
+### Da stampare
+
+- [Albero delle decisioni](/it/book-3/sheet-decision-tree), per chi finisce prima.
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli e kit. L'insegnante avvia la spirale nel simulatore e la ferma con il pulsante: "Oggi disegniamo questo. Il programma da solo non finisce".
+2. Corpo, 3 min. "Fai un passo e ripeti a te stesso questa frase". Quando fermarsi? Chi decide?
+3. Prevedi, 7 min. Il programma alla lavagna. Dov'è la seconda Funzione? È nella riga in basso: la funzione chiama sé stessa. Regola di arresto: il Controllore sta al bordo lontano del foglio e dice "bordo", l'Operatore preme ▶ durante la pausa. Ipotesi: quante chiamate farà in tempo a fare il robot prima del bordo del foglio?
+4. Robot, 20 min. Avvio 1 fino al bordo del foglio, il Controllore conta le chiamate ad alta voce. Avvio 2 sul retro, un altro Operatore, regola "esattamente 10 chiamate". Il Misuratore misura l'ultimo lato. Compito personale: il gruppo inventa una sua regola di arresto e la prova nello spazio libero sul retro.
+5. Mostra, 7 min. Chi ha più chiamate prima del bordo e perché? L'insegnante disegna alla lavagna l'albero delle decisioni: il rombo "Il robot è al bordo del foglio?", la freccia "sì" verso "stop", la freccia "no" verso "un'altra chiamata". Così sarebbe la regola, se il robot sapesse controllare. Nel quaderno: "Una funzione può chiamare sé stessa. Allora serve uno stop, e lo decide una persona". Fogli sul pavimento.
+
+### Programma
+
+Partenza: croce al centro del foglio, il robot guarda a destra.
+
+Scrittura breve: `F10 FN [F+10 R W FN]`, `W` è la Pausa.
+
+Pulsantiera: riga in alto Avanti 10, Funzione. Riga in basso: Avanti +10, Destra, Pausa, Funzione.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
+
+### Risposta
+
+È la chiocciola della 4.1 senza ripetizione: la funzione chiama sé stessa, e ogni lato è 10 mm più lungo del precedente. Dopo 10 chiamate l'ultimo lato è 110 mm, il disegno è 100 × 110 mm. Su A2, con la partenza al centro, le linee arrivano al bordo in circa 40 chiamate. La Pausa senza numero aspetta 1 s: è il tempo dell'Operatore.
+
+### Trova l'errore
+
+Hanno tolto la Pausa dalla funzione. (Il robot disegna senza fermarsi, l'Operatore non fa in tempo a premere esattamente alla 10ª chiamata, e la spirale viene più grande. La Pausa dà a una persona il tempo di controllare la regola.)
+
+### Per chi finisce prima
+
+Disegnate sul foglio l'albero delle decisioni per la vostra regola di arresto, come alla lavagna: il rombo con la domanda, le frecce "sì" e "no".

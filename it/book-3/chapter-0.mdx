@@ -1,0 +1,363 @@
+---
+title: "Capitolo 0. La funzione e la scrittura breve"
+description: "Libro 3. Attività 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+
+Una classe senza il Libro 2 fa la 0.1–0.3. Una classe dopo il Libro 2 comincia dalla 0.3.
+
+## Attività 0.1. Quadrato e riccio
+
+Per la classe senza il Libro 2.
+
+**Disegniamo.** Un quadrato e un riccio di otto raggi.
+
+### Obiettivi
+
+**Il bambino sa.** Compone un programma con coppie e funzione e prevede quante volte il robot ripete la riga in basso.
+
+**Novità.**
+- Coppia: un comando e un valore. Funzione × 8 esegue la riga in basso 8 volte.
+- 45 è la metà di un quarto di giro.
+
+### Materiali
+
+Un foglio A4 e un foglio A3 per gruppo, nastro adesivo.
+
+Tessere:
+- Funzione; ripetizioni × 4, × 6, × 8;
+- Avanti, Indietro, Destra;
+- numeri: 45, 100 (due), 150.
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli sul tavolo, nastro agli angoli. Mostrare il quadrato e il riccio finiti.
+2. Corpo, 3 min. Un bambino percorre un quadrato sul pavimento: passo, rotazione a destra. La classe conta quante volte lo ha fatto.
+3. Prevedi, 7 min. L'insegnante mostra la pulsantiera del quadrato: la riga in alto chiama quella in basso. Ipotesi: quanti raggi ha il riccio e dove guarda il primo raggio?
+4. Robot, 20 min. Il quadrato su A4, poi il riccio su A3. Compito personale: un quadrato di lato 150 sul retro dell'A4, cambiando una tessera.
+5. Mostra, 7 min. Nel quaderno: "Funzione × 8 esegue la riga in basso 8 volte". I ricci sul pavimento.
+
+### Programmi
+
+#### Quadrato
+
+Partenza: angolo in basso a sinistra del quadrato, il robot guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Riccio
+
+Partenza: centro del foglio, il robot guarda in alto.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Compito personale, quadrato 150
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 150, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Quadrato 100 × 100 mm, il robot è tornato alla partenza e guarda in alto. Riccio: 8 raggi da 100 mm, disegno 200 × 200, il primo raggio in alto. 4 quarti di giro e 8 ottavi di giro fanno un giro completo. Quadrato 150: sostituire 100 con 150.
+
+### Trova l'errore
+
+Nel riccio, nella riga in alto hanno messo Funzione × 6. Cosa è venuto fuori? (Un riccio senza due raggi: mancano il raggio a sinistra e quello in alto a sinistra. Il robot ha finito guardando a sinistra.)
+
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Indietro 100, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Un riccio di quattro raggi. Quali due tessere cambiare? (× 8 con × 4, a Destra togliere 45.)
+
+Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Indietro 100, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Attività 0.2. Accordo della funzione: F e H
+
+Per la classe senza il Libro 2.
+
+**Disegniamo.** Le lettere F e H, ognuna sul suo foglio.
+
+### Obiettivi
+
+**Il bambino sa.** Compila l'accordo della funzione: dove sta il robot e dove guarda prima della chiamata e dopo.
+
+**Novità.**
+- Accordo della funzione: dove si trova il robot prima della chiamata e dopo.
+- La funzione si può chiamare in due punti del programma.
+
+### Materiali
+
+Due fogli A4 per gruppo, cornice 100 × 100 mm a matita, scheda dell'accordo "prima: … dopo: …".
+
+Tessere:
+- Funzione (due); ripetizioni × 2, × 3;
+- Avanti (tre), Indietro, Sinistra, Destra;
+- numeri: 40, 50, 60, 100 (due).
+
+### Da stampare
+
+- [Scheda dell'accordo della funzione](/it/book-3/card-contract).
+
+### Svolgimento
+
+1. Inizio, 5 min. Fogli sul tavolo, cornici e croci di partenza a matita. Mostrare la F e la H finite.
+2. Corpo, 3 min. "Dente": braccio a destra, riportalo indietro, un passo in giù. Due volte. Dove sta il bambino e dove guarda dopo ogni dente?
+3. Prevedi, 7 min. L'accordo del dente della F sulla scheda. Ipotesi: dove finisce il robot nella H e dove guarderà?
+4. Robot, 20 min. F, poi H. Mentre il robot si muove, il Programmatore conta le chiamate ad alta voce. Compito personale: dalla F fare un pettine, cambiando una tessera.
+5. Mostra, 7 min. Nel quaderno: "Accordo: dove è il robot prima della funzione e dove dopo". Le lettere sul pavimento.
+
+### Programmi
+
+#### F
+
+Partenza: in cima all'asta, il robot guarda a destra.
+
+Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 50, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Partenza: asta sinistra, a 60 mm dal basso, il robot guarda in alto.
+
+Pulsantiera: riga in alto Funzione, Destra, Avanti 100, Sinistra, Funzione. Riga in basso: Avanti 40, Indietro 100, Avanti 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Compito personale, pettine
+
+La riga in basso è come nella F.
+
+Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 50, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Accordo del dente: prima della chiamata il robot è sull'asta e guarda a destra, dopo la chiamata è 50 mm più in basso e guarda di nuovo a destra. Per questo il dente si può ripetere. F: 100 × 100 mm. H: la funzione disegna l'asta e riporta il robot dove era, rivolto in alto. Destra, Avanti 100, Sinistra disegna la traversa e porta il robot all'inizio della seconda asta. Arrivo sull'asta destra, a 60 mm dal basso, rivolto in alto. Pettine: 100 × 150, tre denti.
+
+### Trova l'errore
+
+Nella funzione della F manca l'ultima coppia, Sinistra. Cosa è venuto fuori? (L'accordo non è rispettato: dopo il primo dente il robot guarda in basso. L'asta si è allungata fino a 150 mm, il secondo dente sporge a sinistra.)
+
+Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 50.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+Quante coppie occuperebbe la H senza la funzione? (9 coppie, ma nella riga in alto ci sono 6 posti.)
+
+## Attività 0.3. Scrittura breve
+
+**Disegniamo.** Una stella o una lettera dalla scrittura breve che ha mandato un altro gruppo.
+
+### Obiettivi
+
+**Il bambino sa.** Traduce un programma dalla pulsantiera alla scrittura breve e viceversa.
+
+**Novità.**
+- Scrittura breve: F, B, L, R e FN ×N, la riga in basso tra parentesi quadre.
+
+| Pulsantiera | Scrittura breve | Esempio |
+|---|---|---|
+| Avanti, Indietro, Sinistra, Destra | F, B, L, R | `F100`, `R45` |
+| comando senza numero | una lettera senza numero | `R` = rotazione di un quarto di giro |
+| Funzione con una ripetizione | FN ×N | `FN ×4` |
+| riga in basso | tra parentesi quadre | `FN ×4 [F100 R]` |
+
+Abbiamo scelto queste lettere apposta: Logo (`fd`, `bk`, `lt`, `rt`) e Python (`forward`, `back`, `left`, `right`) hanno gli stessi comandi.
+
+### Materiali
+
+Quaderno, fogli A4, schede con la scrittura breve della stella e della U, il simulatore sulla lavagna.
+
+Tessere:
+- Funzione; ripetizioni × 3, × 8;
+- Avanti, Sinistra, Destra;
+- numeri: 100, 135, 150;
+- per "Trova l'errore" e per chi finisce prima anche: una seconda Funzione, due Avanti, Indietro, una seconda Destra, i numeri 40, 45, 60 e un secondo 100.
+
+### Da stampare
+
+- [Scheda della scrittura breve](/it/book-3/card-shorthand).
+
+### Svolgimento
+
+1. Inizio, 5 min. Sulla lavagna la stella e la sua scrittura breve `FN ×8 [F150 R135]`.
+2. Corpo, 3 min. L'insegnante legge `FN ×4 [F R]`, la classe percorre il quadrato a passi.
+3. Prevedi, 7 min. Scrivere in breve il quadrato, il riccio, la F e la H della 0.1 e della 0.2. Una classe dopo il Libro 2 prende gli stessi disegni dal Libro 2.
+4. Robot, 20 min. Il gruppo riceve una scheda con la scrittura breve, senza l'immagine della pulsantiera. Comporre, ipotesi, avvio. Compito personale: scrivere in breve un proprio programma per il gruppo vicino e comporre la scrittura breve del gruppo vicino.
+5. Mostra, 7 min. Nel quaderno: "La scrittura breve è più corta dell'immagine della pulsantiera, le parentesi mostrano la riga in basso".
+
+### Programmi
+
+#### Stella
+
+Partenza: il robot guarda a destra.
+
+Scrittura breve: `FN ×8 [F150 R135]`.
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 150, Destra 135.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Partenza: in cima all'asta sinistra, il robot guarda in basso.
+
+Scrittura breve: `FN ×3 [F100 L]`.
+
+Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Sinistra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Risposta
+
+Quadrato `FN ×4 [F100 R]`. Riccio `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Stella a otto punte, 150 × 150 mm. U 100 × 100.
+
+### Trova l'errore
+
+I vicini hanno mandato la scrittura breve della H: `FN R F100 R FN [F40 B100 F60]`. Dov'è l'errore? (La seconda R deve essere L. L'asta destra è venuta 20 mm più in alto di quella sinistra, il robot ha finito guardando in basso.) La riga in basso è come nella H.
+
+Pulsantiera: riga in alto Funzione, Destra, Avanti 100, Destra, Funzione. Riga in basso: Avanti 40, Indietro 100, Avanti 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Per chi finisce prima
+
+L'insegnante dà solo il disegno di un ottagono. Misurare il lato, contare gli angoli e scrivere il programma in breve. (`FN ×8 [F60 R45]`: lato 60 mm, 8 angoli.)
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 60, Destra 45.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
