@@ -1,0 +1,248 @@
+---
+title: "Chapitre 1. Les degrés"
+description: "Livre 3. Activités 1.1–1.2."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
+
+Tâche du chapitre : un cadran à 12 rayons et un éventail à 7 rayons.
+
+Les enfants qui ont fait le Livre 2 connaissent 90, 180, 45 et 360 comme des noms de virages. Maintenant, nous découvrons ce que sont ces nombres.
+
+## Activité 1.1. Le degré : le hérisson cadran
+
+**Nous dessinons.** Un cadran à 12 rayons, avec les heures de 1 à 12 écrites près des rayons.
+
+### Objectifs
+
+**L'enfant sait.** Trouver le virage qui partage un tour en n parties égales.
+
+**Nouveau.**
+- 1° c'est 1/360 d'un tour complet.
+- Virage pour n rayons = 360 ÷ n.
+
+### Matériel
+
+Une feuille A3 par groupe.
+
+Jetons :
+- Fonction, répétitions × 5, × 6, × 8, × 10, × 12 ;
+- Avancer, Reculer, Droite ;
+- nombres 30, 36, 40, 60, 72, 100 (deux).
+
+### Déroulement
+
+1. Début, 5 min. Les feuilles sur la table, la croix de départ au centre. Montrez le cadran terminé.
+2. Corps, 3 min. Tourner d'un quart de tour, d'un demi-tour, d'un tour complet. Cela fait combien d'« heures » sur le cadran ?
+3. Prévois, 7 min. Un tour complet fait 360°. Combien de degrés dans une heure ? Dans un quart de tour ? Pari : combien de rayons le programme va-t-il dessiner ?
+4. Robot, 20 min. Le cadran. Écrire les heures près des rayons : le premier rayon, vers le haut, c'est 12. Sa propre tâche au dos de la feuille : un hérisson à 10 ou à 5 rayons. Quel nombre poser dans la paire avec Droite ? Écrire le calcul.
+5. Présentation, 7 min. Dans le cahier : « Virage pour n rayons = 360 ÷ n ». Les cadrans au sol.
+
+### Programmes
+
+#### Cadran
+
+Départ : le centre de la feuille, le robot regarde vers le haut.
+
+En abrégé : `FN ×12 [F100 B100 R30]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 12. Rangée inférieure : Avancer 100, Reculer 100, Droite 30.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,cbac.n100,crig.n030&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sa propre tâche, 10 rayons
+
+Départ comme pour le cadran.
+
+En abrégé : `FN ×10 [F100 B100 R36]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 10. Rangée inférieure : Avancer 100, Reculer 100, Droite 36.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n100,cbac.n100,crig.n036&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sa propre tâche, 5 rayons
+
+Départ comme pour le cadran.
+
+En abrégé : `FN ×5 [F100 B100 R72]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 100, Reculer 100, Droite 72.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,cbac.n100,crig.n072&s=l1047402&r=300-310-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+12 rayons de 100 mm, un dessin de 200 × 200. Une heure : 360 ÷ 12 = 30°, un quart de tour : 90° = 3 heures. 10 rayons : 360 ÷ 10 = 36, Droite 36, Fonction × 10. 5 rayons : 360 ÷ 5 = 72, Droite 72, Fonction × 5.
+
+### Trouve l'erreur
+
+Pour 8 rayons, on a posé Droite 40 et Fonction × 8. Qu'obtient-on ? (8 × 40 = 320, il manque 40° pour faire un tour complet. Un espace entre deux rayons est deux fois plus large que les autres.)
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Reculer 100, Droite 40.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Un flocon de neige à 6 rayons, les petites branches sur les rayons sont dessinées à la main. (360 ÷ 6 = 60.)
+
+En abrégé : `FN ×6 [F100 B100 R60]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Reculer 100, Droite 60.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activité 1.2. Le rapporteur et l'éventail
+
+**Nous dessinons.** Un éventail à 7 rayons. À la maison, on peut plier la feuille en accordéon le long des rayons.
+
+### Objectifs
+
+**L'enfant sait.** Mesurer au rapporteur l'angle que le robot a dessiné et additionner des angles voisins.
+
+**Nouveau.**
+- Rapporteur : le centre sur le sommet de l'angle, le zéro sur le premier rayon.
+- Les angles s'additionnent : 30 + 30 + 30 = 90. L'angle plat fait 180°.
+
+### Matériel
+
+Une feuille A4 et une feuille A3 par groupe, un rapporteur et une règle pour deux enfants.
+
+Jetons :
+- Fonction, répétitions × 5, × 6, × 7 ;
+- Avancer (2), Reculer, Gauche, Droite ;
+- nombres 30, 45, 50, 90, 100, 150 ;
+- pour son propre angle, nombres 20, 40, 60, 120, 135.
+
+### Déroulement
+
+1. Début, 5 min. Les feuilles sur la table. Montrez l'éventail terminé.
+2. Corps, 3 min. Les bras comme des aiguilles : angle aigu, droit, obtus, plat.
+3. Prévois, 7 min. Comment poser le rapporteur. Pari : quel est l'angle entre le premier et le dernier rayon de l'éventail ?
+4. Robot, 20 min. L'angle sur la feuille A4, le mesurer au rapporteur. Sa propre tâche : remplacer 50 par 20, 40, 60, 120 ou 135, le groupe voisin mesure l'angle. Ensuite, l'éventail sur la feuille A3, mesurer l'angle entre deux rayons voisins.
+5. Présentation, 7 min. Dans le cahier : « Un angle aigu fait moins de 90, un angle droit 90, un angle obtus plus de 90 et moins de 180 ». Écrire près de chaque rayon de l'éventail combien de degrés il y a depuis le rayon de gauche.
+
+### Programmes
+
+#### Angle
+
+Départ : au milieu de la feuille, à 10 cm du bord inférieur, le robot regarde vers le haut.
+
+En abrégé : `F150 B R50 F100`.
+
+Tableau de contrôle : rangée supérieure Avancer 150, Reculer, Droite 50, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n150,cbac,crig.n050,cfor.n100&s=l1047402&r=262-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Éventail
+
+Départ : le milieu du grand côté de la feuille, à 5 cm du bord, le robot regarde vers le haut.
+
+En abrégé : `L90 FN ×7 [F150 B R30]`.
+
+Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 7. Rangée inférieure : Avancer 150, Reculer, Droite 30.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+50° entre les rayons. Le robot est revenu au sommet par le premier rayon, donc son virage est égal à l'angle entre les rayons. Une différence jusqu'à 2° compte comme une égalité : le rapporteur et le robot ne sont pas précis. Éventail : les rayons à 0, 30, 60, 90, 120, 150, 180 depuis celui de gauche, un dessin de 300 × 150 mm. Entre le premier et le dernier rayon : 6 × 30 = 180°.
+
+### Trouve l'erreur
+
+Dans l'éventail, on a posé Fonction × 6. Qu'obtient-on ? (Il manque le dernier rayon, celui de droite. Du premier au dernier rayon, il y a 150°, pas 180.)
+
+Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 6. Rangée inférieure : Avancer 150, Reculer, Droite 30.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n090,cfun.r006&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=310-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Un éventail tous les 45°. Combien y aura-t-il de rayons ? (5 : à 0, 45, 90, 135, 180.)
+
+Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 5. Rangée inférieure : Avancer 150, Reculer, Droite 45.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n090,cfun.r005&fn=cfor.n150,cbac,crig.n045&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-1-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-1-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>

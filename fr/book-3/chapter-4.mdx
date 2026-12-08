@@ -1,0 +1,412 @@
+---
+title: "Chapitre 4. La mémoire et l'arithmétique"
+description: "Livre 3. Activités 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
+
+Tâche du chapitre : des escargots, des spirales et quatre carrés avec un coin commun.
+
+Ce chapitre parle de la mémoire du tableau de contrôle. Chaque commande retient son dernier nombre, l'arithmétique le change.
+
+## Activité 4.1. L'escargot et le tableau de la mémoire
+
+**Nous dessinons.** Un escargot carré de 18 × 19 cm.
+
+### Objectifs
+
+**L'enfant sait.** Noter dans le tableau de la mémoire ce que retient chaque commande après chaque paire.
+
+**Nouveau.**
+- L'arithmétique change le nombre en mémoire : Avancer +10 ajoute 10 à ce que retient Avancer et parcourt le nouveau nombre.
+- Le tableau de contrôle retient le nombre même après la fin du programme. C'est pourquoi on l'éteint avant un nouveau programme.
+
+### Matériel
+
+Une feuille A3 par groupe, un crayon, une règle. Tableau de la mémoire : la feuille de suivi, avec les colonnes « paire », « ce qu'elle fait », « Avancer retient », « Droite retient », « ce qui est dessiné ». Carte « ce que retient le robot » : ce que retient chaque commande après l'allumage.
+
+Jetons :
+- Fonction, répétition × 18 ;
+- Avancer (deux), Droite ;
+- nombre 10, arithmétique +10 ;
+- pour sa propre tâche, encore les nombres 5 et 20 ;
+- pour ceux qui finissent vite, encore × 9 et +20.
+
+### À imprimer
+
+- [Feuille de suivi](/fr/book-3/sheet-trace).
+- [Carte « ce que retient le robot »](/fr/book-3/card-memory).
+
+### Déroulement
+
+1. Début, 5 min. Les feuilles et les coffrets. L'enseignant montre un escargot terminé : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min. « La boîte à nombre » : un enfant a une boîte avec une carte 10. L'enseignant : « ajoute 10 », encore une fois, encore une fois. Qu'y a-t-il dans la boîte ?
+3. Prévois, 7 min. Remplir le tableau de la mémoire pour les cinq premiers appels. Pari : quelle est la longueur du dernier côté ?
+4. Robot, 20 min. Lancer, mesurer le premier et le dernier côté, comparer avec le tableau. Les premiers 10 et 20 mm vont dans le même sens et se fondent en un seul trait de 30 mm. Sa propre tâche : changer le nombre de la première paire (5 ou 20) et prévoir de nouveau le dernier côté.
+5. Présentation, 7 min. Dans le cahier : « Un nombre fixe la valeur, l'arithmétique la change, un jeton sans nombre prend la valeur mémorisée. » Les feuilles au sol.
+
+### Programme
+
+Départ : la croix au centre de la feuille, le robot regarde vers la droite.
+
+En abrégé : `F10 FN ×18 [F+10 R]`.
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 18. Rangée inférieure : Avancer +10, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+Avancer retient 10, puis 20, 30, 40 et ainsi de suite jusqu'à 190. Droite retient 90 tout le temps : l'arithmétique est seulement sur Avancer. Le dernier côté fait 190 mm, l'escargot 180 × 190 mm. Sur la feuille, le premier côté fait 30 mm : Avancer 10 et le premier Avancer +10 vont dans le même sens, 10 et 20 se sont fondus. Après le programme, Avancer retient 190. Si on n'éteint pas le tableau de contrôle, le programme suivant avec Avancer sans nombre parcourt 190, et non 150. Sa propre tâche : avec 5, le dernier côté fait 5 + 180 = 185 mm, l'escargot 175 × 185 mm ; avec 20, le dernier côté fait 200 mm, l'escargot 190 × 200 mm.
+
+### Trouve l'erreur
+
+Dans la fonction, on a oublié +10 : dans la rangée inférieure du tableau de contrôle, Avancer, Droite. (L'escargot ne grandit pas, dessin 20 × 10 mm. Avancer sans nombre prend 10 de la rangée supérieure, le robot refait sans cesse le tour d'un petit carré de 10 mm.)
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 18. Rangée inférieure : Avancer, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Dans la rangée supérieure du tableau de contrôle Avancer 10, Fonction × 9, dans la rangée inférieure Avancer +20, Droite. Quel sera le dernier côté ? En quoi cet escargot diffère-t-il du premier ? (10 + 9 × 20 = 190 mm, comme dans le premier. Il y a deux fois moins de spires, les traits sont plus espacés. Dessin 190 × 170 mm, même départ.)
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 9. Rangée inférieure : Avancer +20, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activité 4.2. Les escargots et la spirale étoilée
+
+**Nous dessinons.** Un escargot triangulaire et une spirale étoilée.
+
+### Objectifs
+
+**L'enfant sait.** Construire une spirale avec l'arithmétique dans la fonction et expliquer comment l'ordre des paires change le dessin.
+
+**Nouveau.**
+- Le virage fixe la forme de l'escargot, l'arithmétique fixe sa croissance.
+- L'ordre des paires change le début du dessin et son orientation.
+
+### Matériel
+
+Deux feuilles A3 par groupe, le tableau de la mémoire. Un ordinateur ou une tablette avec le simulateur pour échanger les paires.
+
+Jetons :
+- Fonction, répétition × 18 ;
+- Avancer (deux), Droite ;
+- nombres : 10, 120, 144 ; arithmétique +10 ;
+- pour « Trouve l'erreur » et pour ceux qui finissent vite, encore : × 12, nombres 60, 72.
+
+### À imprimer
+
+- [Feuille de suivi](/fr/book-3/sheet-trace).
+
+### Déroulement
+
+1. Début, 5 min. L'enseignant montre les deux spirales : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min. Parcourir un escargot au sol : 1 pas, virage, 2 pas, virage, 3 pas.
+3. Prévois, 7 min. L'escargot triangulaire : quel virage faut-il pour un triangle ? (120.) Dans la fonction, Droite 144, Avancer +10 : qu'est-ce qui va sortir, une étoile, une spirale ou les deux ? Pari.
+4. Robot, 20 min. L'escargot triangulaire, puis la spirale étoilée. Sa propre tâche : dans le simulateur, échanger les paires de la fonction et trouver ce qui a changé.
+5. Présentation, 7 min. Dans le cahier : « Le virage fait la forme, l'arithmétique fait la croissance. » Les feuilles au sol.
+
+### Programmes
+
+Départ : la croix au centre de la feuille, le robot regarde vers la droite.
+
+#### Escargot triangulaire
+
+En abrégé : `F10 FN ×18 [F+10 R120]`.
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 18. Rangée inférieure : Avancer +10, Droite 120.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Spirale étoilée
+
+En abrégé : `F10 FN ×18 [R144 F+10]`.
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 18. Rangée inférieure : Droite 144, Avancer +10.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Paires échangées, seulement dans le simulateur
+
+En abrégé : `F10 FN ×18 [F+10 R144]`.
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 18. Rangée inférieure : Avancer +10, Droite 144.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+Escargot triangulaire 185 × 165 mm, dernier côté 190. Spirale étoilée 160 × 181 mm : une étoile dont chaque branche est 10 mm plus longue que la précédente. Paires échangées : les deux premières branches, 10 et 20, se sont fondues en une seule branche de 30 mm. Ensuite, les branches sont les mêmes, 30, 40 et ainsi de suite jusqu'à 190, seulement l'étoile est tournée. Dessin 170 × 181 mm.
+
+### Trouve l'erreur
+
+Dans l'escargot triangulaire, on a mis Droite 60 : dans un triangle, l'angle fait 60. (On obtient un escargot hexagonal de 340 × 320 mm, il ne tient pas sur A3. Le virage du robot et l'angle de la figure font 180 ensemble, comme en 2.2. Regarder dans le simulateur.)
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 18. Rangée inférieure : Avancer +10, Droite 60.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+L'escargot pentagonal : dans la rangée supérieure du tableau de contrôle Fonction × 12, dans la rangée inférieure Avancer +10, Droite 72. (194 × 163 mm, dernier côté 130.)
+
+Tableau de contrôle : rangée supérieure Avancer 10, Fonction × 12. Rangée inférieure : Avancer +10, Droite 72.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activité 4.3. Ajouter ou doubler
+
+**Nous dessinons.** Deux spirales, « +50 » et « *2 », et le tableau de croissance.
+
+### Objectifs
+
+**L'enfant sait.** Comparer la croissance selon deux règles.
+
+**Nouveau.**
+- L'addition grandit régulièrement, le doublement grandit d'abord lentement, puis la dépasse.
+- Le tableau de contrôle compte jusqu'à 5000. Si le résultat est plus grand, la cellule clignote en rouge et le nombre reste le même.
+
+### Matériel
+
+Deux feuilles A2 par groupe, la fiche « Tableau des deux règles » pour 10 étapes. Sans feuille A2 : coller deux feuilles A3 par leurs grands côtés.
+
+Jetons :
+- Fonction, répétition × 6 ;
+- Avancer (deux), Droite ;
+- nombre 5 ; arithmétique +50, *2 ;
+- pour « Trouve l'erreur », encore +2.
+
+### À imprimer
+
+- [Tableau des deux règles](/fr/book-3/table-two-rules).
+
+### Déroulement
+
+1. Début, 5 min. L'enseignant montre les deux spirales : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min. Deux files d'enfants, le premier de chaque file fait 1 pas. Dans la première file, chaque enfant suivant fait 1 pas de plus, dans la deuxième deux fois plus. Qui arrive le premier au mur ?
+3. Prévois, 7 min. Un tableau de 10 étapes pour « +50 » et « *2 », les deux commencent à 5. Pari : à quelle étape la longueur dépassera-t-elle le petit côté de la feuille A2 (420 mm) ?
+4. Robot, 20 min. Chaque programme sur sa propre feuille A2, le petit côté de la feuille vers soi, on marque le départ avant le lancement. Sa propre tâche : continuer « *2 » dans le tableau jusqu'à ce que le nombre dépasse 5000. Que fait le tableau de contrôle à cette étape ?
+5. Présentation, 7 min. Dans le cahier : « L'addition grandit régulièrement, le doublement finit par dépasser n'importe quelle addition. » Les feuilles au sol.
+
+### Programmes
+
+Le départ est le même sur les deux feuilles : la croix à 15 cm du bord gauche et à 15 cm du bord supérieur, le robot regarde vers la droite.
+
+#### Doublement
+
+En abrégé : `F5 FN ×6 [F*2 R]`.
+
+Tableau de contrôle : rangée supérieure Avancer 5, Fonction × 6. Rangée inférieure : Avancer *2, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Addition
+
+En abrégé : `F5 FN ×6 [F+50 R]`.
+
+Tableau de contrôle : rangée supérieure Avancer 5, Fonction × 6. Rangée inférieure : Avancer +50, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+| Étape | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Plus de 420 mm : le doublement à la 7e étape, l'addition à la 9e. Sur le robot, 6 étapes : doublement 160 × 320 mm, addition 255 × 305 mm. À la 10e étape, on obtient 5120 : le tableau de contrôle clignote en rouge et garde 2560.
+
+### Trouve l'erreur
+
+Dans le doublement, on a pris Avancer +2 au lieu d'Avancer *2. (On obtient un tout petit escargot de 16 × 17 mm : +2 ajoute 2, alors que *2 double.)
+
+Tableau de contrôle : rangée supérieure Avancer 5, Fonction × 6. Rangée inférieure : Avancer +2, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Continuer « +50 » dans le tableau jusqu'à ce que le nombre dépasse 1000. À quelle étape ? (À la 20e : 5 + 20 × 50 = 1005.)
+
+## Activité 4.4. Des carrés gigognes
+
+**Nous dessinons.** Quatre carrés avec un coin commun, de 17, 19, 21 et 23 cm.
+
+### Objectifs
+
+**L'enfant sait.** Utiliser la mémoire entre les appuis sur ▶ comme un compteur.
+
+**Nouveau.**
+- La mémoire reste entre les appuis sur ▶ : chaque appui commence avec ce que le tableau de contrôle a retenu la fois précédente.
+- Aujourd'hui, on éteint le tableau de contrôle une seule fois, au début. Entre les appuis, on ne l'éteint pas et on ne touche pas au robot.
+
+### Matériel
+
+Une feuille A3 par groupe, une carte avec le nombre 150 pour l'échauffement.
+
+Jetons :
+- Fonction, répétition × 3 ;
+- Avancer (deux), Droite (deux) ;
+- arithmétique +20 ;
+- pour ceux qui finissent vite, encore −20.
+
+### Déroulement
+
+1. Début, 5 min. L'enseignant montre quatre carrés avec un coin commun : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min. « Le compteur » : un enfant a une carte 150. À chaque frappe dans les mains, il ajoute 20 et dit le nombre.
+3. Prévois, 7 min. Après l'allumage, Avancer retient 150. Quel est le côté du premier carré ? Du deuxième, du quatrième ? Pari.
+4. Robot, 20 min. Éteindre et rallumer le tableau de contrôle. Appuyer sur ▶ quatre fois à la suite, sans éteindre le tableau de contrôle ni toucher au robot. Mesurer les côtés. Sa propre tâche : le côté du dixième carré, sur papier.
+5. Présentation, 7 min. Dans le cahier : « Le côté du n-ième carré = 150 + 20 × n. » Les feuilles au sol.
+
+### Programme
+
+Départ : la croix près du coin inférieur gauche de la feuille, à 4 cm des bords, le robot regarde vers le haut. Appuyer sur ▶ quatre fois.
+
+En abrégé : `F+20 R FN ×3 [F R]`.
+
+Les images montrent le premier appui. Faites les appuis suivants avec le bouton ▶ du simulateur.
+
+Tableau de contrôle : rangée supérieure Avancer +20, Droite, Fonction × 3. Rangée inférieure : Avancer, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+170, 190, 210, 230 mm, dessin 230 × 230 mm. Après chaque carré, le robot est au départ et regarde vers le haut, donc le carré suivant part du même coin. Dixième carré : 150 + 20 × 10 = 350 mm.
+
+### Trouve l'erreur
+
+L'Opérateur éteignait le tableau de contrôle entre les appuis. (Les quatre carrés font tous 170 et se superposent : après l'allumage, Avancer retient de nouveau 150.)
+
+### Pour ceux qui finissent vite
+
+Un nouveau programme : d'abord éteindre et rallumer le tableau de contrôle. Dans la rangée supérieure du tableau de contrôle, Avancer −20 au lieu d'Avancer +20, ▶ quatre fois. Quels carrés va-t-on obtenir ? (130, 110, 90, 70 : chaque carré suivant est plus petit. On n'a pas éteint le tableau de contrôle ? Alors Avancer retient 230, et les carrés font 210, 190, 170, 150.)
+
+Les images montrent le premier appui.
+
+Tableau de contrôle : rangée supérieure Avancer −20, Droite, Fonction × 3. Rangée inférieure : Avancer, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

@@ -1,0 +1,75 @@
+---
+title: "Corrigé du contrôle 2"
+description: "Livre 3, réponses pour l'enseignant."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/test-2-key.pdf)
+
+Pour l'enseignant. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+
+### Exercice 1
+
+Avancer retient 50, 70, 140, 140, 140, 150.
+
+Tableau de contrôle : rangée supérieure Avancer 50, Avancer +20, Avancer *2, Gauche, Avancer, Avancer +10.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Exercice 2
+
+Après chaque étape, « \*2 » donne 20, 40, 80, 160, 320, et « +50 » donne 60, 110, 160, 210, 260. À la 4e étape, « \*2 » est encore derrière (160 contre 210), à la 5e il est devant (320 contre 260). « \*2 » dépasse « +50 » à la 5e étape.
+
+### Exercice 3
+
+Les longueurs sont divisées par deux, les angles restent les mêmes : `L30 F50 L120 F`. Le dernier Avancer sans nombre répète 50.
+
+Tableau de contrôle : rangée supérieure Gauche 30, Avancer 50, Gauche 120, Avancer.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Exercice 4
+
+En LOGO : `repeat 5 [fd 100 rt 72]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 100, Droite 72.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Comment noter
+
+Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-3/appendix) :
+
+- **seul** : réussi sans indice ;
+- **avec un indice** : réussi après une question de l'enseignant ;
+- **avec de l'aide** : fait avec l'enseignant.
+
+Comptez aussi un autre programme, s'il est juste. Vérifiez-le dans le simulateur.

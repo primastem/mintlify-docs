@@ -1,0 +1,62 @@
+---
+title: "Corrigé du contrôle 1"
+description: "Livre 3, réponses pour l'enseignant."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/test-1-key.pdf)
+
+Pour l'enseignant. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+
+### Exercice 1
+
+Hexagone 60, octogone 45, étoile à 5 branches 144.
+
+### Exercice 2
+
+L'angle de la figure est 120. Le virage du robot et l'angle de la figure font 180 ensemble : 180 − 60 = 120.
+
+### Exercice 3
+
+En abrégé : `L90 FN ×7 [F150 B R30]`. Ce dessin s'appelle un éventail. Entre deux rayons, il y a 30°, et il y a 7 rayons, donc entre le premier et le dernier rayon, il y a 180°.
+
+Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 7. Rangée inférieure : Avancer 150, Reculer, Droite 30.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Exercice 4
+
+Le programme `FN ×18 [F30 R10]` dessine un demi-cercle. Le robot va tourner de 18 × 10 = 180 degrés.
+
+Tableau de contrôle : rangée supérieure Fonction × 18. Rangée inférieure : Avancer 30, Droite 10.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Comment noter
+
+Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-3/appendix) :
+
+- **seul** : réussi sans indice ;
+- **avec un indice** : réussi après une question de l'enseignant ;
+- **avec de l'aide** : fait avec l'enseignant.
+
+Comptez aussi un autre programme, s'il est juste. Vérifiez-le dans le simulateur.

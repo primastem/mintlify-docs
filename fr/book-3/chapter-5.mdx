@@ -1,0 +1,230 @@
+---
+title: "Chapitre 5. Les lettres obliques"
+description: "Livre 3. Activités 5.1–5.2."
+icon: "book"
+mode: "default"
+---
+
+À imprimer: [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
+
+Tâche du chapitre : les lettres V et W, X et un vol d'oiseaux fait de grands et de petits V.
+
+## Activité 5.1. La ligne oblique : V et W
+
+**Nous dessinons.** La lettre V, puis W fait de deux V. Si vous faites 7.3, les deux lettres iront sur l'affiche de la classe.
+
+### Objectifs
+
+**L'enfant sait.** Expliquer pourquoi une ligne oblique est plus longue que sa hauteur ; trouver le virage comme 180 − angle.
+
+**Nouveau.**
+- Une jambe oblique de 100 mm ne monte que de 87 mm.
+- Virage du robot = 180 − l'angle entre les lignes du dessin.
+
+### Matériel
+
+Feuille quadrillée 1 cm avec un cadre 100 × 87 pour V, une feuille A3 pour W, rapporteur, règle.
+
+Jetons :
+- Avancer (deux), Gauche (deux) ;
+- nombres 30, 100 (deux), 120 ;
+- pour « Trouve l'erreur » et pour ceux qui finissent vite : Droite (deux), nombre 60.
+
+### À imprimer
+
+- [Feuille quadrillée 1 cm avec cadre](/fr/book-3/sheet-blank-1cm).
+
+### Déroulement
+
+1. Début, 5 min. L'enseignant montre V et W : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min. Traverser la classe d'un coin à l'autre en ligne droite, puis le long des murs. Quel chemin est le plus court ?
+3. Prévois, 7 min. Sur la feuille, tracer au rapporteur une jambe de 10 cm à 30° de la verticale et mesurer sa hauteur. L'angle entre les jambes du V fait 60° : quel virage faut-il en bas ? Pari.
+4. Robot, 20 min. V d'après le programme sur la feuille. Sa propre tâche : W sur une feuille A3. Avant le premier lancement, dessiner une deuxième croix 10 cm à droite de la première, la flèche aussi vers le bas. Le V finit juste sur la deuxième croix. On ne déplace pas le robot : on le tourne sur place, le nez vers le bas, et on lance le même programme. Entre les lancements, on peut laisser le tableau de contrôle allumé : tous les nombres sont dans le programme.
+5. Présentation, 7 min. Dans le cahier : « Une ligne oblique est plus longue que sa hauteur. Virage = 180 − angle. » Les feuilles au sol.
+
+### Programmes
+
+#### V
+
+Départ : la croix dans le coin supérieur gauche du cadre, le robot regarde vers le bas.
+
+En abrégé : `L30 F100 L120 F100`.
+
+Tableau de contrôle : rangée supérieure Gauche 30, Avancer 100, Gauche 120, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=250-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-5-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### W, deuxième lancement
+
+Le même programme. Départ : la deuxième croix, le robot regarde vers le bas.
+
+Tableau de contrôle : rangée supérieure Gauche 30, Avancer 100, Gauche 120, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n120,cfor.n100&s=l1047402&r=350-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W après deux lancements">
+    <img src="../../images/book-3/lessons/b3-5-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+V 100 × 87 mm : jambes de 100, hauteur 87. L'angle entre les jambes fait 60°, le virage 180 − 60 = 120. W fait de deux V : 200 × 87 mm.
+
+### Trouve l'erreur
+
+En bas, on a posé Gauche 60, comme l'angle du dessin. Qu'est-ce qui est sorti ? (La deuxième jambe s'est couchée à l'horizontale le long du bas, dessin 150 × 87 mm.)
+
+Tableau de contrôle : rangée supérieure Gauche 30, Avancer 100, Gauche 60, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n100,clef.n060,cfor.n100&s=l1047402&r=225-257-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-5-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Un V à l'envers, le toit d'une maison. Départ : la croix dans le coin inférieur gauche du cadre, le robot regarde vers le haut. Dans la rangée supérieure, Droite 30, Avancer 100, Droite 120, Avancer 100. (100 × 87 mm.)
+
+Tableau de contrôle : rangée supérieure Droite 30, Avancer 100, Droite 120, Avancer 100.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n030,cfor.n100,crig.n120,cfor.n100&s=l1047402&r=250-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-5-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activité 5.2. X et une lettre deux fois plus petite
+
+**Nous dessinons.** La lettre X et un vol d'oiseaux fait de grands et de petits V sur une feuille A3. Si vous faites 7.3, les lettres iront sur l'affiche de la classe.
+
+### Objectifs
+
+**L'enfant sait.** Changer l'échelle d'un programme : diviser les longueurs par deux, garder les angles.
+
+**Nouveau.**
+- Un jeton sans nombre répète un nombre qui est déjà dans ce programme.
+- Quand on réduit un dessin, les longueurs sont divisées et les angles restent les mêmes.
+
+### Matériel
+
+Feuille quadrillée 1 cm, une feuille A3, rapporteur, règle.
+
+Jetons :
+- Avancer (deux), Reculer (deux), Gauche (deux), Droite (deux) ;
+- nombres 30, 50, 100 (deux), 120 ;
+- pour « Trouve l'erreur » : nombres 15, 60.
+
+### À imprimer
+
+- [Feuille quadrillée 1 cm avec cadre](/fr/book-3/sheet-blank-1cm).
+
+### Déroulement
+
+1. Début, 5 min. L'enseignant montre X et un vol de grands et de petits V : « Aujourd'hui, nous dessinons ceci. »
+2. Corps, 3 min. Un enfant grand et un enfant petit font un V avec les bras. Leurs bras n'ont pas la même longueur. Et l'angle entre les bras ?
+3. Prévois, 7 min. X : où est le robot après Reculer 50 ? Après Reculer sans nombre ? Un petit V dans un cadre 50 × 43 : quels nombres faut-il changer ? Pari : faut-il aussi diviser les angles par deux ?
+4. Robot, 20 min. X sur la feuille quadrillée. Puis le vol sur la feuille A3 : un petit V, à côté un grand V d'après le programme de 5.1, puis d'autres V, grands et petits. Chaque V a sa propre croix, la flèche vers le bas. Sa propre tâche : poser le rapporteur sur un grand et sur un petit V et comparer les angles.
+5. Présentation, 7 min. Dans le cahier : « Quand on réduit un dessin, les longueurs sont divisées, les angles ne changent pas. » Les vols vont à l'exposition.
+
+### Programmes
+
+#### X
+
+Départ : la croix dans le coin inférieur gauche du cadre, le robot regarde vers le haut.
+
+En abrégé : `R30 F100 B50 R120 B F`.
+
+Tableau de contrôle : rangée supérieure Droite 30, Avancer 100, Reculer 50, Droite 120, Reculer, Avancer.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n030,cfor.n100,cbac.n050,crig.n120,cbac,cfor&s=l1047402&r=275-343-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-5-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Petit V
+
+Départ : la croix dans le coin supérieur gauche du cadre, le robot regarde vers le bas.
+
+En abrégé : `L30 F50 L120 F`.
+
+Tableau de contrôle : rangée supérieure Gauche 30, Avancer 50, Gauche 120, Avancer.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-5-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Réponse
+
+X 50 × 87 mm. Reculer 50 ramène le robot au centre, Reculer sans nombre parcourt les mêmes 50 jusqu'au coin supérieur gauche, Avancer sans nombre parcourt les mêmes 100 et dessine la deuxième ligne. X est deux fois plus étroit que V : 50 × 87 contre 100 × 87. Petit V 50 × 43 mm : 100 est devenu 50, les angles 30 et 120 sont restés. Dans les deux V, l'angle entre les jambes fait 60°, c'est pourquoi les oiseaux du vol se ressemblent, seuls les grands sont deux fois plus larges.
+
+### Trouve l'erreur
+
+On a aussi divisé les angles par deux : `L15 F50 L60 F`. Qu'est-ce qui est sorti ? (Le V s'est défait : la jambe gauche est presque verticale, la droite part presque à l'horizontale. Dessin 61 × 61 mm au lieu de 50 × 43.)
+
+Tableau de contrôle : rangée supérieure Gauche 15, Avancer 50, Gauche 60, Avancer.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n015,cfor.n050,clef.n060,cfor&s=l1047402&r=269-269-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-5-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Pour ceux qui finissent vite
+
+Un petit W fait de deux petits V : la deuxième croix 5 cm à droite de la première, la flèche vers le bas. Le petit V finit sur elle. Tourner le robot sur place, le nez vers le bas, et lancer le même programme. (100 × 43 mm.)
+
+Tableau de contrôle : rangée supérieure Gauche 30, Avancer 50, Gauche 120, Avancer.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=325-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-5-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="W après deux lancements">
+    <img src="../../images/book-3/lessons/b3-5-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
