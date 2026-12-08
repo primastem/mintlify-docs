@@ -1,0 +1,355 @@
+---
+title: "Hoofdstuk 7. Projecten"
+description: "Boek 3. Activiteiten 7.1–7.4."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/book-3.pdf)
+
+Doel van het hoofdstuk: een huis en de straat van de klas, een geplakte kubus, een poster van letters en een pagina in het schrift.
+
+De stift gaat niet omhoog: tussen de ritten zet je de robot met de hand over, je pakt hem vast aan de behuizing. Elk project begint met een plan op papier: elk onderdeel heeft een start, een pijl en een ritnummer. Het plan komt op het blad [Planblad voor het project](/nl/book-3/sheet-plan).
+
+## Activiteit 7.1. Een stad van huisjes
+
+**We tekenen.** Een huis op een A3-vel. De vellen van de klas liggen in een rij op de vloer, dat is de straat.
+
+### Doelen
+
+**Het kind kan.** Verandert de grootte van de hele tekening met één getal in het eerste dubbele vakje.
+
+**Nieuw.**
+- Eén getal bepaalt de grootte van het huis: kaartjes zonder getal herhalen de getallen uit hetzelfde programma.
+- Start onder 30° met het sjabloon.
+
+### Materiaal
+
+Een A3-vel per huis, startsjabloon van 30° (hoekstuk met een pijl), blad met raster van 1 cm.
+
+Kaartjes:
+- Functie, herhaling × 3;
+- Vooruit (vier), Links, Rechts (twee);
+- getallen 100, 120;
+- voor het tweede huis 150, 90, 60 of 50.
+
+### Om te printen
+
+- [Startsjabloon van 30°](/nl/book-3/template-start-30).
+- [Blad met raster van 1 cm en kaders](/nl/book-3/sheet-blank-1cm).
+
+### Verloop
+
+1. Begin, 5 min. Vellen en sets. De leraar laat een af huis zien: "Vandaag tekenen we dit". Het plan van de straat staat op het bord: welke groep tekent een tweede huis van welke grootte.
+2. Lichaam, 3 min. Een kind is de robot en loopt het dak over de vloer: stap, een derde draai, stap, nog een derde, stap. Waar staat het kind en waar kijkt het naar?
+3. Voorspel, 7 min. De Programmeur leest het programma hardop voor. Welk dubbel vakje bepaalt de grootte van het huis? Gok: draait Rechts zonder getal in het vierde dubbele vakje 90 of 120? Teken het huis met potlood op het blad.
+4. Robot, 20 min. Het A3-vel met de korte kant naar je toe, het kruis 20 cm van de bovenrand en 7 cm van de linkerrand. Leg de hoek van het sjabloon op het kruis, de robot kijkt in de richting van de pijl. De groep tekent huis 100. Eigen opdracht: een tweede huis van een andere grootte op een nieuw vel, verander alleen het eerste dubbele vakje.
+5. Laat zien, 7 min. De vellen in een rij op de vloer: de straat. In het schrift: "Eén getal in het eerste dubbele vakje verandert het hele huis".
+
+### Programma's
+
+Start: de linkerbovenhoek van de muren, de robot kijkt naar boven en 30° naar rechts.
+
+#### Huis 100
+
+Notatie: `F100 R120 F R F FN ×3 [L F]`.
+
+De robot tekent de linker dakhelling, de rechter dakhelling, de onderkant van het dak en daarna de muren.
+
+Bediening: bovenste rij Vooruit 100, Rechts 120, Vooruit, Rechts, Vooruit, Functie × 3. Onderste rij: Links, Vooruit.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=250-293-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Huis 150
+
+In het eerste dubbele vakje Vooruit 150.
+
+Bediening: bovenste rij Vooruit 150, Rechts 120, Vooruit, Rechts, Vooruit, Functie × 3. Onderste rij: Links, Vooruit.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n150,crig.n120,cfor,crig,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-290-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Vooruit zonder getal herhaalt het getal uit het eerste dubbele vakje, Rechts zonder getal herhaalt 120 uit het tweede. Daarom rijdt de robot na de rechter dakhelling precies over de onderkant van het dak. Links komt voor de functie niet in het programma voor, het draait een kwart. Huis 100 is 100 × 187 mm, huis 150 is 150 × 280 mm, huis 90 is 90 × 168, huis 60 is 60 × 112, huis 50 is 50 × 93. De robot eindigt in de rechterbovenhoek van de muren en kijkt naar boven.
+
+### Zoek de fout
+
+In het vierde dubbele vakje lag Rechts 90 in plaats van Rechts zonder getal. (De onderkant van het dak loopt schuin, de muren staan scheef, de tekening is 150 × 223 mm in plaats van 100 × 187.)
+
+Bediening: bovenste rij Vooruit 100, Rechts 120, Vooruit, Rechts 90, Vooruit, Functie × 3. Onderste rij: Links, Vooruit.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Hoeveel lijnstukken tekent de robot in het huis, en hoeveel daarvan nemen hun lengte uit het geheugen? (Zes lijnstukken: drie in het dak, drie in de muren. Alleen het eerste heeft een getal, de andere vijf herhalen het.)
+
+## Activiteit 7.2. Uitslag van een kubus
+
+**We tekenen.** De uitslag van een kubus op een A2-vel. Daarvan plakken we een kubus met een ribbe van 10 cm.
+
+### Doelen
+
+**Het kind kan.** Maakt een startplan: één programma, meerdere ritten vanaf verschillende plaatsen.
+
+**Nieuw.**
+- Startplan: elke rit heeft een eigen kruis, pijl en nummer.
+
+### Materiaal
+
+Een A2-vel per groep, blad met raster van 1 cm, schaar, tape.
+
+Kaartjes:
+- Functie, herhaling × 4;
+- Vooruit, Rechts;
+- getal 100.
+
+### Om te printen
+
+- [Blad met raster van 1 cm en kaders](/nl/book-3/sheet-blank-1cm).
+- [Startplan voor de uitslag van de kubus](/nl/book-3/plan-net).
+
+### Verloop
+
+1. Begin, 5 min. Vellen en sets. De leraar laat een geplakte kubus zien en vouwt hem open tot een kruis van zes vierkanten: "Vandaag tekenen we dit".
+2. Lichaam, 3 min. Een kind is de robot en loopt om een vierkant op de vloer. Waar staat het kind aan het eind en waar kijkt het naar? (Op dezelfde plek als aan het begin, en in dezelfde richting.)
+3. Voorspel, 7 min. Op het blad met raster van 1 cm is een vakje een vierkant van 10 cm. Teken het kruis: een kolom van vier vierkanten en links en rechts van het tweede van boven nog een vierkant. In de linkeronderhoek van elk vierkant een kruis met een pijl naar boven en het ritnummer. Gok: kun je er een kubus van vouwen?
+4. Robot, 20 min. Zet de kruisen over op het vel volgens de tabel hieronder. Zes ritten in de volgorde van de nummers, daartussen zet de Operator de robot over en pakt hem vast aan de behuizing. Zet de bediening tussen de ritten niet uit: het programma verandert het geheugen niet, en elke rit tekent hetzelfde vierkant. Eigen opdracht: de Programmeur tekent op het blad een andere uitslag van de kubus, de groep tekent die op de achterkant als er tijd is.
+5. Laat zien, 7 min. Knip langs de rand uit, vouw langs de binnenste lijnen, plak met tape aan elkaar. In het schrift: "Eén programma, zes starts. Het plan beslist wat eruit komt". De kubussen gaan op tafel.
+
+### Programma
+
+Start: de linkeronderhoek van het vierkant, de robot kijkt naar boven.
+
+Notatie: `FN ×4 [F100 R]`.
+
+Het vierkant komt boven en rechts van het kruis, de robot eindigt op de start en kijkt naar boven.
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Kruisen op het A2-vel met de korte kant naar je toe, alle pijlen naar boven:
+
+| Rit | Vierkant | Vanaf de linkerrand | Vanaf de onderrand |
+|---|---|---|---|
+| 1 | onderste in de kolom | 16 cm | 10 cm |
+| 2 | tweede van onder | 16 cm | 20 cm |
+| 3 | tweede van boven | 16 cm | 30 cm |
+| 4 | bovenste | 16 cm | 40 cm |
+| 5 | links van het tweede van boven | 6 cm | 30 cm |
+| 6 | rechts van het tweede van boven | 26 cm | 30 cm |
+
+### Antwoord
+
+Zes vierkanten van 100 × 100 mm in een kruis, de hele uitslag is 300 × 400 mm. Dit is een van de 11 uitslagen van een kubus. Een kubus met een ribbe van 10 cm.
+
+### Zoek de fout
+
+Bij start 4 keek de robot naar rechts en niet naar boven. (Het vierkant kwam onder en rechts van het kruis, precies op vierkant 3. Er staan vijf vierkanten op het vel, de kubus is niet te vouwen.)
+
+### Voor snelle kinderen
+
+Een kubusje met een ribbe van 5 cm: in de onderste rij van de bediening Vooruit 50. Hoe verandert het startplan? (Alle afstanden tussen de kruisen worden half zo groot, een A3-vel is genoeg.)
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n050,crig&s=l1047402&r=275-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 7.3. Klassenposter
+
+**We tekenen.** De klassenposter: een zin van letters, elke letter op een eigen vel.
+
+### Doelen
+
+**Het kind kan.** Tekent zijn deel van het gezamenlijke werk volgens het plan en laat het aansluiten op de delen van de anderen.
+
+**Nieuw.** Niets, dit is een project.
+
+### Materiaal
+
+Een A4-vel per letter, kaarten met letters (het lettertype van Boek 2 en V, W, X uit 5.1 en 5.2), een lange strook papier of een muur, tape.
+
+Kaartjes:
+- zoals op de kaarten met letters.
+
+### Om te printen
+
+- [Kaarten met letters](/nl/book-3/cards-font).
+
+### Verloop
+
+1. Begin, 5 min. Vellen en sets. De leraar laat een af letter zien op een vel met een potloodlijn langs de onderkant. De klas kiest een zin uit de letters A B C F G H I J L M O P S T U V W X en de cijfers 0 1 2 4 5 6 7 8 9, bijvoorbeeld LOGO, MATH, MAGIC of WOW. Eén kind is verantwoordelijk voor één letter.
+2. Lichaam, 3 min. De kinderen gaan in een rij staan in de volgorde van de letters van de zin.
+3. Voorspel, 7 min. Het plan op het bord: letter, groep, ritnummer. Elk kind zet op zijn vel een kruis en een pijl volgens de kaart en tekent de letter met potlood.
+4. Robot, 20 min. De letters volgens het plan, één letter per vel. Na de rit trekt de Meter met potlood een lijn langs de onderkant van de letter over het hele vel.
+5. Laat zien, 7 min. Plak de vellen in een rij, zodat de onderlijnen op elkaar aansluiten. V, W en X zijn 13 mm lager dan de andere letters (87 mm tegen 100): hun onderkant ligt op dezelfde lijn, hun bovenkant lager. In het schrift: "Een groot werk verdeel je in delen, de delen sluiten aan op een gemeenschappelijke lijn". De poster gaat aan de muur.
+
+### Programma's
+
+Geen nieuwe: de programma's van de letters staan op de kaarten met letters.
+
+### Antwoord
+
+Alle letters staan op één onderlijn. De bovenkant van V, W en X ligt 13 mm lager, zo hoort het.
+
+### Zoek de fout
+
+Bij de letter L keek de robot bij de start naar boven, maar op de kaart wijst de pijl naar beneden. (De letter kwam op zijn kop.)
+
+Bediening: bovenste rij Vooruit 100, Links, Vooruit 100.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=350-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een sterretje aan het eind van de zin, zo groot als een letter: `FN ×5 [F100 R144]`, zoals de ster uit 2.3 met een zijde van 100. (Ster van 100 × 95 mm.)
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 100, Rechts 144.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n144&s=l1047402&r=250-289-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-7-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-7-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 7.4. Hetzelfde programma als tekst
+
+**We tekenen.** Een pagina in het schrift: één programma op de bediening, in de notatie, in Logo en in Python.
+
+### Doelen
+
+**Het kind kan.** Zet een programma van de bediening om in Logo en Python, en terug.
+
+**Nieuw.**
+- Logo en Python: dezelfde commando's als tekst.
+- In de tekst heeft elk commando een getal, en het geheugen van de bediening schrijf je als een variabele: `a = a + 10` doet hetzelfde als Vooruit +10.
+
+### Materiaal
+
+De tabel "bediening, notatie, Logo, Python", schrift. Als het er is, een computer of tablet met een Logo- of Python turtle-omgeving. Voorbeelden voor de leraar staan op de pagina [PrimaSTEM en LOGO](/nl/logo).
+
+| Bediening | Notatie | Logo | Python turtle |
+|---|---|---|---|
+| Vooruit 100 | `F100` | `fd 100` | `forward(100)` |
+| Achteruit 50 | `B50` | `bk 50` | `back(50)` |
+| Links 90 | `L90` | `lt 90` | `left(90)` |
+| Rechts 90 | `R90` | `rt 90` | `right(90)` |
+| Functie × 4, in de onderste rij van de bediening Vooruit 100, Rechts | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, daarbinnen `forward(100)` en `right(90)` |
+| Vooruit +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, daarna `forward(a)` |
+
+Een Python-programma begint met de regel `from turtle import *`. De volledige tabel met Pauze, `F*2` en een commando zonder getal staat op het blad [Tabel bediening, notatie, Logo, Python](/nl/book-3/table-languages).
+
+Kaartjes:
+- niet nodig;
+- zonder computers: een set per groep om te controleren.
+
+### Om te printen
+
+- [Tabel bediening, notatie, Logo, Python](/nl/book-3/table-languages).
+
+### Verloop
+
+1. Begin, 5 min. De leraar schrijft op het bord een vierkant op drie manieren: bediening, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Wat is hetzelfde?
+2. Lichaam, 3 min. "Schildpad": een kind leest de Logo-tekst hardop voor, een ander kind stapt en draait.
+3. Voorspel, 7 min. Zet het vierkant en de vijfpuntige ster uit 2.3 om in Logo en Python.
+4. Computer of papier, 20 min. Zet de cirkel uit 3.1 en de slak uit 4.1 om en start ze in de omgeving. Wat kwam hetzelfde uit, wat anders? Zonder computers: ruil de schriften, de buurman legt het vierkant of de ster volgens de tekst op de bediening en start de robot. Is de tekening hetzelfde?
+5. Laat zien, 7 min. In het schrift: "Bediening, notatie en tekst zijn één programma. Alleen de manier van opschrijven verandert".
+
+### Programma's
+
+Geen nieuwe: het vierkant, de ster uit 2.3, de cirkel uit 3.1, de slak uit 4.1.
+
+### Antwoord
+
+Vierkant: `repeat 4 [fd 100 rt 90]`. Ster: `repeat 5 [fd 150 rt 144]`. Cirkel: `repeat 36 [fd 30 rt 10]`. Slak in Logo: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`. Slak in Python:
+
+```python
+from turtle import *
+a = 10
+forward(a)
+for i in range(18):
+    a = a + 10
+    forward(a)
+    right(90)
+```
+
+De eerste `fd :a` en de eerste `forward(a)` zijn het dubbele vakje Vooruit 10 in de bovenste rij, dat vergeet je makkelijk. In tekst kun je de pen optillen (`pu` en `pd`, `penup()` en `pendown()`), bij de robot gaat de stift niet omhoog.
+
+### Zoek de fout
+
+Het vierkant werd zo omgezet: `repeat 4 [fd 100 rt]`. (Logo geeft een foutmelding: het weet niet hoeveel het moet draaien. Op de bediening draait Rechts zonder getal een kwart, in tekst zet je altijd een getal.)
+
+### Voor snelle kinderen
+
+De oneindige spiraal uit 6.2 in Logo: een procedure die zichzelf aanroept. Waar zit de stopregel?
+
+```
+to spiral :a
+  fd :a
+  rt 90
+  spiral :a + 10
+end
+fd 10 spiral 20
+```
+
+(Er is geen stopregel. Je kunt hem alleen stoppen met de stopknop in de omgeving, zoals de Operator de robot stopt.)

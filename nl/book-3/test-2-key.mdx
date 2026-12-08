@@ -1,0 +1,75 @@
+---
+title: "Antwoorden bij toets 2"
+description: "Boek 3, antwoorden voor de leraar."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/test-2-key.pdf)
+
+Voor de leraar. De afbeeldingen komen uit de simulator: het programma op de bediening en wat de robot tekent. De link start hetzelfde programma.
+
+### Opdracht 1
+
+Vooruit onthoudt 50, 70, 140, 140, 140, 150.
+
+Bediening: bovenste rij Vooruit 50, Vooruit +20, Vooruit *2, Links, Vooruit, Vooruit +10.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 2
+
+Na elke stap geeft "\*2" 20, 40, 80, 160, 320, en "+50" geeft 60, 110, 160, 210, 260. Bij stap 4 ligt "\*2" nog achter (160 tegen 210), bij stap 5 ligt hij voor (320 tegen 260). "\*2" haalt de "+50" in bij stap 5.
+
+### Opdracht 3
+
+De lengtes worden de helft, de hoeken blijven hetzelfde: `L30 F50 L120 F`. De laatste Vooruit zonder getal herhaalt 50.
+
+Bediening: bovenste rij Links 30, Vooruit 50, Links 120, Vooruit.
+
+[Start in de simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Opdracht 4
+
+In Logo: `repeat 5 [fd 100 rt 72]`.
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 100, Rechts 72.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Beoordeling
+
+Beoordeel elke opdracht op drie niveaus, zoals in de tabel "Het kind kan" in [Bijlage. Overzicht van de cursus en materiaal](/nl/book-3/appendix):
+
+- **zelf**: goed opgelost zonder hint;
+- **met een hint**: goed opgelost na één vraag van de leraar;
+- **met hulp**: samen met de leraar opgelost.
+
+Tel ook een ander programma mee als het goed is. Controleer het in de simulator.

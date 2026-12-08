@@ -1,0 +1,604 @@
+---
+title: "Hoofdstuk 2. Veelhoeken en sterren"
+description: "Boek 3. Activiteiten 2.1–2.4."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/book-3.pdf)
+
+## Activiteit 2.1. Een familie van veelhoeken
+
+**We tekenen.** Een rij regelmatige veelhoeken, van de driehoek tot de twaalfhoek. We leggen de vellen op de vloer.
+
+### Doelen
+
+**Het kind kan.** Schrijft het programma van een regelmatige veelhoek met twee dubbele vakjes in de functie en rekent de draai uit als 360 ÷ n.
+
+**Nieuw.**
+- De robot gaat rond de figuur en draait precies één hele draai. Daarom is de draai = 360 ÷ aantal zijden.
+- Als 360 niet deelbaar is door het aantal zijden, is de figuur niet gesloten.
+
+### Materiaal
+
+Een A3-vel per figuur, een tabel "zijden, zijde, draai, herhalingen".
+
+Kaartjes:
+- Functie;
+- herhalingen × 3, × 4, × 5, × 6, × 8, × 9, × 12;
+- Vooruit, Rechts;
+- getallen 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
+- voor "Zoek de fout" en "Voor snelle kinderen": × 7, × 10, × 18, getallen 20, 36.
+
+### Om te printen
+
+- [Tabel met veelhoeken](/nl/book-3/table-polygons).
+
+### Verloop
+
+1. Begin, 5 min. Laat een afgemaakte driehoek, een vierkant en een twaalfhoek zien: "Vandaag tekenen we de hele familie". De leraar geeft elke groep twee figuren uit de tabel, zo dat geen van de zeven ontbreekt. Zijn er minder dan vier groepen, dan krijgt een groep er drie.
+2. Lichaam, 3 min. Loop op de vloer een driehoek, daarna een vierkant. Hoe vaak hebben we gedraaid? Hoeveel graden in totaal?
+3. Voorspel, 7 min. De zijde staat al in de tabel. Schrijf de draai en het aantal herhalingen voor je figuren erbij, teken de figuren met potlood. Gok: waar kijkt de robot aan het eind naar?
+4. Robot, 20 min. Elke groep tekent haar twee figuren. De Meter controleert of de robot terug is op het kruis.
+5. Laat zien, 7 min. Leg de vellen in een rij op de vloer, van 3 zijden tot 12. In het schrift: "Draai = 360 ÷ aantal zijden".
+
+### Programma's
+
+Alle figuren met dezelfde start: A3 met de lange kant naar je toe, het kruis 10 cm van de linkerrand en 10 cm van de onderrand, de robot kijkt naar boven.
+
+#### Negenhoek
+
+Notatie: `FN ×9 [F50 R40]`.
+
+Bediening: bovenste rij Functie × 9. Onderste rij: Vooruit 50, Rechts 40.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Driehoek
+
+Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 150, Rechts 120.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vierkant
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Rechts 90.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vijfhoek
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 120, Rechts 72.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zeshoek
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 100, Rechts 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Achthoek
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 60, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Twaalfhoek
+
+Bediening: bovenste rij Functie × 12. Onderste rij: Vooruit 50, Rechts 30.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Draai: driehoek 120, vierkant 90, vijfhoek 72, zeshoek 60, achthoek 45, negenhoek 40, twaalfhoek 30. Er zijn evenveel herhalingen als zijden. Aan het eind staat de robot op het kruis en kijkt hij naar boven, zoals bij de start: hij heeft 360 gedraaid.
+
+### Zoek de fout
+
+Een zevenhoek werd zo gemaakt: in de bovenste rij Functie × 7, in de onderste Vooruit 100, Rechts 50. (De figuur is niet gesloten: 7 × 50 = 350, de robot draaide 10° te weinig. De finish ligt 20 mm van het kruis. Voor een zevenhoek is er geen draai in hele graden: 360 ÷ 7 = 51,4…)
+
+Bediening: bovenste rij Functie × 7. Onderste rij: Vooruit 100, Rechts 50.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een veelhoek met 10 of 18 zijden. Bouw hem eerst in de simulator en kijk of hij vanaf dezelfde start op A3 past.
+
+(10 zijden: in de bovenste rij Functie × 10, in de onderste Vooruit 60, Rechts 36, 185 × 194 mm, hij past.)
+
+Bediening: bovenste rij Functie × 10. Onderste rij: Vooruit 60, Rechts 36.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+(18 zijden: in de bovenste rij Functie × 18, in de onderste Vooruit 40, Rechts 20, 227 × 230 mm. Hij komt tot 95 mm onder het kruis, tot de rand van het vel blijft 5 mm over: vanaf deze start past hij niet. Leg het kruis hoger, op 13 cm van de onderrand.)
+
+Bediening: bovenste rij Functie × 18. Onderste rij: Vooruit 40, Rechts 20.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 2.2. Hoek van de figuur en draai: honingraat
+
+**We tekenen.** Een honingraat van vijf zeshoeken.
+
+### Doelen
+
+**Het kind kan.** Ziet het verschil tussen de draai van de robot en de hoek van de figuur en weet dat ze samen 180 zijn.
+
+**Nieuw.**
+- De draai van de robot en de hoek van de figuur zijn samen 180.
+- Een figuur komt precies tegen de figuur ernaast, als je de start op een hoekpunt van die figuur zet.
+
+### Materiaal
+
+Twee A3-vellen per groep, gradenboog, liniaal, twee touwen, een tabel "draai, hoek van de figuur, som".
+
+Kaartjes:
+- Functie;
+- herhalingen × 3, × 6;
+- Vooruit, Rechts;
+- getallen 50, 60, 100;
+- voor "Zoek de fout" en "Voor snelle kinderen": × 8, getallen 45, 120.
+
+### Om te printen
+
+- [Tabel met veelhoeken](/nl/book-3/table-polygons).
+
+### Verloop
+
+1. Begin, 5 min. Laat een afgemaakte honingraat zien: "Vandaag tekenen we een honingraat. Eerst bekijken we het programma van Tom".
+2. Lichaam, 3 min. Een kind loopt langs een zijde van een driehoek op de vloer en draait op de hoek. Een tweede kind legt twee touwen op de vloer langs de zijden van die hoek. Zijn de draai en de hoek van de figuur hetzelfde?
+3. Voorspel, 7 min. Tom wilde een driehoek met hoeken van 60° en legde Rechts 60. Wat tekent de robot? Teken het met potlood, gok.
+4. Robot, 20 min. Het programma van Tom. De Meter meet met de gradenboog de hoek op de tekening. Daarna de honingraat op het tweede vel: één programma, vijf starts. Is er te weinig tijd, dan tekent iedereen drie cellen op een rij, en tekenen de snelle kinderen de tweede rij.
+5. Laat zien, 7 min. Vul de tabel in voor de driehoek, het vierkant, de zeshoek en de achthoek uit 2.1. In het schrift: "De draai van de robot en de hoek van de figuur zijn samen 180". De honingraat gaat naar de tentoonstelling.
+
+### Programma's
+
+#### Het programma van Tom
+
+Notatie: `FN ×3 [F100 R60]`. Start: A3 met de lange kant naar je toe, 10 cm van de linkerrand en 10 cm van de onderrand, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 100, Rechts 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Honingraatcel
+
+Notatie: `FN ×6 [F50 R60]`. De robot tekent de cel rechts van het kruis en komt terug op het kruis. De cel heeft twee verticale wanden, een linker en een rechter. Eerste start: A3 met de lange kant naar je toe, 8 cm van de linkerrand en 13 cm van de onderrand, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 50, Rechts 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Starts van de cellen, de robot kijkt altijd naar boven:
+- eerste rij, drie cellen: het volgende kruis ligt aan het onderste uiteinde van de rechterwand van de vorige cel;
+- tweede rij, twee cellen: het kruis ligt 50 mm recht onder de onderste hoekpunten van de eerste en de tweede cel.
+
+Zet de robot niet op een verse lijn: terwijl die droogt, meet de Meter de hoek van de cel. Zet het kruis op het oog, een opening of een overlapping van 1–2 mm tussen de cellen is geen probleem.
+
+### Antwoord
+
+Tom kreeg een halve zeshoek: drie zijden, met hoeken van 120° ertussen. De robot draaide 60, de hoek van de figuur is 180 − 60 = 120. Voor een driehoek met hoeken van 60 is een draai van 120 nodig. Tabel: driehoek 120 en 60, vierkant 90 en 90, zeshoek 60 en 120, achthoek 45 en 135. In elk hoekpunt van de honingraat komen drie hoeken van 120° samen: 3 × 120 = 360, daarom passen de cellen zonder openingen tegen elkaar.
+
+### Zoek de fout
+
+Voor een cel met hoeken van 120° legden ze een draai van 120: in de bovenste rij Functie × 6, in de onderste Vooruit 50, Rechts 120. (Er kwam een kleine driehoek uit, de robot ging er twee keer omheen. De draai moet 180 − 120 = 60 zijn.)
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 50, Rechts 120.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+De hoek van de figuur is 135°. Welke draai is nodig en welke figuur komt eruit? Controleer het met de robot. (Draai 45, een achthoek. In de bovenste rij Functie × 8, in de onderste Vooruit 60, Rechts 45.)
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 60, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 2.3. Sterren
+
+**We tekenen.** Een ster met 5 punten en een eigen ster met 10 of 12 punten. De kinderen knippen ze uit en hangen ze op het raam.
+
+### Doelen
+
+**Het kind kan.** Vindt de draai van een ster via het aantal hele draaien.
+
+**Nieuw.**
+- Een ster is een figuur waarin de robot een paar hele draaien maakt.
+- Draai van de ster = 360 × hele draaien ÷ punten.
+
+### Materiaal
+
+Twee A3-vellen per groep, gradenboog, schaar.
+
+Kaartjes:
+- Functie;
+- herhalingen × 5, × 10, × 12;
+- Vooruit, Rechts;
+- getallen 100, 108, 144, 150;
+- voor "Zoek de fout": getal 72.
+
+### Verloop
+
+1. Begin, 5 min. Laat een ster met 5 punten op het vel zien en een ster met 8 punten in de simulator: "Vandaag tekenen we sterren".
+2. Lichaam, 3 min. Teken met je vinger in de lucht een vijfpuntige ster in één lijn, zonder je hand te stoppen. Hoe vaak hebben we om onszelf heen gedraaid?
+3. Voorspel, 7 min. De robot maakte 2 hele draaien bij 5 hoeken. Welke draai is er bij elke hoek? Gok: wat tekent de robot als er in de bovenste rij van de bediening Functie × 8 ligt, en in de onderste Vooruit 150, Rechts 135?
+4. Robot, 20 min. Controleer de gok over de ster met 8 punten in de simulator: de kinderen zagen hem al in 0.3, en de klas tekende hem na Boek 2. Op de robot de ster met 5 punten. Terwijl de robot rijdt, telt de Controleur de hele draaien. De robot start met zijn neus naar rechts. Elke keer dat de neus bij een draai langs deze richting komt, is er een hele draai voorbij. De laatste hele draai eindigt op de finish. Eigen opdracht: een ster met 10 punten in 3 hele draaien of met 12 punten in 5 hele draaien. De groep rekent de draai zelf uit.
+5. Laat zien, 7 min. Meet met de gradenboog de hoek in het uiteinde van een punt van de vijfpuntige ster. In het schrift: "Draai van de ster = 360 × hele draaien ÷ punten". Knip de sterren hier of thuis uit.
+
+### Programma's
+
+Elke ster op een eigen A3 met de lange kant naar je toe. Start: 8 cm van de linkerrand en 10 cm van de bovenrand, de robot kijkt naar rechts.
+
+#### 5 punten
+
+Notatie: `FN ×5 [F150 R144]`.
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 150, Rechts 144.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 8 punten, alleen in de simulator, voor de gok
+
+Notatie: `FN ×8 [F150 R135]`.
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 150, Rechts 135.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigen ster, 10 punten
+
+Notatie: `FN ×10 [F150 R108]`.
+
+Bediening: bovenste rij Functie × 10. Onderste rij: Vooruit 150, Rechts 108.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigen ster, 12 punten
+
+Notatie: `FN ×12 [F100 R150]`.
+
+Bediening: bovenste rij Functie × 12. Onderste rij: Vooruit 100, Rechts 150.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+5 punten: 720 ÷ 5 = 144, twee hele draaien, de ster is 150 × 143 mm. 8 punten: 8 × 135 = 1080, drie hele draaien, 150 × 150 mm. 10 punten: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 punten: 360 × 5 ÷ 12 = 150, 100 × 100 mm. De hoek in het uiteinde van een punt van de vijfpuntige ster is 180 − 144 = 36°.
+
+### Zoek de fout
+
+Voor een vijfpuntige ster legden ze in de bovenste rij Functie × 5, in de onderste Vooruit 150, Rechts 72. (Er kwam een vijfhoek uit: 5 × 72 = 360, één hele draai, en een ster heeft er twee nodig. Hij is 243 × 231 mm en komt vanaf deze start buiten de onderrand van het vel, daarom kijken we in de simulator.)
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 150, Rechts 72.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Reken de hoek in het uiteinde van een punt uit bij de sterren met 8, 10 en 12 punten, meet hem bij je eigen ster met de gradenboog. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+
+## Activiteit 2.4. Een mobiel met één omtrek
+
+**We tekenen.** Vijf figuren met een omtrek van 600 mm. Twee groepen tekenen ze samen, knippen ze uit en maken er één mobiel van.
+
+### Doelen
+
+**Het kind kan.** Vindt de zijde van een regelmatige veelhoek uit de omtrek.
+
+**Nieuw.**
+- Zijde = omtrek ÷ aantal zijden.
+- Bij dezelfde omtrek heeft de figuur met meer zijden meer ruimte binnenin.
+
+### Materiaal
+
+Een A3-vel per figuur, de tabel voor de mobiel uit de bijlage, een draad van 70 cm per groep met twee streepjes op 600 mm van elkaar, schaar, draad en een stokje voor de mobiel.
+
+Kaartjes:
+- Functie;
+- herhalingen × 4, × 5, × 6, × 10, × 12;
+- Vooruit, Rechts;
+- getallen 30, 36, 50, 60, 72, 90, 100, 120, 150;
+- voor "Voor snelle kinderen": getal 144.
+
+### Om te printen
+
+- [Tabel voor de mobiel](/nl/book-3/table-mobile).
+
+### Verloop
+
+1. Begin, 5 min. Laat de draad van 600 mm zien en een afgemaakte mobiel of een afbeelding ervan: "Vandaag is de rand van elke figuur even lang, 600 mm".
+2. Lichaam, 3 min. Eén kind houdt de draad zo vast dat de twee streepjes samenkomen. De anderen spannen de draad met hun vingers: eerst een vierkant, dan een zeshoek.
+3. Voorspel, 7 min. Zoek de zijde van een vierkant, een vijfhoek, een zeshoek, een tienhoek en een twaalfhoek met een omtrek van 600. Reken de draai uit zoals in 2.1. Gok: welke figuur heeft de meeste ruimte binnenin?
+4. Robot, 20 min. Eén mobiel voor twee groepen. De eerste groep tekent het vierkant 150, de vijfhoek 120 en de zeshoek 100, de tweede de tienhoek 60 en de twaalfhoek 50. Elke figuur op een eigen vel. Het vierkant tekenen ze opnieuw: in 2.1 had het een zijde van 100. De andere figuren die de groep al in 2.1 tekende, nemen ze van dat vel: het programma en de start zijn hetzelfde. Is het aantal groepen oneven, dan tekent één groep de drie figuren van de eerste groep en maakt een mobiel van drie. De Meter legt de draad van streepje tot streepje langs de lijn van elke figuur: past hij precies?
+5. Laat zien, 7 min. Leg de vellen van de twee groepen op de vloer, van het vierkant tot de twaalfhoek, en vergelijk op het oog. In het schrift: "Zijde = omtrek ÷ aantal zijden". Knip de figuren uit en maak de mobiel hier of thuis.
+
+### Programma's
+
+Start: A3 met de lange kant naar je toe, 10 cm van de linkerrand en 10 cm van de onderrand, de robot kijkt naar boven.
+
+#### Vierkant
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 150, Rechts 90.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Vijfhoek
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 120, Rechts 72.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Zeshoek
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 100, Rechts 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Tienhoek
+
+Bediening: bovenste rij Functie × 10. Onderste rij: Vooruit 60, Rechts 36.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Twaalfhoek
+
+Bediening: bovenste rij Functie × 12. Onderste rij: Vooruit 50, Rechts 30.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Zijden 150, 120, 100, 60, 50. De draad van 600 mm gaat precies rond elke figuur. De twaalfhoek heeft de meeste ruimte, het vierkant de minste. Een cirkel met dezelfde lengte zou nog meer ruimte hebben.
+
+### Zoek de fout
+
+Voor de zeshoek namen ze de zijde van de vijfhoek: in de bovenste rij Functie × 6, in de onderste Vooruit 120, Rechts 60. (De figuur is gesloten, maar de rand is 6 × 120 = 720 mm: de draad van 600 mm is 120 te kort.)
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 120, Rechts 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een zesde hangend deel: een vijfpuntige ster met een lijn van in totaal 600 mm. Welke zijde? Start zoals in 2.3. (600 ÷ 5 = 120. In de bovenste rij Functie × 5, in de onderste Vooruit 120, Rechts 144. De ster is 120 × 114 mm.)
+
+Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 120, Rechts 144.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>

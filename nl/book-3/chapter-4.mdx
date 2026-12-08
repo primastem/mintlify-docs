@@ -1,0 +1,412 @@
+---
+title: "Hoofdstuk 4. Geheugen en rekenen"
+description: "Boek 3. Activiteiten 4.1–4.4."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/book-3.pdf)
+
+Doel van het hoofdstuk: slakken, spiralen en vier vierkanten met een gemeenschappelijke hoek.
+
+Dit hoofdstuk gaat over het geheugen van de bediening. Elk commando onthoudt zijn laatste getal, rekenen verandert dat getal.
+
+## Activiteit 4.1. De slak en de geheugentabel
+
+**We tekenen.** Een vierkante slak van 18 × 19 cm.
+
+### Doelen
+
+**Het kind kan.** Schrijft in de geheugentabel wat elk commando onthoudt na elk dubbel vakje.
+
+**Nieuw.**
+- Rekenen verandert het getal in het geheugen: Vooruit +10 telt 10 op bij wat Vooruit onthoudt en rijdt het nieuwe getal.
+- De bediening onthoudt het getal ook na het einde van het programma. Daarom zet u hem uit voor een nieuw programma.
+
+### Materiaal
+
+Een A3-vel per groep, potlood, liniaal. Geheugentabel: de tracetabel met de kolommen "dubbel vakje", "wat het doet", "Vooruit onthoudt", "Rechts onthoudt", "wat er getekend is". De kaart "wat de robot onthoudt": wat elk commando onthoudt na het aanzetten.
+
+Kaartjes:
+- Functie, herhaling × 18;
+- Vooruit (twee), Rechts;
+- getal 10, rekenen +10;
+- voor de eigen opdracht nog de getallen 5 en 20;
+- voor snelle kinderen nog × 9 en +20.
+
+### Om te printen
+
+- [Tracetabel](/nl/book-3/sheet-trace).
+- [Kaart met wat de robot onthoudt](/nl/book-3/card-memory).
+
+### Verloop
+
+1. Begin, 5 min. Vellen en sets. De leraar laat een klare slak zien: "Vandaag tekenen we dit".
+2. Lichaam, 3 min. "Doos met een getal": een kind heeft een doos met een kaart 10. De leraar: "tel 10 op", nog een keer, nog een keer. Wat zit er in de doos?
+3. Voorspel, 7 min. Vul de geheugentabel in voor de eerste vijf aanroepen. Gok: hoe lang is de laatste zijde?
+4. Robot, 20 min. Start de robot, meet de eerste en de laatste zijde, vergelijk met de tabel. De eerste 10 en 20 mm rijden dezelfde kant op en vallen samen tot één lijn van 30 mm. Eigen opdracht: verander het getal in het eerste dubbele vakje (5 of 20) en voorspel opnieuw de laatste zijde.
+5. Laat zien, 7 min. In het schrift: "Een getal stelt in, rekenen verandert, een kaartje zonder getal neemt het onthouden getal". Vellen op de vloer.
+
+### Programma
+
+Start: het kruis in het midden van het vel, de robot kijkt naar rechts.
+
+Notatie: `F10 FN ×18 [F+10 R]`.
+
+Bediening: bovenste rij Vooruit 10, Functie × 18. Onderste rij: Vooruit +10, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig&s=l1047402&r=280-285-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Vooruit onthoudt 10, daarna 20, 30, 40 en zo verder tot 190. Rechts onthoudt de hele tijd 90: rekenen staat alleen op Vooruit. De laatste zijde is 190 mm, de slak is 180 × 190 mm. De eerste zijde op het vel is 30 mm: Vooruit 10 en de eerste Vooruit +10 rijden dezelfde kant op, 10 en 20 zijn samengevallen. Na het programma onthoudt Vooruit 190. Is de bediening niet uitgezet, dan rijdt het volgende programma met Vooruit zonder getal 190 en niet 150. Eigen opdracht: met 5 is de laatste zijde 5 + 180 = 185 mm, de slak 175 × 185 mm; met 20 is de laatste zijde 200 mm, de slak 190 × 200 mm.
+
+### Zoek de fout
+
+In de functie is +10 vergeten: in de onderste rij van de bediening Vooruit, Rechts. (De slak groeit niet, de tekening is 20 × 10 mm. Vooruit zonder getal neemt 10 uit de bovenste rij, de robot gaat steeds opnieuw rond een vierkantje van 10 mm.)
+
+Bediening: bovenste rij Vooruit 10, Functie × 18. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+In de bovenste rij van de bediening Vooruit 10, Functie × 9, in de onderste Vooruit +20, Rechts. Hoe lang wordt de laatste zijde? Wat is het verschil met de eerste slak? (10 + 9 × 20 = 190 mm, zoals in de eerste. Half zo veel windingen, de lijnen liggen verder uit elkaar. Tekening 190 × 170 mm, dezelfde start.)
+
+Bediening: bovenste rij Vooruit 10, Functie × 9. Onderste rij: Vooruit +20, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r009&fn=cfor.a020,crig&s=l1047402&r=275-295-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 4.2. Slakken en een sterspiraal
+
+**We tekenen.** Een driehoekige slak en een sterspiraal.
+
+### Doelen
+
+**Het kind kan.** Bouwt een spiraal met rekenen in de functie en legt uit hoe de volgorde van de dubbele vakjes de tekening verandert.
+
+**Nieuw.**
+- De draai bepaalt de vorm van de slak, rekenen bepaalt de groei.
+- De volgorde van de dubbele vakjes verandert het begin van de tekening en hoe die gedraaid ligt.
+
+### Materiaal
+
+Twee A3-vellen per groep, geheugentabel. Een computer of tablet met de simulator voor de omgewisselde dubbele vakjes.
+
+Kaartjes:
+- Functie, herhaling × 18;
+- Vooruit (twee), Rechts;
+- getallen: 10, 120, 144; rekenen +10;
+- voor "Zoek de fout" en voor snelle kinderen nog: × 12, getallen 60, 72.
+
+### Om te printen
+
+- [Tracetabel](/nl/book-3/sheet-trace).
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat beide spiralen zien: "Vandaag tekenen we dit".
+2. Lichaam, 3 min. Loop een slak op de vloer: 1 stap, draai, 2 stappen, draai, 3 stappen.
+3. Voorspel, 7 min. Driehoekige slak: welke draai heeft een driehoek nodig? (120.) In de functie Rechts 144, Vooruit +10: wat komt eruit, een ster, een spiraal of allebei? Gok.
+4. Robot, 20 min. De driehoekige slak, daarna de sterspiraal. Eigen opdracht: wissel in de simulator de dubbele vakjes van de functie om en zoek wat er veranderd is.
+5. Laat zien, 7 min. In het schrift: "De draai maakt de vorm, rekenen maakt de groei". Vellen op de vloer.
+
+### Programma's
+
+Start: het kruis in het midden van het vel, de robot kijkt naar rechts.
+
+#### Driehoekige slak
+
+Notatie: `F10 FN ×18 [F+10 R120]`.
+
+Bediening: bovenste rij Vooruit 10, Functie × 18. Onderste rij: Vooruit +10, Rechts 120.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n120&s=l1047402&r=288-270-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sterspiraal
+
+Notatie: `F10 FN ×18 [R144 F+10]`.
+
+Bediening: bovenste rij Vooruit 10, Functie × 18. Onderste rij: Rechts 144, Vooruit +10.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=crig.n144,cfor.a010&s=l1047402&r=295-305-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Dubbele vakjes omgewisseld, alleen in de simulator
+
+Notatie: `F10 FN ×18 [F+10 R144]`.
+
+Bediening: bovenste rij Vooruit 10, Functie × 18. Onderste rij: Vooruit +10, Rechts 144.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n144&s=l1047402&r=280-309-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+De driehoekige slak is 185 × 165 mm, de laatste zijde is 190. De sterspiraal is 160 × 181 mm: een ster waarvan elke punt 10 mm langer is dan de vorige. Dubbele vakjes omgewisseld: de eerste twee punten, 10 en 20, zijn samengevallen tot één punt van 30 mm. Daarna zijn de punten hetzelfde, 30, 40 en zo verder tot 190, alleen is de ster gedraaid. Tekening 170 × 181 mm.
+
+### Zoek de fout
+
+In de driehoekige slak legde de groep Rechts 60: in een driehoek is de hoek 60. (Er kwam een zeshoekige slak van 340 × 320 mm uit, die past niet op A3. De draai van de robot en de hoek van de figuur zijn samen 180, zoals in 2.2. Kijk in de simulator.)
+
+Bediening: bovenste rij Vooruit 10, Functie × 18. Onderste rij: Vooruit +10, Rechts 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor.a010,crig.n060&s=l1047402&r=305-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een vijfhoekige slak: in de bovenste rij van de bediening Functie × 12, in de onderste Vooruit +10, Rechts 72. (194 × 163 mm, de laatste zijde is 130.)
+
+Bediening: bovenste rij Vooruit 10, Functie × 12. Onderste rij: Vooruit +10, Rechts 72.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r012&fn=cfor.a010,crig.n072&s=l1047402&r=277-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 4.3. Optellen of verdubbelen
+
+**We tekenen.** Twee spiralen, "+50" en "*2", en een groeitabel.
+
+### Doelen
+
+**Het kind kan.** Vergelijkt de groei volgens twee regels.
+
+**Nieuw.**
+- Optellen groeit gelijkmatig, verdubbelen groeit eerst langzaam en haalt het optellen daarna in.
+- De bediening rekent tot 5000. Is de uitkomst groter, dan knippert de cel rood en blijft het getal hetzelfde.
+
+### Materiaal
+
+Twee A2-vellen per groep, het blad "Tabel met twee regels" voor 10 stappen. Geen A2: plak twee A3-vellen met de lange kanten aan elkaar.
+
+Kaartjes:
+- Functie, herhaling × 6;
+- Vooruit (twee), Rechts;
+- getal 5; rekenen +50, *2;
+- voor "Zoek de fout" nog +2.
+
+### Om te printen
+
+- [Tabel met twee regels](/nl/book-3/table-two-rules).
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat beide spiralen zien: "Vandaag tekenen we dit".
+2. Lichaam, 3 min. Twee rijen kinderen, het eerste kind in elke rij zet 1 stap. In de eerste rij zet elk volgend kind 1 stap meer, in de tweede twee keer zoveel. Wie komt het eerst bij de muur?
+3. Voorspel, 7 min. Een tabel van 10 stappen voor "+50" en "*2", allebei beginnen ze met 5. Gok: bij welke stap wordt de lengte groter dan de korte kant van A2 (420 mm)?
+4. Robot, 20 min. Elk programma op een eigen A2-vel, het vel met de korte kant naar u toe, markeer de start voor de rit. Eigen opdracht: ga in de tabel verder met "*2" tot het getal groter is dan 5000. Wat doet de bediening bij die stap?
+5. Laat zien, 7 min. In het schrift: "Optellen groeit gelijkmatig, verdubbelen haalt daarna elke optelling in". Vellen op de vloer.
+
+### Programma's
+
+Dezelfde start op beide vellen: het kruis 15 cm van de linkerrand en 15 cm van de bovenrand, de robot kijkt naar rechts.
+
+#### Verdubbelen
+
+Notatie: `F5 FN ×6 [F*2 R]`.
+
+Bediening: bovenste rij Vooruit 5, Functie × 6. Onderste rij: Vooruit *2, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.m002,crig&s=l1047402&r=245-200-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Optellen
+
+Notatie: `F5 FN ×6 [F+50 R]`.
+
+Bediening: bovenste rij Vooruit 5, Functie × 6. Onderste rij: Vooruit +50, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a050,crig&s=l1047402&r=268-248-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+| Stap | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+
+Groter dan 420 mm: verdubbelen bij de 7e stap, optellen bij de 9e. Op de robot 6 stappen: verdubbelen 160 × 320 mm, optellen 255 × 305 mm. Bij de 10e stap komt er 5120 uit: de bediening knippert rood en houdt 2560.
+
+### Zoek de fout
+
+Bij verdubbelen nam de groep Vooruit +2 in plaats van Vooruit *2. (Er kwam een piepkleine slak van 16 × 17 mm uit: +2 telt 2 op, en *2 verdubbelt.)
+
+Bediening: bovenste rij Vooruit 5, Functie × 6. Onderste rij: Vooruit +2, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Ga in de tabel verder met "+50" tot het getal groter is dan 1000. Bij welke stap? (Bij de 20e: 5 + 20 × 50 = 1005.)
+
+## Activiteit 4.4. Geneste vierkanten
+
+**We tekenen.** Vier vierkanten met een gemeenschappelijke hoek, 17, 19, 21 en 23 cm.
+
+### Doelen
+
+**Het kind kan.** Gebruikt het geheugen tussen de drukken op ▶ als teller.
+
+**Nieuw.**
+- Het geheugen blijft bestaan tussen de drukken op ▶: elke druk begint met wat de bediening de vorige keer heeft onthouden.
+- Vandaag zet u de bediening één keer uit, aan het begin. Tussen de drukken zet u hem niet uit en raakt u de robot niet aan.
+
+### Materiaal
+
+Een A3-vel per groep, een kaart met het getal 150 voor de opwarming.
+
+Kaartjes:
+- Functie, herhaling × 3;
+- Vooruit (twee), Rechts (twee);
+- rekenen +20;
+- voor snelle kinderen nog −20.
+
+### Verloop
+
+1. Begin, 5 min. De leraar laat vier vierkanten met een gemeenschappelijke hoek zien: "Vandaag tekenen we dit".
+2. Lichaam, 3 min. "Teller": een kind heeft een kaart 150. Bij elke klap telt het er 20 bij op en zegt het getal.
+3. Voorspel, 7 min. Na het aanzetten onthoudt Vooruit 150. Hoe lang is de zijde van het eerste vierkant? Van het tweede, van het vierde? Gok.
+4. Robot, 20 min. Zet de bediening uit en weer aan. Druk vier keer achter elkaar op ▶, zet de bediening niet uit, raak de robot niet aan. Meet de zijden. Eigen opdracht: de zijde van het tiende vierkant op papier.
+5. Laat zien, 7 min. In het schrift: "Zijde van het n-de vierkant = 150 + 20 × n". Vellen op de vloer.
+
+### Programma
+
+Start: het kruis bij de linkeronderhoek van het vel, 4 cm van de randen, de robot kijkt naar boven. Druk vier keer op ▶.
+
+Notatie: `F+20 R FN ×3 [F R]`.
+
+De afbeeldingen tonen de eerste druk. Doe de volgende drukken met de knop ▶ in de simulator.
+
+Bediening: bovenste rij Vooruit +20, Rechts, Functie × 3. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.a020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=215-385-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+170, 190, 210, 230 mm, tekening 230 × 230 mm. Na elk vierkant staat de robot op de start en kijkt hij naar boven, daarom begint het volgende vierkant in dezelfde hoek. Tiende vierkant: 150 + 20 × 10 = 350 mm.
+
+### Zoek de fout
+
+De Operator zette de bediening uit tussen de drukken. (Alle vier de vierkanten zijn 170 en liggen op elkaar: na het aanzetten onthoudt Vooruit weer 150.)
+
+### Voor snelle kinderen
+
+Nieuw programma: zet eerst de bediening uit en weer aan. In de bovenste rij van de bediening Vooruit −20 in plaats van Vooruit +20, vier keer ▶. Welke vierkanten komen eruit? (130, 110, 90, 70: elk volgend vierkant is kleiner. De bediening niet uitgezet? Dan onthoudt Vooruit 230, en worden de vierkanten 210, 190, 170, 150.)
+
+De afbeeldingen tonen de eerste druk.
+
+Bediening: bovenste rij Vooruit −20, Rechts, Functie × 3. Onderste rij: Vooruit, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.s020,crig,cfun.r003&fn=cfor,crig&s=l1047402&r=235-365-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-4-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-4-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>

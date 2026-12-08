@@ -1,0 +1,25 @@
+---
+title: "Tabel bediening, notatie, Logo, Python"
+description: "Boek 3, werkblad 15, activiteit 7.4."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/table-languages.pdf)
+
+Activiteit 7.4. Logo en Python: dezelfde commando's als tekst.
+
+| Bediening | Notatie | Logo | Python turtle |
+|---|---|---|---|
+| Vooruit 100 | `F100` | `fd 100` | `forward(100)` |
+| Achteruit 50 | `B50` | `bk 50` | `back(50)` |
+| Links 90 | `L90` | `lt 90` | `left(90)` |
+| Rechts 90 | `R90` | `rt 90` | `right(90)` |
+| Pauze | `W` | `wait 60` | `time.sleep(1)`, `import time` aan het begin van het programma |
+| Willekeurige beweging | `?` | er is geen commando voor | er is geen commando voor |
+| commando zonder getal | letter zonder getal: `F` | de waarde uit de variabele | de waarde uit de variabele |
+| Functie × 4, in de onderste rij van de bediening Vooruit 100, Rechts | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, daarin `forward(100)` en `right(90)` |
+| Vooruit +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, daarna `forward(a)` |
+| Vooruit \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, daarna `forward(a)` |
+
+Een Python-programma begint met de regel `from turtle import *`.

@@ -1,0 +1,363 @@
+---
+title: "Hoofdstuk 0. De functie en de korte notatie"
+description: "Boek 3. Activiteiten 0.1–0.3."
+icon: "book"
+mode: "default"
+---
+
+Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/book-3.pdf)
+
+Een klas zonder Boek 2 doet 0.1–0.3. Een klas na Boek 2 begint met 0.3.
+
+## Activiteit 0.1. Vierkant en egel
+
+Voor een klas zonder Boek 2.
+
+**We tekenen.** Een vierkant en een egel van acht stralen.
+
+### Doelen
+
+**Het kind kan.** Bouwt een programma uit dubbele vakjes en een functie en voorspelt hoe vaak de robot de onderste rij herhaalt.
+
+**Nieuw.**
+- Dubbel vakje: een commando en één waarde. Functie × 8 voert de onderste rij 8 keer uit.
+- 45 is de helft van een kwart draai.
+
+### Materiaal
+
+Een A4-blad en een A3-blad per groep, tape.
+
+Kaartjes:
+- Functie; herhalingen × 4, × 6, × 8;
+- Vooruit, Achteruit, Rechts;
+- getallen: 45, 100 (twee), 150.
+
+### Verloop
+
+1. Begin, 5 min. Bladen op tafel, hoeken vastplakken met tape. Laat het klare vierkant en de klare egel zien.
+2. Lichaam, 3 min. Een kind loopt het vierkant op de vloer: een stap, een draai naar rechts. De klas telt hoe vaak het kind dat doet.
+3. Voorspel, 7 min. De leraar laat de bediening van het vierkant zien: de bovenste rij roept de onderste aan. Gok: hoeveel stralen heeft de egel, en naar welke kant wijst de eerste straal?
+4. Robot, 20 min. Het vierkant op A4, daarna de egel op A3. Eigen opdracht: een vierkant met zijde 150 op de achterkant van het A4-blad, verander één kaartje.
+5. Laat zien, 7 min. In het schrift: "Functie × 8 voert de onderste rij 8 keer uit". De egels op de vloer.
+
+### Programma's
+
+#### Vierkant
+
+Start: de linkeronderhoek van het vierkant, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Egel
+
+Start: het midden van het blad, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 100, Achteruit 100, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigen opdracht, vierkant 150
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 150, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Een vierkant van 100 × 100 mm, de robot is terug op de start en kijkt naar boven. Egel: 8 stralen van 100 mm, de tekening is 200 × 200, de eerste straal wijst naar boven. 4 kwarten en 8 achtsten geven een hele draai. Vierkant 150: vervang 100 door 150.
+
+### Zoek de fout
+
+In de egel ligt in de bovenste rij Functie × 6. Wat komt eruit? (Een egel zonder twee stralen: er is geen straal naar links en geen straal naar linksboven. Aan het einde kijkt de robot naar links.)
+
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 100, Achteruit 100, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Een egel van vier stralen. Welke twee kaartjes verander je? (× 8 wordt × 4, haal 45 weg bij Rechts.)
+
+Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Achteruit 100, Rechts.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## Activiteit 0.2. Afspraak van de functie: F en H
+
+Voor een klas zonder Boek 2.
+
+**We tekenen.** De letters F en H, elk op een eigen blad.
+
+### Doelen
+
+**Het kind kan.** Vult de afspraak van de functie in: waar de robot staat en waar hij naar kijkt vóór de aanroep en erna.
+
+**Nieuw.**
+- Afspraak van de functie: waar de robot is vóór de aanroep en erna.
+- Je kunt de functie op twee plaatsen in het programma aanroepen.
+
+### Materiaal
+
+Twee A4-bladen per groep, een kader van 100 × 100 mm met potlood, een kaart met de afspraak "voor: … na: …".
+
+Kaartjes:
+- Functie (twee); herhalingen × 2, × 3;
+- Vooruit (drie), Achteruit, Links, Rechts;
+- getallen: 40, 50, 60, 100 (twee).
+
+### Om te printen
+
+- [Kaart met de afspraak van de functie](/nl/book-3/card-contract).
+
+### Verloop
+
+1. Begin, 5 min. Bladen op tafel, kaders en startkruisen met potlood. Laat de klare F en H zien.
+2. Lichaam, 3 min. "Tand": arm naar rechts, terug, stap naar beneden. Twee keer. Waar staat het kind en waar kijkt het naar na elke tand?
+3. Voorspel, 7 min. Vul op de kaart de afspraak van de tand van de F in. Gok: waar eindigt de robot bij de H en waar kijkt hij dan naar?
+4. Robot, 20 min. F, daarna H. Terwijl de robot rijdt, telt de Programmeur de aanroepen hardop. Eigen opdracht: maak van de F een kam, verander één kaartje.
+5. Laat zien, 7 min. In het schrift: "Afspraak: waar de robot is vóór de functie en waar erna". De letters op de vloer.
+
+### Programma's
+
+#### F
+
+Start: de bovenkant van de stam, de robot kijkt naar rechts.
+
+Bediening: bovenste rij Functie × 2. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-250-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### H
+
+Start: de linkerstam, 60 mm van de onderkant, de robot kijkt naar boven.
+
+Bediening: bovenste rij Functie, Rechts, Vooruit 100, Links, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Eigen opdracht, kam
+
+De onderste rij is dezelfde als bij de F.
+
+Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n050,clef&s=l1047402&r=250-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Afspraak van de tand: vóór de aanroep staat de robot op de stam en kijkt naar rechts, na de aanroep staat hij 50 mm lager en kijkt weer naar rechts. Daarom kun je de tand herhalen. F: 100 × 100 mm. H: de functie tekent een stam en brengt de robot terug naar waar hij was, en hij kijkt naar boven. Rechts, Vooruit 100, Links tekent de dwarsstreep en zet de robot op het begin van de tweede stam. De finish is op de rechterstam, 60 mm van de onderkant, de robot kijkt naar boven. Kam: 100 × 150, drie tanden.
+
+### Zoek de fout
+
+In de functie van de F ontbreekt het laatste dubbele vakje Links. Wat komt eruit? (De afspraak klopt niet meer: na de eerste tand kijkt de robot naar beneden. De stam wordt langer, tot 150 mm, de tweede tand steekt naar links uit.)
+
+Bediening: bovenste rij Functie × 2. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 50.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,cbac.n100,crig,cfor.n050&s=l1047402&r=275-225-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+Hoeveel dubbele vakjes zou de H zonder functie nodig hebben? (9 dubbele vakjes, en de bovenste rij heeft 6 plaatsen.)
+
+## Activiteit 0.3. Korte notatie
+
+**We tekenen.** Een ster of een letter volgens de notatie die een andere groep heeft gestuurd.
+
+### Doelen
+
+**Het kind kan.** Zet een programma van de bediening om in de korte notatie en terug.
+
+**Nieuw.**
+- Notatie: F, B, L, R en FN ×N, de onderste rij tussen vierkante haken.
+
+| Bediening | Notatie | Voorbeeld |
+|---|---|---|
+| Vooruit, Achteruit, Links, Rechts | F, B, L, R | `F100`, `R45` |
+| commando zonder getal | een letter zonder getal | `R` = een kwart draai |
+| Functie met een herhaling | FN ×N | `FN ×4` |
+| onderste rij | tussen vierkante haken | `FN ×4 [F100 R]` |
+
+We kozen deze letters met opzet: Logo (`fd`, `bk`, `lt`, `rt`) en Python (`forward`, `back`, `left`, `right`) hebben dezelfde commando's.
+
+### Materiaal
+
+Een schrift, A4-bladen, kaarten met de notatie van de ster en de U, de simulator op het bord.
+
+Kaartjes:
+- Functie; herhalingen × 3, × 8;
+- Vooruit, Links, Rechts;
+- getallen: 100, 135, 150;
+- voor "Zoek de fout" en voor snelle kinderen ook: een tweede Functie, twee keer Vooruit, Achteruit, een tweede Rechts, de getallen 40, 45, 60 en een tweede 100.
+
+### Om te printen
+
+- [Kaart met de korte notatie](/nl/book-3/card-shorthand).
+
+### Verloop
+
+1. Begin, 5 min. Op het bord de ster en de notatie ervan `FN ×8 [F150 R135]`.
+2. Lichaam, 3 min. De leraar leest `FN ×4 [F R]` voor, de klas loopt een vierkant.
+3. Voorspel, 7 min. Schrijf het vierkant, de egel, de F en de H uit 0.1 en 0.2 kort op. Een klas na Boek 2 neemt dezelfde tekeningen uit Boek 2.
+4. Robot, 20 min. De groep krijgt een kaart met de notatie, er staat geen afbeelding van de bediening op. Bouw het programma, doe een gok, start. Eigen opdracht: schrijf je eigen programma kort op voor de groep ernaast en bouw hun notatie.
+5. Laat zien, 7 min. In het schrift: "De notatie is korter dan de afbeelding van de bediening, de haken tonen de onderste rij".
+
+### Programma's
+
+#### Ster
+
+Start: de robot kijkt naar rechts.
+
+Notatie: `FN ×8 [F150 R135]`.
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 150, Rechts 135.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### U
+
+Start: de bovenkant van de linkerstam, de robot kijkt naar beneden.
+
+Notatie: `FN ×3 [F100 L]`.
+
+Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 100, Links.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,clef&s=l1047402&r=250-250-180&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Antwoord
+
+Vierkant `FN ×4 [F100 R]`. Egel `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Een achtpuntige ster, 150 × 150 mm. U 100 × 100.
+
+### Zoek de fout
+
+De buren stuurden de notatie van de H: `FN R F100 R FN [F40 B100 F60]`. Waar zit de fout? (De tweede R moet een L zijn. De rechterstam staat 20 mm hoger dan de linker, en aan het einde kijkt de robot naar beneden.) De onderste rij is dezelfde als bij de H.
+
+Bediening: bovenste rij Functie, Rechts, Vooruit 100, Rechts, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,crig,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### Voor snelle kinderen
+
+De leraar geeft alleen de tekening van een achthoek. Meet de zijde, tel de hoeken en schrijf de notatie. (`FN ×8 [F60 R45]`: zijde 60 mm, 8 hoeken.)
+
+Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 60, Rechts 45.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent">
+    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
