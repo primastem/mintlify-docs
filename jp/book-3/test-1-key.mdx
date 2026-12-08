@@ -1,0 +1,62 @@
+---
+title: "テスト1の解答"
+description: "ブック3、先生用の答え。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-3/files/test-1-key.pdf)
+
+先生用。画像はシミュレーターで撮ったものです。コントローラー上のプログラムと、ロボットが描く図形です。リンクを開くと、同じプログラムが動きます。
+
+### 問題1
+
+六角形60、八角形45、先が5つある星144。
+
+### 問題2
+
+図形の角は120です。ロボットの回転と図形の角を合わせると180になります：180 − 60 = 120。
+
+### 問題3
+
+短い書き方：`L90 FN ×7 [F150 B R30]`。この図形は扇です。光線の間は30°、光線は7本なので、最初の光線と最後の光線の間は180°です。
+
+コントローラー:上段 左90、関数 × 7。下段:前進150、後退、右30。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題4
+
+プログラム `FN ×18 [F30 R10]` は半円を描きます。ロボットは18 × 10 = 180度回転します。
+
+コントローラー:上段 関数 × 18。下段:前進30、右10。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 評価のしかた
+
+各問題を3段階で評価します。[付録. コースマップと教材](/jp/book-3/appendix)の「子どもができること」の表と同じです。
+
+- **自分で**：ヒントなしで正しく解けた。
+- **ヒントありで**：先生の質問を1つしたあとで正しく解けた。
+- **手伝ってもらって**：先生と一緒に解いた。
+
+別のプログラムでも、正しければ正解にしてください。シミュレーターで確認してください。

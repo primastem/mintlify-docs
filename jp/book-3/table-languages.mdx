@@ -1,0 +1,25 @@
+---
+title: "コントローラー、短い書き方、Logo、Pythonの表"
+description: "ブック3、ワークシート15、活動7.4。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-3/files/table-languages.pdf)
+
+活動7.4. LogoとPython：同じコマンドを文字で。
+
+| コントローラー | 短い書き方 | Logo | Python turtle |
+|---|---|---|---|
+| 前進100 | `F100` | `fd 100` | `forward(100)` |
+| 後退50 | `B50` | `bk 50` | `back(50)` |
+| 左90 | `L90` | `lt 90` | `left(90)` |
+| 右90 | `R90` | `rt 90` | `right(90)` |
+| 一時停止 | `W` | `wait 60` | `time.sleep(1)`、プログラムのはじめに `import time` |
+| ランダム移動 | `?` | 1つのコマンドではできない | 1つのコマンドではできない |
+| 数値のないコマンド | 数値のない文字：`F` | 変数の値 | 変数の値 |
+| 関数 × 4、コントローラーの下段に前進100、右 | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`、中に `forward(100)` と `right(90)` |
+| 前進 +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`、そのあと `forward(a)` |
+| 前進 \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`、そのあと `forward(a)` |
+
+Pythonのプログラムは `from turtle import *` の行で始まります。

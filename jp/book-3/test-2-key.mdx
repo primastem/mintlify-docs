@@ -1,0 +1,75 @@
+---
+title: "テスト2の解答"
+description: "ブック3、先生用の答え。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-3/files/test-2-key.pdf)
+
+先生用。画像はシミュレーターで撮ったものです。コントローラー上のプログラムと、ロボットが描く図形です。リンクを開くと、同じプログラムが動きます。
+
+### 問題1
+
+前進は50、70、140、140、140、150を覚えています。
+
+コントローラー:上段 前進50、前進 +20、前進 *2、左、前進、前進 +10。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題2
+
+ステップごとに、「\*2」は20、40、80、160、320になり、「+50」は60、110、160、210、260になります。4ステップ目では「\*2」はまだ後ろ（160と210）で、5ステップ目では前に出ます（320と260）。「\*2」は5ステップ目で「+50」を追い越します。
+
+### 問題3
+
+長さは半分、角度はそのまま：`L30 F50 L120 F`。最後の数値のない前進は、50を繰り返します。
+
+コントローラー:上段 左30、前進50、左120、前進。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 問題4
+
+Logoでは：`repeat 5 [fd 100 rt 72]`。
+
+コントローラー:上段 関数 × 5。下段:前進100、右72。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 評価のしかた
+
+各問題を3段階で評価します。[付録. コースマップと教材](/jp/book-3/appendix)の「子どもができること」の表と同じです。
+
+- **自分で**：ヒントなしで正しく解けた。
+- **ヒントありで**：先生の質問を1つしたあとで正しく解けた。
+- **手伝ってもらって**：先生と一緒に解いた。
+
+別のプログラムでも、正しければ正解にしてください。シミュレーターで確認してください。

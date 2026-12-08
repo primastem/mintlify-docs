@@ -1,0 +1,604 @@
+---
+title: "第2章. 多角形と星"
+description: "ブック3、活動2.1–2.4。"
+icon: "book"
+mode: "default"
+---
+
+印刷用：[本全体のPDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-3/files/book-3.pdf)
+
+## 活動2.1. 多角形の家族
+
+**描きます。** 三角形から十二角形までの正多角形の列。用紙は床に並べます。
+
+### 目標
+
+**子どもができること。** 関数の中の2つのペアで正多角形のプログラムを書き、回転を360 ÷ nで計算します。
+
+**新しいこと。**
+- ロボットは図形をひと回りして、ちょうど1回転します。だから回転 = 360 ÷ 辺の数。
+- 360が辺の数で割り切れないと、図形は閉じません。
+
+### 教材
+
+図形1つにA3用紙1枚、「辺の数、辺、回転、リピート」の表。
+
+チップ：
+- 関数；
+- リピート × 3、× 4、× 5、× 6、× 8、× 9、× 12；
+- 前進、右；
+- 数値30、40、45、50、60、72、90、100、120、150；
+- 「エラーを見つける」と「早く終わった子へ」用：× 7、× 10、× 18、数値20、36。
+
+### 印刷用
+
+- [多角形の表](/jp/book-3/table-polygons)。
+
+### 進め方
+
+1. はじめ、5分。できあがった三角形、正方形、十二角形を見せます：「今日は家族全員を描きます」。先生は表の図形を2つずつグループに配り、7つのどれも抜けないようにします。グループが4つより少ないときは、3つ受け持つグループがあります。
+2. からだ、3分。床の上で三角形を、次に正方形をひと回り歩きます。何回向きを変えましたか？ 全部で何度ですか？
+3. 予測、7分。辺の長さはもう表に書いてあります。自分の図形の回転とリピートの数を書き込み、鉛筆で図形を描きます。予想：最後にロボットはどちらを向くでしょう？
+4. ロボット、20分。各グループが自分の2つの図形を描きます。測定係が、ロボットが十字にもどったかを確かめます。
+5. 発表、7分。用紙を辺3つから12まで、床に1列に並べます。ノートに：「回転 = 360 ÷ 辺の数」。
+
+### プログラム
+
+どの図形も同じスタートから描きます：A3用紙は長い辺を手前にして置き、十字は左端から10 cm、下端から10 cm、ロボットは上を向く。
+
+#### 九角形
+
+短い書き方：`FN ×9 [F50 R40]`。
+
+コントローラー:上段 関数 × 9。下段:前進50、右40。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n040&s=l1047402&r=229-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 三角形
+
+コントローラー:上段 関数 × 3。下段:前進150、右120。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 正方形
+
+コントローラー:上段 関数 × 4。下段:前進100、右90。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 五角形
+
+コントローラー:上段 関数 × 5。下段:前進120、右72。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 六角形
+
+コントローラー:上段 関数 × 6。下段:前進100、右60。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 八角形
+
+コントローラー:上段 関数 × 8。下段:前進60、右45。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 十二角形
+
+コントローラー:上段 関数 × 12。下段:前進50、右30。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-6-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 答え
+
+回転：三角形120、正方形90、五角形72、六角形60、八角形45、九角形40、十二角形30。リピートの数は辺の数と同じです。最後にロボットは十字の上にいて、スタートのときと同じく上を向いています：ロボットは360°回ったからです。
+
+### エラーを見つける
+
+七角形をこう組みました：上段に関数 × 7、下段に前進100、右50。（図形は閉じませんでした：7 × 50 = 350で、ロボットは10°回り足りませんでした。ゴールは十字から20 mmです。七角形のための整数の回転はありません：360 ÷ 7 = 51.4…）
+
+コントローラー:上段 関数 × 7。下段:前進100、右50。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r007&fn=cfor.n100,crig.n050&s=l1047402&r=187-348-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-7-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-7-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 早く終わった子へ
+
+辺が10か18の多角形。まずシミュレーターで組み、同じスタートからA3に収まるかを確かめます。
+
+（辺10：上段に関数 × 10、下段に前進60、右36。185 × 194 mmで、収まります。）
+
+コントローラー:上段 関数 × 10。下段:前進60、右36。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-8-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-8-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+（辺18：上段に関数 × 18、下段に前進40、右20。227 × 230 mmです。十字より95 mm下まで出て、用紙の端まで5 mmしか残りません：このスタートからは収まりません。十字を下端から13 cmまで上げます。）
+
+コントローラー:上段 関数 × 18。下段:前進40、右20。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n040,crig.n020&s=l1047402&r=187-320-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-1-9-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-1-9-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 活動2.2. 図形の角と回転：ハチの巣
+
+**描きます。** 六角形5つのハチの巣。
+
+### 目標
+
+**子どもができること。** ロボットの回転と図形の角を区別し、合わせると180になることを知っています。
+
+**新しいこと。**
+- ロボットの回転と図形の角を合わせると180になります。
+- スタートをとなりの図形の頂点に置くと、図形はとなりの図形にぴったりくっつきます。
+
+### 教材
+
+A3用紙をグループに2枚、分度器、定規、ひも2本、「回転、図形の角、合計」の表。
+
+チップ：
+- 関数；
+- リピート × 3、× 6；
+- 前進、右；
+- 数値50、60、100；
+- 「エラーを見つける」と「早く終わった子へ」用：× 8、数値45、120。
+
+### 印刷用
+
+- [多角形の表](/jp/book-3/table-polygons)。
+
+### 進め方
+
+1. はじめ、5分。できあがったハチの巣を見せます：「今日はハチの巣を描きます。まずトムのプログラムを調べます」。
+2. からだ、3分。子ども1人が床の上の三角形の辺に沿って歩き、角で向きを変えます。もう1人が、その角の2つの辺に沿って、ひもを2本床に置きます。回転と図形の角は同じでしょうか？
+3. 予測、7分。トムは角が60°ずつの三角形を描きたくて、右60を置きました。ロボットは何を描くでしょう？ 鉛筆で描いて、予想します。
+4. ロボット、20分。トムのプログラム。測定係が図形の角を分度器で測ります。次に2枚目の用紙にハチの巣：プログラムは1つ、スタートは5つ。時間が足りなければ、全員が部屋を1列に3つ描き、2列目は早く終わった子が描きます。
+5. 発表、7分。2.1の三角形、正方形、六角形、八角形について表をうめます。ノートに：「ロボットの回転と図形の角を合わせると180になる」。ハチの巣は展示会に出します。
+
+### プログラム
+
+#### トムのプログラム
+
+短い書き方：`FN ×3 [F100 R60]`。スタート：A3用紙は長い辺を手前にして置き、左端から10 cm、下端から10 cm、ロボットは上を向く。
+
+コントローラー:上段 関数 × 3。下段:前進100、右60。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,crig.n060&s=l1047402&r=213-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### ハチの巣の1部屋
+
+短い書き方：`FN ×6 [F50 R60]`。ロボットは十字の右側に部屋を描いて、十字にもどります。部屋には、左と右の2つの垂直なかべがあります。最初のスタート：A3用紙は長い辺を手前にして置き、左端から8 cm、下端から13 cm、ロボットは上を向く。
+
+コントローラー:上段 関数 × 6。下段:前進50、右60。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-2-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-2-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+部屋のスタート。ロボットはいつも上を向きます：
+- 1列目、部屋3つ：次の十字は、前の部屋の右のかべの下の端；
+- 2列目、部屋2つ：十字は、1つ目と2つ目の部屋の下の頂点から、50 mm真下。
+
+描いたばかりの線の上にはロボットを置きません：線が乾くあいだに、測定係が部屋の角を測ります。十字は目で見て置きます。部屋と部屋のあいだに1–2 mmのすき間や重なりがあってもかまいません。
+
+### 答え
+
+トムの図形は六角形の半分になりました：辺が3つで、そのあいだの角は120°ずつです。ロボットの回転は60なので、図形の角は180 − 60 = 120です。角が60ずつの三角形には、回転120が必要です。表：三角形120と60、正方形90と90、六角形60と120、八角形45と135。ハチの巣の頂点では、どこでも120°の角が3つ集まります：3 × 120 = 360、だからハチの巣はすき間なく並びます。
+
+### エラーを見つける
+
+角が120°の部屋のために、回転120を置きました：上段に関数 × 6、下段に前進50、右120。（小さな三角形ができ、ロボットはそれを2回なぞりました。回転は180 − 120 = 60でなければなりません。）
+
+コントローラー:上段 関数 × 6。下段:前進50、右120。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n120&s=l1047402&r=278-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 早く終わった子へ
+
+図形の角が135°です。どんな回転が必要で、どんな図形になるでしょう？ ロボットで確かめます。（回転45、八角形。上段に関数 × 8、下段に前進60、右45。）
+
+コントローラー:上段 関数 × 8。下段:前進60、右45。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+## 活動2.3. 星
+
+**描きます。** 先が5つある星と、先が10か12ある自分の星。切り抜いて窓にかざります。
+
+### 目標
+
+**子どもができること。** 回転数から星の回転を見つけます。
+
+**新しいこと。**
+- 星は、ロボットが何回か1回転する図形です。
+- 星の回転 = 360 × 回転数 ÷ 先の数。
+
+### 教材
+
+A3用紙をグループに2枚、分度器、はさみ。
+
+チップ：
+- 関数；
+- リピート × 5、× 10、× 12；
+- 前進、右；
+- 数値100、108、144、150；
+- 「エラーを見つける」用：数値72。
+
+### 進め方
+
+1. はじめ、5分。用紙に描いた先が5つある星と、シミュレーターの先が8つある星を見せます：「今日は星を描きます」。
+2. からだ、3分。手を離さずに、空中に指で先が5つある星を描きます。自分のまわりを何回回りましたか？
+3. 予測、7分。ロボットは5つの角で2回転しました。1つの角での回転はいくつでしょう？ 予想：コントローラーの上段に関数 × 8、下段に前進150、右135があると、ロボットは何を描くでしょう？
+4. ロボット、20分。先が8つある星の予想は、シミュレーターで確かめます：0.3でもう見ていて、クラスはブック2のあとで描いています。ロボットでは先が5つある星を描きます。ロボットが動いているあいだ、チェック係が回転数を数えます。ロボットは鼻先を右に向けてスタートします。回転のときに鼻先がこの向きを通るたびに、1回転したことになります。最後の1回転はゴールで終わります。自分の課題：3回転で先が10ある星か、5回転で先が12ある星。回転はグループが自分で計算します。
+5. 発表、7分。先が5つある星の、先の端の角を分度器で測ります。ノートに：「星の回転 = 360 × 回転数 ÷ 先の数」。星はここか家で切り抜きます。
+
+### プログラム
+
+星はそれぞれ自分のA3用紙に、長い辺を手前にして描きます。スタート：左端から8 cm、上端から10 cm、ロボットは右を向く。
+
+#### 先が5つ
+
+短い書き方：`FN ×5 [F150 R144]`。
+
+コントローラー:上段 関数 × 5。下段:前進150、右144。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-3-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-3-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 先が8つ、シミュレーターだけで、予想用
+
+短い書き方：`FN ×8 [F150 R135]`。
+
+コントローラー:上段 関数 × 8。下段:前進150、右135。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-3-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 自分の星、先が10
+
+短い書き方：`FN ×10 [F150 R108]`。
+
+コントローラー:上段 関数 × 10。下段:前進150、右108。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n108&s=l1047402&r=225-246-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-3-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 自分の星、先が12
+
+短い書き方：`FN ×12 [F100 R150]`。
+
+コントローラー:上段 関数 × 12。下段:前進100、右150。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n100,crig.n150&s=l1047402&r=250-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-3-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 答え
+
+先が5つ：720 ÷ 5 = 144、2回転、星は150 × 143 mm。先が8つ：8 × 135 = 1080、3回転、150 × 150 mm。先が10：360 × 3 ÷ 10 = 108、185 × 176 mm。先が12：360 × 5 ÷ 12 = 150、100 × 100 mm。先が5つある星の、先の端の角は180 − 144 = 36°です。
+
+### エラーを見つける
+
+先が5つある星のために、上段に関数 × 5、下段に前進150、右72を置きました。（五角形ができました：5 × 72 = 360で1回転ですが、星には2回転が必要です。五角形は243 × 231 mmで、このスタートからだと用紙の下の端からはみ出すので、シミュレーターで見ます。）
+
+コントローラー:上段 関数 × 5。下段:前進150、右72。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-3-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 早く終わった子へ
+
+先が8つ、10、12ある星の、先の端の角を計算します。自分の星の角は分度器で測ります。（180 − 135 = 45°、180 − 108 = 72°、180 − 150 = 30°。）
+
+## 活動2.4. 周の長さが同じモビール
+
+**描きます。** 周の長さが600 mmの図形5つ。2つのグループがいっしょに描き、切り抜いて、モビールを1つ組み立てます。
+
+### 目標
+
+**子どもができること。** 周の長さから正多角形の辺を見つけます。
+
+**新しいこと。**
+- 辺 = 周の長さ ÷ 辺の数。
+- 周の長さが同じなら、辺の数が多い図形ほど内側が広い。
+
+### 教材
+
+図形1つにA3用紙1枚、付録のモビールの表、グループに70 cmの糸1本（600 mm離して印を2つつける）、はさみ、モビール用の糸と棒。
+
+チップ：
+- 関数；
+- リピート × 4、× 5、× 6、× 10、× 12；
+- 前進、右；
+- 数値30、36、50、60、72、90、100、120、150；
+- 「早く終わった子へ」用：数値144。
+
+### 印刷用
+
+- [モビールの表](/jp/book-3/table-mobile)。
+
+### 進め方
+
+1. はじめ、5分。600 mmの糸と、できあがったモビールかその絵を見せます：「今日の図形は、どれもひと回りの長さが同じ600 mmです」。
+2. からだ、3分。1人が、2つの印が重なるように糸を持ちます。ほかの子は指で糸を広げます：はじめは正方形、次に六角形。
+3. 予測、7分。周の長さ600の正方形、五角形、六角形、十角形、十二角形の辺を見つけます。回転は2.1と同じように計算します。予想：内側がいちばん広いのはどの図形でしょう？
+4. ロボット、20分。モビールは2グループで1つです。1つ目のグループは正方形150、五角形120、六角形100を、2つ目のグループは十角形60と十二角形50を描きます。図形はそれぞれ別の用紙に描きます。正方形は描き直します：2.1では辺が100でした。ほかの図形で、グループが2.1ですでに描いたものは、その用紙を使います：プログラムもスタートも同じです。グループの数が奇数なら、1つのグループが1つ目のグループの図形3つを描き、3つでモビールを組み立てます。測定係は、それぞれの図形の線に沿って、印から印まで糸を置きます：ちょうど足りますか？
+5. 発表、7分。2つのグループの用紙を、正方形から十二角形まで床に並べ、目で比べます。ノートに：「辺 = 周の長さ ÷ 辺の数」。図形を切り抜き、モビールはここか家で組み立てます。
+
+### プログラム
+
+スタート：A3用紙は長い辺を手前にして置き、左端から10 cm、下端から10 cm、ロボットは上を向く。
+
+#### 正方形
+
+コントローラー:上段 関数 × 4。下段:前進150、右90。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 五角形
+
+コントローラー:上段 関数 × 5。下段:前進120、右72。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 六角形
+
+コントローラー:上段 関数 × 6。下段:前進100、右60。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 十角形
+
+コントローラー:上段 関数 × 10。下段:前進60、右36。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### 十二角形
+
+コントローラー:上段 関数 × 12。下段:前進50、右30。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 答え
+
+辺は150、120、100、60、50です。600 mmの糸は、どの図形もちょうどひと回りします。内側がいちばん広いのは十二角形、いちばんせまいのは正方形です。同じ長さの円なら、もっと広くなります。
+
+### エラーを見つける
+
+六角形に五角形の辺を使いました：上段に関数 × 6、下段に前進120、右60。（図形は閉じましたが、ひと回りは6 × 120 = 720 mmです：600 mmの糸では120足りません。）
+
+コントローラー:上段 関数 × 6。下段:前進120、右60。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 早く終わった子へ
+
+6つ目のつり下げ飾り：線全体が600 mmの、先が5つある星。辺はいくつでしょう？ スタートは2.3と同じです。（600 ÷ 5 = 120。上段に関数 × 5、下段に前進120、右144。星は120 × 114 mm。）
+
+コントローラー:上段 関数 × 5。下段:前進120、右144。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+  </Frame>
+</Columns>
