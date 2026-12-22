@@ -1,5 +1,5 @@
 ---
-title: "Answer key to test 2"
+title: "Answers to test 2"
 description: "Book 3, answers for the adult."
 icon: "book"
 mode: "default"
@@ -7,11 +7,11 @@ mode: "default"
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/test-2-key.pdf)
 
-For the adult. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+This page is for the adult. The “Run in the simulator” links open the programs from the tasks: they are handy for going through the test with the children.
 
 ### Task 1
 
-Forward remembers 50, 70, 140, 140, 140, 150. Row 4 checks that Left does not change the memory of Forward. Did the child make a mistake in one row and then work correctly from their own number? Count the next rows as correct.
+Forward remembers, in order, 50, 70, 140, 140, 140, 150. The left turn does not change the Forward memory. If a child made a mistake in one row and then counted correctly from their own number, accept the other rows.
 
 Shorthand: `F50 F+20 F*2 L F F+10`.
 
@@ -28,17 +28,22 @@ Board: top row Forward 50, Forward +20, Forward *2, Left, Forward, Forward +10.
   </Frame>
 </Columns>
 
-Not solved: go over activities 4.1 and 4.2 again. Doubling `*2` is introduced in 4.2.
+If the task did not work out, repeat activities 4.1 and 4.2.
 
 ### Task 2
 
-After each step, “\*2” gives 20, 40, 80, 160, 320, and “+50” gives 60, 110, 160, 210, 260. At step 4, “\*2” is still behind (160 against 210). At step 5, it is ahead (320 against 260). “\*2” overtakes “+50” at step 5.
+At step 5.
 
-Not solved: go over activity 4.2 again.
+| Step | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| doubling | 20 | 40 | 80 | 160 | 320 |
+| adding 50 | 60 | 110 | 160 | 210 | 260 |
+
+If the task did not work out, repeat activity 4.2.
 
 ### Task 3
 
-The lengths are halved, the angles are the same. The last Forward without a number repeats 50.
+The lengths are half as long, the angles are the same. The last command without a number will take the same 50.
 
 Shorthand: `L45 F50 L90 F`.
 
@@ -55,11 +60,11 @@ Board: top row Left 45, Forward 50, Left 90, Forward.
   </Frame>
 </Columns>
 
-The check mark was 141 × 71 mm, it became 71 × 35 mm. Also correct: `L45 F50 L90 F50`. You cannot put a second 50 on the board: there is one 50 token in the kit, so the second Forward goes without a number. Common mistakes:
-- the angles are halved too: the turn at the bottom is 45 instead of 90, the angle between the legs is 135° instead of 90°;
-- `L45 F50 L F`: Left without a number repeats 45, not 90.
+The shorthand `L45 F50 L90 F50` is also correct. You cannot lay it out like this on the board, because the kit has only one 50 token. Common mistakes:
+- the angles were made smaller too, and a different shape came out;
+- `L45 F50 L F`: Left without a number will repeat 45, not 90.
 
-Not solved: go over activity 5.1 again.
+If the task did not work out, repeat activity 5.1.
 
 ### Task 4
 
@@ -80,24 +85,22 @@ Board: top row Function × 6. Bottom row: Forward 50, Left 60.
   </Frame>
 </Columns>
 
-The robot draws a hexagon to the left of the start: 6 × 60 = 360. Also accept a Python translation: `for i in range(6):`, with `forward(50)` and `left(60)` inside. Do not accept a command without a number, for example `lt` without 60: in text you always write the number. A common mistake: `rt` instead of `lt`, then the hexagon comes out to the right of the start.
+The robot draws a hexagon. It turns left, so the drawing is to the left of the start. A command without a number, for example `lt` without 60, is an error: in text you always write the number. A common mistake: `rt` instead of `lt`, and then the hexagon comes out to the right of the start.
 
-Not solved: go over activity 7.3 again.
+If the task did not work out, repeat activity 7.3.
 
 ### Task 5
 
-She is not right. One run does not show what happens more often, you need many runs. In the 20 runs of the first group, 2 cells came up most often: 10 times. Grade the answer “she is not right” without a reason as “with a hint”.
+The group is not right. One run does not show what happens more often, you need many runs. In the first group's 20 runs, the most frequent result was 2 squares: 10 times. If a child wrote “not right” without a reason, ask why.
 
-Not solved: go over activity 6.1 again.
+If the task did not work out, repeat activity 6.1.
 
-### How to grade
+### How to assess
 
-Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-3/appendix):
+- **On their own**: solved it correctly before going through the answers.
+- **With a hint**: found and fixed the error on their own while going through the answers.
+- **With help**: fixed it together with an adult.
 
-- **on their own**: solved it correctly on the sheet before the answers were discussed;
-- **with a hint**: found and fixed the error on their own during the discussion;
-- **with help**: fixed it only together with an adult.
+While you go through the answers, the children do not erase their answer. They cross it out and write the new one next to it. This way you can see what they solved on their own.
 
-During the discussion, the children do not erase their answers: they cross them out and write next to them. This shows what was solved before the discussion. Run the programs of tasks 1, 3 and 4 in the simulator with the links from the answer key.
-
-Also accept a different program in tasks 3 and 4 if it is correct. Common variants are named in the answers.
+If a child's program differs from this one but draws the same thing, it is correct. Check it in the simulator.

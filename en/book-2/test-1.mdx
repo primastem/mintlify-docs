@@ -7,26 +7,31 @@ mode: "default"
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-1.pdf)
 
-After chapter 4. 25 minutes, no robot. The grid sheet has 1 cm cells.
+You do not need the robot. The test takes 25 minutes. One square on the sheet is 1 cm.
 
 Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Group \_\_\_\_\_\_ Class \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
 
 ### Task 1. Predict the drawing
 
-Board: top row Forward 100, Right, Forward 60, Right, Forward 40. Start: the bottom-left corner of the frame, the robot faces up. Draw on the grid sheet what comes out and mark the finish with an arrow.
+The robot is in the bottom left corner of the frame and faces up. What will it draw with this program? Draw it in the frame. Where the robot stops, draw an arrow to show which way it will face.
+
+Board: top row Forward 100, Right, Forward 60, Right, Forward 40.
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Draw here">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Grid sheet of 12 × 12 cells with a frame and a start" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Sheet of 12 × 12 squares with a frame and a start" />
   </Frame>
 </Columns>
 
 ### Task 2. Write the program for the drawing
 
-The robot drew a narrow letter T. The frame in the picture is 100 × 100 mm, and one cell is 10 mm: count the cells, do not measure with a ruler. Start: the green dot in the middle of the bottom of the frame, the robot faces up. Write the program on the empty board: in each pair, the command goes on top and the number below it. Write the command as a word or draw the token symbol.
+The robot drew a narrow letter T. It began at the green dot and faced up. Write its program on the empty board.
+
+- Count the squares to find the length of the lines. One square is 10 mm.
+- Write the command in the upper slot and the number under it. You can write the command in words or draw it.
 
 <Columns cols={2}>
   <Frame caption="What the robot drew">
@@ -37,9 +42,15 @@ The robot drew a narrow letter T. The frame in the picture is 100 × 100 mm, and
   </Frame>
 </Columns>
 
-### Task 3. Find the first wrong pair
+### Task 3. Find the error in the letter J
 
-You wanted the letter J. Board: top row Forward 100, Right, Forward 100, Left, Forward 50. Start: the top-right corner of the letter, the robot faces down. The robot drew something else. Which pair is the first wrong one? What do you put in its place? What type of error is it: number, angle or side?
+We wanted to draw a J, but the program has an error. The robot began in the top right corner and faced down. Answer:
+
+1. Which command is wrong? Write its number in order.
+2. What should go in its place?
+3. What is wrong in it: the length, the turn angle or the direction of the turn (left, right)?
+
+Board: top row Forward 100, Right, Forward 100, Left, Forward 50.
 
 <Columns cols={3}>
   <Frame caption="Program on the board">
@@ -57,15 +68,20 @@ You wanted the letter J. Board: top row Forward 100, Right, Forward 100, Left, F
 
 ### Task 4. Make it shorter
 
-The robot draws a shape: Forward 40, Right 60, Forward 40, Right 60 and so on, until it comes back to the start. This program does not fit in the top row of the board. Write it with a Function: write the tokens on the empty board. Write the command on top as a word or a symbol, the number below it, and the repeat under Function with the × sign. How many times do you repeat? Why? How many millimeters will the robot drive?
+The robot drives like this: Forward 40, Right 60, Forward 40, Right 60, and so on until it comes back to the start. Write a shorter program with the Function token, and write the repeat under it. Then answer: how many times does it need to repeat, and why? How many millimeters will the robot drive?
 
 ![Empty board: top row 6 pairs, bottom row 5 pairs](../../images/book-1/attachment4-empty-board.svg)
 
 ![Lines for the answer](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Task 5. Find the error in the hedgehog
+### Task 5. Find the error in the sun
 
-You wanted a hedgehog with 8 rays. Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 90. Only 4 rays came out: the robot went over each one twice. Which pair is wrong? What do you put in its place? What type of error is it: number, angle or side?
+We wanted a sun with 8 rays. We got only 4 rays: the robot drove along each one twice. Answer:
+
+1. Which command is wrong?
+2. What should go in its place?
+
+Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 90.
 
 <Columns cols={3}>
   <Frame caption="Program on the board">

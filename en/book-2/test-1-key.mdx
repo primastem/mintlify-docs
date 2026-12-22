@@ -1,5 +1,5 @@
 ---
-title: "Answer key to test 1"
+title: "Answers to test 1"
 description: "Book 2, answers for the adult."
 icon: "book"
 mode: "default"
@@ -7,11 +7,13 @@ mode: "default"
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-1-key.pdf)
 
-For the adult. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+This page is for the adult. Each link opens a program in the simulator: it is handy for going through a task with the children.
 
 ### Task 1
 
-Board: top row Forward 100, Right, Forward 60, Right, Forward 40. You get a hook of 60 × 100 mm: 10 cells up, 6 to the right, 4 down. The finish is 6 cells to the right of and 6 cells above the start, and the robot faces down.
+Board: top row Forward 100, Right, Forward 60, Right, Forward 40.
+
+You get a hook: 10 squares up, 6 right, 4 down. The robot stops 6 squares to the right of the start and 6 squares above it, and faces down.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
@@ -24,11 +26,13 @@ Board: top row Forward 100, Right, Forward 60, Right, Forward 40. You get a hook
   </Frame>
 </Columns>
 
-Not solved: go over activity 1.1 again.
+If the child did not manage it, repeat activity 1.1.
 
 ### Task 2
 
-Board: top row Forward 100, Left, Forward 30, Backward 60. The start is in the middle of the bottom of the frame, and the robot faces up. A T 100 mm high and 60 mm wide.
+Board: top row Forward 100, Left, Forward 30, Backward 60.
+
+A letter T 10 squares high and 6 squares wide.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
@@ -41,13 +45,19 @@ Board: top row Forward 100, Left, Forward 30, Backward 60. The start is in the m
   </Frame>
 </Columns>
 
-Also correct: Right instead of Left, and the number 90 with the turn. The answer has Forward 50 and Backward 100? That is the T from activity 1.3, which is wider: ask the child to count the cells.
+Right in place of Left is also correct, and so is the number 90 under the turn. If the child wrote Forward 50 and Backward 100, they remembered the wide T from activity 1.3. Ask them to count the squares.
 
-Not solved: go over activity 1.3 again.
+If the child did not manage it, repeat activity 1.3.
 
 ### Task 3
 
-The first wrong pair is 4: it has Left, and it needs Right. The type of error: side. The answer “the fifth pair, Backward 50 instead of Forward 50” draws the same J: accept the repair and ask which way the robot turned in the fourth pair and which way it should have turned. The fixed program: top row Forward 100, Right, Forward 100, Right, Forward 50. The finish is on the left side of the letter, and the robot faces up.
+The wrong command is the fourth one: it is Left, but it should be Right. The direction of the turn is wrong.
+
+A child may answer another way: change Forward 50 to Backward 50 in the fifth command. The drawing also comes out right, so accept this answer. Then ask which way the robot turned in the fourth command and which way it should have turned.
+
+Fixed program:
+
+Board: top row Forward 100, Right, Forward 100, Right, Forward 50.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -60,11 +70,16 @@ The first wrong pair is 4: it has Left, and it needs Right. The type of error: s
   </Frame>
 </Columns>
 
-Not solved: go over activity 4.1 again.
+If the child did not manage it, repeat activity 4.1.
 
 ### Task 4
 
-Board: top row Function × 6. Bottom row: Forward 40, Right 60. Repeat 6 times: 60 is a sixth of a turn, 6 sixths make a full turn, and the robot is back at the start. The program has 3 pairs instead of 12. The robot drives 6 × 40 = 240 mm, which is the perimeter. You get a hexagon of 69 × 80 mm.
+Board: top row Function × 6. Bottom row: Forward 40, Right 60.
+
+1. It has to repeat 6 times. A turn of 60 is a sixth of a turn, and six such turns make a full turn.
+2. The robot drives 6 × 40 = 240 mm.
+
+You get a hexagon.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
@@ -77,13 +92,15 @@ Board: top row Function × 6. Bottom row: Forward 40, Right 60. Repeat 6 times: 
   </Frame>
 </Columns>
 
-Also correct: Left 60 instead of Right 60, and the hexagon comes out to the left of the start.
+If the child wrote Left 60, the hexagon is a mirror image, to the left of the start. Ask which way the robot turned in the task.
 
-Not solved: go over activity 3.2 again.
+If the child did not manage it, repeat activity 3.2.
 
 ### Task 5
 
-The wrong pair is the third one in the bottom row: it has Right 90, and it needs Right 45. The type of error: angle. Accept the answer “number” if the child changes 90 to 45. 90 is a quarter, and in 8 turns the robot made two full turns. 45 is an eighth, and 8 eighths make one turn and 8 different rays.
+The wrong command is the third one in the bottom row: it is Right 90, but it should be Right 45. A turn of 90 is a quarter turn, so in 8 repeats the robot made two full turns and drove along each ray twice. A turn of 45 is an eighth turn: eight eighth turns make one full turn and 8 different rays.
+
+Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 45.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
 
@@ -96,16 +113,14 @@ The wrong pair is the third one in the bottom row: it has Right 90, and it needs
   </Frame>
 </Columns>
 
-Not solved: go over activities 2.2 and 4.1 again.
+If the child did not manage it, repeat activities 2.2 and 4.1.
 
-### How to grade
+### How to assess
 
-Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-2/appendix):
+- **On their own**: solved it correctly before you went through it together.
+- **With a hint**: found and fixed the error on their own while you went through it.
+- **With help**: fixed it together with an adult.
 
-- **on their own**: solved it correctly on the sheet before the answers were discussed;
-- **with a hint**: found and fixed the error on their own during the discussion;
-- **with help**: fixed it only together with an adult.
+While you go through the answers, the children do not erase an answer. They cross it out and write next to it. This way you can see what they solved on their own.
 
-During the discussion, the children do not erase their answers: they cross them out and write next to them. This shows what was solved before the discussion.
-
-Accept a different program too, if it is correct. Check it in the simulator.
+If a child's program is different from this one but draws the same thing, it is correct. Check it in the simulator.

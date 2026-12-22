@@ -1,5 +1,5 @@
 ---
-title: "Chapter 4. Memory and arithmetic"
+title: "Chapter 4. The board does the math"
 description: "Book 3. Activities 4.1–4.3."
 icon: "book"
 mode: "default"
@@ -7,52 +7,42 @@ mode: "default"
 
 For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
 
-Chapter goal: a square snail, two spirals and four squares with a shared corner.
+The board remembers the number of each command. In this chapter the children change this number with arithmetic tokens: +10, +50, *2. The robot draws spirals in which each line is longer than the one before.
 
-The children already know the memory rule from activity 0.1 of this book or of Book 2: without a number, a command takes its own last number. In this chapter, arithmetic changes this number, and the drawing grows.
+## Activity 4.1. A snail
 
-## Activity 4.1. The snail and the memory table
+- **45 min**
+- **in groups of 3–4 children**
+- **hands-on**
 
-**We draw.** A square snail, 18 × 19 cm.
+The robot draws a square snail. The program has only one rule: each line is 10 mm longer than the one before.
 
 ### Goals
 
-**The child can.** Writes in the memory table what each command remembers after each pair.
+- Find out how the +10 token changes a number in the board's memory.
+- Fill in a memory table and use it to say what the robot will draw.
 
-**New.**
-- Arithmetic changes the number in memory: Forward +10 adds 10 to the number Forward remembers and drives the new number.
-- A command together with the number it remembers is called a variable: the variable Forward is now equal to 150, for example.
+### What you need
 
-### Materials
+For each group:
 
-Two A3 sheets per group: the second one for own task. A pencil, a ruler. Memory table: the trace sheet with the columns “pair”, “what it does”, “Forward remembers”, “Right remembers”, “what is drawn”. The “What the robot remembers” card.
+- a robot, a control board and a marker;
+- tokens: Function, 2 Forward, Right;
+- the repeat token × 18 and the +10 token;
+- the number 10, for the child's own snail 5 and 20, for the extra task 120;
+- two A3 sheets;
+- the [memory table](/en/book-3/sheet-trace) and the [card “What the board remembers”](/en/book-3/card-memory);
+- a pencil, a ruler, masking tape and the Roles card.
 
-Tokens:
-- Function, repeat × 18;
-- Forward (two), Right;
-- number 10, arithmetic +10;
-- for the own task, also numbers 5 and 20;
-- for fast finishers, also the number 120.
+Draw a snail with the robot in advance, but do not show it to the children yet.
 
-### For printing
+### Part 1: a snail in steps, 5 minutes
 
-- [Trace sheet](/en/book-3/sheet-trace).
-- [“What the robot remembers” card](/en/book-3/card-memory).
+A child walks: 1 step, turn right, 2 steps, turn right, 3 steps. Ask: “How many steps will come next?” 4, then 5.
 
-### Lesson steps
+### Part 2: the memory table, 11 minutes
 
-1. Opening, 5 min. Sheets and kits. Show a finished snail: “Today we draw this”.
-2. Body, 3 min, optional. Walk the start of the snail on the floor: 1 step, turn to the right, 2 steps, turn to the right, 3 steps. How many steps are in the fifth line? (5.)
-3. Predict, 7 min. Fill in 5 rows of the memory table. The first row: Forward 10 from the top row. Then one row for each pair of the function, two calls. A child who has time fills in two more calls. Guess: how long is the last side of the snail, after all 18 calls?
-4. Robot, 20 min.
-    - Snail. Run it, measure the first and the last side, compare with the table and the guess. The first 10 and 20 mm go in the same direction and merge into one 30 mm line.
-    - Memory experiment: do not switch off the board, do not touch the robot. Take away all the tokens and put one Forward without a number. Guess: how far will the robot drive? Run it and measure. Switch the board off and find on the “What the robot remembers” card what Forward remembers now.
-    - Own task on the second sheet: change the number in the first pair (5 or 20) and predict the last side again.
-5. Show, 7 min. In the notebook: “A command remembers a number. It is a variable: the name is Forward, the number is now 190. Arithmetic changes the number, the name stays”. Sheets on the floor.
-
-### Program
-
-Start: the cross in the center of the sheet, the robot faces right.
+Lay out the program on the board. Do not show the picture of the drawing.
 
 Shorthand: `F10 FN ×18 [F+10 R]`.
 
@@ -69,36 +59,66 @@ Board: top row Forward 10, Function × 18. Bottom row: Forward +10, Right.
   </Frame>
 </Columns>
 
-### Answer
+Explain: “First the robot drives 10 mm, and the board remembers 10. The +10 token under Forward means: add 10 to what you remember, and drive the new number.”
 
-Table: after Forward 10, Forward remembers 10. Then each call adds 10: 20, 30, 40, 50 after the fourth call, and so on up to 190. Right remembers 90 all the time: the arithmetic is only on Forward. The last side is 190 mm, the snail is 180 × 190 mm. The first side on the sheet is 30 mm: Forward 10 and the first Forward +10 go in the same direction, so 10 and 20 merged.
+Fill in the first rows of the table together:
 
-Experiment: the line is 190 mm, not 150. Forward remembers the last number of the snail. After the snail, the robot stands in the bottom-right corner and faces left, so the new line goes under the snail, 2 cm below its bottom side. After you switch off the board, Forward remembers 150 again, as the card says. That is why you switch off the board before a new program.
+| Command | Forward remembers | What the robot drew |
+|---|---|---|
+| Forward 10 | 10 | a 10 mm line |
+| Forward +10 | 20 | a 20 mm line |
+| Right | 20 | a turn |
+| Forward +10 | 30 | a 30 mm line |
+| Right | 30 | a turn |
 
-Own task: with 5, the last side is 5 + 180 = 185 mm, the snail is 175 × 185 mm. With 20, the last side is 200 mm, the snail is 190 × 200 mm. Both fit on A3 from a cross in the center.
+Ask: “The function will run 18 times. How long will the last line be?” 10 + 18 × 10 = 190 mm.
+
+### Part 3: we draw and check the memory, 12 minutes
+
+The start is in the middle of an A3 sheet, the robot faces right. Run the program and measure the last line. The first two lines, 10 and 20 mm, go the same way, so on the sheet they make one 30 mm line.
+
+Now an experiment. Do not switch off the board and do not touch the robot. Take away all the tokens and put down one Forward token without a number. Ask: “How far will the robot drive?” Press **▶ Start** and measure. It is 190 mm: the board remembers the last number.
+
+Switch off the board. Look at the card “What the board remembers” to see what number Forward will have after the board is switched on. 150.
+
+### Part 4: your own snail, 10 minutes
+
+The group changes the first number to 5 or 20 and works out the last line before the run. They draw on a second sheet with the same start.
+
+**Answer.** With the number 5 the last line is 185 mm, with the number 20 it is 200 mm.
+
+### Wrap-up, 7 minutes
+
+Tell the children: “In programming, something that stores a number and can change it is called a **variable**. Our board has a variable called Forward, and right now it holds 190.”
+
+The children write in their notebooks: “Forward +10: the board adds 10 to the number it remembers and drives the new one.”
 
 ### Find the error
 
-The snail does not grow. Which pair is to blame? (The first one in the bottom row: Forward without a number, but it must be Forward +10. Forward without a number takes 10 from the top row, and the robot goes around a small 10 mm square again and again. The drawing is 20 × 10 mm.)
+Tell the children: “The snail does not grow: the robot circles in one place. Which command is to blame?”
 
 Shorthand: `F10 FN ×18 [F R]`.
+
+**Answer.** Forward in the bottom row. Without a number it drives the same 10 mm each time. It needs the +10 token.
 
 Board: top row Forward 10, Function × 18. Bottom row: Forward, Right.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Program on the board">
+  <Frame caption="Program with an error">
     <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
   </Frame>
-  <Frame caption="What the robot draws">
+  <Frame caption="What the robot drew">
     <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### For fast finishers
+### For children who finish early
 
-A triangular snail on the back of the first sheet, with the same start. Which number do you put on Right in the bottom row? (120: the robot's turn and the angle of the triangle, 60, add up to 180, as in 2.2. The snail is 185 × 165 mm, the last side is 190 mm, the first line on the sheet is also 30 mm.)
+Draw a triangle snail on the back of the first sheet, with the same start. Ask: “Which number should go under Right?”
+
+**Answer.** 120, as in a triangle.
 
 Shorthand: `F10 FN ×18 [F+10 R120]`.
 
@@ -117,45 +137,53 @@ Board: top row Forward 10, Function × 18. Bottom row: Forward +10, Right 120.
 
 ## Activity 4.2. Add or double
 
-**We draw.** Two spirals, “+50” and “*2”, and a growth table.
+- **45 min**
+- **in groups of 3–4 children**
+- **hands-on**
+
+Two spirals begin in the same way. In one, each line is 50 mm longer than the one before. In the other, each line is twice as long. The children find out which one gets ahead.
 
 ### Goals
 
-**The child can.** Compares growth by two rules.
+- Compare two rules: adding and doubling.
+- Fill in a table and find the step where doubling gets ahead.
 
-**New.**
-- Adding grows evenly. Doubling grows slowly at first, then overtakes.
-- The board counts up to 5000. If the answer is bigger, the cell blinks red and the number stays the same.
+### What you need
 
-### Materials
+For each group:
 
-Two A3 sheets per group, the “Two rules table” sheet for 10 steps, two 30 cm rulers: the last lines are longer than 30 cm.
+- a robot, a control board and a marker;
+- tokens: Function, 2 Forward, Right;
+- the repeat token × 6, the number 5, the +50 and *2 tokens, for the “Find the error” task also +2;
+- two A3 sheets;
+- the [two rules table](/en/book-3/table-two-rules);
+- two 30 cm rulers;
+- a pencil, masking tape and the Roles card.
 
-Tokens:
-- Function, repeat × 6;
-- Forward (two), Right;
-- number 5; arithmetic +50, *2;
-- for “Find the error”, also +2.
+If you have fewer than ten children, play the game of the first part with cubes or coins.
 
-### For printing
+### Part 1: two rows, 6 minutes
 
-- [Two rules table](/en/book-3/table-two-rules).
+Stand in two rows of five. In the first row, each child takes 3 steps more than the one before: 1, 4, 7, 10, 13. In the second row, each child takes twice as many as the one before: 1, 2, 4, 8, 16.
 
-### Lesson steps
+Compare the third children: the first row went farther, 7 against 4. Compare the fifth ones: now the second row is ahead, 16 against 13.
 
-1. Opening, 5 min. Sheets and kits. Show both spirals: “Today we draw this”.
-2. Body, 3 min, optional. Two rows of five children.
-    - In the first row, the first child takes 1 step, and each next child takes 3 steps more: 1, 4, 7, 10, 13. In the second row, each next child takes twice as many: 1, 2, 4, 8, 16.
-    - Compare the third children in the rows: who went farther? And the fifth ones? (Of the third ones, the first row, 7 against 4. Of the fifth ones, the second row, 16 against 13.)
-3. Predict, 7 min. A guess before the table: at which step will “*2” get ahead of “+50”? Then fill in the table for 10 steps, both rows start with 5. Circle the step where “*2” is larger than “+50” for the first time.
-4. Robot, 20 min. Each program on its own A3 sheet, mark the start before the run. The robot makes 6 steps. Measure the last line on both sheets: which one is longer and by how much? Own task: the board counts only up to 5000. At which step of “*2” will it blink red, and which number will it remember?
-5. Show, 7 min. In the notebook: “Adding grows evenly, doubling later overtakes any adding.” The sheets go on the floor.
+### Part 2: the table, 12 minutes
 
-### Programs
+Say: “The robot starts with 5 mm. By the first rule it adds 50 each time, by the second it doubles. At which step will the second rule get ahead of the first?” Each child names a step, then the group fills in the table.
 
-The start is the same on both sheets: the sheet with the short side toward you, the cross 12 cm from the left edge and 12 cm from the top edge, the robot faces right.
+| Step | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
 
-#### Doubling
+It gets ahead at step 6: 320 is more than 305.
+
+### Part 3: two spirals, 20 minutes
+
+Draw each spiral on its own A3 sheet. Put the sheet with a short side toward you. Start: 12 cm from the left edge and 12 cm from the top edge, the robot faces right.
+
+#### We double
 
 Shorthand: `F5 FN ×6 [F*2 R]`.
 
@@ -172,7 +200,7 @@ Board: top row Forward 5, Function × 6. Bottom row: Forward *2, Right.
   </Frame>
 </Columns>
 
-#### Adding
+#### We add
 
 Shorthand: `F5 FN ×6 [F+50 R]`.
 
@@ -189,78 +217,76 @@ Board: top row Forward 5, Function × 6. Bottom row: Forward +50, Right.
   </Frame>
 </Columns>
 
-### Answer
+Measure the last line on both sheets: 32 cm and 30 cm 5 mm.
 
-| Step | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
-| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+### Wrap-up, 7 minutes
 
-“*2” is larger than “+50” for the first time at step 6: 320 against 305, by 15 mm. On the robot, 6 steps: doubling is 160 × 320 mm, adding is 255 × 305 mm. Both drawings fit on A3 from a cross 12 cm from the edges. At step 10, the result is 5120, which is more than 5000: the board blinks red and keeps 2560.
+Ask: “The board counts only up to 5000. Which doubling step will it not be able to make?” The tenth: it would give 5120. The slot will blink red, and 2560 will stay in memory.
+
+The children write in their notebooks: “If you add, the number grows evenly. If you double, it grows slowly at first, and then very fast.”
 
 ### Find the error
 
-We wanted doubling, but a tiny snail came out. Which token is to blame? (+2, it must be *2: +2 adds 2, and *2 doubles. The drawing is 16 × 17 mm.)
+Tell the children: “We wanted to double, but the spiral came out tiny. Which token is to blame?”
 
 Shorthand: `F5 FN ×6 [F+2 R]`.
+
+**Answer.** The token on the board is +2, but it should be *2. The +2 token adds two, and *2 multiplies by two.
 
 Board: top row Forward 5, Function × 6. Bottom row: Forward +2, Right.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Program on the board">
+  <Frame caption="Program with an error">
     <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
   </Frame>
-  <Frame caption="What the robot draws">
+  <Frame caption="What the robot drew">
     <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### For fast finishers
+### For children who finish early
 
-At which step does “*2” get larger than 1000? And “+50”? The “+50” row from step 11 to step 20 is at the bottom of the sheet. (“*2” at step 8, 1280. “+50” at step 20: 5 + 20 × 50 = 1005.)
+Ask: “At which step will each rule go past 1000?” Continue the “+50” row at the bottom of the sheet.
 
-## Activity 4.3. Nested squares
+**Answer.** Doubling at step 8: 1280. Adding at step 20: 5 + 20 × 50 = 1005.
 
-**We draw.** Four squares with a shared corner, 17, 19, 21 and 23 cm.
+## Activity 4.3. Squares from one corner
+
+- **45 min**
+- **in groups of 3–4 children**
+- **hands-on**
+
+The children run one program four times in a row, and each time the square comes out 2 cm bigger.
 
 ### Goals
 
-**The child can.** Predicts the side of each next square when ▶ is pressed several times in a row and the board remembers the number.
+- See that the board remembers a number from one run to the next.
+- Find the size of a square from the number of the run.
 
-**New.**
-- Presses of ▶ in a row work as a counter. Forward +20 in the top row adds 20 at each press, and each square is 2 cm larger than the one before.
+### What you need
 
-### Materials
+For each group:
 
-One A3 sheet per group, a ruler, the “What the robot remembers” card.
+- a robot, a control board and a marker;
+- tokens: Function, 2 Forward, 2 Right;
+- the repeat token × 3 and the +20 token, for the extra task −20;
+- an A3 sheet, for the extra task one more;
+- the card “What the board remembers”;
+- a pencil, a ruler, masking tape and the Roles card.
 
-Tokens:
-- Function, repeat × 3;
-- Forward (two), Right (two);
-- arithmetic +20;
-- for fast finishers, also −20.
+Draw the four squares with the robot in advance.
 
-### For printing
+### Part 1: we count claps, 5 minutes
 
-- [“What the robot remembers” card](/en/book-3/card-memory).
+A child starts with the number 150. At each of your claps the child adds 20 and says the new number: 170, 190, 210, 230.
 
-### Lesson steps
+### Part 2: we take the program apart, 11 minutes
 
-1. Opening, 5 min. Sheets and kits. Show four squares with a shared corner: “Today we draw this”.
-2. Body, 3 min, optional. “Counter”: a child starts with 150. At each clap, the child adds 20 and says the number.
-3. Predict, 7 min. Use the “What the robot remembers” card: after you switch on, Forward remembers 150. What is the side of the first square? Of the second, of the fourth? Where does the robot stand after the first square, and where does it face? Guess.
-4. Robot, 20 min. Switch the board off and on: today you do this once, at the start. Press ▶, wait for the tune, press again. Four times in total. Between the presses, do not switch off the board and do not touch the robot. Measure the sides. Own task: the side of the tenth square, on paper.
-5. Show, 7 min. In the notebook: “The board remembers the number between presses of ▶: each press continues from the last number. The side of the n-th square = 150 + 20 × n”. Sheets on the floor.
-
-### Program
-
-Start: a cross near the bottom-left corner of the sheet, 4 cm from the edges, the robot faces up. Press ▶ four times.
+Lay out the program on the board.
 
 Shorthand: `F+20 R FN ×3 [F R]`.
-
-The pictures show the first press. Make the next presses with the ▶ button in the simulator.
 
 Board: top row Forward +20, Right, Function × 3. Bottom row: Forward, Right.
 
@@ -275,21 +301,41 @@ Board: top row Forward +20, Right, Function × 3. Bottom row: Forward, Right.
   </Frame>
 </Columns>
 
-### Answer
+Go through it together with the children:
 
-170, 190, 210, 230 mm, the drawing is 230 × 230 mm. After each square, the robot stands at the start and faces up, so the next square starts from the same corner. Tenth square: 150 + 20 × 10 = 350 mm.
+1. After you switch on, Forward remembers 150. The first command adds 20, and the robot drives 170 mm.
+2. In the bottom row, Forward has no number: it drives the same 170. The function runs three times, and the square is ready.
+3. The robot stands at the start and faces up, and the board remembers 170.
+
+Ask: “What will happen if we press Start again?” The program will add 20 to 170, and a 190 mm square will grow from the same corner.
+
+### Part 3: four runs, 22 minutes
+
+Put the A3 sheet with a short side toward you. Start: 4 cm from the left edge and 4 cm from the bottom edge, the robot faces up. Switch the board off and on again. Do not switch it off after that.
+
+Press **▶ Start** four times. Each time, wait until the robot has finished. Do not touch the robot. Before each press, ask: “How long will the side be?”
+
+Measure the sides: 17, 19, 21 and 23 cm. The picture shows the first run. In the simulator, press **▶** yourself for the other three.
+
+Then ask: “How long would the side of the tenth square be?” 150 + 20 × 10 = 350 mm.
+
+### Wrap-up, 7 minutes
+
+The children write in their notebooks: “The board remembers a number from one run to the next. Each run goes on from the last number.”
 
 ### Find the error
 
-All four squares lie on top of each other, with sides of 170. The tokens are placed correctly. What did the Operator do wrong? (The Operator switched the board off and on before each press of ▶: after you switch on, Forward remembers 150 again.)
+Tell the children: “All four squares landed on top of each other, with sides of 17 cm. The tokens were in the right places. What did the group do wrong?”
 
-### For fast finishers
+**Answer.** They switched off the board before each run. Each time it forgot the number and started from 150.
 
-A new program, a new sheet: first switch the board off and on. In the top row of the board, Forward −20 instead of Forward +20, ▶ four times. What squares come out? (130, 110, 90, 70: each next square is smaller. You did not switch the board off? Then Forward remembers 230, and the squares are 210, 190, 170, 150.)
+### For children who finish early
+
+Switch the board off and on again and take a new sheet. Replace +20 with −20. Ask: “What squares will you get in four runs?”
+
+**Answer.** 130, 110, 90 and 70 mm: each one is smaller than the one before.
 
 Shorthand: `F−20 R FN ×3 [F R]`.
-
-The pictures show the first press.
 
 Board: top row Forward −20, Right, Function × 3. Bottom row: Forward, Right.
 

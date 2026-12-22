@@ -7,56 +7,41 @@ mode: "default"
 
 For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
 
-Chapter goal: a house and the class street, a glued cube and a notebook page.
+The last chapter has no new tokens. The children draw a street of houses, glue a cube together and write their programs in a real programming language.
 
-The marker does not lift: between runs, carry the robot by hand, holding its body. Each project starts with a plan on paper: each part has a start, an arrow and a run number. In 7.2, write the plan on the [Project plan sheet](/en/book-3/sheet-plan).
+## Activity 7.1. A street of houses
 
-## Activity 7.1. A town of houses
+- **45 min**
+- **in groups of 3–4 children**
+- **project**
 
-**We draw.** A house on an A3 sheet. The class puts the sheets in a row on the floor, and this is the street.
+Each group draws two houses of different sizes. One program does both: only the first number changes.
 
 ### Goals
 
-**The child can.** Changes the size of the whole drawing with one number in the first pair.
+- Change the size of a whole drawing with one number.
+- Place drawings on one line.
 
-**New.**
-- There is no new rule. We recall the memory rule from 5.1: a token without a number takes the last number of its command. Here the number from the first pair sets the size of the whole house.
-- New in the setup: the cross is measured from a shared ground line, so the houses in the street stand level.
+### What you need
 
-### Materials
+For each group:
 
-One A3 sheet per house, the 30° start template (corner piece with an arrow), a 1 cm grid sheet, a ruler.
+- a robot, a control board and a marker;
+- tokens: Function, 4 Forward, Left, 2 Right;
+- the repeat token × 3, the numbers 100 and 120, for the second house 50, 60, 90 or 150;
+- two A3 sheets;
+- a corner from the [“30-degree corner”](/en/book-3/template-start-30) sheet, cut out;
+- a pencil, a ruler, masking tape and the Roles card.
 
-Tokens:
-- Function, repeat × 3;
-- Forward (four), Left (one), Right (two);
-- numbers 100, 120;
-- for the second house 150, 90, 60 or 50.
+Draw one house with the robot in advance.
 
-### For printing
+### Part 1: what a house is made of, 6 minutes
 
-- [30° start template](/en/book-3/template-start-30).
-- [1 cm grid sheet with frames](/en/book-3/sheet-blank-1cm).
+Show the finished house. Ask: “What shapes do you see?” A square and a triangle. All the sides of the triangle are equal, and the square has sides of the same length.
 
-### Lesson steps
-
-1. Opening, 5 min. Sheets and kits. The adult shows a finished house: “Today we draw this”. The street plan is on the whiteboard: which group draws a second house of which size.
-2. Body, 3 min. A child plays the robot and walks the roof on the floor: a step, a third of a turn, a step, another third, a step. Where does the child stand, and where does the child face? (In the same place as at the start. The child faces a different way than at the start: one more third is missing for a full turn.)
-3. Predict, 7 min. The Programmer reads the program aloud. Which pair sets the size of the house? Draw the house of 100 in pencil on the grid sheet, with the slopes along the corner of the template, 10 cm each. Guess: how high is the house of 100 from the ridge, the highest point of the roof, to the ground?
-4. Robot, 20 min. The A3 sheet stands upright.
-    - With a pencil, draw the ground line 7 cm from the bottom edge. The cross is 7 cm from the left edge and above the ground line by the side of the house: for the house of 100, 10 cm above the line. Put the corner of the template on the cross, the robot faces along its arrow. Draw the house of 100.
-    - Own task: a second house of a different size on a new sheet. Change only the first pair and the cross: for the house of 150, the cross is 15 cm above the ground line.
-5. Show, 7 min. Sheets in a row on the floor, with the ground lines forming one line: this is a street. In the notebook: “One number in the first pair changes the whole house”.
-
-### Programs
-
-Start: the top-left corner of the walls, the robot faces up and 30° to the right.
-
-#### House 100
+### Part 2: we take the program apart, 10 minutes
 
 Shorthand: `F100 R120 F R F FN ×3 [L F]`.
-
-The robot draws the left slope, the right slope, the bottom of the roof, then the walls.
 
 Board: top row Forward 100, Right 120, Forward, Right, Forward, Function × 3. Bottom row: Left, Forward.
 
@@ -71,11 +56,31 @@ Board: top row Forward 100, Right 120, Forward, Right, Forward, Function × 3. B
   </Frame>
 </Columns>
 
-#### House 150
+Go through the program together with the children:
+
+1. Forward 100: the robot draws the left slope of the roof.
+2. Right 120, Forward: the right slope.
+3. Right, Forward: the bottom of the roof. There are no numbers, the board remembers 120 and 100.
+4. Function three times: a quarter turn to the left and one more wall.
+
+Ask: “Where is the number that sets the size of the whole house?” Under the first command.
+
+### Part 3: house 100, 11 minutes
+
+Put the A3 sheet with a short side toward you.
+
+1. Use a ruler to draw the ground line 7 cm from the bottom edge.
+2. Start: 7 cm from the left edge and 10 cm above the ground line. This is the top left corner of the walls.
+3. Draw a 10 cm pencil line up from the start point. Put the corner against it: the sharp tip on the start point, the long edge without an arrow along the line.
+4. Trace the edge with the arrow. The robot faces along this arrow: up and a little to the right.
+
+Take the corner away and run the robot. The house is 10 cm wide and almost 19 cm high.
+
+### Part 4: the second house, 11 minutes
+
+The group chooses a size: 50, 60, 90 or 150. Switch the board off and on again and change the first number. The start on a new sheet: 7 cm from the left edge, and as high above the ground line as the wall. For house 150 this is 15 cm.
 
 Shorthand: `F150 R120 F R F FN ×3 [L F]`.
-
-Forward 150 in the first pair, the other tokens are the same.
 
 Board: top row Forward 150, Right 120, Forward, Right, Forward, Function × 3. Bottom row: Left, Forward.
 
@@ -90,84 +95,76 @@ Board: top row Forward 150, Right 120, Forward, Right, Forward, Function × 3. B
   </Frame>
 </Columns>
 
-### Answer
+### Wrap-up, 7 minutes
 
-Guess: the house of 100 is 187 mm high from the ridge to the ground. The walls are 100 mm, the roof is 87 mm, like the height of the V from 5.1.
+Lay the sheets on the floor in a row so that the ground lines meet. Now you have a street.
 
-Forward without a number repeats the number from the first pair, Right without a number repeats the 120 from the second one. So after the right slope, the robot drives exactly along the bottom of the roof. Left has no number in the program: after you switch on the board, it turns a quarter. The slopes of the roof lean 30° from the vertical, like the legs of the V from 5.1. You cannot put Right 30 as the first pair: the top row already has six pairs. That is why you set the start with the 30° template.
-
-House sizes: the house of 100 takes 100 × 187 mm, the house of 150 takes 150 × 280 mm, the house of 90 takes 90 × 168, the house of 60 takes 60 × 112, the house of 50 takes 50 × 93. The robot finishes at the top-right corner of the walls and faces up.
+The children write in their notebooks: “If a number is in the program only once, one token changes the size of the drawing.”
 
 ### Find the error
 
-The bottom of the roof went at a slant, and the walls came out crooked. Which pair is to blame? (The fourth one: Right 90, but it must be Right without a number, which repeats 120. The drawing is 150 × 223 mm instead of 100 × 187.)
+Tell the children: “The bottom of the roof went off at a slant, and the walls came out crooked. Which command is to blame?”
 
 Shorthand: `F100 R120 F R90 F FN ×3 [L F]`.
+
+**Answer.** The fourth: Right 90. It should be Right without a number, which repeats 120.
 
 Board: top row Forward 100, Right 120, Forward, Right 90, Forward, Function × 3. Bottom row: Left, Forward.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
 
 <Columns cols={2}>
-  <Frame caption="Program on the board">
+  <Frame caption="Program with an error">
     <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
   </Frame>
-  <Frame caption="What the robot draws">
+  <Frame caption="What the robot drew">
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### For fast finishers
+### For children who finish early
 
-Will the house of 180 fit on an upright A3 sheet? And on A4? (The house of 180 takes 180 × 336 mm. On A3, 297 × 420 mm, it fits: 7 cm from the bottom edge to the ridge and another 336 mm, 406 mm in total. On A4, 210 × 297 mm, it does not fit: there is not enough height.)
+Ask: “Will a house with an 18 cm wall fit on an A3 sheet? Such a house is almost 34 cm high, and there are 7 more cm down to the ground line. The sheet is 42 cm high.”
 
-## Activity 7.2. Cube net
+**Answer.** It will fit: 34 + 7 = 41 cm.
 
-**We draw.** A cube net on an A2 sheet. We tape it together into a cube with 10 cm edges.
+## Activity 7.2. A paper cube
+
+- **45 min**
+- **in groups of 3–4 children**
+- **project**
+
+The robot draws six squares arranged in a cross. If you cut this drawing out and fold it, you get a cube.
 
 ### Goals
 
-**The child can.** Makes a start plan: one program, several runs from different places.
+- Work out the places for six starts on a sheet.
+- Make a solid shape from a flat drawing.
 
-**New.**
-- A flat drawing turns into a solid shape.
-- The group works out the crosses of the plan on its own from the cells of the grid sheet. In 2.2 and 5.1, you already ran one program from different crosses, and now there are six crosses.
+### What you need
 
-### Materials
+For each group:
 
-One A2 sheet of paper per group, a 1 cm grid sheet, a project plan sheet, a ruler, scissors, tape. No A2: tape two A3 sheets together along their long sides.
+- a robot, a control board and a marker;
+- tokens: Function, Forward, Right;
+- the repeat token × 4 and the number 100, for the extra task 50;
+- an A2 sheet. You can tape it from two A3 sheets along their long sides, with the tape on the back;
+- an A4 sheet for the extra task;
+- the [grid sheet](/en/book-3/sheet-blank-1cm), the page without frames;
+- the [start plan](/en/book-3/sheet-plan);
+- a pencil, a ruler, scissors, masking tape and the roles card.
 
-Tokens:
-- Function, repeat × 4;
-- Forward, Right;
-- the number 100; for fast finishers, also 50.
+Glue a paper cube with 10 cm sides in advance. Glue it so that you can open it out again.
 
-### For printing
+### Part 1: we open the cube, 5 minutes
 
-- [1 cm grid sheet with frames](/en/book-3/sheet-blank-1cm), the page without frames.
-- [Project plan sheet](/en/book-3/sheet-plan).
+Show the cube and open it out. You get a cross of six squares. A flat drawing like this is called a **net**.
 
-### Lesson steps
+### Part 2: the plan, 13 minutes
 
-1. Opening, 5 min. Sheets and kits. The adult shows a glued cube and opens it out into a cross of six squares: “Today we draw this”.
-2. Body, 3 min. A child plays the robot, stands on a cross and faces forward. The child walks a square on the floor: a step, a turn to the right, and so on four times. On which side of the cross did the square lie? (In front and to the right. That is why on the sheet, the cross is in the bottom-left corner of the square.)
-3. Predict, 7 min. On the 1 cm grid sheet, a cell is a square of 10 cm.
-    - Draw the cross shape: a column of four squares and one square to the left and one to the right of the second from the top.
-    - Mark the starts. The start cross is in the bottom-left corner of a square, the arrow points up. The cross of the bottom square on the A2 sheet: 16 cm from the left edge, 14 cm from the bottom edge. The group works out the other five crosses from the cells and writes them on the project plan sheet, one row per run. The run numbers go from top to bottom, and in the row of three from right to left: 1 is the top square, 3 is below it, 6 is the bottom one.
-    - Guess: which square of the cube will be opposite the bottom one?
-4. Robot, 20 min.
-    - Move the crosses from the plan sheet to the upright A2 sheet. The arms of the crosses will merge into a grid, this does no harm.
-    - Six runs by number, from top to bottom: this way, each new cross is 10 cm from the fresh lines. Between runs, the Operator carries the robot by its body. Do not switch off the board: the program has no arithmetic, and each run draws the same square.
-    - Own task, while the robot drives: the Programmer draws a different cube net on the grid sheet.
-5. Show, 7 min. Write the run numbers inside the squares. Cut along the outline, fold along the inner lines, tape together: here or at home. Check the guess on the adult's cube. In the notebook: “One program, six starts. The plan decides what comes out”. The cubes go on the table.
-
-### Program
-
-Start: the bottom-left corner of the square, the robot faces up.
+One program draws all the squares. The start is in the bottom left corner of a square, the robot faces up.
 
 Shorthand: `FN ×4 [F100 R]`.
-
-The square goes up and to the right of the cross. The robot ends at the start and faces up.
 
 Board: top row Function × 4. Bottom row: Forward 100, Right.
 
@@ -182,9 +179,9 @@ Board: top row Function × 4. Bottom row: Forward 100, Right.
   </Frame>
 </Columns>
 
-### Answer
+The children draw the net on a grid sheet, where one square of the grid is 10 cm on the big sheet: a column of four squares, plus one square to the left and one to the right of the second from the top.
 
-Start plan on an upright A2 sheet, all arrows point up:
+Put the A2 sheet with a short side toward you. Tell the children where the start of the bottom square is: 16 cm from the left edge and 14 cm from the bottom edge. They work out the others themselves and write them into the plan. Check with the table:
 
 | Run | Square | From the left edge | From the bottom edge |
 |---|---|---|---|
@@ -192,20 +189,32 @@ Start plan on an upright A2 sheet, all arrows point up:
 | 2 | right of the second from the top | 26 cm | 34 cm |
 | 3 | second from the top | 16 cm | 34 cm |
 | 4 | left of the second from the top | 6 cm | 34 cm |
-| 5 | second from the bottom | 16 cm | 24 cm |
-| 6 | bottom of the column | 16 cm | 14 cm |
+| 5 | third from the top | 16 cm | 24 cm |
+| 6 | bottom | 16 cm | 14 cm |
 
-Six squares of 100 × 100 mm in a cross, the whole net is 300 × 400 mm. This is one of the 11 cube nets. The cube has 10 cm edges.
+Ask: “Which square will be opposite the bottom one on the cube?” You will check the answer when you glue the cube.
 
-Guess: the second square from the top, the one with neighbors on the left and on the right, ends up opposite the bottom square. In a column of four squares, the squares with one square between them are opposite each other.
+### Part 3: six runs, 20 minutes
+
+Mark all the starts on the A2 sheet. Draw in the order given in the plan, from top to bottom: then the robot will not drive over wet lines. Do not switch off the board between runs, the program stays the same.
+
+While waiting for a turn, a child draws a different cube net on a grid sheet. There are 11 of them in all.
+
+### Wrap-up, 7 minutes
+
+Cut out the net along the outer edge, fold it along the inner lines and tape it together. If there is no time, finish at home. The square opposite the bottom one is the second from the top.
+
+The children write in their notebooks: “One program and six starts. The plan decides what you get.”
 
 ### Find the error
 
-The sheet has five squares, the top one is missing. The robot drew square 3 two times. The tokens are correct, and each time the robot stood on its cross. In which run was there a mistake, and what was it? (In the first one: the robot faced right, not up. The square lay down and to the right of the cross, in the place of square 3. The cube cannot be folded.)
+Tell the children: “The top square is missing, and the square below it is traced two times. The tokens are right, and the robot stood in its place each time. What happened on the first run?”
 
-### For fast finishers
+**Answer.** The robot faced right, not up. The square landed below the start, where the second from the top belongs. Then the robot traced it again.
 
-A small cube with a 5 cm edge: Forward 50 in the bottom row of the board. How does the start plan change? (All the distances between the crosses are half as long. The net is 150 × 200 mm, an A4 sheet is enough. The crosses are close, so wait until the line is dry.)
+### For children who finish early
+
+Ask: “How will the plan change if the side of the cube is 5 cm?” All the distances between the starts become half as long, and an A4 sheet is enough. The start of the bottom square: 8 cm from the left edge and 7 cm from the bottom edge. Let each line dry: the starts are close together.
 
 Shorthand: `FN ×4 [F50 R]`.
 
@@ -224,70 +233,77 @@ Board: top row Function × 4. Bottom row: Forward 50, Right.
 
 ## Activity 7.3. The same program as text
 
-**We draw.** A notebook page: one program on the board, in shorthand and in Logo.
+- **45 min**
+- **in groups of 3–4 children**
+- **project**
+
+The children translate programs from the board into the Logo language. On the screen a turtle draws, and it obeys the same kind of commands as the robot.
 
 ### Goals
 
-**The child can.** Turns a board program into Logo and back.
+- Translate a program from the board into text.
+- See how text differs from tokens.
 
-**New.**
-- Logo: the same commands as text. A turtle draws on the screen: it obeys commands, like the robot.
-- In text, each command has a number.
-- The board's memory in text is a variable. First you give the variable a starting number: `make "a 10`. Then you change it: `make "a :a + 10`.
+### What you need
 
-### Materials
+For each group:
 
-The “board, shorthand, Logo” table, the notebook, a ruler, a protractor. Without computers, also one A3 sheet per group. If you have one, a computer or a tablet with a Logo interpreter in the browser: [www.calormen.com/jslogo](https://www.calormen.com/jslogo/). Type the program in the line at the bottom and press Run. Examples for the adult are on the page [PrimaSTEM and LOGO](/en/logo).
+- the [table “Board, shorthand, Logo, Python”](/en/book-3/table-languages);
+- a notebook, a ruler and a protractor;
+- a computer or tablet with the website [calormen.com/jslogo](https://www.calormen.com/jslogo/). Type the program into the line at the bottom and press Run.
 
-| Board | Shorthand | Logo |
-|---|---|---|
-| Forward 100 | `F100` | `fd 100` |
-| Backward 50 | `B50` | `bk 50` |
-| Left 90 | `L90` | `lt 90` |
-| Right 90 | `R90` | `rt 90` |
-| Function × 4, in the bottom row of the board Forward 100, Right | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` |
-| Forward 10, and later in the program Forward +10 | `F10` | `make "a 10 fd :a` |
-| Forward +10 | `F+10` | `make "a :a + 10 fd :a` |
+If you have no computers, you need:
 
-The same table with a Python column is on the sheet [Board, shorthand, Logo, Python table](/en/book-3/table-languages).
+- the robot, the board, a marker and an A3 sheet;
+- tokens: Function, 2 Forward, Right, the repeat token × 18, the number 10 and +10.
 
-Tokens:
-- with a computer, none are needed;
-- without computers: Function, repeat × 18, Forward (two), Right, the number 10, arithmetic +10.
+Sample programs for the adult are on the page [PrimaSTEM and LOGO](/en/logo).
 
-### For printing
+### Part 1: one program, three ways to write it, 6 minutes
 
-- [Board, shorthand, Logo, Python table](/en/book-3/table-languages).
+Write a square in three ways on a whiteboard or on a piece of paper:
 
-### Lesson steps
+- on the control board: Function × 4, in the bottom row Forward 100, Right;
+- shorthand: `FN ×4 [F100 R]`;
+- Logo: `repeat 4 [fd 100 rt 90]`.
 
-1. Opening, 5 min. The adult writes a square on the whiteboard in three ways: the board, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. What is the same?
-2. Body, 3 min. “Turtle”: one child reads the Logo text out loud, another child steps and turns.
-3. Predict, 7 min. On the whiteboard, `repeat 6 [fd 50 rt 60]`. What will the turtle draw? Guess: how high will the shape be? Draw the shape in your notebook with a ruler and a protractor, measure it and write it in the board's shorthand. Then turn the star from 2.3 into Logo: `FN ×5 [F150 R144]`.
-4. Computer or paper, 20 min. Turn the circle from 3.1 (`FN ×36 [F30 R10]`) and the snail from 4.1 (`F10 FN ×18 [F+10 R]`) into Logo. Run them in Logo in the browser. How many times is `fd` in the snail, and which line is the longest? Without computers: swap notebooks. The neighbor reads the text of the snail, builds it on the board and runs the robot. The A3 sheet and the start are as in 4.1.
-5. Show, 7 min. In the notebook: “The board, shorthand and text are one program. In text, every number is written, and the board's memory becomes a variable”.
+Ask: “What is alike, and what is different?” In Logo every command has a number, even a quarter turn.
 
-### Programs
+### Part 2: we translate, 12 minutes
 
-There are none new: the honeycomb cell 2.2, the star 2.3, the circle 3.1, the snail 4.1.
+1. Read to the children: `repeat 6 [fd 50 rt 60]`. Ask: “What will the turtle draw?” A hexagon, the same as the honeycomb cell from activity 2.2. The children write it in shorthand: `FN ×6 [F50 R60]`.
+2. The children translate a star into Logo: `FN ×5 [F150 R144]`. **Answer:** `repeat 5 [fd 150 rt 144]`.
+3. And a circle: `FN ×36 [F30 R10]`. **Answer:** `repeat 36 [fd 30 rt 10]`.
 
-### Answer
+### Part 3: a snail and a variable, 20 minutes
 
-`repeat 6 [fd 50 rt 60]` is a hexagon with a side of 50 mm, the honeycomb cell from 2.2. The turtle finishes at the start and faces the same way as at the start: 6 × 60 = 360. In shorthand, `FN ×6 [F50 R60]`.
+In the snail from activity 4.1, the board remembers the number by itself. In text, the number needs a name. Let us call it `a`:
 
-Guess: the height is 100 mm. The left and right sides stand straight, 50 mm each. Above and below them are slanted sides, each takes 25 mm in height. 25 + 50 + 25 = 100.
+- `make "a 10` means: remember the number 10 in `a`;
+- `fd :a` means: go forward by the number that is in `a`;
+- `make "a :a + 10` means: add ten to `a`.
 
-Star: `repeat 5 [fd 150 rt 144]`. Circle: `repeat 36 [fd 30 rt 10]`. Snail: `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`.
+The children translate the snail `F10 FN ×18 [F+10 R]`.
 
-The first `fd :a` is the top pair Forward 10, it is easy to lose. Without `make "a 10`, the variable has no number, and Logo shows an error. In the snail there are 19 `fd`, from 10 to 190 mm. In the drawing, the first two lines merged into one 30 mm line, as with the robot in 4.1.
+**Answer:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
+
+The groups run all four programs on the website.
+
+If you have no computers, the groups swap notebooks. The other group reads the text of the snail, lays it out on the control board and runs the robot. The start is in the middle of an A3 sheet, the robot faces right.
+
+### Wrap-up, 7 minutes
+
+The children write in their notebooks: “The board, the shorthand and the text are the same program. What the board remembers by itself, you write into a variable in text.”
 
 ### Find the error
 
-The square was turned into text like this: `repeat 4 [fd 100 rt]`. The turtle drew one line and stopped with an error. What is missing? (The number after `rt`: `rt 90`. On the board, Right without a number turns a quarter, but in text you always write the number.)
+Tell the children: “A square was translated like this: `repeat 4 [fd 100 rt]`. The turtle drew one line and stopped. What is missing?”
 
-### For fast finishers
+**Answer.** The number 90 after `rt`. On the board, Right without a number makes a quarter turn, but Logo always needs a number.
 
-A hard task. The endless spiral from 6.2 in Logo. `to spiral :a … end` is a function with the name spiral, it calls itself.
+### For children who finish early
+
+This is a hard task. Here is the spiral from activity 6.2 in Logo. The function is called `spiral` and runs itself:
 
 ```
 to spiral :a
@@ -298,4 +314,8 @@ end
 fd 10 spiral 20
 ```
 
-Add a line so that the spiral stops by itself. (As the first line of the function: `if :a > 200 [stop]`. The robot cannot do this: a person checks the condition for it, as in 6.2.)
+Ask: “Which line should we add so that the spiral stops by itself?”
+
+**Answer.** After the first line: `if :a > 200 [stop]`. The turtle can check a condition, but our robot cannot.
+
+Next activity: [Test 2](/en/book-3/test-2).

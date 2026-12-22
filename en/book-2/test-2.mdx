@@ -7,56 +7,77 @@ mode: "default"
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-2.pdf)
 
-At the end of the course. 20 minutes, no robot. The grid sheet has 1 cm cells.
+You do not need the robot. The test takes 20 minutes. One square on the sheet is 1 cm.
 
 Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Group \_\_\_\_\_\_ Class \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
 
 ### Task 1. Predict the drawing
 
-Board: top row Forward 60, Right 120, Function × 2. Bottom row: Forward, Right. Start: the green dot, the robot faces up. Under each token without a number, in the empty cell, write which number it will take. Draw on the grid sheet what comes out and mark the finish with an arrow.
+The robot is on the green dot and faces up. The board was switched off and on again before this.
+
+1. In the picture of the board, find the commands with no number in the bottom row. Under each one, write which number it will use.
+2. Draw on the sheet what you will get. Where the robot stops, draw an arrow to show which way it will face.
+
+Board: top row Forward 60, Right 120, Function × 2. Bottom row: Forward, Right.
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
   <Frame caption="Draw here">
-    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Grid sheet of 10 × 10 cells with the start at the bottom" />
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Sheet of 10 × 10 squares with a start at the bottom" />
   </Frame>
 </Columns>
 
-### Task 2. Function contract
+### Task 2. Where the robot is after the function
 
-Board: top row Function × 3. Bottom row: Forward 100, Backward 100, Right, Forward 40, Left. At the start, the robot faces right. Fill in the function contract.
+This program draws a comb. At the start the robot faces right. Fill in the table.
+
+Board: top row Function × 3. Bottom row: Forward 100, Backward 100, Right, Forward 40, Left.
 
 ![Program on the board](../../images/book-2/tests/test2-comb-board.svg)
 
-| | How many mm and which way it moved from the start | Where it faces |
+| The function has run | How many mm and which way the robot moved from the start | Which way it faces |
 |---|---|---|
-| After the first call | | |
-| After the third call | | |
+| 1 time | | |
+| 3 times | | |
 
-The same program, but at the start the robot faces down. Which way will the teeth of the comb point? Which way from the start will the stem go, and for how many millimeters?
+Now imagine that the robot faces down at the start. The program is the same. Answer:
+
+1. Which way will the teeth point?
+2. Which way from the start will the upright line of the comb go?
 
 ![Lines for the answer](../../images/book-2/tests/lines-2.svg)
 
 ### Task 3. Mirror
 
-Board: top row Forward 100, Backward 60, Right, Forward 100, Right, Forward 40. The robot drew a chair. Start: the bottom-left corner of the frame, the robot faces up. Write the program for a mirror chair, flipped left to right, as in a mirror at the side: write the tokens on the empty board, in each pair the command on top and the number below it. Write the command as a word or draw the token symbol. In the empty frame, mark the start of the mirror chair and the arrow.
+The robot drew a chair. It began in the bottom left corner of the frame and faced up. You need the same chair, but facing the other way, as in a mirror: with the back of the chair on the right.
+
+1. In the empty frame, draw the start dot and the arrow for the new chair.
+2. Write the new program on the empty board.
+
+Board: top row Forward 100, Backward 60, Right, Forward 100, Right, Forward 40.
 
 <Columns cols={2}>
   <Frame caption="What the robot drew">
     <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="A chair in a frame with the start" />
   </Frame>
   <Frame caption="Draw the start of the mirror chair">
-    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Empty frame of 10 × 10 cells" />
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Empty frame of 10 × 10 squares" />
   </Frame>
 </Columns>
 
 ![Empty board: top row 6 pairs, bottom row 5 pairs](../../images/book-1/attachment4-empty-board.svg)
 
-### Task 4. Find the first wrong pair
+### Task 4. Find the error in the letter H
 
-You wanted the letter H in a 100 × 100 mm frame. Board: top row Function, Right, Forward 50, Left, Function. Bottom row: Forward 40, Backward 100, Forward 60. Start: the left side of the frame, 60 mm from the bottom, the robot faces up. The robot drew something else. Which pair is the first wrong one? What do you put in its place? What type of error is it: number, angle or side?
+We wanted a wide letter H, 10 squares by 10. It came out narrow. Answer:
+
+1. Which command in the top row is wrong? Write its number in order.
+2. What should go in its place?
+3. What is wrong in it: the length, the turn angle or the direction of the turn (left, right)?
+
+Board: top row Function, Right, Forward 50, Left, Function. Bottom row: Forward 40, Backward 100, Forward 60.
 
 <Columns cols={3}>
   <Frame caption="Program on the board">
