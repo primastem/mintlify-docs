@@ -56,6 +56,8 @@ Dėdami žetonus ant pulto, sudarote roboto judėjimo programą. Kai programa pa
 
 (\*) Sudėtis priklauso nuo komplektacijos.
 
+**Dėmesio.** Rinkinys neskirtas jaunesniems nei 4 metų vaikams. Jame yra smulkių dalių, kuriomis galima užspringti. Naudokite jį tik prižiūrint suaugusiesiems.
+
 ## Kodėl verta vesti programavimo ir matematikos užsiėmimus
 
 Kodas, programavimas ir automatizavimas tapo mūsų kasdienio gyvenimo dalimi.
@@ -76,20 +78,18 @@ Bet ar jie moka tomis priemonėmis sukurti ką nors savo ir išreikšti save? K�
 
 ## Kaip organizuoti užsiėmimus
 
-Užsiėmimai sukurti įvairiems tikslams ir ugdymo aplinkoms. Vadove visi užsiėmimai sunumeruoti. Toliau nurodyta, kurie užsiėmimai tinka Jūsų sąlygoms.
+Užsiėmimai sukurti įvairiems tikslams ir ugdymo aplinkoms. Vadove visi užsiėmimai sunumeruoti.
 
 ### Kam skirta
 
 - Vaikai nuo 4 metų.
 - Vyresniųjų ir priešmokyklinių darželio grupių vaikai, pradinės mokyklos 1 ir 2 klasių mokiniai.
 
-### Užsiėmimai neformaliajam ugdymui
+### Užsiėmimų eilė
 
-Užsiėmimai 1, 2, 4, 5, 6, 7, 8, 9, 10.
+Veskite užsiėmimus paeiliui: kiekvienas remiasi ankstesniais. Eilė ta pati mokykloje, būrelyje ir namuose.
 
-### Užsiėmimai mokyklai
-
-Užsiėmimai 2, 3, 4, 5, 6, 7, 8, 9, 11, 12.
+1, 4 ir 10 užsiėmimai vyksta popieriuje. Juos galima vesti iš karto su visa grupe ar klase.
 
 ### Neformalusis darbas
 
@@ -110,17 +110,17 @@ Abiem atvejais geriau užsiimti universalioje salėje ant grindų. Galite ir pas
 | Užsiėmimas | Algoritmas ir programa | Maršrutas etapais | Judesio numatymas | Problemos sprendimas, klaidos paieška | Komandinis darbas |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | 1 |   | X |   | X |   |
-| 2 |   |   | X |   | X |
-| 3 | X | X |   |   |   |
-| 4 | X | X | X |   |   |
-| 5 | X | X | X |   | X |
+| 2 | X |   |   |   | X |
+| 3 | X |   | X | X | X |
+| 4 | X |   | X |   |   |
+| 5 | X | X |   | X | X |
 | 6 | X | X | X | X | X |
-| 7 | X | X | X | X | X |
-| 8 | X |   | X | X |   |
-| 9 | X | X | X | X | X |
+| 7 | X |   | X |   | X |
+| 8 | X | X |   | X | X |
+| 9 | X |   |   | X | X |
 | 10 | X |   | X | X |   |
-| 11 | X | X | X | X | X |
-| 12 | X | X | X | X | X |
+| 11 | X |   | X |   | X |
+| 12 | X |   | X |   | X |
 
 ## Naudojimo instrukcija
 
@@ -170,10 +170,12 @@ Jei žetonai įdėti neteisingai, pavyzdžiui, du judėjimo komandų žetonai vi
 
 ### Akumuliatorius ir įjungimo mygtukas
 
-Robotas ir valdymo pultas maitinami įmontuotais įkraunamais akumuliatoriais. Jie įkraunami per USB-C jungtį. Įjungimo mygtukas (ON/OFF) yra roboto viršuje ir valdymo pulto priekyje kairėje.
+Robotas ir valdymo pultas maitinami įmontuotais įkraunamais akumuliatoriais. Jie įkraunami per USB-C jungtį. Įkraukite juos tik prižiūrint suaugusiesiems. Įjungimo mygtukas (ON/OFF) yra roboto viršuje ir valdymo pulto priekyje kairėje.
 
 Įjungus robotą ar valdymo pultą, pasigirsta trumpas garso signalas.
 Kai valdymo pultas įjungtas, LED lemputė priekiniame skydelyje šviečia žaliai. Kai robotas įjungtas, LED lemputė prie USB-C jungties šviečia žaliai.
+
+Robotas ir valdymo pultas išsijungia patys, jei 15 minučių nieko nevyksta. Vėl įjunkite juos tuo pačiu mygtuku.
 
 ### Belaidis ryšys
 
@@ -181,9 +183,9 @@ Robotas ir valdymo pultas ryšį palaiko per Bluetooth, veikimo nuotolis apie 5 
 
 > Valdymo pultą galite susieti su kitu robotu (prietaisų susiejimas).
 >
-> 1. Įjunkite robotą, kuris nesusietas su valdymo pultu.
+> 1. Įjunkite robotą, kuris dar nesusietas su valdymo pultu.
 > 2. Įjunkite valdymo pultą.
-> 3. Laikykite nuspaudę valdymo pulto mygtuką **▶ Start** ilgiau nei 10 sekundžių. 5-ąją sekundę išgirsite trumpą pyptelėjimą: mygtuko neatleiskite. 10-ąją sekundę prasideda suporavimas.
+> 3. Laikykite nuspaudę valdymo pulto mygtuką **▶ Start** ilgiau nei 10 sekundžių. 5-ąją sekundę išgirsite trumpą pyptelėjimą: mygtuko neatleiskite. 10-ąją sekundę prasideda susiejimas.
 
 ### Kaip sudaryti ir paleisti programą
 
@@ -229,11 +231,11 @@ Tinka ir kitiems robotams skirti žemėlapiai, jei langelių dydis tinka šiam r
 
 > Numatytąjį žingsnį galima pakeisti iš 15 cm į Jūsų žemėlapio langelio dydį, pavyzdžiui, 10 cm ar 12 cm. Tam įdėkite specialų žetoną „Numatytasis žingsnis“ su skaičiumi milimetrais: 100 reiškia 10 cm, 120 reiškia 12 cm.
 
-Jei neturite žemėlapio, pasidarykite jį patys. Priklijuokite plonos dažymo juostos ant lygaus stalo ar grindų. Galite paimti ir didelį popieriaus lapą (ar storą reklaminio plakato audinį) bei flomasterį.
+Jei neturite žemėlapio, pasidarykite jį patys: 6 × 6 langeliai po 15 cm. Priklijuokite plonos dažymo juostos ant lygaus stalo ar grindų. Galite paimti ir storą reklaminio plakato audinį bei flomasterį. Paruoštas žemėlapis užima 90 × 90 cm. Vieno didelio popieriaus lapo jam per maža, suklijuokite kelis lapus.
 
 Šachmatų lentos žemėlapis arba tuščias langelių žemėlapis skirtas mokytis judėti iš vieno taško į kitą. Spalvos nenublaško dėmesio.
 
-Spalvotas žemėlapis padeda pasakoti trumpas istorijas apie roboto keliones. Pavyzdžiui: „Boružė išeina iš namų ir per mišką keliauja į kalnus.“ Klasė gali sukurti naują žemėlapį ir sugalvoti naujų istorijų apie boružės keliones.
+Žemėlapis su paveikslėliais padeda pasakoti trumpas istorijas apie roboto keliones. Pavyzdžiui: „Boružė išeina iš namų ir per mišką keliauja į kalnus.“ Paveikslėlius galima nupiešti ant lapelių ir juosta priklijuoti prie šachmatų lentos žemėlapio langelių. Klasė gali sukurti naują žemėlapį ir sugalvoti naujų istorijų apie boružės keliones.
 
 #### Žemėlapių pavyzdžiai
 
@@ -241,9 +243,9 @@ Spalvotas žemėlapis padeda pasakoti trumpas istorijas apie roboto keliones. Pa
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Spalvotas žemėlapis
+Žemėlapis su paveikslėliais
 
-![](../../images/book-1/map2-2026-01-12_19-08.png)
+![](../../images/book-1/map-pictures-field.svg)
 
 ## Techniniai paaiškinimai
 
@@ -261,7 +263,7 @@ Kai pultas atpažįsta žetonus ir Jūs paleidžiate programą, pultas belaidži
 
 ### Savi komandų žetonai
 
-Galite pasidaryti papildomų komandų žetonų, pavyzdžiui, „Kartojimas 12“ ar papildomų judėjimo žetonų. Tam reikia „tuščių“ žetonų su NFC lipdukais ir telefono su NFC. Palaikoma dauguma 13,56 MHz lipdukų tipų.
+Galite pasidaryti papildomų komandų žetonų, pavyzdžiui, „Kartojimas 15“ ar papildomų judėjimo žetonų. Tam reikia „tuščių“ žetonų su NFC lipdukais ir telefono su NFC. Palaikoma dauguma 13,56 MHz lipdukų tipų.
 
 Vaizdo instrukciją rasite mūsų YouTube kanale: [https://www.youtube.com/@primastem](https://www.youtube.com/@primastem)
 
@@ -273,10 +275,10 @@ Vaizdo instrukciją rasite mūsų YouTube kanale: [https://www.youtube.com/@prim
 
 - **1 užsiėmimas**: kelias šachmatų lenta iš taško A į tašką B
 - **2 užsiėmimas**: pažintis su PrimaSTEM
-- **3 užsiėmimas**: vaikas robotas, kryptis ir algoritmas
+- **3 užsiėmimas**: vedame robotą ranka, kur jis žiūri
 - **4 užsiėmimas**: roboto kelio numatymas pagal programą
-- **5 užsiėmimas**: komandų seka atsitiktinėje programoje
-- **6 užsiėmimas**: robotas į kalnus su valdymo pultu
+- **5 užsiėmimas**: robotas į kalnus su valdymo pultu
+- **6 užsiėmimas**: kauliukas pastato vėliavėlę
 - **7 užsiėmimas**: pažintis su žetonu „Funkcija“
 - **8 užsiėmimas**: kelias iki tikslo su funkcija
 - **9 užsiėmimas**: programos klaidos taisymas
@@ -312,7 +314,7 @@ Pelytė juda tinklelio langeliais. Įstrižai judėti negalima. Vaikai turi supr
 
 ![](../../images/book-1/lesson1_1.png)
 
-Pavyzdyje viršuje teisingas tik mėlynas kelias. Trumpasis raudonas kelias neteisingas, nes eina įstrižai. Ilgasis raudonas kelias neteisingas, nes neveda į reikiamą tašką.
+Pavyzdyje viršuje teisingas tik turkio spalvos kelias. Trumpasis raudonas kelias neteisingas, nes eina įstrižai. Ilgasis raudonas kelias neteisingas, nes neveda į reikiamą tašką.
 
 ### Aptarimas grupėje
 
@@ -325,10 +327,9 @@ Parodykite vaikams, kad kiekvienas gali sugalvoti savo kelią ir kad teisingų k
 #### Vieni keliai ilgesni už kitus
 
 Suskaičiuokite, kiek langelių pelytė praeina iki langelio su sūriu:
-
 - 3 langelius žaliuoju maršrutu
 - 3 langelius pilkuoju maršrutu
-- 3 langelius mėlynuoju maršrutu
+- 3 langelius turkio spalvos maršrutu
 - 13 langelių geltonuoju maršrutu
 
 #### Trumpiausias kelias
@@ -339,7 +340,7 @@ Paklauskite vaikų: „Kodėl pelytė pasirinko trumpiausią kelią?“
 
 Atsakymai gali būti skirtingi. Pelytė nori taupyti jėgas: ji labai pavargusi ir nori nueiti kuo mažiau. Arba pelytė skuba: ji labai alkana ir nori kuo greičiau pasiekti sūrį.
 
-**Pastaba vedančiajam:** Su robotais taip pat. Visada renkamės trumpiausią kelią, nes jis efektyvesnis.
+**Pastaba vedančiajam:** Su robotais taip pat. Paprastai renkamės trumpiausią kelią, nes jis efektyvesnis.
 
 #### Galimi keli keliai
 
@@ -384,7 +385,7 @@ Kai vaikai žino žodžius, patys viską parodykite. Padėkite žetoną ant vald
 | --- | --- |
 | <img src="../../images/book-1/forward-tile.svg" /> | Komandos **„Pirmyn“** žetonas paslenka robotą vienu langeliu |
 
-Padėkite robotą ant bet kurio žemėlapio langelio. Įdėkite žetoną į pirmąjį programos lizdą, kaip parodyta schemoje žemiau. Tada paspauskite baltą mygtuką **▶ Start**.
+Padėkite robotą ant langelio žemėlapio viduryje. Įdėkite žetoną į pirmąjį programos lizdą, kaip parodyta schemoje žemiau. Tada paspauskite baltą mygtuką **▶ Start**.
 
 ![](../../images/book-1/control-forward-board.svg)
 
@@ -408,13 +409,13 @@ Tada leiskite vaikams paeiliui valdyti pultą. Duokite jiems tik 3 žetonus: **�
 
 Kai robotas baigia judėti, vaikai gali dar kartą paspausti **▶ Start** ir pakartoti savo programą.
 
-Tegul vaikai patys įsitikina, kad žetonus galima dėti į bet kuriuos lizdus, išskyrus dvi komandas vienoje lizdų poroje. Robotas jas vykdo paeiliui, iš kairės į dešinę.
+Tegul vaikai patys įsitikina, kad žetonus galima dėti į bet kuriuos viršutinės eilės lizdus. Negalima tik dėti dviejų komandų į vieną lizdų porą. Robotas jas vykdo paeiliui, iš kairės į dešinę.
 
 > Norėdami sustabdyti programą, kai robotas juda, dar kartą paspauskite **▶ Start / Stop**.
 
 ---
 
-## 3 užsiėmimas. Vaikas robotas, kryptis ir algoritmas
+## 3 užsiėmimas. Vedame robotą ranka: kur jis žiūri
 
 - **45 min**
 - **grupėje**
@@ -423,37 +424,124 @@ Tegul vaikai patys įsitikina, kad žetonus galima dėti į bet kuriuos lizdus, 
 
 ### Tikslai
 
-- Atsižvelgti į tai, į kurią pusę robotas žiūri programos pradžioje.
-- Numatyti roboto judesius pagal programą.
+- Vykdyti programą žingsnis po žingsnio: vienas žetonas, vienas judesys.
+- Kiekvieną komandą skaičiuoti nuo roboto: „Pirmyn“ veda ten, kur jis žiūri.
+- Atsižvelgti, kur robotas žiūri programos pradžioje.
+
+2 užsiėmime robotą vedė pultas. Dabar vaikai patys vykdo programą: ranka perstato ir pasuka robotą, po vieną komandą. Taip jie mato, kad komandos rezultatas priklauso nuo to, kur robotas žiūri.
 
 ### Spausdinti
 
-Kiekvienam mokiniui atspausdinkite korteles „[2 priedas. Misijų kortelės](/en-lt/book-1/attachment-2)“.
+Atspausdinkite grupei tris korteles „[2 priedas. Misijų kortelės](/en-lt/book-1/attachment-2)“. Kiekvienoje kortelėje yra programa ir mažas žemėlapis. Žalias apskritimas jame yra startas, vėliavėlė yra tikslas. Lapą „Sprendimai vedančiajam“ pasilikite sau.
 
-### Žaidimo principas
+### Pasiruošimas
 
-Tai vaidmenų žaidimas atviroje erdvėje. Vaikai vaizduoja robotą juodai baltame lauke.
+Reikia žemėlapio su 15 cm langeliais, ne mažiau kaip 6 × 6 langelių, roboto ir pulto su žetonais „Pirmyn“, „Kairėn“ ir „Dešinėn“. Pulto prireiks užsiėmimo pabaigoje.
 
-### Žaidimo taisyklės
+Susodinkite vaikus vienoje žemėlapio pusėje. Tolimesnį nuo jų žemėlapio kraštą pavadinkite viršumi, artimesnį apačia.
 
-Vienas mokinys atlieka roboto vaidmenį žemėlapyje. Vietoj žemėlapio tinka grindys su langelių raštu: raštas, plytelės ar langeliai iš plonos dažymo juostos. Kiti mokiniai jį programuoja pagal užduočių korteles.
+Pažymėkite žemėlapyje startą ir tikslą. Ant popieriaus lapelių ar lipdukų flomasteriu nupieškite apskritimą startui ir vėliavėlę tikslui. Galite paimti kaladėles ar figūrėles: statykite jas langelio kampe, kad robotas jų neliestų. Bet kuriame kitame žemėlapyje startą ir tikslą pažymėkite taip pat.
 
-Vaikui robotui nesakoma, į kurią pusę jis žiūri.
-Mokiniai patys nustato, į kurią pusę jis turi žiūrėti, kad įvykdytų misiją.
+- Startas: apskritimas guli ketvirtoje eilėje nuo viršaus, trečiame langelyje iš kairės. Starto žymė guli vietoje visą užsiėmimą.
+- Vėliavėlė: kiekviena misija turi savo langelį, jis pažymėtas kortelėje. Perdėkite vėliavėlę, kai vaikai ima naują kortelę.
 
-1. Vaikas robotas stovi raudoname langelyje 1. Jis turi pasiekti žalią langelį 2.
-2. Vaikas robotas stovi raudoname langelyje 1. Jis turi pasiekti violetinį langelį 3.
-3. Vaikas robotas stovi raudoname langelyje 1. Jis turi pasiekti mėlyną langelį 4.
+### 1 etapas: vienas žetonas, keturios pusės
 
-![](../../images/book-1/lesson3-map.png)
+Pastatykite robotą ant starto. Parodykite vaikams jo akis: robotas žiūri ten, kur akys.
 
-> Kad žemėlapis ilgiau tarnautų, paprašykite vaiko nusiauti batus.
+Parodykite žetoną „Pirmyn“. Vaikas ranka perstato robotą vienu langeliu ten, kur robotas žiūri. Grąžinkite robotą ant starto, pasukite jį į kitą pusę ir vėl parodykite „Pirmyn“. Taip pereikite visas keturias puses. Žetonas tas pats, o robotas kaskart atsiduria kitame langelyje.
+
+Paskui parodykite žetoną „Dešinėn“. Vaikas vietoje pasuka robotą ketvirtadaliu apsisukimo į dešinę. Robotas lieka savo langelyje. Tą patį padarykite su žetonu „Kairėn“.
+
+Dabar pasukite robotą akimis į vaikus ir dar kartą parodykite „Dešinėn“. Roboto dešinė pusė dabar vaikams yra kairėje. Jei vaikas painiojasi, tegul atsistoja už roboto ir žiūri į tą pačią pusę kaip jis.
+
+### 2 etapas: misijos
+
+Visose trijose kortelėse ta pati programa: Pirmyn, Pirmyn, Dešinėn, Pirmyn. Vėliavėlė kiekvienoje kortelėje stovi kitame langelyje.
+
+Kortelė nepasako, kur robotas žiūri pradžioje. Tai ir yra užduotis: vaikai patys nusprendžia, į kurią pusę pasukti robotą ant starto, kad jis pasiektų vėliavėlę.
+
+1. Vaikai paima kortelę ir padeda vėliavėlę ant kortelėje pažymėto langelio. Robotą pastato ant starto ir susitaria, kur jis žiūri.
+2. Vienas vaikas skaito programą: pirštu parodo žetoną kortelėje ir pasako jo pavadinimą.
+3. Kitas vaikas ranka įvykdo šią komandą. „Pirmyn“: perstato robotą vienu langeliu ten, kur robotas žiūri. „Dešinėn“: vietoje pasuka robotą ketvirtadaliu apsisukimo į dešinę.
+4. Kiti vaikai stebi. Jei robotas pajudėjo ne taip, jie sako „stop“.
+5. Robotas nepasiekė vėliavėlės? Grąžinkite jį ant starto ir paklauskite: „Kur robotas žiūrėjo pradžioje? Į kurią pusę pasuksime jį dabar?“
+
+Paskui vaikai pasikeičia vaidmenimis ir ima kitą kortelę.
+
+**Pastaba vedančiajam:** 3 misijoje robotas pradžioje žiūri į vaikus. Čia lengva suklysti sukant: roboto dešinė pusė vaikams yra kairėje.
+
+### Sprendimai
+
+Paveikslėliuose robotas stovi ant starto, rodyklė rodo jo kelią.
+
+1 misija: pradžioje robotas žiūri aukštyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,cfor,crig,cfor&s=l1144602&r=375-525-0&m=31&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/lesson3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/lesson3-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+2 misija: pradžioje robotas žiūri į dešinę.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,cfor,crig,cfor&s=l1144602&r=375-525-90&m=44&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/lesson3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/lesson3-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+3 misija: pradžioje robotas žiūri žemyn, į vaikus.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,cfor,crig,cfor&s=l1144602&r=375-525-180&m=15&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/lesson3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/lesson3-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 3 etapas: spėjimas
+
+Nuimkite korteles ir vėliavėlę. Pastatykite robotą ant starto akimis į kairę. Paklauskite: „Į kurį langelį robotas atvažiuos pagal tą pačią programą?“ Kiekvienas vaikas pirštu parodo langelį. Paskui vienas vaikas ranka veda robotą, o visi patikrina atsakymą.
+
+Robotas atvažiuos į langelį prie kairiojo krašto: nuo starto du langeliai į kairę ir vienas aukštyn.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,cfor,crig,cfor&s=l1144602&r=375-525-270&m=02&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/lesson3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/lesson3-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+### 4 etapas: patikrinimas pultu
+
+Sudėkite ant pulto kortelės programą. Pastatykite robotą ant starto taip, kaip vaikai nusprendė vienoje iš misijų, ir paspauskite **▶ Start**. Robotas pats pravažiuos kelią, kuriuo vaikai jį vedė ranka.
+
+Pakartokite su kita misija. Programos pulte nekeiskite, pasukite tik robotą.
 
 ### Žaidimo pabaiga
 
-Dabar vaikas supranta: programuojant judesį reikia atsižvelgti, kur robotas stovi ir į kurią pusę žiūri.
+Paklauskite vaikų: „Programa buvo viena. Kodėl robotas atvažiuodavo į skirtingus langelius?“
 
-Robotas komandą vykdo pagal tai, kaip jis pasisukęs. Jis važiuoja tiesiai, pasisuka į kairę ar į dešinę **nuo krypties, į kurią šiuo metu žiūri.**
+Robotas kiekvieną komandą skaičiuoja nuo savęs. „Pirmyn“ veda jį ten, kur jis žiūri. „Kairėn“ ir „Dešinėn“ pasuka jį **nuo krypties, į kurią šiuo metu žiūri.** Todėl prieš paleisdami programą patikrinkite, į kurią pusę pasisukęs robotas.
 
 ---
 
@@ -475,6 +563,16 @@ Robotas komandą vykdo pagal tai, kaip jis pasisukęs. Jis važiuoja tiesiai, pa
 Kiekvienam mokiniui atspausdinkite korteles „[3 priedas. Nubrėžk kelią pagal programą](/en-lt/book-1/attachment-3)“.
 
 Vaikai gauna lapą su programa iš kelių komandų. Jie braižo kelią, kuriuo robotas važiuos pagal šią programą.
+
+### Pastaba vedančiajam
+
+Šis pratimas popieriuje gali būti sunkus.
+Jei vaikui sunku suprasti roboto posūkius ir judesių eilę, paimkite PrimaSTEM rinkinį. Paprašykite vaiko ant valdymo pulto sudėti programas iš lapų.
+Kai vaikai liečia ir stebi, jie supranta geriau.
+
+### Sprendimai vedančiajam
+
+Čia išspręstos visos lapo užduotys. Pirmiausia leiskite vaikams patiems nubrėžti kelią, paskui palyginkite su piešiniais.
 
 Pagal šią programą robotas tris kartus pavažiuos tiesiai:
 
@@ -529,55 +627,9 @@ Paskutinis pratimas sunkesnis: robotas du kartus keičia kryptį. Jis pravažiuo
   </Frame>
 </Columns>
 
-### Pastaba vedančiajam
-
-Šis pratimas popieriuje gali būti sunkus.
-Jei vaikui sunku suprasti roboto posūkius ir judesių eilę, paimkite PrimaSTEM rinkinį. Paprašykite vaiko ant valdymo pulto sudėti programas iš lapų.
-Kai vaikai liečia ir stebi, jie supranta geriau.
-
 ---
 
-## 5 užsiėmimas. Komandų seka atsitiktinėje programoje
-
-- **45 min**
-- **grupėje**
-- **žaidimas**
-
-### Tikslai
-
-- Susieti komandas su roboto judesiais.
-- Pamatyti žemėlapio ribas.
-- Išmokti perkelti komandas į valdymo pultą.
-
-Šiam užsiėmimui reikės žemėlapio, roboto, valdymo pulto su žetonais „Pirmyn“ ir paprasto kauliuko. Kauliuko rinkinyje nėra.
-
-### Žaidimo eiga
-
-1. Padėkite robotą ant bet kurio žemėlapio langelio, geriausia prie krašto. Kryptį pasirinkite bet kokią.
-2. Meskite paprastą kauliuką. Perkelkite robotą ranka pirmyn tiek langelių, kiek iškrito taškelių. Užrašykite programą ant popieriaus ar lentos: nupieškite tiek „Pirmyn“ rodyklių. Jei robotas išvažiuoja iš žemėlapio, meskite kauliuką dar kartą.
-3. Pakartokite tai, kad gautumėte 2 programas iš eilės. Robotas neturi išvažiuoti iš žemėlapio, todėl prireikus meskite kauliuką iš naujo.
-
-Pabaigoje ant popieriaus turėsite 2 programas iš komandų „Pirmyn“. Jei jas įvykdysite viena po kitos, robotas pravažiuos reikiamą langelių skaičių link žemėlapio krašto.
-
-Pavyzdys:
-
-<Columns cols={3}>
-  <Frame caption="1 programa">
-    <img src="../../images/book-1/lesson5-1a-board.svg" alt="" />
-  </Frame>
-  <Frame caption="2 programa">
-    <img src="../../images/book-1/lesson5-1b-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Roboto kelias">
-    <img src="../../images/book-1/lesson5-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-**Užrašytas programas įvykdykite su tikru PrimaSTEM.**
-
----
-
-## 6 užsiėmimas. Robotas į kalnus su valdymo pultu
+## 5 užsiėmimas. Robotas į kalnus su valdymo pultu
 
 - **45 min**
 - **grupėje**
@@ -594,11 +646,11 @@ Pavyzdys:
 - judėjimo žetonų: kiekvienai grupei po 4 „Pirmyn“, 4 „Kairėn“ ir 4 „Dešinėn“, kitus žetonus nuimkite;
 - žemėlapio ir roboto.
 
-Padalykite vaikus į grupes po 3 ar 4. Kiekvienai grupei duokite valdymo pultą ir žetonų rinkinį.
+Padalykite vaikus į grupes po 3 ar 4. Vieno rinkinio užtenka vienai grupei. Jei rinkinys vienas, grupės su pultu ir žetonais dirba paeiliui.
 
 ### 1 etapas: apmąstymas
 
-Robotas boružė yra namuose, o mes norime nuvesti jį į kalnus. Ant lentos reikia užrašyti programą, pagal kurią jis ten nukeliaus.
+Robotas boružė yra namuose, o mes norime nuvesti jį į kalnus. Namai yra apatiniame kairiajame žemėlapio kampe, robotas žiūri į dešinę. Reikia sudaryti programą, pagal kurią jis ten nukeliaus.
 
 > Jei neturite tinkamo žemėlapio, nupieškite reikiamas vietas ant popieriaus, galite kartu su vaikais. Priklijuokite jas prie žemėlapio juosta.
 
@@ -609,32 +661,79 @@ Pirmiausia paklauskite vaikų, kuriais langeliais jie nori nuvesti robotą iki k
 Kai kelias pasirinktas, kartu su vaikais peržiūrėkite roboto judesius langelis po langelio.
 
 Ar robotas turi važiuoti tiesiai, pasisukti į kairę ar į dešinę?
+
 Vedžiokite robotą ranka žemėlapiu ir rodykite, kaip jį judina kiekviena komanda.
 
 ### 2 etapas: programavimas
 
 Paprašykite vaikų ant valdymo pulto žetonais iš eilės sudėti roboto judesius. Ši programa turi nuvesti robotą iki tikslo.
 
-**Laukiama programa:**
-
-![](../../images/book-1/lesson6-1-tiles.svg)
-
 ### 3 etapas: patikrinimas
 
-Kiekvienas save gerbiantis programuotojas tikrina, ar programa veikia. Paprašykite vaikų sudėti programą ant valdymo pulto ir ją paleisti.
+Kiekvienas save gerbiantis programuotojas tikrina, ar programa veikia. Pastatykite robotą namuose, akimis į dešinę. Paprašykite vaikų paleisti programą: paspausti **▶ Start**.
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,cfor,crig,cfor&s=l1144602&r=75-825-0&m=13&run)
+Ar robotas pasiekė kalną? Jei ne, kodėl? Grąžinkite jį namo, akimis į dešinę, ir leiskite vaikams patiems ištaisyti programą.
+
+### Vienas iš sprendimų
+
+Trumpų kelių į kalną yra keli, todėl vaikams gali išeiti kitokia programa. Ji teisinga, jei robotas pasiekė kalną.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,clef,cfor,cfor&s=l1144602&r=75-825-90&m=13&run)
 
 <Columns cols={2}>
   <Frame caption="Programa pulte">
-    <img src="../../images/book-1/lesson6-3-board.svg" alt="" />
+    <img src="../../images/book-1/mountains-board.svg" alt="" />
   </Frame>
   <Frame caption="Roboto kelias">
-    <img src="../../images/book-1/lesson6-3-field.svg" alt="" />
+    <img src="../../images/book-1/mountains-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Ar robotas pasiekė kalną? Jei ne, kodėl? Leiskite vaikams patiems ištaisyti programos klaidas, jei jų yra.
+---
+
+## 6 užsiėmimas. Kauliukas pastato vėliavėlę
+
+- **45 min**
+- **grupėje**
+- **žaidimas**
+
+### Tikslai
+
+- Savarankiškai sudaryti programą naujam tikslui.
+- Patikrinti programą prieš paleidžiant: pravesti robotą ranka.
+- Rasti ir ištaisyti klaidą, jei robotas nenuvažiavo.
+
+Šiam užsiėmimui reikės žemėlapio, roboto, pulto su žetonais „Pirmyn“, „Kairėn“ ir „Dešinėn“, lapelio su nupiešta vėliavėle ir paprasto kauliuko. Kauliuko rinkinyje nėra.
+
+### Žaidimo eiga
+
+1. Pastatykite robotą ant starto: ketvirta eilė nuo viršaus, trečias langelis iš kairės. Tai tas pats langelis kaip 3 užsiėmime.
+2. Vaikas meta kauliuką du kartus. Pirmas skaičius yra stulpelis, skaičiuokite iš kairės. Antras skaičius yra eilė, skaičiuokite nuo viršaus. Padėkite vėliavėlę ant šio langelio.
+3. Kitas vaikas nusprendžia, kur robotas žiūri pradžioje, ir sudeda pulte programą iki vėliavėlės.
+4. Trečias vaikas patikrina programą prieš paleidžiant: ranka veda robotą pagal komandas, kaip 3 užsiėmime.
+5. Grąžinkite robotą ant starto, pasukite jį taip, kaip nusprendėte pradžioje, ir paspauskite **▶ Start**.
+6. Robotas nenuvažiavo iki vėliavėlės? Grąžinkite jį ant starto, kartu raskite klaidą ir ištaisykite programą.
+
+Paskui vaikai pasikeičia vaidmenimis ir vėl meta kauliuką.
+
+Meskite dar kartą, jei iškrito langelis, kuriame stovi robotas (3 ir 4), arba viršutinis dešinysis kampas (6 ir 1). Iki šio kampo šešių komandų neužtenka.
+
+### Pavyzdys
+
+Iškrito 5 ir 3: penktas stulpelis iš kairės, trečia eilė nuo viršaus. Robotas pradžioje žiūri į dešinę. Tai vienas iš sprendimų, yra ir kitų.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,cfor,clef,cfor&s=l1144602&r=375-525-90&m=42&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/dice-flag-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/dice-flag-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+**Pastaba vedančiajam:** Jei vaikui sunku, padėkite vėliavėlę be kauliuko, vienu ar dviem langeliais tiesiai prieš robotą. Paskui pastumkite ją vienu langeliu į šoną.
 
 ---
 
@@ -643,6 +742,7 @@ Ar robotas pasiekė kalną? Jei ne, kodėl? Leiskite vaikams patiems ištaisyti 
 - **15 min**
 - **grupėje**
 - **demonstravimas**
+- **praktika**
 
 ### Tikslai
 
@@ -650,6 +750,10 @@ Ar robotas pasiekė kalną? Jei ne, kodėl? Leiskite vaikams patiems ištaisyti 
 - Susipažinti su komandų sekos kartojimu.
 
 Sudarykite mažas mokinių grupes. Susėskite prie žemo stalo arba ant grindų. Išimkite žemėlapį, valdymo pultą, robotą ir komandų žetonus. Grupės paeiliui susipažįsta su žetonu „Funkcija“.
+
+Žetonus į pultą deda vaikai, o Jūs padedate patarimu. Vienas vaikas deda žetonus, kitas stato robotą, trečias spaudžia **▶ Start**. Po kiekvieno paleidimo pasikeiskite.
+
+Prieš kiekvieną paleidimą statykite robotą į tą patį langelį: penkta eilė nuo viršaus, antras langelis iš kairės, akimis aukštyn.
 
 ### 1 etapas: demonstravimas
 
@@ -659,24 +763,28 @@ Parodykite vaikams žetoną „Funkcija“.
 
 Jis pakeičia kelias judėjimo komandas: „Pirmyn“, „Kairėn“, „Dešinėn“ ar „Atgal“. Su juo tą pačią trumpą programos dalį galima pakartoti kelis kartus.
 
-Pirmiausia parodykite patys. Sudarykite programą, kaip paveikslėlyje žemiau.
+Iš pradžių vaikas įdeda į viršutinę eilę du žetonus „Pirmyn“ ir paleidžia programą. Robotas pravažiuos du langelius.
+
+![](../../images/teachersguide/guide3a-board.svg)
+
+Dabar vaikas perkelia šiuos du žetonus „Pirmyn“ į apatinę eilę, o į viršutinę eilę įdeda „Funkciją“. Paklauskite vaikų: „Ką padarys robotas?“ Paleiskite programą.
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
 Kai robotas pasiekia žetoną „Funkcija“, jis vykdo komandas iš rėmelio \[-----\] pulto apačioje. Tai tas pats, lyg vietoj žetono „Funkcija“ būtų tos komandos.
-Mūsų pavyzdyje robotas du kartus pavažiuos pirmyn.
+Robotas vėl pravažiuos du langelius.
 
 ### 2 etapas: mįslės
 
-Dabar pagrindinės programos gale pridėkite žetoną „Dešinėn“, kaip paveikslėlyje žemiau.
+Dabar tegul vaikas pagrindinės programos gale prideda žetoną „Dešinėn“, kaip paveikslėlyje žemiau.
 
 ![](../../images/book-1/lesson7-2-board.svg)
 
 Prieš paleisdami paklauskite vaikų, kas nutiks. Programa veikia taip, lyg joje būtų du žetonai „Pirmyn“ ir vienas žetonas „Dešinėn“. Robotas pravažiuos du langelius ir pasisuks į dešinę ketvirtadaliu apsisukimo.
 
-Pabaigai parodykite **ciklą**.
-Sudėkite programą iš keturių žetonų „Funkcija“, kaip paveikslėlyje žemiau.
-Apatinėje pulto eilėje antrą „Pirmyn“ pakeiskite į „Dešinėn“.
+Pabaigai sudarykite **ciklą**.
+Tegul vaikai viršutinėje eilėje išdėlioja keturis žetonus „Funkcija“, kaip paveikslėlyje žemiau.
+Apatinėje eilėje jie antrą „Pirmyn“ pakeičia į „Dešinėn“.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -705,7 +813,6 @@ Prieš paleisdami paklauskite vaikų, kas nutiks. Tada paleiskite programą ir p
 - Programoje naudoti žetoną „Funkcija“.
 
 Šiam užsiėmimui Jums reikės:
-
 - žetonų arba pačių pasidarytų kortelių su nupieštomis komandomis: kiekvienai grupei po 4 „Pirmyn“, 4 „Kairėn“, 4 „Dešinėn“ ir 4 „Funkcija“;
 - žemėlapio ir roboto; valdymo pultas reikalingas tik 3 etape.
 
@@ -713,19 +820,19 @@ Jei vaikų daug, padalykite juos į grupes po 3 ar 4. Kiekvienai grupei duokite 
 
 ### 1 etapas: apmąstymas
 
-> Pritaikykite užduotį, jei Jūsų žemėlapyje yra kitų paveikslėlių arba jų nėra. Pažymėkite 2 taškus („Startas“ ir „Finišas“) 4 langelių atstumu, 90 laipsnių kampu.
+> Jei Jūsų žemėlapyje yra kitų paveikslėlių arba jų nėra, startą ir tikslą pažymėkite patys, kaip 3 užsiėmime. Startas yra apatiniame dešiniajame žemėlapio kampe. Tikslas yra 4 langeliais aukščiau už startą ir 4 langeliais kairiau.
 
-Robotas stovi prie vėliavėlės ir mes norime nuvesti jį į langelį „Naktis“ su debesimis. Reikia sudaryti programą su žetonu „Funkcija“: ant stalo išdėlioti žetonus ar komandų piešinius.
+Robotas stovi apatiniame dešiniajame žemėlapio kampe ir žiūri aukštyn. Norime nuvesti jį į langelį „Naktis“ su debesimis. Reikia sudaryti programą su žetonu „Funkcija“: ant stalo išdėlioti žetonus ar komandų piešinius.
 
 Pirmiausia paklauskite vaikų, kuriais langeliais jie nori nuvesti robotą iki langelio „Naktis“. Galimybių daug. Šį kartą renkamės maršrutus, kuriuose komandos kartojasi, kad galėtume panaudoti žetoną „Funkcija“.
 
 ![](../../images/book-1/function-tile.svg)
 
-Kai kelias pasirinktas, kartu su vaikais peržiūrėkite roboto judesius langelis po langelio. Vedžiokite robotą ranka ir patikrinkite programą.
+Kai kelias pasirinktas, kartu su vaikais peržiūrėkite roboto judesius langelis po langelio. Vedžiokite robotą ranka žemėlapiu ir įvardykite kiekvieno judesio komandą.
 
 ### 2 etapas: trūksta žetonų
 
-Paprašykite vaikų kortelėmis ar žetonais ant stalo iš eilės išdėlioti roboto judesius.
+Paprašykite vaikų kortelėmis ar žetonais ant stalo iš eilės išdėlioti roboto judesius. Dėliokite dvi eiles, kaip pulte: viršutinė eilė yra programa, apatinė eilė yra „Funkcijos“ komandos.
 
 Griežtai stebėkite žetonų skaičių kiekvienoje grupėje: 4 „Pirmyn“, 4 „Kairėn“, 4 „Dešinėn“ ir 4 „Funkcija“.
 
@@ -735,19 +842,30 @@ Priminkite vaikams apie žetoną „Funkcija“: jis pakeičia kelis kitus žeto
 
 Pavyzdžiui, jis gali pakeisti kelias komandas „Pirmyn“, ir robotas kelis kartus pavažiuos pirmyn.
 
-Padėkite vaikams sudaryti programą su žetonu „Funkcija“, kaip paveikslėlyje žemiau.
+Duokite vaikams laiko patiems rasti sprendimą. Jei nepavyksta, padėkite sudaryti programą, kaip paveikslėlyje žemiau.
 
 Maršruto ir jo programos pavyzdys:
 
-![](../../images/book-1/lesson8_1.png)
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,clef,cfun&fn=cfor,cfor,cfor,cfor&s=l1144602&r=825-825-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/lesson8_2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/lesson8-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Yra ir kitas teisingas sprendimas: robotas važiuoja laipteliais. Apatinėje eilėje Pirmyn, Kairėn, Pirmyn, Dešinėn, viršutinėje eilėje keturios „Funkcijos“.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,cfun,cfun,cfun&fn=cfor,clef,cfor,crig&s=l1144602&r=825-825-0&run)
+
+![](../../images/book-1/stairs-board.svg)
 
 ### 3 etapas: patikrinimas
 
-Padėkite vaikams sudėti programą ant valdymo pulto ir ją patikrinti, kaip paveikslėlyje:
-
-![](../../images/book-1/lesson8_2-board.svg)
-
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,clef,cfun&fn=cfor,cfor,cfor,cfor&s=l1144602&r=825-825-0&run)
+Pastatykite robotą apatiniame dešiniajame žemėlapio kampe, akimis aukštyn. Padėkite vaikams sudėti programą ant pulto ir ją paleisti.
 
 Ar robotas pasiekė langelį „Naktis“? Jei ne, kodėl?
 Leiskite vaikams patiems ištaisyti programos klaidas, jei jų yra.
@@ -766,11 +884,15 @@ Leiskite vaikams patiems ištaisyti programos klaidas, jei jų yra.
 - Ištaisyti programos klaidą.
 
 Sudarykite mažas mokinių grupes. Susėskite prie žemo stalo arba ant grindų. Paruoškite žemėlapį su tinkleliu, valdymo pultą, robotą ir žetonus.
-Grupės paeiliui taiso programos klaidą.
+Grupės paeiliui taiso programos klaidą. Žemiau pateiktos dvi programos su klaida: pirmoji vienai grupei, antroji kitai. Jei grupė viena, duokite jai abi.
 
-Robotas turi pasiekti kalną pilku keliu.
+Žemėlapyje reikia miško ir kalno, kaip paveikslėlyje žemiau. Žemėlapyje su paveikslėliais jie jau yra šiuose langeliuose. Jei žemėlapyje paveikslėlių nėra, nupieškite mišką ir kalną ant lapelių.
+
+Pastatykite robotą apatiniame kairiajame žemėlapio kampe, jis žiūri į dešinę. Robotas turi pasiekti kalną. Paveikslėlyje kelias į kalną parodytas pilkomis rodyklėmis. Raudona rodyklė rodo, kur robotas pasuks pagal pirmąją programą su klaida. Tai užuomina vedančiajam: nerodykite paveikslėlio vaikams prieš paleisdami programą.
 
 ![](../../images/book-1/lesson9-1-field.svg)
+
+### Pirmoji programa
 
 Parodykite vaikams ant pulto programą su klaida:
 
@@ -780,11 +902,23 @@ Parodykite vaikams ant pulto programą su klaida:
 
 Pagal šią programą robotas nuvažiuoja į mišką. Vaikai paleidžia programą, ieško klaidos ir ją taiso.
 
+Prieš paleisdami iš naujo grąžinkite robotą į apatinį kairįjį kampą, akimis į dešinę.
+
 Ištaisytos programos pavyzdys:
 
 ![](../../images/book-1/lesson9-3-board.svg)
 
 [Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,clef,cfor,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
+
+### Antroji programa
+
+Robotas stovi tame pačiame langelyje ir taip pat žiūri į dešinę. Parodykite kitai grupei šią programą su klaida:
+
+![](../../images/book-1/debug-2-board.svg)
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
+
+Pagal šią programą robotas nepasiekia kalno: jis sustoja vienu langeliu žemiau. Po posūkio į kairę reikia dviejų žetonų „Pirmyn“, o programoje yra tik vienas. Ištaisyta programa tokia pati kaip aukščiau.
 
 ---
 
@@ -812,11 +946,10 @@ Pirmiausia paprašykite vaikų nubrėžti roboto kelią pagal šią programą. M
 
 ### 2 etapas: raskite klaidą
 
-Nubrėžus kelią matyti, kad robotas nenuvažiuoja iki finišo (oranžinės vėliavėlės). Jis atvažiuoja prie raudonos vėliavėlės.
-Paklauskite vaikų, kur robotas suklydo. Reikia rasti langelį su klaida. Sprendime jis pažymėtas raudonai.
+Nubrėžus kelią matyti, kad robotas nenuvažiuoja iki oranžinės vėliavėlės. Jis atvažiuoja į kitą vietą arba išvažiuoja už žemėlapio krašto. Sprendime ši vieta pažymėta raudona vėliavėle.
+Paklauskite vaikų, kur robotas suklydo. Reikia rasti klaidos vietą programoje. Sprendime ji pažymėta raudonai.
 
 Yra 3 klaidų tipai:
-
 - suklydome dėl komandos
 - pamiršome komandą
 - pridėjome nereikalingą komandą
@@ -828,7 +961,6 @@ Galiausiai paprašykite vaikų ištaisyti klaidą: parašyti programą, pagal ku
 **Pastaba:** Šis pratimas popieriuje gali būti sunkus. Jei vaikui sunku pamatyti klaidą, paimkite PrimaSTEM. Paprašykite vaiko sudėti programą iš lapo ant pulto ir ją paleisti. Pavyzdžiui, tegul vaikai sako „O ne!“, kai robotas pasuka ne ten. Taip klaidą lengviau pastebėti.
 
 #### 1 pavyzdys
-
 Šiame pavyzdyje komanda pabaigoje neteisinga.
 
 <Columns cols={3}>
@@ -844,7 +976,6 @@ Galiausiai paprašykite vaikų ištaisyti klaidą: parašyti programą, pagal ku
 </Columns>
 
 #### 2 pavyzdys
-
 Šiame pavyzdyje pradžioje yra nereikalinga komanda.
 
 <Columns cols={3}>
@@ -860,7 +991,6 @@ Galiausiai paprašykite vaikų ištaisyti klaidą: parašyti programą, pagal ku
 </Columns>
 
 #### 3 pavyzdys
-
 Šiame pavyzdyje pradžioje trūksta komandos.
 
 <Columns cols={3}>
@@ -889,20 +1019,23 @@ Galiausiai paprašykite vaikų ištaisyti klaidą: parašyti programą, pagal ku
 
 Paimkite PrimaSTEM rinkinį be žetonų „Funkcija“. Žaidžia visi vaikai kartu, bet su pultu vienu metu dirba tik vienas vaikas.
 
+Žaiskite ant grindų: robotas gali išvažiuoti už žemėlapio krašto. Duokite kiekvienam vaikui žymeklį, lapelį ar lipduką su jo piešiniu.
+
 ### 1. Programuojame tyliai
 
-Vaikai paeiliui padeda robotą žemėlapio kampe ir ant valdymo pulto sudaro programą iš ne daugiau kaip 5 komandų.
+Vaikai paeiliui pastato robotą žemėlapio kampe, nusprendžia, kur jis žiūri, ir ant pulto sudaro programą iš ne daugiau kaip 5 komandų.
 
 Kai programa paruošta, paprašykite vaiko palaukti ir dar nespausti mygtuko.
 
 ### 2. Statome lažybas
 
-Paprašykite kitų vaikų atspėti, ar robotas išvažiuos iš žemėlapio.
+Kiti vaikai skaito programą pulte. Kiekvienas padeda savo žymeklį ant langelio, kuriame, jo manymu, robotas sustos. Jei jis mano, kad robotas išvažiuos už krašto, padeda žymeklį šalia žemėlapio.
 
 ### 3. Tikriname
 
-Kai visi pastatė lažybas, paleiskite programą ir pažiūrėkite, kas nutinka.
-Tada vėl padėkite robotą kampe, o kitas vaikas sudaro savo programą.
+Kai visi pastatė lažybas, paleiskite programą. Pažiūrėkite, kieno žymeklis guli ten, kur robotas sustojo. Jei niekas neatspėjo, praveskite robotą ranka pagal komandas ir raskite, kur suklydote.
+
+Paskui vėl pastatykite robotą kampe, o kitas vaikas sudaro savo programą.
 
 ---
 
@@ -916,9 +1049,40 @@ Tada vėl padėkite robotą kampe, o kitas vaikas sudaro savo programą.
 
 - Numatyti roboto judesius pagal programą su funkcija.
 
-Pakartokite 11 užsiėmimą, bet pridėkite į rinkinį žetonus „Funkcija“.
+Dar kartą pakartokite 11 užsiėmimą, bet pridėkite į rinkinį žetonus „Funkcija“. Žaidžia visi vaikai kartu, bet su pultu vienu metu dirba tik vienas vaikas.
 
-Taip vaikai programuos ir funkciją. Žaidžia visi vaikai kartu, bet su pultu vienu metu dirba tik vienas vaikas.
+### 1. Programuojame tyliai
+
+Vaikas pastato robotą žemėlapio kampe ir nusprendžia, kur jis žiūri. Į apatinę eilę jis įdeda dvi komandas, į viršutinę eilę ne daugiau kaip tris žetonus. Tarp jų yra bent viena „Funkcija“.
+
+### 2. Statome lažybas
+
+Kiti vaikai padeda žymeklius ant langelių, kuriuose, jų manymu, robotas sustos. Pasufleruokite: sutikai „Funkciją“, perskaityk apatinę eilę.
+
+### 3. Tikriname
+
+Vienas vaikas ranka veda robotą pagal programą. Paskui grąžinkite robotą į kampą ir paleiskite programą. Tada programą sudaro kitas vaikas.
+
+### Pavyzdys
+
+Robotas stovi apatiniame kairiajame kampe ir žiūri aukštyn. Jis atvažiuos į langelį su vėliavėle.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun,cfun&fn=cfor,crig&s=l1144602&r=75-825-0&m=14&run)
+
+<Columns cols={2}>
+  <Frame caption="Programa pulte">
+    <img src="../../images/book-1/function-predict-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Roboto kelias">
+    <img src="../../images/book-1/function-predict-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+---
+
+## Kas toliau
+
+Vaikai užtikrintai veda robotą langeliais? Toliau jų laukia „[Mokymosi vadovas. 2 knyga](/en-lt/book-2/book-2)“: joje robotas flomasteriu piešia figūras ir raides, o vaikai į pultą deda skaičius. Ji skirta 7–9 metų vaikams.
 
 ---
 
@@ -930,7 +1094,7 @@ PrimaSTEM yra įmonė, kuri sukūrė ir gamina to paties pavadinimo prietaisą. 
 
 Mūsų medžiaga atvira. Ji padeda lavinti vaikų ir su jais dirbančių suaugusiųjų kūrybiškumą.
 
-Daugiau apie prietaisą PrimaSTEM rasite dokumentacijos svetainėje 13 kalbų: [https://docs.primastem.com](https://docs.primastem.com)
+Daugiau apie prietaisą PrimaSTEM rasite dokumentacijos svetainėje 14 kalbų: https://docs.primastem.com
 
 ### Kontaktai
 

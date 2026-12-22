@@ -296,11 +296,11 @@ Point out to the children that the robot moves a random number of cells, from 1 
 
 If the second cell of a pair has no number, the robot uses the default values: it moves forward 15 cm and turns 90°. Number tokens change these values.
 
-Example. Add the number **200** to the "**Forward**" command and see how far the robot goes. Add the number **180** to a turn and see what changes.
+Example. Add the number **100** to the "**Forward**" command and see how far the robot goes. Add the number **180** to a turn and see what changes.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Important.** The control board remembers the last number for movement and turn commands. If a command has no new number, it uses the saved one until the control board is switched off. A new number replaces the saved one. The step length set with the Default Step token is kept in memory and stays after a restart. To get 15 cm back, use that token with the number 150. The 90° turn returns by itself after a restart.
 
@@ -318,17 +318,17 @@ Example:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Forward 200": the robot moves 20 cm. "Forward \+100": the robot moves another 30 cm. Total: 50 cm.
+"Forward 100": the robot moves 10 cm. "Forward \+100": the robot moves another 20 cm. Total: 30 cm.
 
 ### Task: a growing spiral
 
-Arithmetic changes the saved number, that is, the variable. Build the program: top row Forward 30 and Function × 20, bottom row Right and Forward +30. Each time the function is called, the side gets 3 cm longer.
+Arithmetic changes the saved number, that is, the variable. Build the program: top row Forward 20 and Function × 18, bottom row Right and Forward +20. Each time the function is called, the side gets 2 cm longer.
 
-Ask the children to predict first: how long will the fifth side be? Then run it and check. Answer: 15 cm (3 + 3 + 3 + 3 + 3).
+Ask the children to predict first: how long will the fifth side be? Then run it and check. Answer: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the control board">
@@ -345,7 +345,7 @@ Arithmetic in a loop gives progressions.
 
 > If the number becomes negative after arithmetic, the robot does the opposite action: it moves backward instead of forward and turns right instead of left.
 
-Available operations: addition (\+), subtraction (−), multiplication (\*), division (/), square root (√), and exponentiation (^).
+Available operations: addition (\+), subtraction (−), multiplication (\*), division (/), square root (√), and exponentiation (^). The kit has no √ and ^ tokens, but you can [write them yourself](/en/nfc).
 
 See pattern examples on the [Drawing examples](/en/mathdrawings) page.
 

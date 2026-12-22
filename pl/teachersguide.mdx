@@ -296,11 +296,11 @@ Prosimy zwrócić uwagę dzieci, że robot przejeżdża losową liczbę pól, od
 
 Jeśli w drugim polu pary nie ma liczby, robot używa wartości domyślnych: jedzie 15 cm naprzód i obraca się o 90°. Te wartości zmieniają żetony liczb.
 
-Przykład. Dodać liczbę **200** do polecenia „**Naprzód**” i zobaczyć, jak daleko pojedzie robot. Dodać liczbę **180** do obrotu i zobaczyć, co się zmieni.
+Przykład. Dodać liczbę **100** do polecenia „**Naprzód**” i zobaczyć, jak daleko pojedzie robot. Dodać liczbę **180** do obrotu i zobaczyć, co się zmieni.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Ważne.** Pilot zapamiętuje ostatnią liczbę dla poleceń ruchu i obrotu. Jeśli polecenie stoi bez nowej liczby, bierze zapamiętaną, aż do wyłączenia pilota. Nowa liczba zastępuje zapamiętaną. Długość kroku ustawioną żetonem „Domyślny krok” pilot pamięta także po ponownym uruchomieniu. Aby wrócić do 15 cm, należy użyć żetonu „Domyślny krok” z liczbą 150. Obrót o 90° wraca sam po ponownym uruchomieniu.
 
@@ -318,17 +318,17 @@ Przykład:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-„Naprzód 200”: robot jedzie 20 cm. „Naprzód \+100”: robot jedzie jeszcze 30 cm. Razem 50 cm.
+„Naprzód 100”: robot jedzie 10 cm. „Naprzód \+100”: robot jedzie jeszcze 20 cm. Razem 30 cm.
 
 ### Zadanie: rosnąca spirala
 
-Działania arytmetyczne zmieniają zapamiętaną liczbę, czyli zmienną. Należy ułożyć program: w górnym rzędzie Naprzód 30 i Funkcja × 20, w dolnym Prawo i Naprzód +30. Przy każdym wywołaniu funkcji bok wydłuża się o 3 cm.
+Działania arytmetyczne zmieniają zapamiętaną liczbę, czyli zmienną. Należy ułożyć program: w górnym rzędzie Naprzód 20 i Funkcja × 18, w dolnym Prawo i Naprzód +20. Przy każdym wywołaniu funkcji bok wydłuża się o 2 cm.
 
-Poprosić dzieci, żeby najpierw przewidziały: jak długi będzie piąty bok? Potem uruchomić program i sprawdzić. Odpowiedź: 15 cm (3 + 3 + 3 + 3 + 3).
+Poprosić dzieci, żeby najpierw przewidziały: jak długi będzie piąty bok? Potem uruchomić program i sprawdzić. Odpowiedź: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
@@ -345,7 +345,7 @@ Arytmetyka w pętli daje progresje.
 
 > Jeśli po działaniu liczba jest ujemna, robot robi odwrotny ruch: jedzie wstecz zamiast naprzód i skręca w prawo zamiast w lewo.
 
-Dostępne są dodawanie (\+), odejmowanie (−), mnożenie (\*), dzielenie (/), pierwiastek kwadratowy (√) i potęgowanie (^).
+Dostępne są dodawanie (\+), odejmowanie (−), mnożenie (\*), dzielenie (/), pierwiastek kwadratowy (√) i potęgowanie (^). W zestawie nie ma żetonów √ i ^, ale można [zrobić je samodzielnie](/pl/nfc).
 
 Przykłady wzorów znajdą Państwo na stronie [Przykłady rysunków](/pl/mathdrawings).
 

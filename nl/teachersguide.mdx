@@ -296,11 +296,11 @@ Wijs kinderen erop dat de robot een willekeurig aantal cellen rijdt, van 1 tot 6
 
 Staat er geen getal in de tweede cel van het paar, dan gebruikt de robot de standaardwaarden: hij rijdt 15 cm vooruit en draait 90°. Getalkaartjes veranderen deze waarden.
 
-Voorbeeld. Voeg het getal **200** toe aan het "**Vooruit**"-commando en kijk hoe ver de robot rijdt. Voeg het getal **180** toe aan een draai en kijk wat er verandert.
+Voorbeeld. Voeg het getal **100** toe aan het "**Vooruit**"-commando en kijk hoe ver de robot rijdt. Voeg het getal **180** toe aan een draai en kijk wat er verandert.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Start in de simulator](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Belangrijk.** De bediening onthoudt het laatste getal voor bewegings- en draaicommando's. Staat een commando zonder nieuw getal, dan neemt het het opgeslagen getal, totdat u de bediening uitzet. Een nieuw getal vervangt het opgeslagen getal. De staplengte die met het kaartje «Standaardstap» is ingesteld, blijft in het geheugen en blijft ook na herstarten. Om 15 cm terug te krijgen, gebruikt u dat kaartje met het getal 150. De draai van 90° komt na herstarten vanzelf terug.
 
@@ -318,17 +318,17 @@ Voorbeeld:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Start in de simulator](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Vooruit 200": de robot rijdt 20 cm. "Vooruit +100": de robot rijdt nog 30 cm. Samen 50 cm.
+"Vooruit 100": de robot rijdt 10 cm. "Vooruit +100": de robot rijdt nog 20 cm. Samen 30 cm.
 
 ### Opdracht: een groeiende spiraal
 
-Rekenen verandert het opgeslagen getal, dus de variabele. Bouw het programma: bovenste rij Vooruit 30 en Functie × 20, onderste rij Rechts en Vooruit +30. Bij elke aanroep van de functie wordt de zijde 3 cm langer.
+Rekenen verandert het opgeslagen getal, dus de variabele. Bouw het programma: bovenste rij Vooruit 20 en Functie × 18, onderste rij Rechts en Vooruit +20. Bij elke aanroep van de functie wordt de zijde 2 cm langer.
 
-Laat de kinderen eerst voorspellen: hoe lang wordt de vijfde zijde? Start dan het programma en controleer. Antwoord: 15 cm (3 + 3 + 3 + 3 + 3).
+Laat de kinderen eerst voorspellen: hoe lang wordt de vijfde zijde? Start dan het programma en controleer. Antwoord: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Start in de simulator](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Start in de simulator](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma op de bediening">
@@ -345,7 +345,7 @@ Rekenkunde in een lus geeft reeksen.
 
 > Wordt het getal na een rekenkundige bewerking negatief, dan doet de robot het omgekeerde: hij rijdt achteruit in plaats van vooruit en draait naar rechts in plaats van naar links.
 
-U kunt optellen (+), aftrekken (−), vermenigvuldigen (*), delen (/), worteltrekken (√) en machtsverheffen (^).
+U kunt optellen (+), aftrekken (−), vermenigvuldigen (*), delen (/), worteltrekken (√) en machtsverheffen (^). De set bevat geen kaartjes √ en ^, maar u kunt ze [zelf maken](/nl/nfc).
 
 Voorbeelden van patronen staan op de pagina [Tekenvoorbeelden](/nl/mathdrawings).
 

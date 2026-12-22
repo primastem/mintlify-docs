@@ -296,11 +296,11 @@ Gör barnen uppmärksamma på att roboten kör ett slumpmässigt antal celler, f
 
 Om det inte finns något tal i den andra cellen i paret använder roboten standardvärdena: den kör 15 cm framåt och svänger 90°. Talbrickor ändrar de här värdena.
 
-Exempel. Lägg till talet **200** till "**Framåt**"-kommandot och se hur långt roboten kör. Lägg till talet **180** till en sväng och se vad som ändras.
+Exempel. Lägg till talet **100** till "**Framåt**"-kommandot och se hur långt roboten kör. Lägg till talet **180** till en sväng och se vad som ändras.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Viktigt.** Kontrollpanelen minns det senaste talet för rörelse- och svängkommandon. Om ett kommando står utan nytt tal använder det det sparade talet tills du stänger av kontrollpanelen. Ett nytt tal ersätter det sparade. Steglängden som anges med «Standardsteg»-brickan ligger kvar i minnet efter en omstart. För att få tillbaka 15 cm använder du den brickan med talet 150. Svängen på 90° kommer tillbaka av sig själv efter en omstart.
 
@@ -318,17 +318,17 @@ Exempel:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Framåt 200": roboten kör 20 cm. "Framåt +100": roboten kör ytterligare 30 cm. Totalt 50 cm.
+"Framåt 100": roboten kör 10 cm. "Framåt +100": roboten kör ytterligare 20 cm. Totalt 30 cm.
 
 ### Uppgift: en växande spiral
 
-Räkning ändrar det sparade talet, alltså variabeln. Bygg programmet: övre raden Framåt 30 och Funktion × 20, nedre raden Höger och Framåt +30. Varje gång funktionen anropas blir sidan 3 cm längre.
+Räkning ändrar det sparade talet, alltså variabeln. Bygg programmet: övre raden Framåt 20 och Funktion × 18, nedre raden Höger och Framåt +20. Varje gång funktionen anropas blir sidan 2 cm längre.
 
-Låt barnen först gissa: hur lång blir den femte sidan? Kör sedan programmet och kontrollera. Svar: 15 cm (3 + 3 + 3 + 3 + 3).
+Låt barnen först gissa: hur lång blir den femte sidan? Kör sedan programmet och kontrollera. Svar: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
@@ -345,7 +345,7 @@ Aritmetik i en loop ger talföljder.
 
 > Om talet blir negativt efter en aritmetisk operation gör roboten det motsatta: den kör bakåt i stället för framåt och svänger åt höger i stället för åt vänster.
 
-Du kan använda addition (+), subtraktion (−), multiplikation (*), division (/), kvadratrot (√) och exponentiering (^).
+Du kan använda addition (+), subtraktion (−), multiplikation (*), division (/), kvadratrot (√) och exponentiering (^). Satsen har inga brickor för √ och ^, men du kan [göra dem själv](/sv/nfc).
 
 Mönsterexempel finns på sidan [Ritexempel](/sv/mathdrawings).
 

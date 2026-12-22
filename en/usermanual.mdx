@@ -84,6 +84,8 @@ They change the values of movement commands:
 - Power (^)
 - Factorial (!)
 
+The kit has no √, ^ and ! tokens, but you can [write them yourself](/en/nfc).
+
 Arithmetic works within the range from −5000 to 5000. In these cases the cell blinks red and the number stays the same:
 - the answer is above 5000 or below −5000;
 - division by 0;
@@ -153,9 +155,9 @@ By default:
 ### Important functions
 
 - **Stop** the program: press **▶ Start** again while the robot moves.
-- The control board remembers the last **set value** (distance or angle) for each movement command until you switch it off. For example, if "Forward" got 200, all following "Forward" commands also move 200 mm.
+- The control board remembers the last **set value** (distance or angle) for each movement command until you switch it off. For example, if "Forward" got 100, all following "Forward" commands also move 100 mm.
 - Values after arithmetic are also saved.
-- The service token "Default Step" changes the **default step**. It changes the step for "Forward" and "Backward". For example, for 12.5 cm, place it with the number 125. The value is saved after power-off. Numbers from 1 to 999 work. Without a number, the token returns the step to 150 mm. With arithmetic or zero, the cell blinks red and the step stays the same.
+- The service token "Default Step" changes the **default step**. It changes the step for "Forward" and "Backward". For example, for 12 cm, place it with the number 120. The value is saved after power-off. Numbers from 1 to 999 work. Without a number, the token returns the step to 150 mm. With arithmetic or zero, the cell blinks red and the step stays the same.
 - The control board and robot **switch off by themselves** if nothing happens for 15 minutes.
 - While the robot waits for a command, it blinks its eyes. This shows that it is on and ready.
 - **Short press the robot button**, and the robot reads the token under itself and says what it is.

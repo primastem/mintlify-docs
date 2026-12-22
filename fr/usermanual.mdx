@@ -84,6 +84,8 @@ Ils modifient les valeurs des commandes de déplacement :
 - Puissance (^)
 - Factorielle (!)
 
+Le kit ne contient pas de jetons √, ^ et !, mais vous pouvez [les créer vous-même](/fr/nfc).
+
 L'arithmétique calcule entre −5000 et 5000. Dans ces cas, la cellule clignote en rouge et le nombre ne change pas :
 - le résultat dépasse 5000 ou descend sous −5000 ;
 - division par 0 ;
@@ -152,9 +154,9 @@ Par défaut :
 ### Fonctions importantes
 
 - **Arrêter** le programme : appuyez à nouveau sur **▶ Démarrer** pendant le déplacement.
-- Le tableau de contrôle mémorise la dernière **valeur définie** (distance ou angle) pour chaque commande de déplacement, jusqu'à l'extinction. Par exemple, si « Avancer » a reçu 200, toutes les commandes « Avancer » suivantes parcourent aussi 200 mm.
+- Le tableau de contrôle mémorise la dernière **valeur définie** (distance ou angle) pour chaque commande de déplacement, jusqu'à l'extinction. Par exemple, si « Avancer » a reçu 100, toutes les commandes « Avancer » suivantes parcourent aussi 100 mm.
 - Les valeurs après une opération arithmétique sont également conservées.
-- Le jeton de service « Pas par défaut » modifie le **pas par défaut**. Il change le pas pour « Avancer » et « Reculer ». Par exemple, pour 12,5 cm, placez-le avec le nombre 125. La valeur est conservée après l'extinction. Les nombres de 1 à 999 sont acceptés. Sans nombre, le jeton ramène le pas à 150 mm. Avec une opération arithmétique ou zéro, la cellule clignote en rouge et le pas ne change pas.
+- Le jeton de service « Pas par défaut » modifie le **pas par défaut**. Il change le pas pour « Avancer » et « Reculer ». Par exemple, pour 12 cm, placez-le avec le nombre 120. La valeur est conservée après l'extinction. Les nombres de 1 à 999 sont acceptés. Sans nombre, le jeton ramène le pas à 150 mm. Avec une opération arithmétique ou zéro, la cellule clignote en rouge et le pas ne change pas.
 - Le tableau de contrôle et le robot **s'éteignent tout seuls** si rien ne se passe pendant 15 minutes.
 - Tant que le robot attend une commande, il cligne des yeux. On voit ainsi qu'il est allumé et prêt.
 - **Appuyez brièvement sur le bouton du robot**, et le robot lit le jeton placé sous lui et l'énonce.

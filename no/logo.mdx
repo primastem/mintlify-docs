@@ -15,16 +15,16 @@ Denne siden er for lærere som kjenner LOGO eller Scratch, og for alle som vil f
 |---|---|---|
 | Rekkefølge | Brikkene kjøres fra venstre mot høyre langs den øverste raden. LED-en til paret som kjøres, blinker og slukner deretter | én kommando etter den andre |
 | Kommando | Fremover, Bakover, Venstre, Høyre, Pause, Tilfeldig bevegelse | `forward`, `back`, `left`, `right`, `wait` |
-| Parameter | En brikke med et tall i samme par: Fremover og 200 | `forward 200` |
+| Parameter | En brikke med et tall i samme par: Fremover og 100 | `forward 100` |
 | Standardverdi | Fremover uten tall kjører 150 mm, Venstre og Høyre uten tall svinger 90° | |
 | Løkke | En gjentakelsesbrikke i paret: Fremover og Gjenta 4 | `repeat 4 [forward 150]` |
 | Prosedyre | Den nederste raden (5 par) er Funksjon. Den kalles av «Funksjon»-brikken | `to shape ... end`, deretter `shape` |
 | Prosedyre i en løkke | «Funksjon»-brikken og en gjentakelsesbrikke i samme par: Funksjon og Gjenta 5 | `repeat 5 [shape]` |
 | Gi en verdi til prosedyren | Fremover 100 kjører 100 mm og husker 100. Kaller du deretter en Funksjon der det står Fremover uten tall, kjører den også 100. Endre Fremover før neste kall, så tegner den samme Funksjonen en figur i en annen størrelse | ligner på `shape 100`, `shape 50` |
 | Rekursjon | «Funksjon»-brikken inne i den nederste raden: funksjonen kaller seg selv til du trykker ▶ Start igjen | en prosedyre som kaller seg selv |
-| Variabler | Hver kommando husker sin siste verdi: Fremover, Bakover, Venstre, Høyre og Pause er fem uavhengige variabler. Fremover uten tall kjører like langt som forrige Fremover | `make "step 200`, deretter `forward :step` |
-| Regning med en variabel | Fremover og «+30»: kontrollpanelet legger 30 til den lagrede verdien, og roboten kjører | `make "step :step + 30 forward :step` |
-| Operasjoner | + − × ÷ √ ^ på den lagrede verdien, fra −5000 til 5000, hele tall | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
+| Variabler | Hver kommando husker sin siste verdi: Fremover, Bakover, Venstre, Høyre og Pause er fem uavhengige variabler. Fremover uten tall kjører like langt som forrige Fremover | `make "step 100`, deretter `forward :step` |
+| Regning med en variabel | Fremover og «+20»: kontrollpanelet legger 20 til den lagrede verdien, og roboten kjører | `make "step :step + 20 forward :step` |
+| Operasjoner | + − × ÷ √ ^ på den lagrede verdien, fra −5000 til 5000, hele tall. Settet har ingen brikker for √ og ^, men du kan [lage dem selv](/no/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
 | Negative verdier | Et negativt resultat snur bevegelsen: Fremover −50 kjører 50 mm bakover, Venstre −30 svinger 30° til høyre | `forward -50` |
 | Tilfeldighet | Gjentakelsesbrikken med terning (fra 1 til 6 ganger) og «Tilfeldig bevegelse»-brikken | `random 6` |
 | Penn | Tusjen midt i roboten | `pendown` |
@@ -40,13 +40,13 @@ Hvert eksempel har en lenke. Den åpner [simulatoren](https://simulator.primaste
 
 ### Kvadrat
 
-Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 300, Høyre.
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
 
 ```
-repeat 4 [forward 300 right 90]
+repeat 4 [forward 100 right 90]
 ```
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n300,crig&s=l1047602&r=300-600-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -61,13 +61,13 @@ For barn på 4–6 år kan du sløyfe tallene: Fremover og Høyre uten tall tegn
 
 ### Likesidet trekant
 
-Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 400, Høyre 120.
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 150, Høyre 120.
 
 ```
-repeat 3 [forward 400 right 120]
+repeat 3 [forward 150 right 120]
 ```
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n400,crig.n120&s=l1047602&r=250-623-30&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=225-365-30&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -82,13 +82,13 @@ Hvorfor 120 og ikke 60? Roboten svinger med den ytre vinkelen. Tre svinger til s
 
 ### Femtakket stjerne
 
-Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 400, Høyre 144.
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 150, Høyre 144.
 
 ```
-repeat 5 [forward 400 right 144]
+repeat 5 [forward 150 right 144]
 ```
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n400,crig.n144&s=l1047602&r=250-405-90&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -103,13 +103,13 @@ repeat 5 [forward 400 right 144]
 
 ### Sirkel
 
-Kontrollpanel: øverste rad Funksjon × 36. Nederste rad: Fremover 25, Høyre 10.
+Kontrollpanel: øverste rad Funksjon × 36. Nederste rad: Fremover 20, Høyre 10.
 
 ```
-repeat 36 [forward 25 right 10]
+repeat 36 [forward 20 right 10]
 ```
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n025,crig.n010&s=l1047602&r=438-307-90&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n020,crig.n010&s=l1047402&r=290-186-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -124,19 +124,19 @@ Her blir sirkelen en mangekant med mange korte sider: 36 × 10° = 360°.
 
 ### Kvadratisk spiral (variabel og regning)
 
-Kontrollpanel: øverste rad Fremover 30, Funksjon × 20. Nederste rad: Høyre, Fremover +30.
+Kontrollpanel: øverste rad Fremover 20, Funksjon × 18. Nederste rad: Høyre, Fremover +20.
 
 ```
-make "side 30
+make "side 20
 forward :side
-repeat 20 [
+repeat 18 [
   right 90
-  make "side :side + 30
+  make "side :side + 20
   forward :side
 ]
 ```
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -147,18 +147,18 @@ repeat 20 [
   </Frame>
 </Columns>
 
-Fremover 30 setter den lagrede verdien. Hver gang funksjonen kjøres, gjør «+30» siden 30 mm lengre: 60, 90, 120 og så videre. Den første Fremover 30 nullstiller verdien, så trykker du ▶ Start igjen, får du samme spiral.
+Fremover 20 setter den lagrede verdien. Hver gang funksjonen kjøres, gjør «+20» siden 20 mm lengre: 40, 60, 80 og så videre. Den første Fremover 20 nullstiller verdien, så trykker du ▶ Start igjen, får du samme spiral.
 
 ### Sekskant (vinkel ved deling)
 
-Kontrollpanel: øverste rad Høyre 360, Høyre ÷6, Funksjon × 6. Nederste rad: Fremover 200, Høyre.
+Kontrollpanel: øverste rad Høyre 360, Høyre ÷2, Høyre ÷3, Funksjon × 6. Nederste rad: Fremover 100, Høyre.
 
 ```
-make "angle 360 / 6
-repeat 6 [forward 200 right :angle]
+make "angle 360 / 2 / 3
+repeat 6 [forward 100 right :angle]
 ```
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n360,crig.d006,cfun.r006&fn=cfor.n200,crig&s=l1047602&r=350-232-39&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=crig.n360,crig.d002,crig.d003,cfun.r006&fn=cfor.n100,crig&s=l1047402&r=350-387-30&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -169,7 +169,7 @@ repeat 6 [forward 200 right :angle]
   </Frame>
 </Columns>
 
-Høyre 360 gjør en hel omdreining og husker 360. Høyre ÷6 deler den lagrede verdien og svinger 60°. I funksjonen bruker Høyre uten tall 60° igjen. De to svingene i starten endrer bare hvilken vei roboten ser før den tegner. Figuren er fortsatt en sekskant.
+Høyre 360 gjør en hel omdreining og husker 360. Høyre ÷2 deler den lagrede verdien og får 180. Høyre ÷3 deler en gang til og får 60. I funksjonen bruker Høyre uten tall 60° igjen. De tre svingene i starten endrer bare hvilken vei roboten ser før den tegner. Figuren er fortsatt en sekskant.
 
 Kontrollpanelet deler og runder av til nærmeste hele tall. Skal figuren lukke seg, må du dele 360 på et tall som går opp: 3, 4, 5, 6, 8, 9, 10, 12. For eksempel gir 360 ÷ 7 = 51,4 vinkelen 51°, og sjukanten mangler 3° på å lukke seg.
 

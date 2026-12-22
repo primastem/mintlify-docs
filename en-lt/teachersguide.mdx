@@ -296,11 +296,11 @@ Atkreipkite vaikų dėmesį, kad robotas nuvažiuoja atsitiktinį langelių skai
 
 Jei antrame poros lizde nėra skaičiaus, robotas naudoja numatytąsias reikšmes: važiuoja 15 cm pirmyn ir pasisuka 90°. Šias reikšmes keičia skaičių žetonai.
 
-Pavyzdys. Pridėkite skaičių **200** prie komandos „**Pirmyn**“ ir pažiūrėkite, kaip toli robotas nuvažiuos. Pridėkite skaičių **180** prie posūkio ir pažiūrėkite, kas pasikeis.
+Pavyzdys. Pridėkite skaičių **100** prie komandos „**Pirmyn**“ ir pažiūrėkite, kaip toli robotas nuvažiuos. Pridėkite skaičių **180** prie posūkio ir pažiūrėkite, kas pasikeis.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Svarbu.** Valdymo pultas įsimena paskutinį judėjimo ir posūkio komandų skaičių. Jei komanda stovi be naujo skaičiaus, ji naudoja išsaugotą skaičių, kol valdymo pultas išjungiamas. Naujas skaičius pakeičia išsaugotą. Žingsnio ilgį, nustatytą žetonu „Numatytasis žingsnis“, valdymo pultas įsimena ir po paleidimo iš naujo. Norėdami grąžinti 15 cm, panaudokite žetoną „Numatytasis žingsnis“ su skaičiumi 150. 90° posūkis po paleidimo iš naujo grįžta savaime.
 
@@ -318,17 +318,17 @@ Pavyzdys:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-„Pirmyn 200“: robotas nuvažiuoja 20 cm. „Pirmyn \+100“: robotas nuvažiuoja dar 30 cm. Iš viso 50 cm.
+„Pirmyn 100“: robotas nuvažiuoja 10 cm. „Pirmyn \+100“: robotas nuvažiuoja dar 20 cm. Iš viso 30 cm.
 
 ### Užduotis: auganti spiralė
 
-Aritmetika keičia išsaugotą skaičių, tai yra kintamąjį. Sudėliokite programą: viršutinėje eilėje Pirmyn 30 ir Funkcija × 20, apatinėje Dešinėn ir Pirmyn +30. Kiekvieną kartą iškvietus funkciją kraštinė pailgėja 3 cm.
+Aritmetika keičia išsaugotą skaičių, tai yra kintamąjį. Sudėliokite programą: viršutinėje eilėje Pirmyn 20 ir Funkcija × 18, apatinėje Dešinėn ir Pirmyn +20. Kiekvieną kartą iškvietus funkciją kraštinė pailgėja 2 cm.
 
-Pirmiausia paprašykite vaikų nuspėti: kokio ilgio bus penktoji kraštinė? Tada paleiskite ir patikrinkite. Atsakymas: 15 cm (3 + 3 + 3 + 3 + 3).
+Pirmiausia paprašykite vaikų nuspėti: kokio ilgio bus penktoji kraštinė? Tada paleiskite ir patikrinkite. Atsakymas: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa valdymo pulte">
@@ -345,7 +345,7 @@ Aritmetika cikle duoda progresijas.
 
 > Jei po aritmetinio veiksmo skaičius tampa neigiamas, robotas atlieka priešingą veiksmą: važiuoja atgal vietoj pirmyn ir sukasi dešinėn vietoj kairėn.
 
-Galimi veiksmai yra sudėtis (\+), atimtis (−), daugyba (\*), dalyba (/), kvadratinė šaknis (√) ir kėlimas laipsniu (^).
+Galimi veiksmai yra sudėtis (\+), atimtis (−), daugyba (\*), dalyba (/), kvadratinė šaknis (√) ir kėlimas laipsniu (^). Rinkinyje nėra žetonų √ ir ^, bet galite [pasigaminti juos patys](/en-lt/nfc).
 
 Raštų pavyzdžių rasite puslapyje [Piešinių pavyzdžiai](/en-lt/mathdrawings).
 

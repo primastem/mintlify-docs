@@ -84,6 +84,8 @@ Sie ändern die Werte von Bewegungsbefehlen:
 - Potenz (^)
 - Fakultät (!)
 
+Tokens für √, ^ und ! sind nicht im Set, Sie können sie [selbst beschreiben](/de/nfc).
+
 Die Arithmetik rechnet im Bereich von −5000 bis 5000. In diesen Fällen blinkt die Zelle rot, und die Zahl bleibt unverändert:
 - das Ergebnis ist größer als 5000 oder kleiner als −5000;
 - Division durch 0;
@@ -152,9 +154,9 @@ Standardmäßig:
 ### Wichtige Funktionen
 
 - **Stoppen** Sie das Programm, indem Sie während der Fahrt erneut **▶ Start** drücken.
-- Das Steuerboard merkt sich für jeden Bewegungsbefehl den letzten **eingestellten Wert** (Distanz oder Winkel), bis Sie es ausschalten. Ein Beispiel: Hat „Vorwärts“ den Wert 200 bekommen, fahren auch alle folgenden „Vorwärts“-Befehle 200 mm.
+- Das Steuerboard merkt sich für jeden Bewegungsbefehl den letzten **eingestellten Wert** (Distanz oder Winkel), bis Sie es ausschalten. Ein Beispiel: Hat „Vorwärts“ den Wert 100 bekommen, fahren auch alle folgenden „Vorwärts“-Befehle 100 mm.
 - Werte nach arithmetischen Operationen bleiben ebenfalls gespeichert.
-- Den **Standardschritt** ändert der Service-Token „Standardschritt“. Er ändert den Schritt für „Vorwärts“ und „Rückwärts“. Für 12,5 cm legen Sie ihn zum Beispiel mit der Zahl 125 ein. Der Wert bleibt nach dem Ausschalten erhalten. Erlaubt sind Zahlen von 1 bis 999. Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. Mit Arithmetik oder Null blinkt die Zelle rot, und der Schritt bleibt unverändert.
+- Den **Standardschritt** ändert der Service-Token „Standardschritt“. Er ändert den Schritt für „Vorwärts“ und „Rückwärts“. Für 12 cm legen Sie ihn zum Beispiel mit der Zahl 120 ein. Der Wert bleibt nach dem Ausschalten erhalten. Erlaubt sind Zahlen von 1 bis 999. Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. Mit Arithmetik oder Null blinkt die Zelle rot, und der Schritt bleibt unverändert.
 - Steuerboard und Roboter **schalten sich von selbst ab**, wenn 15 Minuten lang nichts passiert.
 - Solange der Roboter auf einen Befehl wartet, blinzelt er mit den Augen. So sieht man, dass er eingeschaltet und bereit ist.
 - **Drücken Sie kurz die Robotertaste**, und der Roboter liest den Token unter sich und sagt ihn an.

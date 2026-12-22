@@ -296,11 +296,11 @@ Gjør barna oppmerksomme på at roboten kjører et tilfeldig antall celler, fra 
 
 Hvis det ikke er noe tall i den andre cellen i paret, bruker roboten standardverdiene: den kjører 15 cm fremover og svinger 90°. Tallbrikker endrer disse verdiene.
 
-Eksempel. Legg tallet **200** til "**Fremover**"-kommandoen og se hvor langt roboten kjører. Legg tallet **180** til en sving og se hva som endrer seg.
+Eksempel. Legg tallet **100** til "**Fremover**"-kommandoen og se hvor langt roboten kjører. Legg tallet **180** til en sving og se hva som endrer seg.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Viktig.** Kontrollpanelet husker det siste tallet for bevegelses- og svingkommandoer. Hvis en kommando står uten nytt tall, bruker den det lagrede tallet til du slår av kontrollpanelet. Et nytt tall erstatter det lagrede. Steglengden som er satt med «Standardsteg»-brikken, ligger i minnet og blir stående etter omstart. For å få 15 cm tilbake bruker du den brikken med tallet 150. Svingen på 90° kommer tilbake av seg selv etter omstart.
 
@@ -318,17 +318,17 @@ Eksempel:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Fremover 200": roboten kjører 20 cm. "Fremover +100": roboten kjører 30 cm til. Til sammen 50 cm.
+"Fremover 100": roboten kjører 10 cm. "Fremover +100": roboten kjører 20 cm til. Til sammen 30 cm.
 
 ### Oppgave: en voksende spiral
 
-Regning endrer det lagrede tallet, altså variabelen. Bygg programmet: øverste rad Fremover 30 og Funksjon × 20, nederste rad Høyre og Fremover +30. Hver gang funksjonen kalles, blir siden 3 cm lengre.
+Regning endrer det lagrede tallet, altså variabelen. Bygg programmet: øverste rad Fremover 20 og Funksjon × 18, nederste rad Høyre og Fremover +20. Hver gang funksjonen kalles, blir siden 2 cm lengre.
 
-La barna først gjette: hvor lang blir den femte siden? Kjør så programmet og sjekk. Svar: 15 cm (3 + 3 + 3 + 3 + 3).
+La barna først gjette: hvor lang blir den femte siden? Kjør så programmet og sjekk. Svar: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -345,7 +345,7 @@ Aritmetikk i en løkke gir tallrekker.
 
 > Hvis tallet blir negativt etter en aritmetisk operasjon, gjør roboten det motsatte: den kjører bakover i stedet for fremover og svinger til høyre i stedet for til venstre.
 
-Du kan bruke addisjon (+), subtraksjon (−), multiplikasjon (*), divisjon (/), kvadratrot (√) og eksponentiering (^).
+Du kan bruke addisjon (+), subtraksjon (−), multiplikasjon (*), divisjon (/), kvadratrot (√) og eksponentiering (^). Settet har ingen brikker for √ og ^, men du kan [lage dem selv](/no/nfc).
 
 Du finner mønstereksempler på siden [Tegneeksempler](/no/mathdrawings).
 

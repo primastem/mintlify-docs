@@ -15,16 +15,16 @@ Ova stranica je za učitelje koji poznaju LOGO ili Scratch i za sve koji žele r
 |---|---|---|
 | Slijed | Žetoni se izvode slijeva udesno u gornjem redu. Indikator para koji se izvodi treperi, a zatim se gasi | naredbe jedna za drugom |
 | Naredba | Naprijed, Natrag, Lijevo, Desno, Pauza, Nasumično kretanje | `forward`, `back`, `left`, `right`, `wait` |
-| Parametar | Žeton s brojem u istom paru: Naprijed i 200 | `forward 200` |
+| Parametar | Žeton s brojem u istom paru: Naprijed i 100 | `forward 100` |
 | Zadana vrijednost | Naprijed bez broja prijeđe 150 mm, Lijevo i Desno bez broja zaokreću za 90° | |
 | Petlja | Žeton ponavljanja u paru: Naprijed i Ponovi 4 | `repeat 4 [forward 150]` |
 | Procedura | Donji red (5 parova) je Funkcija. Poziva je žeton „Funkcija“ | `to shape ... end`, zatim `shape` |
 | Procedura u petlji | Žeton „Funkcija“ i žeton ponavljanja u istom paru: Funkcija i Ponovi 5 | `repeat 5 [shape]` |
 | Prosljeđivanje vrijednosti proceduri | Naprijed 100 prijeđe 100 mm i zapamti 100. Ako odmah zatim pozovete Funkciju u kojoj stoji Naprijed bez broja, i ona prijeđe 100. Promijenite Naprijed prije sljedećeg poziva i ista Funkcija nacrta lik druge veličine | slično kao `shape 100`, `shape 50` |
 | Rekurzija | Žeton „Funkcija“ unutar donjeg reda: funkcija poziva samu sebe dok ponovno ne pritisnete ▶ Start | procedura poziva samu sebe |
-| Varijable | Svaka naredba pamti svoju zadnju vrijednost: Naprijed, Natrag, Lijevo, Desno i Pauza pet su neovisnih varijabli. Naprijed bez broja prijeđe isto koliko i prethodni Naprijed | `make "step 200`, zatim `forward :step` |
-| Aritmetika nad varijablom | Naprijed i „+30“: ploča dodaje 30 spremljenoj vrijednosti, a robot kreće | `make "step :step + 30 forward :step` |
-| Operacije | + − × ÷ √ ^ nad spremljenom vrijednošću, od −5000 do 5000, cijeli brojevi | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
+| Varijable | Svaka naredba pamti svoju zadnju vrijednost: Naprijed, Natrag, Lijevo, Desno i Pauza pet su neovisnih varijabli. Naprijed bez broja prijeđe isto koliko i prethodni Naprijed | `make "step 100`, zatim `forward :step` |
+| Aritmetika nad varijablom | Naprijed i „+20“: ploča dodaje 20 spremljenoj vrijednosti, a robot kreće | `make "step :step + 20 forward :step` |
+| Operacije | + − × ÷ √ ^ nad spremljenom vrijednošću, od −5000 do 5000, cijeli brojevi. U kompletu nema žetona √ i ^, ali ih možete [sami izraditi](/en-hr/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
 | Negativne vrijednosti | Negativan rezultat obrće kretanje: Naprijed −50 ide 50 mm unatrag, Lijevo −30 zaokreće udesno za 30° | `forward -50` |
 | Nasumičnost | Žeton ponavljanja s kockicom (od 1 do 6 puta) i žeton „Nasumično kretanje“ | `random 6` |
 | Olovka | Flomaster u sredini robota | `pendown` |
@@ -40,13 +40,13 @@ Svaki primjer ima poveznicu. Ona otvara [simulator](https://simulator.primastem.
 
 ### Kvadrat
 
-Ploča: gornji red Funkcija × 4. Donji red: Naprijed 300, Desno.
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Desno.
 
 ```
-repeat 4 [forward 300 right 90]
+repeat 4 [forward 100 right 90]
 ```
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n300,crig&s=l1047602&r=300-600-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -61,13 +61,13 @@ Za djecu od 4 do 6 godina brojevi nisu potrebni: Naprijed i Desno bez brojeva na
 
 ### Jednakostranični trokut
 
-Ploča: gornji red Funkcija × 3. Donji red: Naprijed 400, Desno 120.
+Ploča: gornji red Funkcija × 3. Donji red: Naprijed 150, Desno 120.
 
 ```
-repeat 3 [forward 400 right 120]
+repeat 3 [forward 150 right 120]
 ```
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n400,crig.n120&s=l1047602&r=250-623-30&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=225-365-30&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -82,13 +82,13 @@ Zašto 120, a ne 60? Robot se zaokreće za vanjski kut. Tri zaokreta zajedno mor
 
 ### Zvijezda s pet krakova
 
-Ploča: gornji red Funkcija × 5. Donji red: Naprijed 400, Desno 144.
+Ploča: gornji red Funkcija × 5. Donji red: Naprijed 150, Desno 144.
 
 ```
-repeat 5 [forward 400 right 144]
+repeat 5 [forward 150 right 144]
 ```
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n400,crig.n144&s=l1047602&r=250-405-90&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -103,13 +103,13 @@ repeat 5 [forward 400 right 144]
 
 ### Krug
 
-Ploča: gornji red Funkcija × 36. Donji red: Naprijed 25, Desno 10.
+Ploča: gornji red Funkcija × 36. Donji red: Naprijed 20, Desno 10.
 
 ```
-repeat 36 [forward 25 right 10]
+repeat 36 [forward 20 right 10]
 ```
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n025,crig.n010&s=l1047602&r=438-307-90&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n020,crig.n010&s=l1047402&r=290-186-90&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -124,19 +124,19 @@ Krug ovdje nastaje kao mnogokut s mnogo kratkih stranica: 36 × 10° = 360°.
 
 ### Kvadratna spirala (varijabla i aritmetika)
 
-Ploča: gornji red Naprijed 30, Funkcija × 20. Donji red: Desno, Naprijed +30.
+Ploča: gornji red Naprijed 20, Funkcija × 18. Donji red: Desno, Naprijed +20.
 
 ```
-make "side 30
+make "side 20
 forward :side
-repeat 20 [
+repeat 18 [
   right 90
-  make "side :side + 30
+  make "side :side + 20
   forward :side
 ]
 ```
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -147,18 +147,18 @@ repeat 20 [
   </Frame>
 </Columns>
 
-Naprijed 30 postavlja spremljenu vrijednost. Pri svakom pokretanju funkcije „+30“ produlji stranicu za 30 mm: 60, 90, 120 i tako dalje. Prvi Naprijed 30 vraća vrijednost na početnu, pa ako ponovno pritisnete ▶ Start, dobit ćete istu spiralu.
+Naprijed 20 postavlja spremljenu vrijednost. Pri svakom pokretanju funkcije „+20“ produlji stranicu za 20 mm: 40, 60, 80 i tako dalje. Prvi Naprijed 20 vraća vrijednost na početnu, pa ako ponovno pritisnete ▶ Start, dobit ćete istu spiralu.
 
 ### Šesterokut (kut dijeljenjem)
 
-Ploča: gornji red Desno 360, Desno ÷6, Funkcija × 6. Donji red: Naprijed 200, Desno.
+Ploča: gornji red Desno 360, Desno ÷2, Desno ÷3, Funkcija × 6. Donji red: Naprijed 100, Desno.
 
 ```
-make "angle 360 / 6
-repeat 6 [forward 200 right :angle]
+make "angle 360 / 2 / 3
+repeat 6 [forward 100 right :angle]
 ```
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=crig.n360,crig.d006,cfun.r006&fn=cfor.n200,crig&s=l1047602&r=350-232-39&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=crig.n360,crig.d002,crig.d003,cfun.r006&fn=cfor.n100,crig&s=l1047402&r=350-387-30&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -169,7 +169,7 @@ repeat 6 [forward 200 right :angle]
   </Frame>
 </Columns>
 
-Desno 360 napravi puni okret i zapamti 360. Desno ÷6 podijeli spremljenu vrijednost i zaokrene za 60°. U funkciji Desno bez broja opet uzima 60°. Dva zaokreta na početku mijenjaju samo smjer u kojem robot gleda prije crtanja. Lik ostaje šesterokut.
+Desno 360 napravi puni okret i zapamti 360. Desno ÷2 podijeli spremljenu vrijednost i dobije 180. Desno ÷3 podijeli još jednom i dobije 60. U funkciji Desno bez broja opet uzima 60°. Tri zaokreta na početku mijenjaju samo smjer u kojem robot gleda prije crtanja. Lik ostaje šesterokut.
 
 Ploča dijeli i zaokružuje na najbliži cijeli broj. Da bi se lik zatvorio, dijelite 360 brojem kojim je djeljiv bez ostatka: 3, 4, 5, 6, 8, 9, 10, 12. Na primjer, 360 ÷ 7 = 51,4 daje 51° i sedmerokut se neće zatvoriti za 3°.
 

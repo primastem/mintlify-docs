@@ -15,16 +15,16 @@ Cette page s'adresse aux enseignants qui connaissent LOGO ou Scratch, et à tous
 |---|---|---|
 | Séquence | Les jetons s'exécutent de gauche à droite sur la rangée supérieure. La LED de la paire en cours clignote, puis s'éteint | une commande après l'autre |
 | Commande | Avancer, Reculer, Gauche, Droite, Pause, Mouvement aléatoire | `forward`, `back`, `left`, `right`, `wait` |
-| Paramètre | Un jeton nombre dans la même paire : Avancer et 200 | `forward 200` |
+| Paramètre | Un jeton nombre dans la même paire : Avancer et 100 | `forward 100` |
 | Valeur par défaut | Avancer sans nombre avance de 150 mm, Gauche et Droite sans nombre tournent de 90° | |
 | Boucle | Un jeton de répétition dans la paire : Avancer et Répéter 4 | `repeat 4 [forward 150]` |
 | Procédure | La rangée inférieure (5 paires) est la Fonction. Le jeton « Fonction » l'appelle | `to shape ... end`, puis `shape` |
 | Procédure dans une boucle | Le jeton « Fonction » et un jeton de répétition dans la même paire : Fonction et Répéter 5 | `repeat 5 [shape]` |
 | Passer une valeur à une procédure | Avancer 100 avance de 100 mm et mémorise 100. Si vous appelez ensuite une Fonction qui contient Avancer sans nombre, elle avance aussi de 100. Changez Avancer avant l'appel suivant, et la même Fonction dessine la figure à une autre taille | proche de `shape 100`, `shape 50` |
 | Récursivité | Un jeton « Fonction » dans la rangée inférieure : la fonction s'appelle elle-même jusqu'à ce que vous appuyiez de nouveau sur ▶ Démarrer | une procédure qui s'appelle elle-même |
-| Variables | Chaque commande retient sa dernière valeur : Avancer, Reculer, Gauche, Droite et Pause sont cinq variables indépendantes. Avancer sans nombre avance autant que le dernier Avancer | `make "step 200`, puis `forward :step` |
-| Arithmétique sur une variable | Avancer et « +30 » : le tableau de contrôle ajoute 30 à la valeur mémorisée, et le robot avance | `make "step :step + 30 forward :step` |
-| Opérations | + − × ÷ √ ^ sur la valeur mémorisée, de −5000 à 5000, nombres entiers | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
+| Variables | Chaque commande retient sa dernière valeur : Avancer, Reculer, Gauche, Droite et Pause sont cinq variables indépendantes. Avancer sans nombre avance autant que le dernier Avancer | `make "step 100`, puis `forward :step` |
+| Arithmétique sur une variable | Avancer et « +20 » : le tableau de contrôle ajoute 20 à la valeur mémorisée, et le robot avance | `make "step :step + 20 forward :step` |
+| Opérations | + − × ÷ √ ^ sur la valeur mémorisée, de −5000 à 5000, nombres entiers. Le kit ne contient pas de jetons √ et ^, mais vous pouvez [les créer vous-même](/fr/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
 | Valeurs négatives | Un résultat négatif inverse le mouvement : Avancer −50 recule de 50 mm, Gauche −30 tourne de 30° à droite | `forward -50` |
 | Hasard | Le jeton de répétition avec le dé (de 1 à 6 fois) et le jeton « Mouvement aléatoire » | `random 6` |
 | Crayon | Un feutre au centre du robot | `pendown` |
@@ -40,13 +40,13 @@ Chaque exemple a un lien. Il ouvre le [simulateur](https://simulator.primastem.c
 
 ### Carré
 
-Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 300, Droite.
+Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Droite.
 
 ```
-repeat 4 [forward 300 right 90]
+repeat 4 [forward 100 right 90]
 ```
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n300,crig&s=l1047602&r=300-600-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -61,13 +61,13 @@ Pour les enfants de 4 à 6 ans, on peut se passer des nombres : Avancer et Droit
 
 ### Triangle équilatéral
 
-Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 400, Droite 120.
+Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 150, Droite 120.
 
 ```
-repeat 3 [forward 400 right 120]
+repeat 3 [forward 150 right 120]
 ```
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n400,crig.n120&s=l1047602&r=250-623-30&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=225-365-30&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -82,13 +82,13 @@ Pourquoi 120 et pas 60 ? Le robot tourne de l'angle extérieur. Les trois rotati
 
 ### Étoile à cinq branches
 
-Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 400, Droite 144.
+Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 150, Droite 144.
 
 ```
-repeat 5 [forward 400 right 144]
+repeat 5 [forward 150 right 144]
 ```
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n400,crig.n144&s=l1047602&r=250-405-90&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -103,13 +103,13 @@ repeat 5 [forward 400 right 144]
 
 ### Cercle
 
-Tableau de contrôle : rangée supérieure Fonction × 36. Rangée inférieure : Avancer 25, Droite 10.
+Tableau de contrôle : rangée supérieure Fonction × 36. Rangée inférieure : Avancer 20, Droite 10.
 
 ```
-repeat 36 [forward 25 right 10]
+repeat 36 [forward 20 right 10]
 ```
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n025,crig.n010&s=l1047602&r=438-307-90&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n020,crig.n010&s=l1047402&r=290-186-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -124,19 +124,19 @@ Ici, le robot trace le cercle comme un polygone avec beaucoup de petits côtés 
 
 ### Spirale carrée (variable et arithmétique)
 
-Tableau de contrôle : rangée supérieure Avancer 30, Fonction × 20. Rangée inférieure : Droite, Avancer +30.
+Tableau de contrôle : rangée supérieure Avancer 20, Fonction × 18. Rangée inférieure : Droite, Avancer +20.
 
 ```
-make "side 30
+make "side 20
 forward :side
-repeat 20 [
+repeat 18 [
   right 90
-  make "side :side + 30
+  make "side :side + 20
   forward :side
 ]
 ```
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -147,18 +147,18 @@ repeat 20 [
   </Frame>
 </Columns>
 
-Avancer 30 fixe la valeur mémorisée. À chaque exécution de la fonction, « +30 » allonge le côté de 30 mm : 60, 90, 120 et ainsi de suite. Le premier Avancer 30 réinitialise la valeur. Si vous appuyez de nouveau sur ▶ Démarrer, vous obtenez donc la même spirale.
+Avancer 20 fixe la valeur mémorisée. À chaque exécution de la fonction, « +20 » allonge le côté de 20 mm : 40, 60, 80 et ainsi de suite. Le premier Avancer 20 réinitialise la valeur. Si vous appuyez de nouveau sur ▶ Démarrer, vous obtenez donc la même spirale.
 
 ### Hexagone (angle par division)
 
-Tableau de contrôle : rangée supérieure Droite 360, Droite ÷6, Fonction × 6. Rangée inférieure : Avancer 200, Droite.
+Tableau de contrôle : rangée supérieure Droite 360, Droite ÷2, Droite ÷3, Fonction × 6. Rangée inférieure : Avancer 100, Droite.
 
 ```
-make "angle 360 / 6
-repeat 6 [forward 200 right :angle]
+make "angle 360 / 2 / 3
+repeat 6 [forward 100 right :angle]
 ```
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n360,crig.d006,cfun.r006&fn=cfor.n200,crig&s=l1047602&r=350-232-39&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n360,crig.d002,crig.d003,cfun.r006&fn=cfor.n100,crig&s=l1047402&r=350-387-30&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -169,7 +169,7 @@ repeat 6 [forward 200 right :angle]
   </Frame>
 </Columns>
 
-Droite 360 fait un tour complet et mémorise 360. Droite ÷6 divise la valeur mémorisée et tourne de 60°. Dans la fonction, Droite sans nombre reprend 60°. Les deux rotations du début changent seulement la direction du robot avant le dessin. La figure reste un hexagone.
+Droite 360 fait un tour complet et mémorise 360. Droite ÷2 divise la valeur mémorisée et obtient 180. Droite ÷3 divise encore et obtient 60. Dans la fonction, Droite sans nombre reprend 60°. Les trois rotations du début changent seulement la direction du robot avant le dessin. La figure reste un hexagone.
 
 Le tableau de contrôle divise et arrondit à l'entier le plus proche. Pour que la figure se referme, divisez 360 par un nombre sans reste : 3, 4, 5, 6, 8, 9, 10, 12. Par exemple, 360 ÷ 7 = 51,4 donne 51°, et il manque 3° pour que l'heptagone se referme.
 

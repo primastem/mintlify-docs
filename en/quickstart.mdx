@@ -77,7 +77,7 @@ The robot skips empty cells and red pairs. The indicator flashes on the cell tha
 | **Movement** | Forward, Backward, Left, Right |
 | **Repeat** | Two arrows in a loop, with dots from 2 to 6 inside (like a die, for young children) or numerals. In a pair with a command, they repeat it. |
 | **Numbers** | From `1` to `999`. They set the distance in millimetres or the turn angle in degrees. |
-| **Arithmetic** | `+N` `−N` `×N` `÷N` `√` `^N`. One token holds an operation and a number. It changes the saved value of movement or turn. If the result is negative, the robot moves or turns in the opposite direction. |
+| **Arithmetic** | `+N` `−N` `×N` `÷N` `√` `^N`. One token holds an operation and a number. It changes the saved value of movement or turn. If the result is negative, the robot moves or turns in the opposite direction. The kit has no √ and ^ tokens, but you can [write them yourself](/en/nfc). |
 | **Function** | Calls the bottom row as a subroutine. With a repeat token, the bottom row runs that number of times. |
 | **Default Step** | Service token. With a number, it changes the default step. For example, for 10 cm cells, put the number 100 (in millimetres). The step is saved after power-off. |
 
@@ -149,7 +149,7 @@ Move to the next token when the child has confidently mastered the previous one.
 
 **Group work.** We recommend one kit per **2–3 children**.
 
-**Maps.** Any map made for any other educational robot will work. The **Default Step** token with a number sets the cell size, for example 100, 120, 150, or 200 mm.
+**Maps.** Any map made for any other educational robot will work. The **Default Step** token with a number sets the cell size, for example 100, 120, or 150 mm.
 
 **How to get 10 steps instead of 6.** Place the **Function [ ]** token in the last (6th) pair of the top row and secure it with masking tape. Now the program runs as one chain: 5 steps on top and 5 on the bottom, **10 steps in a row**. This is useful for young children who need a longer program, but are not yet ready for the function concept.
 </Tip>

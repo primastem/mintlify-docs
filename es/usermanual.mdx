@@ -84,6 +84,8 @@ Cambian los valores de los comandos de movimiento:
 - Potencia (^)
 - Factorial (!)
 
+El kit no incluye fichas √, ^ y !, pero puede [crearlas usted mismo](/es/nfc).
+
 La aritmética calcula entre −5000 y 5000. En estos casos, la celda parpadea en rojo y el número no cambia:
 - el resultado supera 5000 o baja de −5000;
 - división entre 0;
@@ -152,9 +154,9 @@ Por defecto:
 ### Funciones importantes
 
 - **Detener** el programa: pulse **▶ Inicio** de nuevo mientras el robot se mueve.
-- El tablero recuerda el último **valor establecido** (distancia o ángulo) para cada comando de movimiento hasta que se apaga. Por ejemplo, si «Adelante» recibió 200, todos los siguientes «Adelante» también avanzan 200 mm.
+- El tablero recuerda el último **valor establecido** (distancia o ángulo) para cada comando de movimiento hasta que se apaga. Por ejemplo, si «Adelante» recibió 100, todos los siguientes «Adelante» también avanzan 100 mm.
 - Los valores después de aritmética también se guardan.
-- El **paso por defecto** se cambia con la ficha de servicio «Paso predeterminado». Cambia el paso de «Adelante» y «Atrás» (también lo usa «Movimiento aleatorio»). Por ejemplo, para 12,5 cm, colóquela con el número 125. El valor se guarda después del apagado. Sirven los números del 1 al 999. Sin número, la ficha devuelve el paso a 150 mm. Con aritmética o con cero, la celda parpadea en rojo y el paso no cambia.
+- El **paso por defecto** se cambia con la ficha de servicio «Paso predeterminado». Cambia el paso de «Adelante» y «Atrás» (también lo usa «Movimiento aleatorio»). Por ejemplo, para 12 cm, colóquela con el número 120. El valor se guarda después del apagado. Sirven los números del 1 al 999. Sin número, la ficha devuelve el paso a 150 mm. Con aritmética o con cero, la celda parpadea en rojo y el paso no cambia.
 - El tablero y el robot **se apagan solos** si no pasa nada durante 15 minutos.
 - Mientras el robot espera una orden, parpadea con los ojos. Así se ve que está encendido y listo.
 - **Pulse brevemente el botón del robot**, y el robot lee la ficha que tiene debajo y la dice en voz alta.

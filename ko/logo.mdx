@@ -15,16 +15,16 @@ PrimaSTEM은 [LOGO](https://en.wikipedia.org/wiki/Logo_(programming_language))�
 |---|---|---|
 | 순서 | 토큰이 위쪽 줄을 따라 왼쪽에서 오른쪽으로 실행됩니다. 실행 중인 짝의 표시등이 깜박이고 꺼집니다 | 명령이 하나씩 차례로 실행됨 |
 | 명령 | 앞으로, 뒤로, 왼쪽, 오른쪽, 잠깐 멈춤, 무작위 이동 | `forward`, `back`, `left`, `right`, `wait` |
-| 매개변수 | 같은 짝에 있는 숫자 토큰: 앞으로와 200 | `forward 200` |
+| 매개변수 | 같은 짝에 있는 숫자 토큰: 앞으로와 100 | `forward 100` |
 | 기본값 | 숫자 없는 앞으로는 150mm 가고, 숫자 없는 왼쪽과 오른쪽은 90° 돕니다 | |
 | 반복 | 짝에 있는 반복 토큰: 앞으로와 반복 4 | `repeat 4 [forward 150]` |
 | 프로시저 | 아래쪽 줄(짝 5개)이 함수입니다. 함수 토큰이 이것을 부릅니다 | `to shape ... end`, 그다음 `shape` |
 | 반복 안의 프로시저 | 함수 토큰과 반복 토큰이 한 짝에 있습니다: 함수와 반복 5 | `repeat 5 [shape]` |
 | 프로시저에 값 주기 | 앞으로 100은 100mm 가고 100을 저장합니다. 다음에 숫자 없는 앞으로가 있는 함수를 부르면 그 함수도 100을 갑니다. 다음 호출 전에 앞으로를 바꾸면 같은 함수가 다른 크기로 도형을 그립니다 | `shape 100`, `shape 50`과 비슷함 |
 | 재귀 | 아래쪽 줄 안에 있는 함수 토큰: 함수가 ▶ 시작을 다시 누를 때까지 자기 자신을 부릅니다 | 자기 자신을 부르는 프로시저 |
-| 변수 | 명령마다 자기의 마지막 값을 기억합니다. 앞으로, 뒤로, 왼쪽, 오른쪽, 잠깐 멈춤은 서로 독립된 변수 다섯 개입니다. 숫자 없는 앞으로는 마지막 앞으로만큼 갑니다 | `make "step 200`, 그다음 `forward :step` |
-| 변수에 대한 산수 | 앞으로와 "+30": 컨트롤 보드가 저장된 값에 30을 더하고 로봇이 움직입니다 | `make "step :step + 30 forward :step` |
-| 연산 | 저장된 값에 대한 + − × ÷ √ ^. −5000부터 5000까지, 정수 | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
+| 변수 | 명령마다 자기의 마지막 값을 기억합니다. 앞으로, 뒤로, 왼쪽, 오른쪽, 잠깐 멈춤은 서로 독립된 변수 다섯 개입니다. 숫자 없는 앞으로는 마지막 앞으로만큼 갑니다 | `make "step 100`, 그다음 `forward :step` |
+| 변수에 대한 산수 | 앞으로와 "+20": 컨트롤 보드가 저장된 값에 20을 더하고 로봇이 움직입니다 | `make "step :step + 20 forward :step` |
+| 연산 | 저장된 값에 대한 + − × ÷ √ ^. −5000부터 5000까지, 정수. √ 토큰과 ^ 토큰은 키트에 없지만 [직접 만들 수 있습니다](/ko/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
 | 음수 값 | 결과가 음수이면 이동이 반대로 됩니다. 앞으로 −50은 50mm 뒤로 가고, 왼쪽 −30은 오른쪽으로 30° 돕니다 | `forward -50` |
 | 무작위 | 주사위가 그려진 반복 토큰(1번에서 6번)과 무작위 이동 토큰 | `random 6` |
 | 펜 | 로봇 가운데에 꽂은 마커 | `pendown` |
@@ -40,13 +40,13 @@ PrimaSTEM은 [LOGO](https://en.wikipedia.org/wiki/Logo_(programming_language))�
 
 ### 정사각형
 
-컨트롤 보드: 위쪽 줄 함수 × 4. 아래쪽 줄 앞으로 300, 오른쪽.
+컨트롤 보드: 위쪽 줄 함수 × 4. 아래쪽 줄 앞으로 100, 오른쪽.
 
 ```
-repeat 4 [forward 300 right 90]
+repeat 4 [forward 100 right 90]
 ```
 
-[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n300,crig&s=l1047602&r=300-600-0&run)
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig&s=l1047402&r=250-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="컨트롤 보드의 프로그램">
@@ -61,13 +61,13 @@ repeat 4 [forward 300 right 90]
 
 ### 정삼각형
 
-컨트롤 보드: 위쪽 줄 함수 × 3. 아래쪽 줄 앞으로 400, 오른쪽 120.
+컨트롤 보드: 위쪽 줄 함수 × 3. 아래쪽 줄 앞으로 150, 오른쪽 120.
 
 ```
-repeat 3 [forward 400 right 120]
+repeat 3 [forward 150 right 120]
 ```
 
-[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n400,crig.n120&s=l1047602&r=250-623-30&run)
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=225-365-30&run)
 
 <Columns cols={2}>
   <Frame caption="컨트롤 보드의 프로그램">
@@ -82,13 +82,13 @@ repeat 3 [forward 400 right 120]
 
 ### 오각별
 
-컨트롤 보드: 위쪽 줄 함수 × 5. 아래쪽 줄 앞으로 400, 오른쪽 144.
+컨트롤 보드: 위쪽 줄 함수 × 5. 아래쪽 줄 앞으로 150, 오른쪽 144.
 
 ```
-repeat 5 [forward 400 right 144]
+repeat 5 [forward 150 right 144]
 ```
 
-[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n400,crig.n144&s=l1047602&r=250-405-90&run)
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n150,crig.n144&s=l1047402&r=225-283-90&run)
 
 <Columns cols={2}>
   <Frame caption="컨트롤 보드의 프로그램">
@@ -103,13 +103,13 @@ repeat 5 [forward 400 right 144]
 
 ### 원
 
-컨트롤 보드: 위쪽 줄 함수 × 36. 아래쪽 줄 앞으로 25, 오른쪽 10.
+컨트롤 보드: 위쪽 줄 함수 × 36. 아래쪽 줄 앞으로 20, 오른쪽 10.
 
 ```
-repeat 36 [forward 25 right 10]
+repeat 36 [forward 20 right 10]
 ```
 
-[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n025,crig.n010&s=l1047602&r=438-307-90&run)
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfun.r036&fn=cfor.n020,crig.n010&s=l1047402&r=290-186-90&run)
 
 <Columns cols={2}>
   <Frame caption="컨트롤 보드의 프로그램">
@@ -124,19 +124,19 @@ repeat 36 [forward 25 right 10]
 
 ### 정사각 나선(변수와 산수)
 
-컨트롤 보드: 위쪽 줄 앞으로 30, 함수 × 20. 아래쪽 줄 오른쪽, 앞으로 +30.
+컨트롤 보드: 위쪽 줄 앞으로 20, 함수 × 18. 아래쪽 줄 오른쪽, 앞으로 +20.
 
 ```
-make "side 30
+make "side 20
 forward :side
-repeat 20 [
+repeat 18 [
   right 90
-  make "side :side + 30
+  make "side :side + 20
   forward :side
 ]
 ```
 
-[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="컨트롤 보드의 프로그램">
@@ -147,18 +147,18 @@ repeat 20 [
   </Frame>
 </Columns>
 
-앞으로 30이 저장된 값을 정합니다. 함수가 실행될 때마다 "+30"이 변을 30mm씩 길게 합니다. 60, 90, 120, 이렇게 이어집니다. 처음의 앞으로 30이 값을 다시 정하므로 ▶ 시작을 다시 누르면 같은 나선이 나옵니다.
+앞으로 20이 저장된 값을 정합니다. 함수가 실행될 때마다 "+20"이 변을 20mm씩 길게 합니다. 40, 60, 80, 이렇게 이어집니다. 처음의 앞으로 20이 값을 다시 정하므로 ▶ 시작을 다시 누르면 같은 나선이 나옵니다.
 
 ### 정육각형(나눗셈으로 구한 각도)
 
-컨트롤 보드: 위쪽 줄 오른쪽 360, 오른쪽 ÷6, 함수 × 6. 아래쪽 줄 앞으로 200, 오른쪽.
+컨트롤 보드: 위쪽 줄 오른쪽 360, 오른쪽 ÷2, 오른쪽 ÷3, 함수 × 6. 아래쪽 줄 앞으로 100, 오른쪽.
 
 ```
-make "angle 360 / 6
-repeat 6 [forward 200 right :angle]
+make "angle 360 / 2 / 3
+repeat 6 [forward 100 right :angle]
 ```
 
-[시뮬레이터에서 실행](https://simulator.primastem.com/#top=crig.n360,crig.d006,cfun.r006&fn=cfor.n200,crig&s=l1047602&r=350-232-39&run)
+[시뮬레이터에서 실행](https://simulator.primastem.com/#top=crig.n360,crig.d002,crig.d003,cfun.r006&fn=cfor.n100,crig&s=l1047402&r=350-387-30&run)
 
 <Columns cols={2}>
   <Frame caption="컨트롤 보드의 프로그램">
@@ -169,7 +169,7 @@ repeat 6 [forward 200 right :angle]
   </Frame>
 </Columns>
 
-오른쪽 360은 한 바퀴를 돌고 360을 저장합니다. 오른쪽 ÷6은 저장된 값을 나누고 60° 돕니다. 함수 안에서 숫자 없는 오른쪽은 다시 60°를 씁니다. 처음의 두 회전은 로봇이 그리기 전에 바라보는 방향만 바꿉니다. 도형은 정육각형 그대로입니다.
+오른쪽 360은 한 바퀴를 돌고 360을 저장합니다. 오른쪽 ÷2는 저장된 값을 나누어 180을 얻습니다. 오른쪽 ÷3은 한 번 더 나누어 60을 얻습니다. 함수 안에서 숫자 없는 오른쪽은 다시 60°를 씁니다. 처음의 세 회전은 로봇이 그리기 전에 바라보는 방향만 바꿉니다. 도형은 정육각형 그대로입니다.
 
 컨트롤 보드는 나눗셈을 하고 가장 가까운 정수로 반올림합니다. 도형이 닫히려면 360을 나머지 없이 나누어떨어지는 수로 나눕니다. 3, 4, 5, 6, 8, 9, 10, 12입니다. 예를 들어 360 ÷ 7 = 51.4는 51°가 되고, 정칠각형은 3° 모자라서 닫히지 않습니다.
 

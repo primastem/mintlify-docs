@@ -296,11 +296,11 @@ Skrenite djeci pozornost na to da robot prijeđe nasumičan broj polja, od 1 do 
 
 Ako u drugom polju para nema broja, robot koristi zadane vrijednosti: ide naprijed 15 cm i okreće se za 90°. Te vrijednosti mijenjaju žetoni brojeva.
 
-Primjer. Dodajte broj **200** naredbi "**Naprijed**" i pogledajte koliko daleko robot ide. Dodajte broj **180** okretu i pogledajte što se mijenja.
+Primjer. Dodajte broj **100** naredbi "**Naprijed**" i pogledajte koliko daleko robot ide. Dodajte broj **180** okretu i pogledajte što se mijenja.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Važno.** Ploča pamti zadnji broj za naredbe kretanja i okreta. Ako naredba stoji bez novog broja, uzima spremljeni broj dok se ploča ne isključi. Novi broj zamjenjuje spremljeni. Duljinu koraka postavljenu žetonom "Zadani korak" ploča pamti i nakon ponovnog pokretanja. Za povratak na 15 cm upotrijebite žeton "Zadani korak" s brojem 150. Okret od 90° nakon ponovnog pokretanja vraća se sam.
 
@@ -318,17 +318,17 @@ Primjer:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Naprijed 200": robot prijeđe 20 cm. "Naprijed \+100": robot prijeđe još 30 cm. Ukupno 50 cm.
+"Naprijed 100": robot prijeđe 10 cm. "Naprijed \+100": robot prijeđe još 20 cm. Ukupno 30 cm.
 
 ### Zadatak: spirala koja raste
 
-Aritmetika mijenja spremljeni broj, odnosno varijablu. Složite program: u gornjem redu Naprijed 30 i Funkcija × 20, u donjem Desno i Naprijed +30. Pri svakom pozivu funkcije stranica postaje 3 cm dulja.
+Aritmetika mijenja spremljeni broj, odnosno varijablu. Složite program: u gornjem redu Naprijed 20 i Funkcija × 18, u donjem Desno i Naprijed +20. Pri svakom pozivu funkcije stranica postaje 2 cm dulja.
 
-Neka djeca najprije pogode: koliko će biti duga peta stranica? Zatim pokrenite program i provjerite. Odgovor: 15 cm (3 + 3 + 3 + 3 + 3).
+Neka djeca najprije pogode: koliko će biti duga peta stranica? Zatim pokrenite program i provjerite. Odgovor: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -345,7 +345,7 @@ Aritmetika u petlji daje progresije.
 
 > Ako broj nakon aritmetike postane negativan, robot napravi suprotnu radnju: ide natrag umjesto naprijed i okreće se udesno umjesto ulijevo.
 
-Dostupni su zbrajanje (\+), oduzimanje (−), množenje (\*), dijeljenje (/), drugi korijen (√) i potenciranje (^).
+Dostupni su zbrajanje (\+), oduzimanje (−), množenje (\*), dijeljenje (/), drugi korijen (√) i potenciranje (^). U kompletu nema žetona √ i ^, ali ih možete [sami izraditi](/en-hr/nfc).
 
 Primjeri uzoraka nalaze se na stranici [Primjeri crteža](/en-hr/mathdrawings).
 

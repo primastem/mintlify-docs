@@ -296,11 +296,11 @@ Haga notar a los niños que el robot avanza un número aleatorio de casillas, de
 
 Si la segunda celda de la pareja no tiene número, el robot usa los valores predeterminados: avanza 15 cm y gira 90°. Las fichas de número cambian estos valores.
 
-Ejemplo. Añada el número **200** al comando "**Adelante**" y observe hasta dónde llega el robot. Añada el número **180** a un giro y observe qué cambia.
+Ejemplo. Añada el número **100** al comando "**Adelante**" y observe hasta dónde llega el robot. Añada el número **180** a un giro y observe qué cambia.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Importante.** El tablero recuerda el último número de los comandos de movimiento y giro. Si un comando no tiene un número nuevo, usa el guardado hasta que se apague el tablero. Un número nuevo sustituye al guardado. La longitud de paso fijada con la ficha «Paso predeterminado» se guarda en la memoria y se mantiene tras reiniciar. Para volver a 15 cm, use esa ficha con el número 150. El giro de 90° vuelve solo tras reiniciar.
 
@@ -318,17 +318,17 @@ Ejemplo:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Adelante 200": el robot avanza 20 cm. "Adelante +100": el robot avanza otros 30 cm. En total, 50 cm.
+"Adelante 100": el robot avanza 10 cm. "Adelante +100": el robot avanza otros 20 cm. En total, 30 cm.
 
 ### Tarea: una espiral que crece
 
-La aritmética cambia el número guardado, es decir, la variable. Monte el programa: en la fila superior Adelante 30 y Función × 20, en la inferior Derecha y Adelante +30. Cada vez que se llama a la función, el lado crece 3 cm.
+La aritmética cambia el número guardado, es decir, la variable. Monte el programa: en la fila superior Adelante 20 y Función × 18, en la inferior Derecha y Adelante +20. Cada vez que se llama a la función, el lado crece 2 cm.
 
-Pida a los niños que primero adivinen: ¿cuánto medirá el quinto lado? Después ejecute el programa y compruébelo. Respuesta: 15 cm (3 + 3 + 3 + 3 + 3).
+Pida a los niños que primero adivinen: ¿cuánto medirá el quinto lado? Después ejecute el programa y compruébelo. Respuesta: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
@@ -345,7 +345,7 @@ La aritmética en un bucle da progresiones.
 
 > Si el número se vuelve negativo después de una operación, el robot hace la acción opuesta: retrocede en lugar de avanzar y gira a la derecha en lugar de a la izquierda.
 
-Están disponibles la suma (+), la resta (−), la multiplicación (\*), la división (/), la raíz cuadrada (√) y la exponenciación (^).
+Están disponibles la suma (+), la resta (−), la multiplicación (\*), la división (/), la raíz cuadrada (√) y la exponenciación (^). El kit no incluye fichas √ y ^, pero puede [crearlas usted mismo](/es/nfc).
 
 Hay ejemplos de patrones en la página [Ejemplos de dibujos](/es/mathdrawings).
 

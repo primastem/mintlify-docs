@@ -296,11 +296,11 @@ Faites remarquer aux enfants que le robot avance d'un nombre aléatoire de cases
 
 Si la deuxième cellule de la paire n'a pas de nombre, le robot utilise les valeurs par défaut : il avance de 15 cm et tourne de 90°. Les jetons de nombre changent ces valeurs.
 
-Exemple. Ajoutez le nombre **200** à la commande «**Avancer**» et regardez jusqu'où va le robot. Ajoutez le nombre **180** à une rotation et regardez ce qui change.
+Exemple. Ajoutez le nombre **100** à la commande «**Avancer**» et regardez jusqu'où va le robot. Ajoutez le nombre **180** à une rotation et regardez ce qui change.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Important.** Le tableau de contrôle retient le dernier nombre des commandes de mouvement et de rotation. Si une commande n'a pas de nouveau nombre, elle prend le nombre mémorisé, jusqu'à ce qu'on éteigne le tableau de contrôle. Un nouveau nombre remplace le nombre mémorisé. La longueur de pas réglée avec le jeton « Pas par défaut » reste en mémoire et se conserve après un redémarrage. Pour revenir à 15 cm, utilisez ce jeton avec le nombre 150. La rotation de 90° revient d'elle-même après un redémarrage.
 
@@ -318,17 +318,17 @@ Exemple :
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-«Avancer 200» : le robot avance de 20 cm. «Avancer +100» : le robot avance encore de 30 cm. Au total, 50 cm.
+«Avancer 100» : le robot avance de 10 cm. «Avancer +100» : le robot avance encore de 20 cm. Au total, 30 cm.
 
 ### Exercice : une spirale qui grandit
 
-L'arithmétique change le nombre mémorisé, c'est-à-dire la variable. Construisez le programme : rangée supérieure Avancer 30 et Fonction × 20, rangée inférieure Droite et Avancer +30. À chaque appel de la fonction, le côté s'allonge de 3 cm.
+L'arithmétique change le nombre mémorisé, c'est-à-dire la variable. Construisez le programme : rangée supérieure Avancer 20 et Fonction × 18, rangée inférieure Droite et Avancer +20. À chaque appel de la fonction, le côté s'allonge de 2 cm.
 
-Demandez d'abord aux enfants de prévoir : quelle sera la longueur du cinquième côté ? Lancez ensuite le programme et vérifiez. Réponse : 15 cm (3 + 3 + 3 + 3 + 3).
+Demandez d'abord aux enfants de prévoir : quelle sera la longueur du cinquième côté ? Lancez ensuite le programme et vérifiez. Réponse : 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -345,7 +345,7 @@ L'arithmétique dans une boucle donne des progressions.
 
 > Si le nombre devient négatif après une opération, le robot fait l'action inverse : il recule au lieu d'avancer et tourne à droite au lieu de tourner à gauche.
 
-Opérations disponibles : addition (+), soustraction (−), multiplication (*), division (/), racine carrée (√) et élévation à la puissance (^).
+Opérations disponibles : addition (+), soustraction (−), multiplication (*), division (/), racine carrée (√) et élévation à la puissance (^). Le kit ne contient pas de jetons √ et ^, mais vous pouvez [les créer vous-même](/fr/nfc).
 
 Des exemples de motifs se trouvent sur la page [Exemples de dessins](/fr/mathdrawings).
 

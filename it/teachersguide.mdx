@@ -296,11 +296,11 @@ Faccia notare ai bambini che il robot percorre un numero casuale di celle, da 1 
 
 Se nella seconda cella della coppia non c'è un numero, il robot usa i valori predefiniti: avanza di 15 cm e gira di 90°. Le tessere numero cambiano questi valori.
 
-Esempio. Aggiunga il numero **200** al comando "**Avanti**" e osservi quanto lontano va il robot. Aggiunga il numero **180** alla rotazione e osservi cosa cambia.
+Esempio. Aggiunga il numero **100** al comando "**Avanti**" e osservi quanto lontano va il robot. Aggiunga il numero **180** alla rotazione e osservi cosa cambia.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Importante.** La pulsantiera memorizza l'ultimo numero per i comandi di movimento e rotazione. Se un comando non ha un nuovo numero, usa quello memorizzato finché non spegne la pulsantiera. Un nuovo numero sostituisce quello memorizzato. La lunghezza del passo impostata con la tessera «Passo predefinito» resta in memoria anche dopo il riavvio. Per tornare a 15 cm, usi quella tessera con il numero 150. La rotazione di 90° torna da sola dopo il riavvio.
 
@@ -318,17 +318,17 @@ Esempio:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Avanti 200": il robot percorre 20 cm. "Avanti +100": il robot percorre altri 30 cm. In totale 50 cm.
+"Avanti 100": il robot percorre 10 cm. "Avanti +100": il robot percorre altri 20 cm. In totale 30 cm.
 
 ### Esercizio: una spirale che cresce
 
-L'aritmetica cambia il numero memorizzato, cioè la variabile. Costruisca il programma: nella riga in alto Avanti 30 e Funzione × 20, in quella in basso Destra e Avanti +30. A ogni chiamata della funzione il lato si allunga di 3 cm.
+L'aritmetica cambia il numero memorizzato, cioè la variabile. Costruisca il programma: nella riga in alto Avanti 20 e Funzione × 18, in quella in basso Destra e Avanti +20. A ogni chiamata della funzione il lato si allunga di 2 cm.
 
-Chieda prima ai bambini di prevedere: quanto sarà lungo il quinto lato? Poi avvii il programma e verifichi. Risposta: 15 cm (3 + 3 + 3 + 3 + 3).
+Chieda prima ai bambini di prevedere: quanto sarà lungo il quinto lato? Poi avvii il programma e verifichi. Risposta: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
@@ -345,7 +345,7 @@ L'aritmetica in un ciclo crea progressioni.
 
 > Se dopo l'aritmetica il numero diventa negativo, il robot fa l'azione inversa: va indietro invece che avanti e gira a destra invece che a sinistra.
 
-Sono disponibili addizione (+), sottrazione (−), moltiplicazione (*), divisione (/), radice quadrata (√) ed elevamento a potenza (^).
+Sono disponibili addizione (+), sottrazione (−), moltiplicazione (*), divisione (/), radice quadrata (√) ed elevamento a potenza (^). Nel kit non ci sono tessere √ e ^, ma può [crearle da solo](/it/nfc).
 
 Gli esempi di motivi sono nella pagina [Esempi di disegni](/it/mathdrawings).
 

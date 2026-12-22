@@ -296,11 +296,11 @@ Machen Sie die Kinder darauf aufmerksam, dass der Roboter eine zufällige Anzahl
 
 Steht in der zweiten Zelle des Paares keine Zahl, verwendet der Roboter die Standardwerte: Er fährt 15 cm vorwärts und dreht sich um 90°. Zahlen-Tokens ändern diese Werte.
 
-Beispiel. Fügen Sie dem Befehl "**Vorwärts**" die Zahl **200** hinzu und sehen Sie, wie weit der Roboter fährt. Fügen Sie einer Drehung die Zahl **180** hinzu und sehen Sie, was sich ändert.
+Beispiel. Fügen Sie dem Befehl "**Vorwärts**" die Zahl **100** hinzu und sehen Sie, wie weit der Roboter fährt. Fügen Sie einer Drehung die Zahl **180** hinzu und sehen Sie, was sich ändert.
 
 ![example1](../images/teachersguide/example1-board.svg)
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n200,crig.n180&s=l1047602&r=450-600-0&run)
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
 > **Wichtig.** Das Steuerboard merkt sich die letzte Zahl für Bewegungs- und Drehbefehle. Steht ein Befehl ohne neue Zahl, nimmt er die gespeicherte, bis das Steuerboard ausgeschaltet wird. Eine neue Zahl ersetzt die gespeicherte. Die mit dem Token „Standardschritt“ eingestellte Schrittlänge bleibt im Speicher und gilt auch nach einem Neustart. 15 cm erhält man zurück, indem man dasselbe Token mit der Zahl 150 verwendet. Die 90°-Drehung kehrt nach einem Neustart von selbst zurück.
 
@@ -318,17 +318,17 @@ Beispiel:
 
 ![example2](../images/teachersguide/example2-board.svg)
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n200,crig,cfor.a100&s=l1047602&r=300-700-0&run)
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-"Vorwärts 200": Der Roboter fährt 20 cm. "Vorwärts +100": Der Roboter fährt weitere 30 cm. Insgesamt 50 cm.
+"Vorwärts 100": Der Roboter fährt 10 cm. "Vorwärts +100": Der Roboter fährt weitere 20 cm. Insgesamt 30 cm.
 
 ### Aufgabe: eine wachsende Spirale
 
-Rechenoperationen ändern die gespeicherte Zahl, also die Variable. Bauen Sie das Programm: obere Reihe Vorwärts 30 und Funktion × 20, untere Reihe Rechts und Vorwärts +30. Bei jedem Aufruf der Funktion wird die Seite 3 cm länger.
+Rechenoperationen ändern die gespeicherte Zahl, also die Variable. Bauen Sie das Programm: obere Reihe Vorwärts 20 und Funktion × 18, untere Reihe Rechts und Vorwärts +20. Bei jedem Aufruf der Funktion wird die Seite 2 cm länger.
 
-Lassen Sie die Kinder zuerst schätzen: Wie lang wird die fünfte Seite? Dann starten Sie das Programm und prüfen nach. Antwort: 15 cm (3 + 3 + 3 + 3 + 3).
+Lassen Sie die Kinder zuerst schätzen: Wie lang wird die fünfte Seite? Dann starten Sie das Programm und prüfen nach. Antwort: 10 cm (2 + 2 + 2 + 2 + 2).
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n030,cfun.r020&fn=crig,cfor.a030&s=l1047602&r=450-465-0&run)
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n020,cfun.r018&fn=crig,cfor.a020&s=l1047402&r=280-290-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
@@ -345,7 +345,7 @@ Arithmetik in einer Schleife ergibt Progressionen.
 
 > Wird die Zahl nach einer Rechenoperation negativ, macht der Roboter das Gegenteil: Er fährt rückwärts statt vorwärts und dreht nach rechts statt nach links.
 
-Verfügbar sind Addition (+), Subtraktion (−), Multiplikation (*), Division (/), Quadratwurzel (√) und Potenzierung (^).
+Verfügbar sind Addition (+), Subtraktion (−), Multiplikation (*), Division (/), Quadratwurzel (√) und Potenzierung (^). Tokens für √ und ^ sind nicht im Set, Sie können sie [selbst beschreiben](/de/nfc).
 
 Musterbeispiele finden Sie auf der Seite [Zeichnungsbeispiele](/de/mathdrawings).
 
