@@ -95,7 +95,7 @@ Aktivitetene 1, 4 og 10 gjøres på papir. Dem kan du gjennomføre med hele grup
 
 Gruppen bør ha høyst 12 barn, slik at alle kan delta aktivt.
 
-Vi anbefaler én enhet per 2–3 elever. Slik lærer barna å jobbe i team og å samarbeide.
+Vi anbefaler én enhet per 2–3 elever. Slik lærer barna å jobbe i team og å kommunisere.
 
 ### Arbeid på skolen
 
@@ -150,23 +150,23 @@ Den har tre støttepunkter: to hjul og en støtte bak. På dem holder den balans
 | Høyre    | ![](../../images/book-1/right-tile.svg)    | Roboten svinger 90° til høyre                                                                |
 | Bakover  | ![](../../images/book-1/back-tile.svg)     | Roboten rygger ett felt, altså ett logisk standardsteg                                               |
 | Funksjon | ![](../../images/book-1/function-tile.svg) | Roboten utfører kommandoene fra funksjonsraden                                |
-| Gjenta N | ![](../../images/book-1/repeatN-tile.svg)  | Roboten gjentar kommandoen fra samme dobbelcelle N ganger    |
+| Gjenta N | ![](../../images/book-1/repeatN-tile.svg)  | Roboten gjentar kommandoen fra samme par N ganger    |
 
 ### Kontrollpanel
 
 På kontrollpanelet styrer du roboten: du legger kommandobrikker i de ledige cellene (D).
 
-Den øverste raden (A) med 6 dobbeltceller, forbundet med en utførelseslinje (E), er hovedprogrammet. Programmet starter i cellen til venstre (D) og slutter over **▶ Start**-knappen (B). Denne knappen sender kommandoene til roboten og starter programmet.
+Den øverste raden (A) med 6 par celler, forbundet med en utførelseslinje (E), er hovedprogrammet. Programmet starter i cellen til venstre (D) og slutter over **▶ Start**-knappen (B). Denne knappen sender kommandoene til roboten og starter programmet.
 
 ![](../../images/book-1/control-labels.svg)
 
-Den nederste raden (C) med 5 dobbeltceller bestemmer bevegelsene for brikken "Funksjon" ("[ ]"). Hver dobbeltcelle har en lysdiode (F). Den lyser når du legger inn en brikke, og blinker når roboten utfører denne kommandoen.
+Den nederste raden (C) med 5 par celler bestemmer bevegelsene for brikken "Funksjon" ("[ ]"). Hvert par har en lysdiode (F). Den lyser når du legger inn en brikke, og blinker når roboten utfører denne kommandoen.
 
 #### Farger på lysdiodene
 
 Når en brikke ligger riktig i cellen, lyser lysdioden grønt.
-Når du legger en gjenta-brikke sammen med en bevegelseskommando i dobbelcellen, lyser lysdioden blått.
-Når brikkene ligger feil, for eksempel to bevegelseskommandoer i én dobbelcelle, lyser lysdioden rødt. Roboten hopper over denne kommandoen.
+Når du legger en gjenta-brikke sammen med en bevegelseskommando i paret, lyser lysdioden blått.
+Når brikkene ligger feil, for eksempel to bevegelseskommandoer i ett par, lyser lysdioden rødt. Roboten hopper over denne kommandoen.
 
 ### Batteri og av/på-knapp
 
@@ -181,19 +181,19 @@ Roboten og kontrollpanelet slår seg av av seg selv hvis ingenting skjer på 15 
 
 Roboten og kontrollpanelet er koblet sammen via Bluetooth med en rekkevidde på ca. 5 m. Etter at roboten er koblet til kontrollpanelet første gang, fungerer forbindelsen av seg selv. Du trenger ikke å stille inn noe.
 
-> Du kan koble kontrollpanelet til en annen robot (paring).
+> Du kan koble kontrollpanelet til en annen robot (sammenkobling).
 >
-> 1. Slå på roboten som ennå ikke er paret med kontrollpanelet.
+> 1. Slå på roboten som ennå ikke er koblet sammen med kontrollpanelet.
 > 2. Slå på kontrollpanelet.
-> 3. Hold inne **▶ Start** på kontrollpanelet i mer enn 10 sekunder. Etter 5 sekunder kommer et kort signal: ikke slipp knappen. Etter 10 sekunder starter paringen.
+> 3. Hold inne **▶ Start** på kontrollpanelet i mer enn 10 sekunder. Etter 5 sekunder kommer et kort signal: ikke slipp knappen. Etter 10 sekunder starter sammenkoblingen.
 
 ### Slik lager og kjører du et program
 
-Programmet ("bevegelsessekvensen") starter til venstre på kontrollpanelet. Det følger de inngraverte pilene ">". Dette er utførelseslinjen, som forbinder dobbeltcellene horisontalt.
+Programmet ("bevegelsessekvensen") starter til venstre på kontrollpanelet. Det følger de inngraverte pilene ">". Dette er utførelseslinjen, som forbinder parene horisontalt.
 
 Hvis det er en tom celle foran en brikke, hopper roboten over den tomme cellen og utfører kommandoen til brikken.
 
-Hvis en brikke ligger feil, lyser lysdioden rødt, og roboten hopper over denne delen av programmet. Det skjer for eksempel når "Gjenta" ligger i en dobbelcelle uten kommando, eller når to kommandobrikker ligger i én dobbelcelle.
+Hvis en brikke ligger feil, lyser lysdioden rødt, og roboten hopper over denne delen av programmet. Det skjer for eksempel når "Gjenta" ligger i et par uten kommando, eller når to kommandobrikker ligger i ett par.
 
 ![](../../images/book-1/control-with-tokens-board.svg)
 
@@ -207,7 +207,7 @@ Mens roboten utfører programmet, slukkes lysdiodene på kontrollpanelet én ett
 
 Brikken "Funksjon" ("[ ]") erstatter en sekvens av kommandoer.
 
-Med den kan du lage lengre programmer og løse vanskeligere oppgaver. For å lage en funksjon legger du bevegelsene i den nederste raden på kontrollpanelet: det er 5 dobbeltceller. Roboten utfører denne raden fra venstre til høyre hver gang den kommer til brikken "Funksjon" i hovedprogrammet (øverst).
+Med den kan du lage lengre programmer og løse vanskeligere oppgaver. For å lage en funksjon legger du bevegelsene i den nederste raden på kontrollpanelet: det er 5 par celler. Roboten utfører denne raden fra venstre til høyre hver gang den kommer til brikken "Funksjon" i hovedprogrammet (øverst).
 
 ![](../../images/book-1/control-function-board.svg)
 
@@ -255,7 +255,7 @@ Kontrollpanelet og roboten har mikrokontrollere og Li-Ion-batterier. Enhetene er
 
 Robotens kretskort styrer all oppførselen dens. Det styrer to 5V DC-motorer og to flerfargede lysdioder, spiller av lyder, kommuniserer med kontrollpanelet osv.
 
-Kontrollpanelets kretskort gjenkjenner brikkene i cellene, spiller av lyder og styrer 11 flerfargede lysdioder, én for hver dobbelcelle.
+Kontrollpanelets kretskort gjenkjenner brikkene i cellene, spiller av lyder og styrer 11 flerfargede lysdioder, én for hvert par celler.
 
 Hver brikke har et NFC-klistremerke med en kode for kommandoen. Kontrollpanelet leser koden når du legger brikken i en celle.
 
@@ -409,7 +409,7 @@ Deretter jobber barna med kontrollpanelet etter tur. Gi dem bare 3 brikker: **"F
 
 Når roboten er ferdig med bevegelsen, kan barna trykke på **▶ Start** en gang til og kjøre programmet sitt på nytt.
 
-La barna selv se at brikkene kan ligge i hvilke som helst celler i den øverste raden. Det eneste som ikke går, er to kommandoer i én dobbelcelle. Roboten utfører dem etter tur, fra venstre til høyre.
+La barna selv se at brikkene kan ligge i hvilke som helst celler i den øverste raden. Det eneste som ikke går, er to kommandoer i ett par. Roboten utfører dem etter tur, fra venstre til høyre.
 
 > For å stoppe programmet trykker du på **▶ Start / Stopp** en gang til mens roboten kjører.
 

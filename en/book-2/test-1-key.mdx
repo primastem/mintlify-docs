@@ -1,47 +1,53 @@
 ---
 title: "Answer key to test 1"
-description: "Book 2, answers for the teacher."
+description: "Book 2, answers for the adult."
 icon: "book"
 mode: "default"
 ---
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-1-key.pdf)
 
-For the teacher. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+For the adult. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
 
 ### Task 1
 
-Board: top row Forward 100, Right, Forward 50, Right, Forward 100. The result is an arch 50 × 100 mm, like half of an M: up 100, right 50, down 100. The finish is 50 mm to the right of the start, the robot faces down.
+Board: top row Forward 100, Right, Forward 60, Right, Forward 40. You get a hook of 60 × 100 mm: 10 cells up, 6 to the right, 4 down. The finish is 6 cells to the right of and 6 cells above the start, and the robot faces down.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Not solved: go over activity 1.1 again.
 
 ### Task 2
 
-Board: top row Forward 100, Left, Forward 50, Backward 100. Start in the middle of the bottom edge, the robot faces up.
+Board: top row Forward 100, Left, Forward 30, Backward 60. The start is in the middle of the bottom of the frame, and the robot faces up. A T 100 mm high and 60 mm wide.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Also correct: Right instead of Left, and the number 90 with the turn. The answer has Forward 50 and Backward 100? That is the T from activity 1.3, which is wider: ask the child to count the cells.
+
+Not solved: go over activity 1.3 again.
+
 ### Task 3
 
-The first wrong pair is 4: the board has Left, it needs Right. The error is the wrong side of the turn. The fixed program: top row Forward 100, Right, Forward 100, Right, Forward 50. The finish is on the left side of the letter, the robot faces up.
+The first wrong pair is 4: it has Left, and it needs Right. The type of error: side. The answer “the fifth pair, Backward 50 instead of Forward 50” draws the same J: accept the repair and ask which way the robot turned in the fourth pair and which way it should have turned. The fixed program: top row Forward 100, Right, Forward 100, Right, Forward 50. The finish is on the left side of the letter, and the robot faces up.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ The first wrong pair is 4: the board has Left, it needs Right. The error is the 
   </Frame>
 </Columns>
 
+Not solved: go over activity 4.1 again.
+
 ### Task 4
 
-Board: top row Function × 6. Bottom row: Forward 50, Right 60. Only 3 pairs instead of 12. A hexagon 87 × 100 mm, as in activity 3.3.
+Board: top row Function × 6. Bottom row: Forward 40, Right 60. Repeat 6 times: 60 is a sixth of a turn, 6 sixths make a full turn, and the robot is back at the start. The program has 3 pairs instead of 12. The robot drives 6 × 40 = 240 mm, which is the perimeter. You get a hexagon of 69 × 80 mm.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Also correct: Left 60 instead of Right 60, and the hexagon comes out to the left of the start.
+
+Not solved: go over activity 3.2 again.
+
+### Task 5
+
+The wrong pair is the third one in the bottom row: it has Right 90, and it needs Right 45. The type of error: angle. Accept the answer “number” if the child changes 90 to 45. 90 is a quarter, and in 8 turns the robot made two full turns. 45 is an eighth, and 8 eighths make one turn and 8 different rays.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Not solved: go over activities 2.2 and 4.1 again.
 
 ### How to grade
 
 Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-2/appendix):
 
-- **on their own**: solved it correctly without a hint;
-- **with a hint**: solved it correctly after one question from the teacher;
-- **with help**: solved it together with the teacher.
+- **on their own**: solved it correctly on the sheet before the answers were discussed;
+- **with a hint**: found and fixed the error on their own during the discussion;
+- **with help**: fixed it only together with an adult.
+
+During the discussion, the children do not erase their answers: they cross them out and write next to them. This shows what was solved before the discussion.
 
 Accept a different program too, if it is correct. Check it in the simulator.

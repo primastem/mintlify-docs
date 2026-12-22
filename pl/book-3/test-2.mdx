@@ -26,22 +26,22 @@ Program: `F50 F+20 F*2 L F F+10`. Wypełnij tabelę: ile pamięta Naprzód po ka
 
 ### Zadanie 2. Podwajać czy dodawać
 
-Dwie liczby zaczynają od 10. Pierwszą po każdym kroku mnożymy przez 2: „\*2”. Drugą po każdym kroku zwiększamy o 50: „+50”. Na którym kroku „\*2” wyprzedzi „+50”?
+Dwie linie zaczynają się od 10 mm. Pierwszą na każdym kroku się podwaja: „\*2”. Do drugiej na każdym kroku dodaje się 50 mm: „+50”. Po pierwszym kroku pierwsza linia ma 20 mm, druga 60 mm. Na którym kroku „\*2” wyprzedzi „+50”?
 
 ![Linie na odpowiedź](../../images/book-2/tests/lines-2.svg)
 
 ### Zadanie 3. Dwa razy mniejsza
 
-Litera V z 5.1: `L30 F100 L120 F100`. Zrób ją dwa razy mniejszą. Które liczby trzeba zmienić? Napisz nowy program.
+Ptaszek: `L45 F100 L90 F100`. Start na lewym górnym końcu, robot patrzy w dół. Zrób ptaszek dwa razy mniejszy. Które liczby zmienić? Napisz nowy program.
 
-Pilot: górny rząd Lewo 30, Naprzód 100, Lewo 120, Naprzód 100.
+Pilot: górny rząd Lewo 45, Naprzód 100, Lewo 90, Naprzód 100.
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Pilot: górny rząd Lewo 30, Naprzód 100, Lewo 120, Naprzód 100.
 
 ### Zadanie 4. Przetłumacz na Logo
 
-Przetłumacz program `FN ×5 [F100 R72]` na Logo.
+Zamień program `FN ×6 [F50 L60]` na Logo. Możesz patrzeć do tabeli „Pilot, zapis, Logo, Python”.
+
+![Linie na odpowiedź](../../images/book-2/tests/lines-2.svg)
+
+### Zadanie 5. Co zdarza się częściej
+
+Robot robił 6 losowych kroków. Pierwsza grupa uruchomiła go 20 razy i zapisała, gdzie skończył.
+
+| Pól od startu | 0 | 2 | 4 | 6 | poza mapą |
+|---|---|---|---|---|---|
+| Uruchomień | 2 | 10 | 4 | 0 | 4 |
+
+Druga grupa uruchomiła robota jeden raz. Skończył 4 pola od startu. Grupa mówi: „Najczęściej wychodzą 4”. Czy ma rację? Dlaczego?
 
 ![Linie na odpowiedź](../../images/book-2/tests/lines-2.svg)

@@ -1,13 +1,13 @@
 ---
 title: "Rozdział 3. Koła i łuki"
-description: "Książka 3. Ćwiczenia 3.1–3.3."
+description: "Książka 3. Ćwiczenia 3.1–3.2."
 icon: "book"
 mode: "default"
 ---
 
 Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
 
-Zadanie rozdziału: dwa koła, tęcza z trzech łuków, liść i wiatraczek.
+Zadanie rozdziału: dwa koła, półkole i liść z dwóch łuków.
 
 ## Ćwiczenie 3.1. Koło z małych kroków
 
@@ -23,7 +23,7 @@ Zadanie rozdziału: dwa koła, tęcza z trzech łuków, liść i wiatraczek.
 
 ### Materiały
 
-Arkusz A2 na grupę, linijka.
+Arkusz A2 na grupę, dwie linijki 30 cm.
 
 Żetony:
 - Funkcja, powtórzenia × 18, × 36;
@@ -34,10 +34,10 @@ Arkusz A2 na grupę, linijka.
 ### Przebieg zajęć
 
 1. Początek, 5 min. Pokazać gotowe koło: „Robot jeździ tylko prosto. Dziś narysuje koło”.
-2. Ciało, 3 min. Przejść po kole małymi krokami, po każdym kroku trochę się obrócić. Ile kroków do startu?
-3. Przewidywanie, 7 min. Wielokąt z 36 boków: jaki obrót? Bok 30, więc obwód koła 36 × 30 = 1080 mm. Zakład: jaka będzie średnica?
-4. Robot, 20 min. Duże koło, Mierzący mierzy średnicę. Potem mniejsze koło z tego samego krzyżyka. Własne zadanie: obwód mniejszego koła obliczyć przed uruchomieniem.
-5. Pokaz, 7 min. Obwód każdego koła podzielić przez jego średnicę. Do zeszytu: „Obwód koła jest trochę większy niż trzy średnice”. Dla nauczyciela: tę liczbę dzieci poznają w starszych klasach jako π, słowa π tutaj nie wprowadzamy.
+2. Ciało, 3 min. Przejść po kole małymi krokami, po każdym kroku trochę się obrócić. Ile razy obróciliście się wokół siebie, zanim doszliście do startu? (Raz, pełny obrót.)
+3. Przewidywanie, 7 min. Wielokąt z 36 bokami: jaki obrót? Linia koła nazywa się okręgiem. Średnica to szerokość koła: odcinek przez środek od krawędzi do krawędzi. Bok ma 30, więc obwód koła to 36 × 30 = 1080 mm. Zakład: czy średnica jest większa niż 30 cm, czy mniejsza? Czy wystarczy jedna linijka?
+4. Robot, 20 min. Duże koło. Mierzący mierzy średnicę: od krzyżyka w prawo w poprzek koła do linii, dwiema linijkami na styk. Gdy linia wyschnie, mniejsze koło z tego samego krzyżyka. Własne zadanie: program mniejszego koła jest na tablicy, obwód koła obliczyć przed uruchomieniem.
+5. Pokaz, 7 min. Średnicę każdego koła pomnożyć przez 3 i przez 4 i porównać z obwodem koła. Do zeszytu: „Obwód koła jest trochę większy niż trzy średnice”. Dla dorosłego: tę liczbę dzieci poznają w starszych klasach jako π, słowa π tutaj nie wprowadzamy.
 
 ### Programy
 
@@ -83,11 +83,19 @@ Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 50, Prawo 20.
 
 ### Odpowiedź
 
-Obrót 360 ÷ 36 = 10. Duże koło ma 343 mm średnicy, obwód 1080: 1080 ÷ 343 ≈ 3,1. Mniejsze koło 284–288 mm, zależnie od tego, jak przyłożyć linijkę, obwód 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+Obrót 360 ÷ 36 = 10. Średnica jest większa niż 30 cm, jedna linijka nie wystarczy.
+
+Duże koło: średnica 343 mm, obwód koła 1080 mm. 3 × 343 = 1029, 4 × 343 = 1372. Obwód 1080 jest trochę większy niż trzy średnice.
+
+Mniejsze koło: średnica 284 mm, obwód koła 18 × 50 = 900 mm. 3 × 284 = 852, 4 × 284 = 1136. Obwód 900 też jest trochę większy niż trzy średnice.
+
+Dokładniej: 1080 ÷ 343 ≈ 3,1 i 900 ÷ 284 ≈ 3,2.
 
 ### Znajdź błąd
 
-Dla dużego koła w górnym rzędzie położono Funkcja × 36, w dolnym Naprzód 30, Prawo 20. Co wyszło? (36 × 20 = 720: robot dwa razy objechał mniejsze koło, 170 × 173 mm.)
+Chcieliśmy duże koło, a robot dwa razy obszedł małe. Która liczba jest błędna? (20 przy Prawo, potrzeba 10. 36 × 20 = 720, to dwa pełne obroty. Wyszło koło z 18 bokami, 170 × 173 mm.)
+
+Zapis: `FN ×36 [F30 R20]`.
 
 Pilot: górny rząd Funkcja × 36. Dolny rząd: Naprzód 30, Prawo 20.
 
@@ -104,7 +112,9 @@ Pilot: górny rząd Funkcja × 36. Dolny rząd: Naprzód 30, Prawo 20.
 
 ### Dla tych, którzy skończą szybciej
 
-Koło z 72 kroków: w górnym rzędzie Funkcja × 72, w dolnym Naprzód 15, Prawo 5. Jest większe od dużego koła, mniejsze czy takie samo? Sprawdzić w symulatorze albo na odwrocie arkusza. (Takie samo: 72 × 15 = 1080, średnica 344 mm. Kroki są mniejsze, więc koło jest równiejsze.)
+Koło z 72 kroków: w górnym rzędzie Funkcja × 72, w dolnym Naprzód 15, Prawo 5. Jest większe od dużego koła, mniejsze czy takie samo? Sprawdzić w symulatorze albo na odwrocie arkusza, start ten sam. (Takie samo: 72 × 15 = 1080, średnica ta sama, około 343 mm. Kroki są mniejsze, więc koło jest równiejsze.)
+
+Zapis: `FN ×72 [F15 R5]`.
 
 Pilot: górny rząd Funkcja × 72. Dolny rząd: Naprzód 15, Prawo 5.
 
@@ -119,42 +129,45 @@ Pilot: górny rząd Funkcja × 72. Dolny rząd: Naprzód 15, Prawo 5.
   </Frame>
 </Columns>
 
-## Ćwiczenie 3.2. Łuki i tęcza
+## Ćwiczenie 3.2. Łuk i liść z łuków
 
-**Rysujemy.** Tęczę z trzech łuków ze wspólnym środkiem na arkuszu A2.
+**Rysujemy.** Półkole na arkuszu A2 i liść z dwóch łuków w 2 naciśnięcia ▶.
 
 ### Cele
 
-**Dziecko potrafi.** Otrzymuje łuk o potrzebnej części koła przez liczbę powtórzeń.
+**Dziecko potrafi.** Dostaje łuk potrzebnej części koła liczbą powtórzeń i powtarza cały program naciśnięciem ▶.
 
 **Nowe.**
 - Łuk to część powtórzeń koła: połowa powtórzeń daje półkole.
+- Żeby półkole leżało równo, robot najpierw obraca się o połowę obrotu jednego kroku: Prawo 5, bo w kole obrót to 10.
+- ▶ jeszcze raz to powtórzenie, które robi Operator: robot rysuje ten sam program od miejsca, w którym stoi.
+- Między naciśnięciami jednego programu nie wyłącza się pilota i nie dotyka robota.
 
 ### Materiały
 
-Arkusz A2 na grupę, linijka, kredki.
+Arkusz A2 i arkusz A4 na grupę, linijka. Dla tych, którzy skończą szybciej, jeszcze jeden arkusz A4.
 
 Żetony:
-- Funkcja, powtórzenie × 18;
+- Funkcja, powtórzenia × 9, × 18;
 - Naprzód, Prawo (dwa);
-- liczby 5, 10, 20, 30, 40;
-- dla tych, którzy skończą szybciej: liczba 15.
+- liczby 5, 10, 20, 30, 90;
+- dla tych, którzy skończą szybciej: liczby 40, 135.
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Pokazać gotową tęczę: „Dziś rysujemy tęczę z trzech łuków”.
-2. Ciało, 3 min. Przejść pół koła małymi krokami. Gdzie patrzycie na końcu?
-3. Przewidywanie, 7 min. Całe koło to 36 powtórzeń. Ile powtórzeń na połowę? Na ćwierć? O ile stopni obróci się robot? Zakład: jak szeroki wyjdzie średni łuk? Podpowiedź: średnica dużego koła z 3.1.
-4. Robot, 20 min. Średni łuk, potem mały i duży. Przed każdym łukiem Mierzący stawia krzyżyk według oznaczeń.
-5. Pokaz, 7 min. Do zeszytu: „Półkole to połowa powtórzeń i obrót o 180°”. Pokolorować tęczę, na wystawę.
+1. Początek, 5 min. Pokazać obrazek półkola: „Dziś rysujemy pół koła, a potem liść z łuków”.
+2. Ciało, 3 min. Przejść pół koła małymi krokami. Gdzie patrzycie na końcu? (W przeciwną stronę.)
+3. Przewidywanie, 7 min. Duże koło z 3.1 to 36 powtórzeń z obrotem 10. Ile powtórzeń na połowę takiego koła? Na ćwierć? Zakład: jak szerokie wyjdzie półkole? Narysować je w zeszycie ołówkiem.
+4. Robot, 20 min. Mierzący rysuje oznaczenia na A2 i stawia krzyżyk, jak napisano w sekcji „Programy”. Robot rysuje półkole. Potem grupa omawia „Znajdź błąd”: po co na początku Prawo 5. Potem liść na A4. Po jednym naciśnięciu ▶ robot rysuje ćwierć koła i obraca Prawo 90. O ile się obróci po jednym naciśnięciu? Zakład: po ilu naciśnięciach liść się zamknie? Grupa naciska ▶ po kolei, aż liść się zamknie. Naciskać, gdy robot skończył i pilot zagrał melodię.
+5. Pokaz, 7 min. Do zeszytu: „Pół koła to połowa powtórzeń koła. ▶ jeszcze raz powtarza program od miejsca, w którym stoi robot”. Półkola i liście na wystawę.
 
 ### Programy
 
-Oznaczenia: A2 dłuższym bokiem do siebie, linia ołówkiem 8 cm od dolnej krawędzi, na niej znak środka pośrodku arkusza. Krzyżyki wszystkich łuków stoją na tej linii na lewo od środka. Między sąsiednimi łukami jest 57 mm.
+Przed liściem pilot się wyłącza i włącza, jak przed każdym nowym programem. Link uruchamia program jeden raz. Następne naciśnięcia prosimy robić przyciskiem ▶ w symulatorze. Obrazek pola pokazuje wszystkie naciśnięcia.
 
-#### Średni łuk
+#### Półkole
 
-Start: krzyżyk 172 mm na lewo od środka, robot patrzy w górę.
+Oznaczenia: A2 dłuższym bokiem do siebie, linia ołówkiem 8 cm od dolnej krawędzi. Start: krzyżyk na tej linii 12,5 cm od lewej krawędzi, robot patrzy w górę.
 
 Zapis: `R5 FN ×18 [F30 R10]`.
 
@@ -171,47 +184,38 @@ Pilot: górny rząd Prawo 5, Funkcja × 18. Dolny rząd: Naprzód 30, Prawo 10.
   </Frame>
 </Columns>
 
-#### Mały łuk
+#### Liść
 
-Górny rząd jak w średnim łuku. Start: krzyżyk 115 mm na lewo od środka, robot patrzy w górę.
+Start: A4 krótszym bokiem do siebie, 5 cm od lewej i 8 cm od dolnej krawędzi, robot patrzy w górę. ▶ dwa razy.
 
-Pilot: górny rząd Prawo 5, Funkcja × 18. Dolny rząd: Naprzód 20, Prawo 10.
+Zapis: `FN ×9 R90 [F20 R10]`.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+Pilot: górny rząd Funkcja × 9, Prawo 90. Dolny rząd: Naprzód 20, Prawo 10.
 
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Duży łuk
-
-Górny rząd jak w średnim łuku. Start: krzyżyk 230 mm na lewo od środka, robot patrzy w górę.
-
-Pilot: górny rząd Prawo 5, Funkcja × 18. Dolny rząd: Naprzód 40, Prawo 10.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-leaf-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-leaf-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Odpowiedź
 
-Półkole to 18 powtórzeń, obrót 18 × 10 = 180. Ćwierć to 9 powtórzeń, 90. Łuki mają szerokość 229, 344 i 459 mm, wysokość 115, 172 i 229 mm. Duży nie zmieściłby się na A3 (420 mm), dlatego tęcza jest na A2. Prawo 5 na początku kładzie oba końce łuku na jednej linii. Po łuku robot patrzy prawie w dół.
+Połowa koła to 18 powtórzeń, obrót 18 × 10 = 180. Ćwierć to 9 powtórzeń, obrót 90.
+
+Półkole ma około 343 mm szerokości, tyle co średnica dużego koła, i 172 mm wysokości. Prawo 5 to połowa obrotu 10. Pierwszy bok jest pochylony w prawo tak samo jak ostatni w lewo, dlatego oba końce leżą na jednej linii. W sumie robot obrócił się o 5 + 180 = 185 i na końcu patrzy prawie w dół.
+
+Liść: po jednym naciśnięciu robot obraca się o 90 + 90 = 180, po dwóch o 360. Liść zamknął się przy drugim naciśnięciu, 104 × 124 mm.
 
 ### Znajdź błąd
 
-Średni łuk złożono bez Prawo 5: w górnym rzędzie Funkcja × 18, w dolnym Naprzód 30, Prawo 10. Co wyszło? (Prawy koniec łuku wyszedł 30 mm wyżej niż lewy, łuk leży krzywo.)
+Półkole leży krzywo: prawy koniec jest o 30 mm wyżej niż lewy. Której pary brakuje w górnym rzędzie? (Pierwszej: Prawo 5.)
+
+Zapis: `FN ×18 [F30 R10]`.
 
 Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 30, Prawo 10.
 
@@ -228,114 +232,57 @@ Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 30, Prawo 10.
 
 ### Dla tych, którzy skończą szybciej
 
-Czwarty łuk wewnątrz tęczy z bokiem 15. Gdzie postawić krzyżyk? W górnym rzędzie Prawo 5, Funkcja × 18, w dolnym Naprzód 15, Prawo 10. (Łuk o szerokości 172 mm, krzyżyk 86 mm na lewo od środka.)
+**Tęcza.** Gdy linia półkola wyschnie, dorysować tęczę na tym samym A2: mały łuk z bokiem 20 w środku i duży z bokiem 40 na zewnątrz. Górny rząd ten sam. Zakład: jak szerokie wyjdą łuki? Wszystkie łuki mają wspólny środek w połowie arkusza, krzyżyki stoją na tej samej linii. Gdzie postawić krzyżyki? (Szerokość rośnie razem z bokiem: boki 20, 30, 40 dają łuki 229, 343 i 459 mm. Krzyżyk stoi na lewo od środka o połowę szerokości: dla małego łuku o 115 mm, dla dużego o 229 mm. Od lewej krawędzi to 18,2 cm i 6,8 cm.)
 
-Pilot: górny rząd Prawo 5, Funkcja × 18. Dolny rząd: Naprzód 15, Prawo 10.
+#### Mały łuk
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+Zapis: `R5 FN ×18 [F20 R10]`.
 
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
-  </Frame>
-</Columns>
+Pilot: górny rząd Prawo 5, Funkcja × 18. Dolny rząd: Naprzód 20, Prawo 10.
 
-## Ćwiczenie 3.3. Liść i wiatraczek z łuków
-
-**Rysujemy.** Liść w 2 naciśnięciach ▶ i wiatraczek z 8 łuków w 8 naciśnięciach.
-
-### Cele
-
-**Dziecko potrafi.** Używa kolejnego naciśnięcia ▶ jako powtórzenia całego programu.
-
-**Nowe.**
-- ▶ jeszcze raz to powtórzenie, które robi Operator: robot rysuje ten sam program od miejsca, w którym stoi.
-- Między naciśnięciami jednego programu nie wyłącza się pilota i nie dotyka robota.
-
-### Materiały
-
-Arkusz A3 na grupę, dla tych, którzy skończą szybciej, jeszcze jeden.
-
-Żetony:
-- Funkcja, powtórzenie × 9;
-- Naprzód, Prawo (dwa);
-- liczby 10, 20, 90, 135;
-- dla tych, którzy skończą szybciej: liczba 180.
-
-### Przebieg zajęć
-
-1. Początek, 5 min. Pokazać gotowy wiatraczek: „Dziś jeden rysunek w ośmiu naciśnięciach”.
-2. Ciało, 3 min. Przejść łuk o ćwierć koła, na końcu się obrócić, przejść łuk z powrotem.
-3. Przewidywanie, 7 min. Jedno naciśnięcie: łuk o 90° i obrót o 90. O ile obrócił się robot w jednym naciśnięciu? W dwóch? Narysować liść ołówkiem. Zakład: po ilu naciśnięciach zamknie się wiatraczek, w którym na końcu jest Prawo 135?
-4. Robot, 20 min. Liść: ▶ dwa razy. Potem wiatraczek: ▶ osiem razy. Grupa naciska ▶ po kolei, w grupie czterech osób każdy dwa razy. Naciskać, gdy robot skończył, a pilot zagrał melodię. Jeśli grupy nie zdążają, wiatraczek rysują tylko szybsi, pozostali rysują liść.
-5. Pokaz, 7 min. Do zeszytu: „▶ jeszcze raz to powtórzenie, które robię sam”. Wiatraczki na wystawę.
-
-### Programy
-
-Oba rysunki na jednym A3 dłuższym bokiem do siebie. Przed wiatraczkiem pilot się wyłącza i włącza, jak przed każdym nowym programem. W symulatorze ▶ naciska się tyle samo razy.
-
-#### Liść
-
-Start: 6 cm od lewej i 5 cm od dolnej krawędzi, robot patrzy w górę. ▶ dwa razy.
-
-Zapis: `FN ×9 R90 [F20 R10]`.
-
-Pilot: górny rząd Funkcja × 9, Prawo 90. Dolny rząd: Naprzód 20, Prawo 10.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
   </Frame>
 </Columns>
+
+#### Duży łuk
+
+Zapis: `R5 FN ×18 [F40 R10]`.
+
+Pilot: górny rząd Prawo 5, Funkcja × 18. Dolny rząd: Naprzód 40, Prawo 10.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+**Wiatraczek.** Nowy arkusz A4 krótszym bokiem do siebie, start 8 cm od lewej i 5 cm od dolnej krawędzi, robot patrzy w górę. Dolny rząd jak w liściu, na końcu górnego rzędu Prawo 135 zamiast Prawo 90. Przed wiatraczkiem pilot się wyłącza i włącza. Zakład: po ilu naciśnięciach ▶ wiatraczek się zamknie? (Po ośmiu. Po jednym naciśnięciu robot obraca się o 90 + 135 = 225. 8 × 225 = 1800, to pięć pełnych obrotów. Wiatraczek 168 × 168 mm.) Dla dorosłego: zakład sprawdza się liczeniem. Dodawać po 225, aż suma wyniesie 360, 720, 1080, 1440 albo 1800, czyli całą liczbę pełnych obrotów.
 
 #### Wiatraczek
-
-Dolny rząd jak w liściu. Start: 26 cm od lewej i 5 cm od dolnej krawędzi, robot patrzy w górę. ▶ osiem razy.
 
 Zapis: `FN ×9 R135 [F20 R10]`.
 
 Pilot: górny rząd Funkcja × 9, Prawo 135. Dolny rząd: Naprzód 20, Prawo 10.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=274-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-spin-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Odpowiedź
-
-W jednym naciśnięciu robot obraca się o 90 + 90 = 180, w dwóch o 360: liść się zamknął, 104 × 124 mm. W wiatraczku jedno naciśnięcie to 90 + 135 = 225. 8 × 225 = 1800, to pięć pełnych obrotów: wiatraczek zamknął się przy ósmym naciśnięciu, 168 × 168 mm.
-
-### Znajdź błąd
-
-Wiatraczek uruchomiono osiem razy, a na końcu górnego rzędu zostało Prawo 90. (To program liścia: wszystkie osiem naciśnięć rysuje ten sam liść na pierwszym.)
-
-### Dla tych, którzy skończą szybciej
-
-Jaki obrót położyć na końcu zamiast 135, żeby figura zamknęła się w 4 naciśnięciach? Podpowiedź: 4 × (90 + obrót) dzieli się przez 360. Start pośrodku nowego A3, 3 cm od dolnej krawędzi. (Prawo 180: 4 × 270 = 1080, trzy pełne obroty. Wychodzi gwiazda z czterech łuków, 229 × 229 mm, wznosi się 229 mm nad krzyżyk. W górnym rzędzie Funkcja × 9, Prawo 180, w dolnym Naprzód 20, Prawo 10. Prawo 90 też się dzieli, ale to liść, zamknął się już przy drugim naciśnięciu. Prawo 360 daje koło 229 × 229 mm, wychodzi ono poniżej i na prawo od krzyżyka i z tego startu się nie zmieści: patrzymy w symulatorze.)
-
-Pilot: górny rząd Funkcja × 9, Prawo 180. Dolny rząd: Naprzód 20, Prawo 10.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-spin-field.svg" alt="" />
   </Frame>
 </Columns>

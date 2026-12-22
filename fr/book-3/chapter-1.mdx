@@ -9,7 +9,7 @@ mode: "default"
 
 Tâche du chapitre : un cadran à 12 rayons et un éventail à 7 rayons.
 
-Les enfants qui ont fait le Livre 2 connaissent 90, 180, 45 et 360 comme des noms de virages. Maintenant, nous découvrons ce que sont ces nombres.
+Les enfants qui ont fait le Livre 2 connaissent les virages par leur nom : un quart 90, un demi-tour 180, un huitième de tour 45, un tour complet 360. Maintenant, nous découvrons ce que sont ces nombres.
 
 ## Activité 1.1. Le degré : le hérisson cadran
 
@@ -21,24 +21,24 @@ Les enfants qui ont fait le Livre 2 connaissent 90, 180, 45 et 360 comme des nom
 
 **Nouveau.**
 - 1° c'est 1/360 d'un tour complet.
-- Virage pour n rayons = 360 ÷ n.
+- Virage pour n rayons sur un tour complet = 360 ÷ n.
 
 ### Matériel
 
 Une feuille A3 par groupe.
 
 Jetons :
-- Fonction, répétitions × 5, × 6, × 8, × 10, × 12 ;
+- Fonction, répétitions × 5, × 8, × 9, × 10, × 12 ;
 - Avancer, Reculer, Droite ;
-- nombres 30, 36, 40, 60, 72, 100 (deux).
+- nombres 30, 36, 40, 45, 72, 100 (deux).
 
 ### Déroulement
 
 1. Début, 5 min. Les feuilles sur la table, la croix de départ au centre. Montrez le cadran terminé.
 2. Corps, 3 min. Tourner d'un quart de tour, d'un demi-tour, d'un tour complet. Cela fait combien d'« heures » sur le cadran ?
-3. Prévois, 7 min. Un tour complet fait 360°. Combien de degrés dans une heure ? Dans un quart de tour ? Pari : combien de rayons le programme va-t-il dessiner ?
+3. Prévois, 7 min. Un tour complet fait 360°. Combien de degrés dans une heure ? Dans un quart de tour ? Quelle partie d'un tour font 30° ? Pari : le premier rayon regarde vers le haut, vers 12. Vers quelle heure le cinquième rayon sera-t-il tourné ?
 4. Robot, 20 min. Le cadran. Écrire les heures près des rayons : le premier rayon, vers le haut, c'est 12. Sa propre tâche au dos de la feuille : un hérisson à 10 ou à 5 rayons. Quel nombre poser dans la paire avec Droite ? Écrire le calcul.
-5. Présentation, 7 min. Dans le cahier : « Virage pour n rayons = 360 ÷ n ». Les cadrans au sol.
+5. Présentation, 7 min. Dans le cahier : « Virage pour n rayons sur un tour complet = 360 ÷ n ». Les cadrans au sol.
 
 ### Programmes
 
@@ -101,11 +101,13 @@ Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : 
 
 ### Réponse
 
-12 rayons de 100 mm, un dessin de 200 × 200. Une heure : 360 ÷ 12 = 30°, un quart de tour : 90° = 3 heures. 10 rayons : 360 ÷ 10 = 36, Droite 36, Fonction × 10. 5 rayons : 360 ÷ 5 = 72, Droite 72, Fonction × 5.
+12 rayons de 100 mm, dessin de 200 × 200. Une heure : 360 ÷ 12 = 30°. Un quart de tour 90° = 3 heures, un demi-tour 180° = 6 heures, un tour complet 360° = 12 heures. 30°, c'est 1/12 de tour. Le cinquième rayon montre 4 heures : le premier rayon est 12, ensuite 1, 2, 3, 4. Du premier rayon au cinquième, 4 × 30 = 120°. 10 rayons : 360 ÷ 10 = 36, Droite 36, Fonction × 10. 5 rayons : 360 ÷ 5 = 72, Droite 72, Fonction × 5.
 
 ### Trouve l'erreur
 
-Pour 8 rayons, on a posé Droite 40 et Fonction × 8. Qu'obtient-on ? (8 × 40 = 320, il manque 40° pour faire un tour complet. Un espace entre deux rayons est deux fois plus large que les autres.)
+On voulait 8 rayons avec des espaces égaux, mais un espace est deux fois plus large. Quel nombre est faux ? (40 sur Droite : 8 × 40 = 320, il manque 40° pour un tour complet. Il faut Droite 45 : 360 ÷ 8 = 45.)
+
+En abrégé : `FN ×8 [F100 B100 R40]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Reculer 100, Droite 40.
 
@@ -122,34 +124,37 @@ Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : 
 
 ### Pour ceux qui finissent vite
 
-Un flocon de neige à 6 rayons, les petites branches sur les rayons sont dessinées à la main. (360 ÷ 6 = 60.)
+La rangée inférieure a Droite 40. Combien de rayons faut-il pour que le robot fasse exactement un tour complet ? (360 ÷ 40 = 9, Fonction × 9. Neuf espaces de 40°. Pour 8 rayons, 40 ne convient pas, pour 9 il convient.)
 
-En abrégé : `FN ×6 [F100 B100 R60]`.
+Départ comme pour le cadran.
 
-Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Reculer 100, Droite 60.
+En abrégé : `FN ×9 [F100 B100 R40]`.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Tableau de contrôle : rangée supérieure Fonction × 9. Rangée inférieure : Avancer 100, Reculer 100, Droite 40.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## Activité 1.2. Le rapporteur et l'éventail
 
-**Nous dessinons.** Un éventail à 7 rayons. À la maison, on peut plier la feuille en accordéon le long des rayons.
+**Nous dessinons.** Un éventail de 7 rayons.
 
 ### Objectifs
 
 **L'enfant sait.** Mesurer au rapporteur l'angle que le robot a dessiné et additionner des angles voisins.
 
 **Nouveau.**
-- Rapporteur : le centre sur le sommet de l'angle, le zéro sur le premier rayon.
+- Le rapporteur : le centre sur le sommet de l'angle, le zéro sur le premier rayon. On lit le nombre sur la graduation où le premier rayon est à zéro.
 - Les angles s'additionnent : 30 + 30 + 30 = 90. L'angle plat fait 180°.
+- Il y a un rayon de plus que d'intervalles : 7 rayons ont 6 intervalles.
 
 ### Matériel
 
@@ -163,17 +168,17 @@ Jetons :
 
 ### Déroulement
 
-1. Début, 5 min. Les feuilles sur la table. Montrez l'éventail terminé.
-2. Corps, 3 min. Les bras comme des aiguilles : angle aigu, droit, obtus, plat.
+1. Début, 5 min. Les feuilles sur la table. « Aujourd'hui, nous dessinons un éventail et nous mesurons ses angles ».
+2. Corps, 3 min. Les bras comme des aiguilles : angle aigu (moins de 90°), droit (90°), obtus (plus de 90° et moins de 180°), plat (180°).
 3. Prévois, 7 min. Comment poser le rapporteur. Pari : quel est l'angle entre le premier et le dernier rayon de l'éventail ?
-4. Robot, 20 min. L'angle sur la feuille A4, le mesurer au rapporteur. Sa propre tâche : remplacer 50 par 20, 40, 60, 120 ou 135, le groupe voisin mesure l'angle. Ensuite, l'éventail sur la feuille A3, mesurer l'angle entre deux rayons voisins.
-5. Présentation, 7 min. Dans le cahier : « Un angle aigu fait moins de 90, un angle droit 90, un angle obtus plus de 90 et moins de 180 ». Écrire près de chaque rayon de l'éventail combien de degrés il y a depuis le rayon de gauche.
+4. Robot, 20 min. L'angle sur la feuille A4, le mesurer au rapporteur. Ensuite l'éventail sur la feuille A3 : mesurer l'angle entre deux rayons voisins et l'angle du premier rayon au quatrième. S'il reste du temps : sa propre tâche au dos de la feuille A4, remplacer 50 par 20, 40, 60, 120 ou 135, le groupe voisin mesure l'angle.
+5. Présentation, 7 min. Dans le cahier : « Les angles s'additionnent : 30 + 30 + 30 = 90. Dans l'éventail, il y a un intervalle de moins que de rayons. Sur un tour complet, il y en a autant ». Écrire près de chaque rayon de l'éventail combien de degrés il y a depuis le rayon de gauche.
 
 ### Programmes
 
 #### Angle
 
-Départ : au milieu de la feuille, à 10 cm du bord inférieur, le robot regarde vers le haut.
+Départ : la feuille A4 avec le petit côté vers soi, au milieu, à 10 cm du bord inférieur, le robot regarde vers le haut.
 
 En abrégé : `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 7. Rangée inf
 
 ### Réponse
 
-50° entre les rayons. Le robot est revenu au sommet par le premier rayon, donc son virage est égal à l'angle entre les rayons. Une différence jusqu'à 2° compte comme une égalité : le rapporteur et le robot ne sont pas précis. Éventail : les rayons à 0, 30, 60, 90, 120, 150, 180 depuis celui de gauche, un dessin de 300 × 150 mm. Entre le premier et le dernier rayon : 6 × 30 = 180°.
+50° entre les rayons. Reculer sans nombre a parcouru 150 mm : Reculer n'a pas de dernier nombre dans ce programme, et après l'allumage du tableau de contrôle c'est 150. Le robot est revenu au sommet par le premier rayon, donc son virage est égal à l'angle entre les rayons. Une différence jusqu'à 2° compte comme une égalité : le rapporteur et le robot ne sont pas précis. Éventail : les rayons à 0, 30, 60, 90, 120, 150, 180 depuis celui de gauche, un dessin de 300 × 150 mm. Entre le premier et le dernier rayon : 6 × 30 = 180°. Il y a 7 rayons et 6 intervalles, c'est pourquoi la répétition est × 7 et le virage 180 ÷ 6 = 30. Du premier rayon au quatrième, 30 + 30 + 30 = 90°.
 
 ### Trouve l'erreur
 
-Dans l'éventail, on a posé Fonction × 6. Qu'obtient-on ? (Il manque le dernier rayon, celui de droite. Du premier au dernier rayon, il y a 150°, pas 180.)
+Il manque à l'éventail le dernier rayon, celui de droite. Quel est le jeton fautif ? (La répétition × 6, il faut × 7. Du premier rayon au dernier, il y a 150°, et non 180.)
+
+En abrégé : `L90 FN ×6 [F150 B R30]`.
 
 Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 6. Rangée inférieure : Avancer 150, Reculer, Droite 30.
 
@@ -232,7 +239,9 @@ Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 6. Rangée inf
 
 ### Pour ceux qui finissent vite
 
-Un éventail tous les 45°. Combien y aura-t-il de rayons ? (5 : à 0, 45, 90, 135, 180.)
+Un éventail tous les 45°. Combien y aura-t-il de rayons ? (180 ÷ 45 = 4 intervalles, 5 rayons : à 0, 45, 90, 135, 180. Fonction × 5.)
+
+En abrégé : `L90 FN ×5 [F150 B R45]`.
 
 Tableau de contrôle : rangée supérieure Gauche 90, Fonction × 5. Rangée inférieure : Avancer 150, Reculer, Droite 45.
 

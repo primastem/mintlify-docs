@@ -20,16 +20,16 @@ Słowa „prawdopodobieństwo” nie wprowadzamy. Mówimy „eksperyment”, „
 **Dziecko potrafi.** Przeprowadza eksperyment, liczy wyniki kreskami i wyciąga wniosek z zliczania.
 
 **Nowe.**
-- Eksperyment: jedno uruchomienie nic nie mówi, wiele uruchomień pokazuje, co zdarza się częściej.
+- Eksperyment: jedno uruchomienie nie pokazuje, co zdarza się częściej. Wiele uruchomień pokazuje.
 - Diagram słupkowy według zliczania.
 
 ### Materiały
 
-Mapa 6 × 6 z Książki 1 z polami 15 cm na podłodze (albo taka sama siatka z taśmy malarskiej), zwykła kostka do gry na grupę, arkusz zliczania ze słupkami 0, 1, 2, 3, 4, 5, 6 i „poza mapą”, duży arkusz na diagram klasy. Pisak wyjąć z robota: po mapie nie rysujemy.
+Mapa 6 × 6 z Książki 1 z polami 15 cm na podłodze, jedna na grupę. Nie ma map: przed zajęciami prosimy nakleić na podłodze taką samą siatkę z taśmy malarskiej. Potrzebne są jeszcze: arkusz zliczania na grupę, jedna kostka do gry na etap „Ciało” i duży arkusz na diagram klasy. Pisak wyjąć z robota: po mapie robot nie rysuje.
 
 Żetony:
 - Losowy ruch;
-- powtórzenie × 6.
+- powtórzenia × 6, × 5.
 
 ### Do wydruku
 
@@ -37,37 +37,49 @@ Mapa 6 × 6 z Książki 1 z polami 15 cm na podłodze (albo taka sama siatka z t
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Mapy i zestawy. Nauczyciel pokazuje pusty arkusz zliczania: „Robot zrobi 6 losowych kroków. Gdzie się znajdzie? Dziś odpowiedź da klasa”.
-2. Ciało, 3 min. Dziecko-robot stoi na polu mapy, sąsiad rzuca kostką: 1 krok naprzód, 2 krok wstecz, 3 obrót w lewo i krok, 4 obrót w prawo i krok, 5 i 6 rzucić jeszcze raz. Gdzie jest po 6 ruchach?
-3. Przewidywanie, 7 min. Metę liczymy w polach od startu po siatce, bez przekątnych: ile w bok i ile w górę albo w dół. Zakład: który słupek arkusza wyjdzie najwyższy?
-4. Robot, 20 min. 10 uruchomień na grupę. Po każdym Mierzący liczy pola, Kontroler stawia kreskę, Programista wraca robotem na start. Między uruchomieniami nie wyłącza się pilota: pamięć w tym programie nie bierze udziału. Własne zadanie: jeszcze 10 uruchomień ze startu w rogu mapy. Ile razy robot wyjechał poza mapę?
-5. Pokaz, 7 min. Grupy zapisują kreski na tablicy, klasa je dodaje i rysuje diagram na dużym arkuszu. Do zeszytu: „Jedno uruchomienie nic nie mówi. Wiele uruchomień pokazuje, co zdarza się częściej”. Diagram na ścianę.
+1. Początek, 5 min. Mapy i zestawy. Dorosły pokazuje pusty arkusz zliczania: „Robot zrobi 6 losowych kroków. Gdzie się znajdzie? Dziś odpowiedź da klasa”.
+2. Ciało, 3 min. Dziecko-robot stoi na polu mapy, sąsiad rzuca kostką: 1 krok naprzód, 2 krok wstecz, 3 obrót w lewo i krok, 4 obrót w prawo i krok, 5 i 6 rzucić jeszcze raz. Gdzie jest po 6 ruchach? Żeton Losowy ruch robi to samo co kostka: sam wybiera jeden z czterech ruchów.
+3. Przewidywanie, 7 min. Metę liczymy w polach od startu po siatce, bez przekątnych: pola w bok plus pola w górę albo w dół. Przykład na tablicy: 1 w bok i 3 w dół to słupek 4. Robot skończył poza mapą: kreska tylko w słupku „poza mapą”, pól nie liczymy. Zakład: który słupek arkusza wyjdzie najwyższy?
+4. Robot, 20 min. 10 uruchomień na grupę. Po każdym Mierzący liczy pola, Kontroler stawia kreskę, Programista wraca robotem na start. Między uruchomieniami nie wyłącza się pilota. Własne zadanie: położyć × 5 zamiast × 6 i zrobić jeszcze 10 uruchomień z tego samego startu. Kreski stawiać w wierszu „× 5”. Które słupki są teraz puste?
+5. Pokaz, 7 min. Każda grupa zamalowuje diagram na swoim arkuszu według swoich kresek z × 6. Grupy zapisują na tablicy liczby z wiersza „Razem z × 6”. Dorosły dodaje je słupek po słupku i rysuje diagram na dużym arkuszu. Który słupek jest najwyższy? Które słupki są puste i dlaczego? Do zeszytu: „Jedno uruchomienie nie pokazuje, co zdarza się częściej. Wiele uruchomień pokazuje”. Diagram na ścianę.
 
 ### Program
 
-Start: pole przy środku mapy, robot patrzy w górę.
+Start: pole C3, trzecie od lewej i trzecie od góry. Robot patrzy w górę, w stronę rzędu 1.
 
 Zapis: `? ×6`, znak `?` oznacza losowy ruch.
 
 Pilot: górny rząd Losowy ruch × 6.
 
-Każde uruchomienie idzie inaczej.
+Każde uruchomienie przebiega inaczej. Na obrazku jedno uruchomienie: robot skończył na polu B2, to 1 pole w lewo i 1 w górę, słupek 2.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Trasa robota w jednym uruchomieniu">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Losowy ruch jedzie o domyślny krok. To 150 mm, dokładnie pole mapy, jeśli kroku nie zmieniono żetonem Domyślny krok. Jak to sprawdzić, napisano we wstępie, w sekcji „Przed pierwszymi zajęciami”.
 
 ### Odpowiedź
 
-Gotowej odpowiedzi nie ma, to eksperyment. Zwykle widać dwie rzeczy.
-- Słupki 1, 3 i 5 są puste, jeśli Losowy ruch za każdym razem przejeżdża na sąsiednie pole i nie kręci się w miejscu. Każdy krok prowadzi na sąsiednie pole, na szachownicy to pole innego koloru. Kroków jest 6, to liczba parzysta, więc robot kończy na polu tego samego koloru co start.
-- Najczęściej meta jest 2 pola od startu, rzadziej 4, najrzadziej na samym starcie i 6 pól: około 1 uruchomienie na 10 albo mniej. To obliczenie dla przypadku, gdy wszystkie cztery ruchy wypadają jednakowo często.
+Gotowej odpowiedzi nie ma, to eksperyment. Żeton Losowy ruch za każdym razem wybiera jeden z czterech ruchów: pole naprzód, obrót w lewo i pole, obrót w prawo i pole, pole wstecz. Wszystkie cztery ruchy wypadają tak samo często. Robot zawsze przejeżdża na sąsiednie pole. Zwykle klasa widzi takie rzeczy.
+- Słupki 1, 3 i 5 są puste. Na mapie w szachownicę białe pola przeplatają się z zamalowanymi. Każdy krok prowadzi na sąsiednie pole, a ono jest innego koloru: z białego na zamalowane, z zamalowanego na białe. Kroków jest 6, to liczba parzysta. Dlatego robot kończy na polu tego samego koloru co start. Na siatce z taśmy pokolorujcie pola w myślach.
+- Najczęściej meta jest 2 pola od startu: mniej więcej 5 uruchomień na 10. 4 pola i poza mapą mniej więcej po 2 na 10, na starcie 1 na 10, 6 pól prawie nigdy. To wynik z obliczeń. W jednej grupie kolejność słupków może wyjść inna, patrzcie na całą klasę.
+- Własne zadanie: z × 5 liczba kroków jest nieparzysta. Puste stają się słupki 0, 2, 4 i 6. 1 i 3 pola to mniej więcej po 4 uruchomienia na 10, poza mapą mniej więcej 1 na 10.
 
 ### Znajdź błąd
 
-Grupa nie wracała robotem na start i uruchamiała go stamtąd, gdzie stanął. (Wyszedł jeden spacer z 60 kroków, a nie 10 spacerów po 6. Kreski liczą już nie to.)
+Robot za każdym razem jedzie prosto w górę i wyjeżdża z mapy na trzecim kroku. Wszystkie kreski są w jednym słupku „poza mapą”. Na pilocie Naprzód × 6. Który żeton zawinił? (Naprzód, potrzeba Losowy ruch: bez niego nie ma eksperymentu.)
 
 ### Dla tych, którzy skończą szybciej
 
-Rzućcie kostką 30 razy i stawiajcie kreski przy liczbach 1–6. Czy wypadło po równo? (Średnio każda liczba wypada 5 razy, ale równo po 5 prawie nigdy się nie zdarza. W małym eksperymencie po równo nie wychodzi, to normalne.)
+Z × 5 robot ani razu nie skończył na starcie. Dlaczego? Z jaką liczbą kroków może wrócić na start? (Z parzystą: 2, 4, 6. Przy nieparzystej liczbie kroków robot zawsze kończy na polu innego koloru niż start.)
 
 ## Ćwiczenie 6.2. Nieskończona spirala
 
@@ -83,29 +95,35 @@ Rzućcie kostką 30 razy i stawiajcie kreski przy liczbach 1–6. Czy wypadło p
 
 ### Materiały
 
-Arkusz A2 na grupę (drugie uruchomienie na odwrocie), linijka, arkusz „drzewo decyzyjne” dla tych, którzy skończą szybciej.
+Arkusz A2 na grupę (drugie uruchomienie na odwrocie), linijka.
 
 Żetony:
 - Funkcja (dwa);
 - Naprzód (dwa), Prawo, Pauza;
 - liczba 10;
-- arytmetyka +10.
-
-### Do wydruku
-
-- [Drzewo decyzyjne](/pl/book-3/sheet-decision-tree), dla tych, którzy skończą szybciej.
+- arytmetyka +10;
+- do „Znajdź błąd”: arytmetyka +100.
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Arkusze i zestawy. Nauczyciel uruchamia spiralę w symulatorze i zatrzymuje ją przyciskiem: „Dziś rysujemy to. Program sam się nie skończy”.
-2. Ciało, 3 min. „Zrób krok i powiedz sobie to jeszcze raz”. Kiedy się zatrzymać? Kto decyduje?
-3. Przewidywanie, 7 min. Program na tablicy. Gdzie jest druga Funkcja? W dolnym rzędzie: funkcja wywołuje samą siebie. Zasada zatrzymania: Kontroler stoi przy dalekiej krawędzi arkusza i mówi „krawędź”, Operator naciska ▶ podczas pauzy. Zakład: ile wywołań zdąży zrobić robot do krawędzi arkusza?
-4. Robot, 20 min. Uruchomienie 1 do krawędzi arkusza, Kontroler liczy wywołania na głos. Uruchomienie 2 na odwrocie, inny Operator, zasada „dokładnie 10 wywołań”. Mierzący mierzy ostatni bok. Własne zadanie: grupa wymyśla własną zasadę zatrzymania i próbuje jej na wolnym miejscu odwrotu.
-5. Pokaz, 7 min. U kogo więcej wywołań do krawędzi i dlaczego? Nauczyciel rysuje na tablicy drzewo decyzyjne: romb „Czy robot jest przy krawędzi arkusza?”, strzałka „tak” do „stop”, strzałka „nie” do „jeszcze jedno wywołanie”. Tak wyglądałaby zasada, gdyby robot umiał sprawdzać. Do zeszytu: „Funkcja może wywoływać samą siebie. Wtedy potrzebny jest stop i decyduje o nim człowiek”. Arkusze na podłogę.
+1. Początek, 5 min. Arkusze i zestawy. Dorosły uruchamia spiralę w symulatorze i zatrzymuje ją przyciskiem ▶: „Dziś rysujemy to. Program sam się nie skończy”.
+2. Ciało, 3 min. Dziecko robi krok, obraca się w prawo i mówi do siebie: „Jeszcze raz, o krok dłużej”. Idzie, aż dorosły powie „stop”. Kto zatrzymał? (Ktoś z boku. Samo dziecko według tej zasady się nie zatrzyma.)
+3. Przewidywanie, 7 min. Program na tablicy.
+    - Gdzie jest druga Funkcja? (W dolnym rzędzie: funkcja wywołuje samą siebie.) Jedno przejście dolnego rzędu to jedno wywołanie. Każde wywołanie kończy się pauzą: robot stoi 1 s.
+    - Zasada zatrzymania: Kontroler pilnuje wszystkich krawędzi arkusza. Linia podeszła do którejś krawędzi bliżej niż na 3 cm: mówi „krawędź”, Operator naciska ▶ w najbliższej pauzie i robot staje.
+    - Zakład: ile wywołań zdąży zrobić robot? Punkt dla tego, kto był najbliżej.
+4. Robot, 20 min.
+    - Uruchomienie 1, do krawędzi arkusza. Kontroler liczy pauzy na głos.
+    - Uruchomienie 2 na odwrocie, inny Operator, zasada „dokładnie 10 wywołań”. Przed uruchomieniem grupa liczy ostatni bok: 10 + 10 × 10 = 110 mm. Mierzący go mierzy: 110 znaczy stop w porę, 120 znaczy o wywołanie za późno.
+    - Własne zadanie: grupa wybiera swoją zasadę zatrzymania i sprawdza ją z nowego krzyżyka na odwrocie: 15 cm od lewej i 15 cm od górnej krawędzi, robot patrzy w prawo, wzdłuż dłuższego boku. Przykłady: „po 6 wywołaniach”, „gdy linia dojdzie do kreski narysowanej wcześniej”.
+5. Pokaz, 7 min.
+    - Czy liczba wywołań w grupach była taka sama? Dlaczego jest prawie jednakowa? (Program, arkusz i start są te same. Różnica jednego-dwóch wywołań: Kontroler powiedział „krawędź” wcześniej albo później.)
+    - Dorosły rysuje na tablicy drzewo decyzyjne: romb „Czy linia jest przy krawędzi arkusza?”, strzałka „tak” do „stop”, strzałka „nie” do „jeszcze jedno wywołanie”. Tak wyglądałaby zasada, gdyby robot umiał sprawdzać.
+    - Do zeszytu: „Funkcja może wywoływać samą siebie. Na pilocie taki program sam się nie skończy: robot nie umie sprawdzać. Zasadę zatrzymania sprawdza człowiek”. Arkusze na podłogę.
 
 ### Program
 
-Start: krzyżyk na środku arkusza, robot patrzy w prawo.
+Start: krzyżyk na środku arkusza, robot patrzy w prawo, wzdłuż dłuższego boku arkusza. Arkusz sklejony z dwóch A3: przesuńcie krzyżyk o 3 cm w prawo od sklejenia.
 
 Zapis: `F10 FN [F+10 R W FN]`, `W` to Pauza.
 
@@ -113,14 +131,27 @@ Pilot: górny rząd Naprzód 10, Funkcja. Dolny rząd: Naprzód +10, Prawo, Pauz
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
 
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot w 10 wywołaniach">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Odpowiedź
 
-To ślimak z 4.1 bez powtórzenia: funkcja wywołuje samą siebie i każdy bok jest o 10 mm dłuższy od poprzedniego. Po 10 wywołaniach ostatni bok ma 110 mm, rysunek 100 × 110 mm. Na A2 ze startu na środku linie dochodzą do krawędzi po około 40 wywołaniach. Pauza bez liczby czeka 1 s: to czas Operatora.
+To ślimak kwadratowy z 4.1, tylko bez powtórzenia: funkcja wywołuje samą siebie. Pierwsze 10 i 20 mm robot jedzie w tę samą stronę i łączą się one w linię 30 mm, jak w 4.1. Dalej boki 30, 40, 50 mm, każdy o 10 mm dłuższy od poprzedniego. Po 10 wywołaniach ostatni bok ma 110 mm, rysunek 100 × 110 mm.
+
+Uruchomienie 1: zakład 34 wywołania. Linia podchodzi do krawędzi bliżej niż na 3 cm w 34. wywołaniu, Operator naciska ▶ w pauzie tego wywołania. Spóźnił się o pauzę: wyjdzie 35. Do krawędzi arkusza linia doszłaby dopiero w 38. wywołaniu, więc zapas jest.
+
+Pauza bez liczby czeka 1 s: przypominamy, po włączeniu pilota to jej liczba. To czas Operatora.
 
 ### Znajdź błąd
 
-Z funkcji usunięto Pauzę. (Robot rysuje bez przerw, Operator nie zdąży nacisnąć dokładnie przy 10. wywołaniu i spirala wychodzi większa. Pauza daje człowiekowi czas, żeby sprawdzić zasadę.)
+Spirala prawie od razu doszła do krawędzi arkusza. W dolnym rzędzie Naprzód +100, Prawo, Pauza, Funkcja. Który żeton zawinił? (+100, potrzeba +10. Naprzód pamięta 110, 210, 310. Drugi bok, 210 mm, dochodzi do krawędzi arkusza: od środka do dłuższej krawędzi jest właśnie 210 mm. Trzeci bok idzie po samej krawędzi.) Uruchamiacie robotem: zatrzymajcie od razu.
 
 ### Dla tych, którzy skończą szybciej
 
-Narysujcie na arkuszu drzewo decyzyjne dla swojej zasady zatrzymania, jak na tablicy: romb z pytaniem, strzałki „tak” i „nie”.
+Jak długi jest bok po 15 wywołaniach? W którym wywołaniu bok będzie miał 200 mm? (10 + 15 × 10 = 160 mm. W 19.: 10 + 19 × 10 = 200.)

@@ -26,22 +26,22 @@ Programa: `F50 F+20 F*2 L F F+10`. Rellena la tabla: cuánto recuerda Adelante d
 
 ### Tarea 2. Duplicar o sumar
 
-Dos números empiezan en 10. El primero se multiplica por 2 después de cada paso: «\*2». Al segundo se le suma 50 después de cada paso: «+50». ¿En qué paso «\*2» adelantará a «+50»?
+Dos líneas empiezan en 10 mm. La primera se duplica en cada paso: «\*2». A la segunda se le suman 50 mm en cada paso: «+50». Después del primer paso, la primera línea mide 20 mm y la segunda 60 mm. ¿En qué paso «\*2» adelantará a «+50»?
 
 ![Líneas para la respuesta](../../images/book-2/tests/lines-2.svg)
 
 ### Tarea 3. A la mitad de tamaño
 
-La letra V de la 5.1: `L30 F100 L120 F100`. Hazla a la mitad de tamaño. ¿Qué números hay que cambiar? Escribe el programa nuevo.
+Marca de verificación: `L45 F100 L90 F100`. Salida en el extremo superior izquierdo, el robot mira hacia abajo. Haz la marca a la mitad de tamaño. ¿Qué números hay que cambiar? Escribe el programa nuevo.
 
-Tablero: fila superior Izquierda 30, Adelante 100, Izquierda 120, Adelante 100.
+Tablero: fila superior Izquierda 45, Adelante 100, Izquierda 90, Adelante 100.
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Lo que dibujará el robot">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Tablero: fila superior Izquierda 30, Adelante 100, Izquierda 120, Adelante 100.
 
 ### Tarea 4. Pásalo a Logo
 
-Pasa el programa `FN ×5 [F100 R72]` a Logo.
+Pasa el programa `FN ×6 [F50 L60]` a Logo. Puedes mirar la tabla «Tablero, notación, Logo, Python».
+
+![Líneas para la respuesta](../../images/book-2/tests/lines-2.svg)
+
+### Tarea 5. Qué pasa más a menudo
+
+El robot daba 6 pasos aleatorios. El primer grupo lo ejecutó 20 veces y anotó dónde terminó.
+
+| Casillas desde la salida | 0 | 2 | 4 | 6 | fuera del mapa |
+|---|---|---|---|---|---|
+| Ejecuciones | 2 | 10 | 4 | 0 | 4 |
+
+El segundo grupo ejecutó el robot una sola vez. Terminó a 4 casillas de la salida. El grupo dice: «Lo que más sale es 4». ¿Tiene razón? ¿Por qué?
 
 ![Líneas para la respuesta](../../images/book-2/tests/lines-2.svg)

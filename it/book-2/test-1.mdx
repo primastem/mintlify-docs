@@ -1,23 +1,23 @@
 ---
 title: "Verifica 1"
-description: "Libro 2, dopo il capitolo 4. 20 minuti, senza robot."
+description: "Libro 2, dopo il capitolo 4. 25 minuti, senza robot."
 icon: "book"
 mode: "default"
 ---
 
 Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-1.pdf)
 
-Dopo il capitolo 4. 20 minuti, senza robot. Il quadretto del foglio è 1 cm.
+Dopo il capitolo 4. 25 minuti, senza robot. Il quadretto del foglio è di 1 cm.
 
 Nome \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppo \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
 
 ### Esercizio 1. Prevedi il disegno
 
-Pulsantiera: riga in alto Avanti 100, Destra, Avanti 50, Destra, Avanti 100. Partenza: angolo in basso a sinistra della cornice, il robot guarda in alto. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 60, Destra, Avanti 40. Partenza: angolo in basso a sinistra della cornice, il robot guarda in alto. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Disegna qui">
     <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Foglio di 12 × 12 quadretti con cornice e partenza" />
@@ -26,11 +26,11 @@ Pulsantiera: riga in alto Avanti 100, Destra, Avanti 50, Destra, Avanti 100. Par
 
 ### Esercizio 2. Scrivi il programma dal disegno
 
-Il robot ha disegnato la lettera T nella cornice. Partenza: punto verde a metà del lato in basso, il robot guarda in alto. Scrivi il programma sulla pulsantiera vuota: in ogni coppia il comando sta sopra, il numero sotto.
+Il robot ha disegnato una lettera T stretta. La cornice nell'immagine è di 100 × 100 mm, un quadretto è 10 mm: conta i quadretti, non misurare con il righello. Partenza: punto verde a metà del lato inferiore della cornice, il robot guarda in alto. Scrivi il programma sulla pulsantiera vuota: in ogni coppia il comando sta sopra, il numero sotto. Il comando scrivilo a parole o disegna il simbolo della tessera.
 
 <Columns cols={2}>
   <Frame caption="Cosa ha disegnato il robot">
-    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Lettera T nella cornice" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Lettera T stretta nella cornice" />
   </Frame>
   <Frame caption="Scrivi il programma">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie" />
@@ -39,7 +39,7 @@ Il robot ha disegnato la lettera T nella cornice. Partenza: punto verde a metà 
 
 ### Esercizio 3. Trova la prima coppia sbagliata
 
-Volevamo la lettera J. Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Sinistra, Avanti 50. Partenza: angolo in alto a destra della lettera, il robot guarda in basso. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto?
+Volevamo la lettera J. Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Sinistra, Avanti 50. Partenza: angolo in alto a destra della lettera, il robot guarda in basso. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto? Che tipo di errore è: numero, angolo o lato?
 
 <Columns cols={3}>
   <Frame caption="Programma sulla pulsantiera">
@@ -53,10 +53,30 @@ Volevamo la lettera J. Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100,
   </Frame>
 </Columns>
 
-![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
+![Righe per la risposta](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Esercizio 4. Riduci in una funzione
+### Esercizio 4. Scrivi più breve
 
-L'esagono è scritto in modo lungo: Avanti 50, Destra 60 per sei volte, sono 12 coppie. La riga in alto della pulsantiera ha solo 6 coppie, il programma non ci sta. Scrivilo più corto: metti le tessere sulla pulsantiera vuota. In ogni coppia il comando sta sopra, il numero sotto. La riga in basso della pulsantiera è la funzione.
+Il robot disegna una figura: Avanti 40, Destra 60, Avanti 40, Destra 60 e così via, finché non torna alla partenza. Un programma così non entra nella riga in alto della pulsantiera. Scrivilo con la Funzione: scrivi le tessere nella pulsantiera vuota. Il comando scrivilo sopra a parole o con il simbolo, il numero sotto, la ripetizione sotto Funzione con il segno ×. Quante volte ripetere? Perché? Quanti millimetri percorrerà il robot?
 
 ![Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie](../../images/book-1/attachment4-empty-board.svg)
+
+![Righe per la risposta](../../images/book-2/tests/b2r-lines-3.svg)
+
+### Esercizio 5. Trova l'errore nel riccio
+
+Volevamo un riccio di 8 raggi. Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 90. Sono venuti solo 4 raggi: il robot ha ripassato ognuno due volte. Quale coppia è sbagliata? Cosa va messo al suo posto? Che tipo di errore è: numero, angolo o lato?
+
+<Columns cols={3}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa volevamo">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa ha disegnato il robot">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Righe per la risposta](../../images/book-2/tests/b2r-lines-3.svg)

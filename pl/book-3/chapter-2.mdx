@@ -1,6 +1,6 @@
 ---
 title: "Rozdział 2. Wielokąty i gwiazdy"
-description: "Książka 3. Ćwiczenia 2.1–2.4."
+description: "Książka 3. Ćwiczenia 2.1–2.3."
 icon: "book"
 mode: "default"
 ---
@@ -16,19 +16,20 @@ Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-doc
 **Dziecko potrafi.** Pisze program wielokąta foremnego dwiema parami w funkcji i liczy obrót jako 360 ÷ n.
 
 **Nowe.**
-- Robot obchodzi figurę i obraca się dokładnie o jeden pełny obrót. Dlatego obrót = 360 ÷ liczba boków.
-- Jeśli 360 nie dzieli się przez liczbę boków, figura się nie zamknie.
+- Wielokąt foremny ma wszystkie boki i wszystkie kąty równe.
+- Robot obchodzi figurę i obraca się dokładnie o jeden pełny obrót. Wszystkie obroty są równe, dlatego obrót = 360 ÷ liczba boków.
+- Pilot nie zna ułamków. Jeśli 360 nie dzieli się przez liczbę boków, dokładnego obrotu nie ma i robot nie zamknie figury.
 
 ### Materiały
 
-Arkusz A3 na figurę, tabela „boków, bok, obrót, powtórzeń”.
+Arkusz A3 na figurę, linijka, tabela wielokątów. Symulator na tablicy.
 
 Żetony:
 - Funkcja;
 - powtórzenia × 3, × 4, × 5, × 6, × 8, × 9, × 12;
 - Naprzód, Prawo;
 - liczby 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
-- do „Znajdź błąd” i „Dla tych, którzy skończą szybciej”: × 7, × 10, × 18, liczby 20, 36.
+- do „Dla tych, którzy skończą szybciej”: × 10, × 18, liczby 20, 36.
 
 ### Do wydruku
 
@@ -36,15 +37,109 @@ Arkusz A3 na figurę, tabela „boków, bok, obrót, powtórzeń”.
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Pokazać gotowe trójkąt, kwadrat i dwunastokąt: „Dziś rysujemy całą rodzinę”. Nauczyciel daje grupom po dwie figury z tabeli tak, żeby żadna z siedmiu nie zginęła. Jeśli grup jest mniej niż cztery, ktoś dostaje trzy.
+1. Początek, 5 min. Pokazać gotowe trójkąt, kwadrat i dwunastokąt: „Dziś rysujemy całą rodzinę”. Dorosły rozdaje figury z tabeli tak, żeby żadna z siedmiu nie zginęła:
+    - siedem grup: każda dostaje po jednej figurze. Grup jest więcej: dwie grupy rysują jedną figurę i potem porównują;
+    - od czterech do sześciu grup: każda bierze dwie figury. Tę samą figurę dwie grupy potem porównują;
+    - trzy grupy: jedna dostaje trzy figury;
+    - dwie grupy: każda po trzy, a dziewięciokąt dorosły pokazuje w symulatorze;
+    - jedna grupa: robot rysuje trójkąt, sześciokąt i dwunastokąt, pozostałe figury oglądają w symulatorze.
 2. Ciało, 3 min. Obejść po podłodze trójkąt, potem kwadrat. Ile razy się obróciliście? O ile stopni w sumie?
-3. Przewidywanie, 7 min. Bok już stoi w tabeli. Wpisać obrót i liczbę powtórzeń dla swoich figur, narysować figury ołówkiem. Zakład: dokąd będzie patrzył robot na końcu?
-4. Robot, 20 min. Każda grupa rysuje swoje dwie figury. Mierzący sprawdza, czy robot wrócił na krzyżyk.
-5. Pokaz, 7 min. Arkusze na podłogę w rzędzie, od 3 boków do 12. Do zeszytu: „Obrót = 360 ÷ liczba boków”.
+3. Przewidywanie, 7 min. Bok już stoi w tabeli. Wpisać obrót i liczbę powtórzeń dla swoich figur, narysować figury ołówkiem. Zakład: czy linia zejdzie poniżej krzyżyka i o ile centymetrów?
+4. Robot, 20 min. Każda grupa rysuje swoje figury. Mierzący sprawdza, czy robot wrócił na krzyżyk, i mierzy linijką, o ile linia zeszła poniżej krzyżyka.
+5. Pokaz, 7 min.
+    - Arkusze na podłogę w rzędzie, od 3 boków do 12. Wpisać do tabeli obrót wszystkich siedmiu figur.
+    - Jakiej figury nie ma między sześciokątem a ośmiokątem? Siedmiokąta. Dorosły pokazuje go w symulatorze: robot nie trafia na krzyżyk, szpara około 20 mm. 360 ÷ 7 nie dzieli się bez reszty.
+    - Pytanie do wszystkich: obwód sześciokąta, czyli długość całej jego linii, to 600 mm. Jaki ma bok?
+    - Do zeszytu: „Wielokąt foremny ma wszystkie boki i wszystkie kąty równe. Jego obrót = 360 ÷ liczba boków”. To tak jak przy promieniach w 1.1.
 
 ### Programy
 
 Wszystkie figury z jednego startu: A3 dłuższym bokiem do siebie, krzyżyk 10 cm od lewej i 10 cm od dolnej krawędzi, robot patrzy w górę.
+
+#### Trójkąt
+
+Zapis: `FN ×3 [F150 R120]`.
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 150, Prawo 120.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kwadrat
+
+Zapis: `FN ×4 [F100 R90]`.
+
+Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Prawo 90.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pięciokąt
+
+Zapis: `FN ×5 [F120 R72]`.
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 120, Prawo 72.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sześciokąt
+
+Zapis: `FN ×6 [F100 R60]`.
+
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Prawo 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Ośmiokąt
+
+Zapis: `FN ×8 [F60 R45]`.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 60, Prawo 45.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 #### Dziewięciokąt
 
@@ -63,82 +158,9 @@ Pilot: górny rząd Funkcja × 9. Dolny rząd: Naprzód 50, Prawo 40.
   </Frame>
 </Columns>
 
-#### Trójkąt
-
-Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 150, Prawo 120.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Kwadrat
-
-Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Prawo 90.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Pięciokąt
-
-Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 120, Prawo 72.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Sześciokąt
-
-Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Prawo 60.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Ośmiokąt
-
-Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 60, Prawo 45.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Dwunastokąt
+
+Zapis: `FN ×12 [F50 R30]`.
 
 Pilot: górny rząd Funkcja × 12. Dolny rząd: Naprzód 50, Prawo 30.
 
@@ -153,13 +175,9 @@ Pilot: górny rząd Funkcja × 12. Dolny rząd: Naprzód 50, Prawo 30.
   </Frame>
 </Columns>
 
-### Odpowiedź
+#### Siedmiokąt, tylko w symulatorze
 
-Obrót: trójkąt 120, kwadrat 90, pięciokąt 72, sześciokąt 60, ośmiokąt 45, dziewięciokąt 40, dwunastokąt 30. Powtórzeń tyle, ile boków. Na końcu robot stoi na krzyżyku i patrzy w górę, jak na starcie: obrócił się o 360.
-
-### Znajdź błąd
-
-Siedmiokąt złożono tak: w górnym rzędzie Funkcja × 7, w dolnym Naprzód 100, Prawo 50. (Figura się nie zamknęła: 7 × 50 = 350, robot obrócił się o 10° za mało. Meta 20 mm od krzyżyka. Dla siedmiokąta nie ma całkowitego obrotu: 360 ÷ 7 = 51,4…)
+Zapis: `FN ×7 [F100 R50]`.
 
 Pilot: górny rząd Funkcja × 7. Dolny rząd: Naprzód 100, Prawo 50.
 
@@ -174,11 +192,42 @@ Pilot: górny rząd Funkcja × 7. Dolny rząd: Naprzód 100, Prawo 50.
   </Frame>
 </Columns>
 
+### Odpowiedź
+
+Ciało: w każdej figurze obróciliśmy się o jeden pełny obrót, 360°: w trójkącie trzy razy po 120°, w kwadracie cztery razy po 90°.
+
+Obrót: trójkąt 120, kwadrat 90, pięciokąt 72, sześciokąt 60, ośmiokąt 45, dziewięciokąt 40, dwunastokąt 30. Powtórzeń tyle, ile boków. Na końcu robot stoi na krzyżyku i patrzy w górę, jak na starcie: obrócił się o 360.
+
+Poniżej krzyżyka: trójkąt 0, kwadrat 0, pięciokąt 3,7 cm, sześciokąt 5, ośmiokąt 4,2, dziewięciokąt 4,7, dwunastokąt 6,8.
+
+Siedmiokąt: 7 × 50 = 350, robot obrócił się o 10° za mało, meta 20 mm od krzyżyka. Bok sześciokąta o obwodzie 600 mm: 600 ÷ 6 = 100, jak w tabeli.
+
+### Znajdź błąd
+
+Sześciokąt się nie zamknął. Który żeton zawinił? (Powtórzenie × 5, potrzebne × 6. 5 × 60 = 300: robot zatrzymał się w dolnym wierzchołku, brakuje jednego boku.)
+
+Zapis: `FN ×5 [F100 R60]`.
+
+Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 100, Prawo 60.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Dla tych, którzy skończą szybciej
 
-Wielokąt o 10 albo 18 bokach. Najpierw złożyć w symulatorze i sprawdzić, czy zmieści się na A3 z tego samego startu.
+Wielokąt o 10 bokach po 60 mm albo o 18 bokach po 40 mm. Jaki obrót jest potrzebny? Najpierw złożyć w symulatorze i sprawdzić, czy figura zmieści się na A3 z tego samego startu.
 
 (10 boków: w górnym rzędzie Funkcja × 10, w dolnym Naprzód 60, Prawo 36, 185 × 194 mm, mieści się.)
+
+Zapis: `FN ×10 [F60 R36]`.
 
 Pilot: górny rząd Funkcja × 10. Dolny rząd: Naprzód 60, Prawo 36.
 
@@ -193,7 +242,9 @@ Pilot: górny rząd Funkcja × 10. Dolny rząd: Naprzód 60, Prawo 36.
   </Frame>
 </Columns>
 
-(18 boków: w górnym rzędzie Funkcja × 18, w dolnym Naprzód 40, Prawo 20, 227 × 230 mm. Schodzi 95 mm poniżej krzyżyka, do krawędzi arkusza zostaje 5 mm: z tego startu się nie zmieści. Krzyżyk podnieść do 13 cm od dolnej krawędzi.)
+(18 boków: w górnym rzędzie Funkcja × 18, w dolnym Naprzód 40, Prawo 20, 227 × 230 mm. Linia schodzi 95 mm poniżej krzyżyka, do krawędzi arkusza zostaje 5 mm: mieści się na styk. Pewniej podnieść krzyżyk do 13 cm od dolnej krawędzi.)
+
+Zapis: `FN ×18 [F40 R20]`.
 
 Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 40, Prawo 20.
 
@@ -214,22 +265,22 @@ Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 40, Prawo 20.
 
 ### Cele
 
-**Dziecko potrafi.** Odróżnia obrót robota od kąta figury i wie, że razem dają 180.
+**Dziecko potrafi.** Odróżnia obrót robota od kąta figury i wie, że razem dają 180°.
 
 **Nowe.**
-- Obrót robota i kąt figury razem dają 180.
-- Figura staje na styk z sąsiednią, jeśli start postawić w wierzchołku sąsiedniej.
+- Obrót robota i kąt figury razem dają 180°.
+- Trzy komórki plastra schodzą się w jednym punkcie bez szpary: 3 × 120 = 360.
 
 ### Materiały
 
-Dwa arkusze A3 na grupę, kątomierz, linijka, dwa sznurki, tabela „obrót, kąt figury, suma”.
+Dwa arkusze A3 na grupę, kątomierz, linijka, dwa sznurki, taśma malarska albo kreda do trójkąta na podłodze, tabela wielokątów z 2.1.
 
 Żetony:
 - Funkcja;
 - powtórzenia × 3, × 6;
 - Naprzód, Prawo;
 - liczby 50, 60, 100;
-- do „Znajdź błąd” i „Dla tych, którzy skończą szybciej”: × 8, liczby 45, 120.
+- do „Znajdź błąd”: liczba 120.
 
 ### Do wydruku
 
@@ -238,16 +289,18 @@ Dwa arkusze A3 na grupę, kątomierz, linijka, dwa sznurki, tabela „obrót, k�
 ### Przebieg zajęć
 
 1. Początek, 5 min. Pokazać gotowy plaster miodu: „Dziś rysujemy plaster miodu. Najpierw rozbierzemy program Toma”.
-2. Ciało, 3 min. Jedno dziecko idzie po boku trójkąta na podłodze i na rogu się obraca. Drugie kładzie na podłodze dwa sznurki wzdłuż boków tego kąta. Obrót i kąt figury to to samo?
+2. Ciało, 3 min. Na podłodze taśmą albo kredą trójkąt o równych bokach. Jedno dziecko idzie po boku trójkąta i na rogu się obraca. Drugie kładzie na podłodze dwa sznurki wzdłuż boków tego kąta. Obrót i kąt figury to to samo?
 3. Przewidywanie, 7 min. Tom chciał trójkąt z kątami po 60° i ustawił Prawo 60. Co narysuje robot? Narysować ołówkiem, zakład.
-4. Robot, 20 min. Program Toma. Mierzący mierzy kątomierzem kąt na rysunku. Potem plaster miodu na drugim arkuszu: jeden program, pięć startów. Jeśli nie zdążą, wszyscy rysują trzy komórki w rzędzie, drugi rząd rysują ci, którzy skończą szybciej.
-5. Pokaz, 7 min. Wypełnić tabelę dla trójkąta, kwadratu, sześciokąta i ośmiokąta z 2.1. Do zeszytu: „Obrót robota i kąt figury razem dają 180”. Plaster miodu na wystawę.
+4. Robot, 20 min. Program Toma. Mierzący mierzy kątomierzem kąt na rysunku. Potem plaster miodu na drugim arkuszu: jeden program, pięć startów. Jeśli nie zdążą, wszyscy rysują trzy komórki: dwie w rzędzie i jedną pod nimi. Jeszcze dwie komórki rysują ci, którzy skończą szybciej.
+5. Pokaz, 7 min. Wypełnić tabelę dla trójkąta, kwadratu, sześciokąta i ośmiokąta z 2.1. Znaleźć na plastrze punkt, w którym zeszły się trzy komórki. Ile stopni jest wokół niego? Do zeszytu: „Obrót robota i kąt figury razem dają 180”. Plaster miodu na wystawę.
 
 ### Programy
 
 #### Program Toma
 
-Zapis: `FN ×3 [F100 R60]`. Start: A3 dłuższym bokiem do siebie, 10 cm od lewej i 10 cm od dolnej krawędzi, robot patrzy w górę.
+Start: A3 dłuższym bokiem do siebie, 10 cm od lewej i 10 cm od dolnej krawędzi, robot patrzy w górę.
+
+Zapis: `FN ×3 [F100 R60]`.
 
 Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Prawo 60.
 
@@ -264,7 +317,9 @@ Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Prawo 60.
 
 #### Komórka
 
-Zapis: `FN ×6 [F50 R60]`. Robot rysuje komórkę po prawej od krzyżyka i wraca na krzyżyk. Komórka ma dwie pionowe ścianki, lewą i prawą. Pierwszy start: A3 dłuższym bokiem do siebie, 8 cm od lewej i 13 cm od dolnej krawędzi, robot patrzy w górę.
+Robot rysuje komórkę po prawej od krzyżyka i wraca na krzyżyk. Komórka ma dwie pionowe ścianki, lewą i prawą. Pierwszy start: A3 dłuższym bokiem do siebie, 8 cm od lewej i 13 cm od dolnej krawędzi, robot patrzy w górę.
+
+Zapis: `FN ×6 [F50 R60]`.
 
 Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 50, Prawo 60.
 
@@ -283,15 +338,25 @@ Starty komórek, robot zawsze patrzy w górę:
 - pierwszy rząd, trzy komórki: następny krzyżyk w dolnym końcu prawej ścianki poprzedniej komórki;
 - drugi rząd, dwie komórki: krzyżyk 50 mm bezpośrednio pod dolnymi wierzchołkami pierwszej i drugiej komórki.
 
+Jeśli komórki są trzy, druga stoi na prawo od pierwszej. Krzyżyk trzeciej jest 50 mm prosto pod dolnym wierzchołkiem pierwszej.
+
 Robota nie stawia się na świeżej linii: gdy schnie, Mierzący mierzy kąt komórki. Krzyżyk stawiamy na oko, szpara albo nachodzenie 1–2 mm między komórkami nie szkodzi.
 
 ### Odpowiedź
 
-Tom dostał połowę sześciokąta: trzy boki, między nimi kąty po 120°. Robot obrócił się o 60, kąt figury 180 − 60 = 120. Dla trójkąta z kątami po 60 potrzebny jest obrót 120. Tabela: trójkąt 120 i 60, kwadrat 90 i 90, sześciokąt 60 i 120, ośmiokąt 45 i 135. W każdym wierzchołku plastra schodzą się trzy kąty po 120°: 3 × 120 = 360, dlatego komórki układają się bez szpar.
+Ciało: nie. Dziecko na rogu obróciło się o 120°, a kąt między sznurkami ma 60°.
+
+Tom dostał połowę sześciokąta: trzy boki, między nimi kąty po 120°. Robot obrócił się o 60, kąt figury 180 − 60 = 120. Dla trójkąta z kątami po 60 potrzebny jest obrót 120.
+
+Tabela: trójkąt 120 i 60, kwadrat 90 i 90, sześciokąt 60 i 120, ośmiokąt 45 i 135.
+
+Tam, gdzie zeszły się trzy komórki, schodzą się trzy kąty po 120°: 3 × 120 = 360, szpary nie ma. Na rysunku z pięciu komórek takie punkty są trzy, na rysunku z trzech komórek jeden.
 
 ### Znajdź błąd
 
-Dla komórki z kątami 120° ustawiono obrót 120: w górnym rzędzie Funkcja × 6, w dolnym Naprzód 50, Prawo 120. (Wyszedł mały trójkąt, robot obszedł go dwa razy. Obrót powinien być 180 − 120 = 60.)
+Chcieliśmy komórkę z kątami 120°, a wyszedł mały trójkąt. Która liczba jest błędna? (120 przy Prawo: to kąt komórki, a nie obrót. Obrót 180 − 120 = 60. Robot obrysował trójkąt dwa razy.)
+
+Zapis: `FN ×6 [F50 R120]`.
 
 Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 50, Prawo 120.
 
@@ -308,20 +373,7 @@ Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 50, Prawo 120.
 
 ### Dla tych, którzy skończą szybciej
 
-Kąt figury 135°. Jaki jest potrzebny obrót i jaka figura wyjdzie? Sprawdzić na robocie. (Obrót 45, ośmiokąt. W górnym rzędzie Funkcja × 8, w dolnym Naprzód 60, Prawo 45.)
-
-Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 60, Prawo 45.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
-  </Frame>
-</Columns>
+Bez robota. Czy kwadraty ułożą się bez szpar? A trójkąty? A pięciokąty? Dodaj kąty wokół jednego punktu. (Kwadraty: 4 × 90 = 360, tak. Trójkąty: 6 × 60 = 360, tak. Pięciokąty: kąt 180 − 72 = 108. 3 × 108 = 324, 4 × 108 = 432, nie.)
 
 ## Ćwiczenie 2.3. Gwiazdy
 
@@ -332,12 +384,12 @@ Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 60, Prawo 45.
 **Dziecko potrafi.** Znajduje obrót gwiazdy przez liczbę pełnych obrotów.
 
 **Nowe.**
-- Gwiazda to figura, w której robot obraca się o kilka pełnych obrotów.
+- Rysując gwiazdę, robot robi kilka pełnych obrotów.
 - Obrót gwiazdy = 360 × pełne obroty ÷ ramiona.
 
 ### Materiały
 
-Dwa arkusze A3 na grupę, kątomierz, nożyczki.
+Dwa arkusze A3 na grupę, kątomierz, nożyczki, pięć karteczek na podłogę. Symulator na tablicy.
 
 Żetony:
 - Funkcja;
@@ -348,15 +400,20 @@ Dwa arkusze A3 na grupę, kątomierz, nożyczki.
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Pokazać gwiazdę z 5 ramionami na arkuszu i z 8 ramionami w symulatorze: „Dziś rysujemy gwiazdy”.
-2. Ciało, 3 min. Narysować palcem w powietrzu gwiazdę pięcioramienną, nie odrywając ręki. Ile razy obróciliście się wokół siebie?
-3. Przewidywanie, 7 min. Robot obrócił się o 2 pełne obroty na 5 kątów. Jaki obrót na każdym rogu? Zakład: co narysuje robot, jeśli w górnym rzędzie pilota jest Funkcja × 8, a w dolnym Naprzód 150, Prawo 135?
-4. Robot, 20 min. Zakład na gwiazdę z 8 ramionami sprawdzić w symulatorze: widzieli ją już w 0.3, a klasa po Książce 2 ją rysowała. Na robocie gwiazda z 5 ramionami. Gdy robot jedzie, Kontroler liczy pełne obroty. Robot startuje nosem w prawo. Za każdym razem, gdy nos podczas obrotu przechodzi przez ten kierunek, mija jeden pełny obrót. Ostatni pełny obrót kończy się na mecie. Własne zadanie: gwiazda z 10 ramionami w 3 pełne obroty albo z 12 ramionami w 5 pełnych obrotów. Obrót grupa liczy sama.
-5. Pokaz, 7 min. Zmierzyć kątomierzem kąt na końcu ramienia gwiazdy pięcioramiennej. Do zeszytu: „Obrót gwiazdy = 360 × pełne obroty ÷ ramiona”. Gwiazdy wyciąć tutaj albo w domu.
+1. Początek, 5 min. Pokazać gwiazdę z 5 ramionami na arkuszu: „Dziś rysujemy gwiazdy”.
+2. Ciało, 3 min. Położyć na podłodze pięć karteczek w kółko.
+    - Jedno dziecko staje przy pierwszej karteczce przodem do trzeciej i idzie gwiazdę: od karteczki do karteczki co drugą. Na rogach obraca się powoli. Przy pierwszej karteczce znów obraca się przodem do trzeciej.
+    - Klasa liczy, ile razy znów było zwrócone tam, gdzie patrzyło na starcie. (Dwa razy, drugi raz na mecie.)
+3. Przewidywanie, 7 min. Robot obrócił się o 2 pełne obroty na 5 rogów. Jaki obrót jest na każdym rogu? Zakład: robot robi 8 rogów po 135. Ile to pełnych obrotów?
+4. Robot, 20 min.
+    - Gwiazda z 5 ramionami. Gdy robot jedzie, Mierzący po każdym rogu dodaje 144 i zapisuje sumę. Ile pełnych obrotów po 360 jest w ostatniej sumie?
+    - Tak samo sprawdzić zakład: uruchomić gwiazdę z 8 ramionami w symulatorze i dodawać po 135.
+    - Własne zadanie: gwiazda z 10 ramionami w 3 pełne obroty albo z 12 ramionami w 5 pełnych obrotów. Obrót grupa liczy sama.
+5. Pokaz, 7 min. Zmierzyć kątomierzem kąt na końcu ramienia gwiazdy pięcioramiennej. Do zeszytu: „Obrót gwiazdy = 360 × pełne obroty ÷ ramiona”. Gwiazdy wyciąć tutaj albo w domu. Tniemy po zewnętrznej krawędzi, linie w środku zostają.
 
 ### Programy
 
-Każda gwiazda na własnym A3 dłuższym bokiem do siebie. Start: 8 cm od lewej i 10 cm od górnej krawędzi, robot patrzy w prawo.
+Każda gwiazda na własnym A3 dłuższym bokiem do siebie. Start: 8 cm od lewej i 10 cm od górnej krawędzi, robot patrzy w prawo. Gwiazdy z 5 i z 12 ramionami mieszczą się też na A4 w pionie: krzyżyk 3 cm od lewej i 10 cm od górnej krawędzi.
 
 #### 5 ramion
 
@@ -428,11 +485,17 @@ Pilot: górny rząd Funkcja × 12. Dolny rząd: Naprzód 100, Prawo 150.
 
 ### Odpowiedź
 
-5 ramion: 720 ÷ 5 = 144, dwa pełne obroty, gwiazda 150 × 143 mm. 8 ramion: 8 × 135 = 1080, trzy pełne obroty, 150 × 150 mm. 10 ramion: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 ramion: 360 × 5 ÷ 12 = 150, 100 × 100 mm. Kąt na końcu ramienia gwiazdy pięcioramiennej 180 − 144 = 36°.
+5 ramion: sumy 144, 288, 432, 576, 720. Ostatnia suma 720 = 2 × 360, to dwa pełne obroty. Obrót 720 ÷ 5 = 144. Gwiazda 150 × 143 mm.
+
+8 ramion: 8 × 135 = 1080, trzy pełne obroty, 150 × 150 mm. 10 ramion: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 ramion: 360 × 5 ÷ 12 = 150, 100 × 100 mm.
+
+Kąt na końcu ramienia gwiazdy pięcioramiennej 180 − 144 = 36°.
 
 ### Znajdź błąd
 
-Dla gwiazdy pięcioramiennej ustawiono w górnym rzędzie Funkcja × 5, w dolnym Naprzód 150, Prawo 72. (Wyszedł pięciokąt: 5 × 72 = 360, jeden pełny obrót, a gwiazda potrzebuje dwóch. Ma 243 × 231 mm i z tego startu wychodzi poza dolną krawędź arkusza, dlatego patrzymy w symulatorze.)
+Chcieliśmy gwiazdę pięcioramienną, a wyszedł pięciokąt. Która liczba jest błędna? (72 przy Prawo, potrzeba 144. 5 × 72 = 360, to jeden pełny obrót, a gwiazda potrzebuje dwóch.) Pięciokąt 243 × 231 mm z tego startu wychodzi poza dolną krawędź arkusza, dlatego patrzymy w symulatorze.
+
+Zapis: `FN ×5 [F150 R72]`.
 
 Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 150, Prawo 72.
 
@@ -449,156 +512,19 @@ Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 150, Prawo 72.
 
 ### Dla tych, którzy skończą szybciej
 
-Policzyć kąt na końcu ramienia gwiazd z 8, 10 i 12 ramionami, a w swojej gwieździe zmierzyć kątomierzem. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+Gwiazda z 10 ramionami w 2 pełne obroty. Jaki obrót i co wyjdzie? Sprawdzić w symulatorze. (360 × 2 ÷ 10 = 72. Wyjdzie pięciokąt i robot obrysuje go dwa razy. 10 ramion w 2 pełne obroty to 5 ramion w 1 pełny obrót, dwa razy z rzędu. Tak wyszedł też trójkąt w „Znajdź błąd” 2.2.)
 
-## Ćwiczenie 2.4. Mobil o jednym obwodzie
+Zapis: `FN ×10 [F150 R72]`.
 
-**Rysujemy.** Pięć figur z obwodem 600 mm. Dwie grupy rysują je razem, wycinają i składają jeden mobil.
+Pilot: górny rząd Funkcja × 10. Dolny rząd: Naprzód 150, Prawo 72.
 
-### Cele
-
-**Dziecko potrafi.** Znajduje bok wielokąta foremnego z obwodu.
-
-**Nowe.**
-- Bok = obwód ÷ liczba boków.
-- Przy jednym obwodzie więcej miejsca w środku ma figura z większą liczbą boków.
-
-### Materiały
-
-Arkusz A3 na figurę, tabela mobilu z załącznika, nitka 70 cm na grupę z dwoma znacznikami w odległości 600 mm, nożyczki, nitki i patyczek na mobil.
-
-Żetony:
-- Funkcja;
-- powtórzenia × 4, × 5, × 6, × 10, × 12;
-- Naprzód, Prawo;
-- liczby 30, 36, 50, 60, 72, 90, 100, 120, 150;
-- do „Dla tych, którzy skończą szybciej”: liczba 144.
-
-### Do wydruku
-
-- [Tabela mobilu](/pl/book-3/table-mobile).
-
-### Przebieg zajęć
-
-1. Początek, 5 min. Pokazać nitkę 600 mm i gotowy mobil albo jego obrazek: „Wszystkie figury mają dziś jeden obchód, 600 mm”.
-2. Ciało, 3 min. Jedno dziecko trzyma nitkę tak, żeby dwa znaczniki się zeszły. Pozostałe rozciągają ją palcami: najpierw kwadrat, potem sześciokąt.
-3. Przewidywanie, 7 min. Znaleźć bok kwadratu, pięciokąta, sześciokąta, dziesięciokąta i dwunastokąta z obwodem 600. Obrót policzyć jak w 2.1. Zakład: która figura ma w środku najwięcej miejsca?
-4. Robot, 20 min. Jeden mobil na dwie grupy. Pierwsza grupa rysuje kwadrat 150, pięciokąt 120 i sześciokąt 100, druga dziesięciokąt 60 i dwunastokąt 50. Każda figura na własnym arkuszu. Kwadrat rysują od nowa: w 2.1 miał bok 100. Pozostałe figury, które grupa już narysowała w 2.1, biorą z tamtego arkusza: program i start te same. Jeśli grup jest nieparzysta liczba, jedna grupa rysuje trzy figury pierwszej grupy i składa mobil z trzech. Mierzący kładzie nitkę od znacznika do znacznika wzdłuż linii każdej figury: czy wystarcza dokładnie?
-5. Pokaz, 7 min. Arkusze dwóch grup na podłogę od kwadratu do dwunastokąta, porównać na oko. Do zeszytu: „Bok = obwód ÷ liczba boków”. Figury wyciąć i złożyć mobil tutaj albo w domu.
-
-### Programy
-
-Start: A3 dłuższym bokiem do siebie, 10 cm od lewej i 10 cm od dolnej krawędzi, robot patrzy w górę.
-
-#### Kwadrat
-
-Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 150, Prawo 90.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Pięciokąt
-
-Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 120, Prawo 72.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Sześciokąt
-
-Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Prawo 60.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Dziesięciokąt
-
-Pilot: górny rząd Funkcja × 10. Dolny rząd: Naprzód 60, Prawo 36.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Dwunastokąt
-
-Pilot: górny rząd Funkcja × 12. Dolny rząd: Naprzód 50, Prawo 30.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Odpowiedź
-
-Boki 150, 120, 100, 60, 50. Nitka 600 mm obejmuje każdą figurę dokładnie. Najwięcej miejsca ma dwunastokąt, najmniej kwadrat. Koło o tym samym obwodzie pomieściłoby jeszcze więcej.
-
-### Znajdź błąd
-
-Dla sześciokąta wzięto bok pięciokąta: w górnym rzędzie Funkcja × 6, w dolnym Naprzód 120, Prawo 60. (Figura się zamknęła, ale obchód 6 × 120 = 720 mm: nitki 600 mm brakuje o 120.)
-
-Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 120, Prawo 60.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Dla tych, którzy skończą szybciej
-
-Szósta zawieszka: gwiazda pięcioramienna, której cała linia ma 600 mm. Jaki jest bok? Start jak w 2.3. (600 ÷ 5 = 120. W górnym rzędzie Funkcja × 5, w dolnym Naprzód 120, Prawo 144. Gwiazda 120 × 114 mm.)
-
-Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 120, Prawo 144.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-field.svg" alt="" />
   </Frame>
 </Columns>

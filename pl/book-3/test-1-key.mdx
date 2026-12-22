@@ -1,62 +1,74 @@
 ---
 title: "Odpowiedzi do sprawdzianu 1"
-description: "Książka 3, odpowiedzi dla nauczyciela."
+description: "Książka 3, odpowiedzi dla dorosłego."
 icon: "book"
 mode: "default"
 ---
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/test-1-key.pdf)
 
-Dla nauczyciela. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+Dla dorosłego. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
 
 ### Zadanie 1
 
-Sześciokąt 60, ośmiokąt 45, gwiazda z 5 ramionami 144.
+Sześciokąt 60: 360 ÷ 6. Ośmiokąt 45: 360 ÷ 8. Gwiazda z 9 ramionami 80: w 2 pełne obroty robot obraca się o 360 × 2 = 720 stopni, 720 ÷ 9 = 80. Odpowiedź 40 przy gwieździe znaczy, że dziecko zapomniało o pełnych obrotach i policzyło 360 ÷ 9, jak dla wielokąta.
+
+Nie udało się: powtórzcie ćwiczenia 2.1 i 2.3.
 
 ### Zadanie 2
 
-Kąt figury 120. Obrót robota i kąt figury razem dają 180: 180 − 60 = 120.
+Kąt figury 108. Obrót robota i kąt figury razem dają 180°: 180 − 72 = 108.
+
+Nie udało się: powtórzcie ćwiczenie 2.2.
 
 ### Zadanie 3
 
-Zapis: `L90 FN ×7 [F150 B R30]`. Ten rysunek to wachlarz. Między promieniami jest 30°, promieni jest 7, dlatego między pierwszym a ostatnim promieniem jest 180°.
+Zapis: `L60 FN ×5 [F150 B R30]`.
 
-Pilot: górny rząd Lewo 90, Funkcja × 7. Dolny rząd: Naprzód 150, Wstecz, Prawo 30.
+Pilot: górny rząd Lewo 60, Funkcja × 5. Dolny rząd: Naprzód 150, Wstecz, Prawo 30.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=clef.n060,cfun.r005&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Też dobrze: `B150` zamiast `B`. Promieni 5, przerw między nimi 4: 4 × 30 = 120°. Częsty błąd: 5 × 30 = 150, dziecko policzyło promienie, a nie przerwy. Zapis i kąt prosimy oceniać osobno. Kąt uznać za dobry także przy błędzie w zapisie.
+
+Nie udało się: powtórzcie ćwiczenie 1.2.
 
 ### Zadanie 4
 
-Program `FN ×18 [F30 R10]` rysuje półkole. Robot obróci się o 18 × 10 = 180 stopni.
+Zapis: `FN ×9 [F50 R20]`.
 
-Pilot: górny rząd Funkcja × 18. Dolny rząd: Naprzód 30, Prawo 10.
+Pilot: górny rząd Funkcja × 9. Dolny rząd: Naprzód 50, Prawo 20.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n020&s=l1047402&r=158-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Robot obróci się o 9 × 20 = 180 stopni. Rysunek: półkole. Na obrazku leży krzywo, prawy koniec jest o 50 mm wyżej niż lewy: na początku nie ma obrotu, jak w „Znajdź błąd” 3.2. Na odpowiedź to nie wpływa. Koło z ćwiczenia 3.1 powtarza tę samą parę 18 razy, tutaj powtórzeń jest o połowę mniej. Prosimy zaliczyć także „połowa koła” i „łuk na pół koła”. Odpowiedź „łuk” bez słowa „połowa” zaliczyć, jeśli dobrze podano 180.
+
+Nie udało się: powtórzcie ćwiczenia 3.1 i 3.2.
+
 ### Jak oceniać
 
-Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-3/appendix):
+Prosimy ocenić każde zadanie na trzech poziomach (w zadaniu 3 zapis i kąt osobno), jak w tabeli „Dziecko potrafi” w [załączniku](/pl/book-3/appendix):
 
-- **samodzielnie**: rozwiązało poprawnie bez podpowiedzi;
-- **z podpowiedzią**: rozwiązało poprawnie po jednym pytaniu nauczyciela;
-- **z pomocą**: rozwiązywaliśmy razem z nauczycielem.
+- **samodzielnie**: dobrze rozwiązane na arkuszu przed omówieniem;
+- **z podpowiedzią**: dziecko samo znalazło i poprawiło błąd w czasie omówienia;
+- **z pomocą**: poprawione tylko razem z dorosłym.
 
-Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.
+W czasie omówienia dzieci nie ścierają swojej odpowiedzi: przekreślają i piszą obok. Dzięki temu widać, co rozwiązano przed omówieniem. Programy zadań 3 i 4 prosimy uruchomić w symulatorze po linkach z odpowiedzi.

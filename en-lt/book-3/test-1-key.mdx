@@ -1,62 +1,74 @@
 ---
 title: "1 patikros darbo atsakymai"
-description: "3 knyga, atsakymai mokytojui."
+description: "3 knyga, atsakymai suaugusiajam."
 icon: "book"
 mode: "default"
 ---
 
 Spausdinti: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/test-1-key.pdf)
 
-Mokytojui. Paveikslėliai padaryti simuliatoriuje: programa pulte ir tai, ką nupieš robotas. Nuoroda paleidžia tą pačią programą.
+Suaugusiajam. Paveikslėliai padaryti simuliatoriuje: programa pulte ir tai, ką nupieš robotas. Nuoroda paleidžia tą pačią programą.
 
 ### 1 uždavinys
 
-Šešiakampis 60, aštuonkampis 45, žvaigždė su 5 smaigaliais 144.
+Šešiakampis 60: 360 ÷ 6. Aštuonkampis 45: 360 ÷ 8. Žvaigždė su 9 smaigaliais 80: per 2 apsisukimus robotas pasisuka 360 × 2 = 720 laipsnių, 720 ÷ 9 = 80. Atsakymas 40 prie žvaigždės reiškia, kad vaikas pamiršo apsisukimus ir skaičiavo 360 ÷ 9, kaip daugiakampiui.
+
+Neišsprendė: pakartokite 2.1 ir 2.3 užsiėmimus.
 
 ### 2 uždavinys
 
-Figūros kampas 120. Roboto posūkis ir figūros kampas kartu sudaro 180: 180 − 60 = 120.
+Figūros kampas 108. Roboto posūkis ir figūros kampas kartu sudaro 180°: 180 − 72 = 108.
+
+Neišsprendė: pakartokite 2.2 užsiėmimą.
 
 ### 3 uždavinys
 
-Užrašas: `L90 FN ×7 [F150 B R30]`. Piešinys vadinasi vėduoklė. Tarp spindulių 30°, spindulių 7, todėl tarp pirmo ir paskutinio spindulio 180°.
+Užrašas: `L60 FN ×5 [F150 B R30]`.
 
-Pultas: viršutinė eilė Kairėn 90, Funkcija × 7. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 30.
+Pultas: viršutinė eilė Kairėn 60, Funkcija × 5. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 30.
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=clef.n060,cfun.r005&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa pulte">
-    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-board.svg" alt="" />
   </Frame>
   <Frame caption="Ką nupieš robotas">
-    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Taip pat teisinga: `B150` vietoj `B`. Spindulių 5, tarpų tarp jų 4: 4 × 30 = 120°. Dažna klaida: 5 × 30 = 150, vaikas skaičiavo spindulius, o ne tarpus. Užrašą ir kampą vertinkite atskirai. Kampą laikykite teisingu ir tada, kai užraše yra klaida.
+
+Neišsprendė: pakartokite 1.2 užsiėmimą.
 
 ### 4 uždavinys
 
-Programa `FN ×18 [F30 R10]` piešia pusapskritimį. Robotas pasisuks 18 × 10 = 180 laipsnių.
+Užrašas: `FN ×9 [F50 R20]`.
 
-Pultas: viršutinė eilė Funkcija × 18. Apatinė eilė: Pirmyn 30, Dešinėn 10.
+Pultas: viršutinė eilė Funkcija × 9. Apatinė eilė: Pirmyn 50, Dešinėn 20.
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n020&s=l1047402&r=158-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa pulte">
-    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-board.svg" alt="" />
   </Frame>
   <Frame caption="Ką nupieš robotas">
-    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Robotas pasisuks 9 × 20 = 180 laipsnių. Piešinys: pusapskritimis. Paveikslėlyje jis guli kreivai, dešinysis galas 50 mm aukščiau už kairįjį: pradžioje nėra posūkio, kaip 3.2 „Rask klaidą“. Atsakymui tai įtakos neturi. 3.1 užsiėmimo apskritimas kartoja tą pačią porą 18 kartų, čia kartojimų dvigubai mažiau. Įskaitykite ir „pusė apskritimo“ bei „pusės apskritimo lankas“. Atsakymą „lankas“ be žodžio „pusė“ įskaitykite, jei teisingai pasakyta 180.
+
+Neišsprendė: pakartokite 3.1 ir 3.2 užsiėmimus.
+
 ### Kaip vertinti
 
-Įvertinkite kiekvieną uždavinį trimis lygiais, kaip lentelėje „Vaikas moka“ puslapyje [Priedas. Kurso žemėlapis ir priemonės](/en-lt/book-3/appendix):
+Kiekvieną uždavinį įvertinkite trimis lygiais (3 uždavinyje užrašą ir kampą atskirai), kaip lentelėje „Vaikas moka“ [priede](/en-lt/book-3/appendix):
 
-- **pats**: išsprendė teisingai be užuominos;
-- **su užuomina**: išsprendė teisingai po vieno mokytojo klausimo;
-- **su pagalba**: sprendė kartu su mokytoju.
+- **pats**: teisingai išsprendė lape prieš aptarimą;
+- **su užuomina**: per aptarimą pats rado ir ištaisė klaidą;
+- **su pagalba**: ištaisė tik kartu su suaugusiuoju.
 
-Kitą programą taip pat įskaitykite, jei ji teisinga. Patikrinkite ją simuliatoriuje.
+Per aptarimą vaikai savo atsakymo netrina: perbraukia ir rašo šalia. Taip matyti, kas išspręsta prieš aptarimą. 3 ir 4 uždavinių programas paleiskite simuliatoriuje pagal nuorodas atsakymuose.

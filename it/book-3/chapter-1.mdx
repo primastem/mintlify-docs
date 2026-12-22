@@ -9,7 +9,7 @@ Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-d
 
 Il compito del capitolo: un quadrante dell'orologio di 12 raggi e un ventaglio di 7 raggi.
 
-Chi ha fatto il Libro 2 conosce 90, 180, 45 e 360 come nomi delle rotazioni. Ora scopriamo che numeri sono.
+Chi ha fatto il Libro 2 conosce le rotazioni per nome: un quarto 90, mezzo giro 180, un ottavo di giro 45, giro completo 360. Ora scopriamo che numeri sono.
 
 ## Attività 1.1. Il grado: il riccio-orologio
 
@@ -21,24 +21,24 @@ Chi ha fatto il Libro 2 conosce 90, 180, 45 e 360 come nomi delle rotazioni. Ora
 
 **Novità.**
 - 1° è 1/360 di un giro completo.
-- Rotazione per n raggi = 360 ÷ n.
+- Rotazione per n raggi sul giro completo = 360 ÷ n.
 
 ### Materiali
 
 Un foglio A3 per gruppo.
 
 Tessere:
-- Funzione, ripetizioni × 5, × 6, × 8, × 10, × 12;
+- Funzione, ripetizioni × 5, × 8, × 9, × 10, × 12;
 - Avanti, Indietro, Destra;
-- numeri 30, 36, 40, 60, 72, 100 (due).
+- numeri 30, 36, 40, 45, 72, 100 (due).
 
 ### Svolgimento
 
 1. Inizio, 5 min. Fogli sul tavolo, croce di partenza al centro. Mostrare il quadrante già pronto.
 2. Corpo, 3 min. Girarsi di un quarto di giro, di mezzo giro, di un giro completo. Quante "ore" sono sul quadrante?
-3. Prevedi, 7 min. Il giro completo è 360°. Quanti gradi ci sono in un'ora? In un quarto? Ipotesi: quanti raggi disegnerà il programma?
+3. Prevedi, 7 min. Il giro completo è 360°. Quanti gradi in un'ora? In un quarto di giro? Quale parte di giro sono 30°? Ipotesi: il primo raggio guarda in alto, sulle 12. Su quale ora punterà il quinto raggio?
 4. Robot, 20 min. Il quadrante. Scrivere le ore sui raggi: il primo raggio, verso l'alto, è il 12. Compito personale sul retro: un riccio di 10 o di 5 raggi. Quale numero mettere nella coppia con Destra? Scrivere il calcolo.
-5. Mostra, 7 min. Nel quaderno: "Rotazione per n raggi = 360 ÷ n". I quadranti sul pavimento.
+5. Mostra, 7 min. Nel quaderno: "Rotazione per n raggi sul giro completo = 360 ÷ n". I quadranti sul pavimento.
 
 ### Programmi
 
@@ -101,11 +101,13 @@ Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 100, Indietro 100
 
 ### Risposta
 
-12 raggi da 100 mm, disegno 200 × 200. Un'ora è 360 ÷ 12 = 30°, un quarto è 90° = 3 ore. 10 raggi: 360 ÷ 10 = 36, Destra 36, Funzione × 10. 5 raggi: 360 ÷ 5 = 72, Destra 72, Funzione × 5.
+12 raggi da 100 mm, disegno 200 × 200. Un'ora 360 ÷ 12 = 30°. Un quarto di giro 90° = 3 ore, mezzo giro 180° = 6 ore, giro completo 360° = 12 ore. 30° sono 1/12 di giro. Il quinto raggio punta sulle 4: il primo raggio è le 12, poi 1, 2, 3, 4. Dal primo raggio al quinto 4 × 30 = 120°. 10 raggi: 360 ÷ 10 = 36, Destra 36, Funzione × 10. 5 raggi: 360 ÷ 5 = 72, Destra 72, Funzione × 5.
 
 ### Trova l'errore
 
-Per 8 raggi hanno messo Destra 40 e Funzione × 8. Cosa è venuto fuori? (8 × 40 = 320, al giro completo mancano 40°. Uno spazio tra i raggi è largo il doppio degli altri.)
+Volevano 8 raggi con spazi uguali, ma uno spazio è venuto largo il doppio. Quale numero è sbagliato? (40 in Destra: 8 × 40 = 320, per il giro completo mancano 40°. Serve Destra 45: 360 ÷ 8 = 45.)
+
+Scrittura breve: `FN ×8 [F100 B100 R40]`.
 
 Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 40.
 
@@ -122,34 +124,37 @@ Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100
 
 ### Per chi finisce prima
 
-Un fiocco di neve di 6 raggi, i rametti sui raggi si aggiungono a mano. (360 ÷ 6 = 60.)
+Nella riga in basso c'è Destra 40. Quanti raggi servono perché il robot faccia esattamente un giro completo? (360 ÷ 40 = 9, Funzione × 9. Nove spazi di 40°. Per 8 raggi 40 non va bene, per 9 sì.)
 
-Scrittura breve: `FN ×6 [F100 B100 R60]`.
+Partenza come nel quadrante.
 
-Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 100, Indietro 100, Destra 60.
+Scrittura breve: `FN ×9 [F100 B100 R40]`.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Pulsantiera: riga in alto Funzione × 9. Riga in basso: Avanti 100, Indietro 100, Destra 40.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## Attività 1.2. Goniometro e ventaglio
 
-**Disegniamo.** Un ventaglio di 7 raggi. A casa il foglio si può piegare a fisarmonica lungo i raggi.
+**Disegniamo.** Un ventaglio di 7 raggi.
 
 ### Obiettivi
 
 **Il bambino sa.** Misura con il goniometro l'angolo disegnato dal robot e somma angoli vicini.
 
 **Novità.**
-- Goniometro: il centro sul vertice dell'angolo, lo zero sul primo raggio.
+- Goniometro: il centro sul vertice dell'angolo, lo zero sul primo raggio. Il numero si legge sulla scala in cui il primo raggio sta sullo zero.
 - Gli angoli si sommano: 30 + 30 + 30 = 90. L'angolo piatto è 180°.
+- I raggi sono uno in più degli intervalli: 7 raggi hanno 6 intervalli.
 
 ### Materiali
 
@@ -163,17 +168,17 @@ Tessere:
 
 ### Svolgimento
 
-1. Inizio, 5 min. Fogli sul tavolo. Mostrare il ventaglio già pronto.
-2. Corpo, 3 min. Braccia come lancette: angolo acuto, retto, ottuso, piatto.
+1. Inizio, 5 min. Fogli sul tavolo. "Oggi disegniamo un ventaglio e misuriamo i suoi angoli".
+2. Corpo, 3 min. Braccia come lancette: angolo acuto (meno di 90°), retto (90°), ottuso (più di 90° e meno di 180°), piatto (180°).
 3. Prevedi, 7 min. Come appoggiare il goniometro. Ipotesi: che angolo c'è tra il primo e l'ultimo raggio del ventaglio?
-4. Robot, 20 min. L'angolo sull'A4, misurarlo con il goniometro. Compito personale: sostituire 50 con 20, 40, 60, 120 o 135, l'angolo lo misura il gruppo vicino. Poi il ventaglio sull'A3, misurare l'angolo tra due raggi vicini.
-5. Mostra, 7 min. Nel quaderno: "L'acuto è meno di 90, il retto è 90, l'ottuso è più di 90 e meno di 180". Scrivere accanto a ogni raggio del ventaglio quanti gradi lo separano dal raggio sinistro.
+4. Robot, 20 min. L'angolo sull'A4, misurarlo con il goniometro. Poi il ventaglio sull'A3: misurare l'angolo tra due raggi vicini e l'angolo dal primo raggio al quarto. Se resta tempo: compito personale sul retro dell'A4, sostituire 50 con 20, 40, 60, 120 o 135, l'angolo lo misura il gruppo vicino.
+5. Mostra, 7 min. Nel quaderno: "Gli angoli si sommano: 30 + 30 + 30 = 90. In un ventaglio gli intervalli sono uno in meno dei raggi. Sul giro completo sono lo stesso numero". Scrivere accanto a ogni raggio del ventaglio quanti gradi lo separano dal raggio sinistro.
 
 ### Programmi
 
 #### Angolo
 
-Partenza: a metà del foglio, a 10 cm dal bordo inferiore, il robot guarda in alto.
+Partenza: foglio A4 con il lato corto verso di sé, al centro, a 10 cm dal bordo inferiore, il robot guarda in alto.
 
 Scrittura breve: `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Pulsantiera: riga in alto Sinistra 90, Funzione × 7. Riga in basso: Avanti 150,
 
 ### Risposta
 
-Tra i raggi ci sono 50°. Il robot è tornato al vertice lungo il primo raggio, per questo la sua rotazione è uguale all'angolo tra i raggi. Una differenza fino a 2° la consideriamo una coincidenza: il goniometro e il robot non sono precisi. Ventaglio: raggi a 0, 30, 60, 90, 120, 150, 180 dal raggio sinistro, disegno 300 × 150 mm. Tra il primo e l'ultimo raggio 6 × 30 = 180°.
+Tra i raggi ci sono 50°. Indietro senza numero è andato di 150 mm: in questo programma Indietro non ha un numero precedente, e dopo l'accensione della pulsantiera è 150. Il robot è tornato al vertice lungo il primo raggio, per questo la sua rotazione è uguale all'angolo tra i raggi. Una differenza fino a 2° la consideriamo una coincidenza: il goniometro e il robot non sono precisi. Ventaglio: raggi a 0, 30, 60, 90, 120, 150, 180 dal raggio sinistro, disegno 300 × 150 mm. Tra il primo e l'ultimo raggio 6 × 30 = 180°. I raggi sono 7, gli intervalli 6, per questo la ripetizione è × 7 e la rotazione 180 ÷ 6 = 30. Dal primo raggio al quarto 30 + 30 + 30 = 90°.
 
 ### Trova l'errore
 
-Nel ventaglio hanno messo Funzione × 6. Cosa è venuto fuori? (Manca l'ultimo raggio, quello a destra. Dal primo raggio all'ultimo ci sono 150°, non 180.)
+Al ventaglio manca l'ultimo raggio, quello a destra. Quale tessera è sbagliata? (Ripeti × 6, serve × 7. Dal primo raggio all'ultimo 150°, non 180.)
+
+Scrittura breve: `L90 FN ×6 [F150 B R30]`.
 
 Pulsantiera: riga in alto Sinistra 90, Funzione × 6. Riga in basso: Avanti 150, Indietro, Destra 30.
 
@@ -232,7 +239,9 @@ Pulsantiera: riga in alto Sinistra 90, Funzione × 6. Riga in basso: Avanti 150,
 
 ### Per chi finisce prima
 
-Un ventaglio ogni 45°. Quanti raggi avrà? (5: a 0, 45, 90, 135, 180.)
+Un ventaglio ogni 45°. Quanti raggi avrà? (180 ÷ 45 = 4 intervalli, 5 raggi: a 0, 45, 90, 135, 180. Funzione × 5.)
+
+Scrittura breve: `L90 FN ×5 [F150 B R45]`.
 
 Pulsantiera: riga in alto Sinistra 90, Funzione × 5. Riga in basso: Avanti 150, Indietro, Destra 45.
 

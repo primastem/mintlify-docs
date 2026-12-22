@@ -13,7 +13,7 @@ Vardas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupė \_\_\_\_\_\_ Klasė \_\_\
 
 ### 1 uždavinys. Nuspėk piešinį
 
-Pultas: viršutinė eilė Pirmyn 60, Dešinėn 120, Funkcija × 2. Apatinė eilė: Pirmyn, Dešinėn. Startas: žalias taškas, robotas žiūri aukštyn. Virš kiekvieno žetono be skaičiaus užrašyk, kokį skaičių jis paims. Nubrėžk lape, kas išeis, ir pažymėk finišą rodykle.
+Pultas: viršutinė eilė Pirmyn 60, Dešinėn 120, Funkcija × 2. Apatinė eilė: Pirmyn, Dešinėn. Startas: žalias taškas, robotas žiūri aukštyn. Po kiekvienu žetonu be skaičiaus, tuščiame langelyje, parašyk, kokį skaičių jis paims. Nupiešk tinklelio lape, kas išeis, ir pažymėk finišą rodykle.
 
 <Columns cols={2}>
   <Frame caption="Programa pulte">
@@ -26,25 +26,28 @@ Pultas: viršutinė eilė Pirmyn 60, Dešinėn 120, Funkcija × 2. Apatinė eil�
 
 ### 2 uždavinys. Funkcijos sutartis
 
-Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn, Pirmyn 40, Kairėn. Startas: viršutinis kairysis rėmelio kampas, robotas žiūri į dešinę. Užpildyk sutartį: kur yra robotas ir kur jis žiūri prieš funkcijos iškvietimą ir po jo. Kur yra robotas po trečio iškvietimo?
+Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn, Pirmyn 40, Kairėn. Starte robotas žiūri į dešinę. Užpildyk funkcijos sutartį.
 
 ![Programa pulte](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Kur robotas | Kur žiūri |
+| | Kiek mm ir į kurią pusę pasislinko nuo starto | Kur žiūri |
 |---|---|---|
-| Prieš iškvietimą | | |
-| Po iškvietimo | | |
+| Po pirmo iškvietimo | | |
 | Po trečio iškvietimo | | |
+
+Programa ta pati, bet starte robotas žiūri žemyn. Kur žiūrės šukų dantukai? Į kurią pusę nuo starto eis stiebas ir per kiek milimetrų?
+
+![Atsakymo eilutės](../../images/book-2/tests/lines-2.svg)
 
 ### 3 uždavinys. Veidrodis
 
-Pultas: viršutinė eilė Pirmyn 100, Dešinėn, Pirmyn 100, Dešinėn, Pirmyn 50. Robotas nupiešė J. Startas: viršutinis dešinysis kampas, robotas žiūri žemyn. Parašyk veidrodinės J programą: įrašyk žetonus į tuščią pultą, kiekvienoje poroje komanda viršuje, skaičius po ja. Tuščiame rėmelyje pažymėk veidrodinės J startą ir rodyklę.
+Pultas: viršutinė eilė Pirmyn 100, Atgal 60, Dešinėn, Pirmyn 100, Dešinėn, Pirmyn 40. Robotas nupiešė kėdę. Startas: apatinis kairysis rėmelio kampas, robotas žiūri aukštyn. Parašyk veidrodinės kėdės programą, atspindėtos iš kairės į dešinę, kaip veidrodyje šone: įrašyk žetonus į tuščią pultą, kiekvienoje poroje komanda viršuje, skaičius po ja. Komandą parašyk žodžiu arba nupiešk žetono ženkliuką. Tuščiame rėmelyje pažymėk veidrodinės kėdės startą ir rodyklę.
 
 <Columns cols={2}>
   <Frame caption="Ką nupiešė robotas">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Raidė J rėmelyje su startu" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Kėdė rėmelyje su startu" />
   </Frame>
-  <Frame caption="Nubrėžk veidrodinės J startą">
+  <Frame caption="Nubrėžk veidrodinės kėdės startą">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tuščias rėmelis 10 × 10 langelių" />
   </Frame>
 </Columns>
@@ -53,18 +56,18 @@ Pultas: viršutinė eilė Pirmyn 100, Dešinėn, Pirmyn 100, Dešinėn, Pirmyn 5
 
 ### 4 uždavinys. Rask pirmą neteisingą porą
 
-Norėjome raidės H. Pultas: viršutinė eilė Funkcija, Kairėn, Pirmyn 100, Kairėn, Funkcija. Apatinė eilė: Pirmyn 40, Atgal 100, Pirmyn 60. Startas: kairioji rėmelio pusė, 60 mm nuo apačios, robotas žiūri aukštyn. Robotas nupiešė ne tai. Kuri pora pirma neteisinga? Ką padėti jos vietoje?
+Norėjome raidės H rėmelyje 100 × 100 mm. Pultas: viršutinė eilė Funkcija, Dešinėn, Pirmyn 50, Kairėn, Funkcija. Apatinė eilė: Pirmyn 40, Atgal 100, Pirmyn 60. Startas: kairioji rėmelio kraštinė, 60 mm nuo apačios, robotas žiūri aukštyn. Robotas nupiešė ne tai. Kuri pora pirma neteisinga? Ką įdėti jos vietoje? Koks klaidos tipas: skaičius, kampas ar pusė?
 
 <Columns cols={3}>
   <Frame caption="Programa pulte">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Ko norėjome">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Ką nupiešė robotas">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Atsakymo eilutės](../../images/book-2/tests/lines-2.svg)
+![Atsakymo eilutės](../../images/book-2/tests/b2r-lines-3.svg)

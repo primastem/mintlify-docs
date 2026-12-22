@@ -1,23 +1,23 @@
 ---
 title: "Provjera 1"
-description: "Knjiga 2, nakon poglavlja 4. 20 minuta, bez robota."
+description: "Knjiga 2, nakon poglavlja 4. 25 minuta, bez robota."
 icon: "book"
 mode: "default"
 ---
 
 Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-1.pdf)
 
-Nakon poglavlja 4. 20 minuta, bez robota. Kvadratić mreže na listu je 1 cm.
+Nakon poglavlja 4. 25 minuta, bez robota. Kvadratić na listu s mrežom je 1 cm.
 
 Ime \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Skupina \_\_\_\_\_\_ Razred \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
 ### Zadatak 1. Predvidi crtež
 
-Ploča: gornji red Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100. Start: donji lijevi kut okvira, robot gleda prema gore. Na listu nacrtaj što će nastati i strelicom označi cilj.
+Ploča: gornji red Naprijed 100, Desno, Naprijed 60, Desno, Naprijed 40. Start: donji lijevi kut okvira, robot gleda prema gore. Nacrtaj na listu s mrežom što će ispasti i strelicom označi cilj.
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Nacrtaj ovdje">
     <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="List s mrežom 12 × 12 kvadratića, s okvirom i startom" />
@@ -26,11 +26,11 @@ Ploča: gornji red Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100. Start:
 
 ### Zadatak 2. Napiši program prema crtežu
 
-Robot je nacrtao slovo T u okviru. Start: zelena točka na sredini donjeg ruba, robot gleda prema gore. Upiši program na praznu ploču: u svakom paru naredba je gore, a broj ispod nje.
+Robot je nacrtao usko slovo T. Okvir na slici je 100 × 100 mm, jedan kvadratić je 10 mm: broji kvadratiće, ne mjeri ravnalom. Start: zelena točka na sredini donje stranice okvira, robot gleda prema gore. Upiši program na praznu ploču: u svakom paru naredba je gore, a broj ispod nje. Naredbu napiši riječju ili nacrtaj znak sa žetona.
 
 <Columns cols={2}>
   <Frame caption="Što je robot nacrtao">
-    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Slovo T u okviru" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Usko slovo T u okviru" />
   </Frame>
   <Frame caption="Upiši program">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Prazna ploča: gornji red 6 parova, donji red 5 parova" />
@@ -39,7 +39,7 @@ Robot je nacrtao slovo T u okviru. Start: zelena točka na sredini donjeg ruba, 
 
 ### Zadatak 3. Pronađi prvi pogrešan par
 
-Htjeli smo slovo J. Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo, Naprijed 50. Start: gornji desni kut slova, robot gleda prema dolje. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što treba staviti umjesto njega?
+Htjeli smo slovo J. Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo, Naprijed 50. Start: gornji desni kut slova, robot gleda prema dolje. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što staviti umjesto njega? Koja je to vrsta pogreške: broj, kut ili strana?
 
 <Columns cols={3}>
   <Frame caption="Program na ploči">
@@ -53,10 +53,30 @@ Htjeli smo slovo J. Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo
   </Frame>
 </Columns>
 
-![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
+![Crte za odgovor](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Zadatak 4. Sažmi u funkciju
+### Zadatak 4. Zapiši kraće
 
-Šesterokut je zapisan u dugom obliku: Naprijed 50, Desno 60 šest puta, to je 12 parova. Gornji red ploče ima samo 6 parova, pa program ne stane. Zapiši ga kraće: upiši žetone na praznu ploču. U svakom paru naredba je gore, a broj ispod nje. Donji red ploče je funkcija.
+Robot crta lik: Naprijed 40, Desno 60, Naprijed 40, Desno 60 i tako dalje, dok se ne vrati na start. Takav program ne stane u gornji red ploče. Zapiši ga s Funkcijom: upiši žetone na praznu ploču. Naredbu napiši gore riječju ili znakom, broj ispod nje, a ponavljanje napiši pod Funkcijom sa znakom ×. Koliko puta ponoviti? Zašto? Koliko će milimetara robot prijeći?
 
 ![Prazna ploča: gornji red 6 parova, donji red 5 parova](../../images/book-1/attachment4-empty-board.svg)
+
+![Crte za odgovor](../../images/book-2/tests/b2r-lines-3.svg)
+
+### Zadatak 5. Pronađi pogrešku u ježiću
+
+Htjeli smo ježića od 8 zraka. Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 90. Ispale su samo 4 zrake: robot je svaku prešao dvaput. Koji je par pogrešan? Što staviti umjesto njega? Koja je to vrsta pogreške: broj, kut ili strana?
+
+<Columns cols={3}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što smo htjeli">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Što je robot nacrtao">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Crte za odgovor](../../images/book-2/tests/b2r-lines-3.svg)

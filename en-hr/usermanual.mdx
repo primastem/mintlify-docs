@@ -23,7 +23,7 @@ Dimenzije: promjer 120 mm, visina 44 mm.
 
 Robot ima tipku za uključivanje, LED diode, zvučnik, funkcijsku tipku i USB-C priključak za punjenje baterije.
 
-U sredinu robota može se staviti marker promjera do 10 mm. Tada robot pri kretanju crta jednostavne oblike.
+U sredinu robota može se staviti flomaster promjera do 10 mm. Tada robot pri kretanju crta jednostavne oblike.
 
 Izgled se može malo razlikovati ovisno o izvedbi. Funkcije ostaju iste.
 
@@ -39,7 +39,7 @@ Ploča ima dvije tipke. Lijeva uključuje ploču. Desna, **▶ Start / Stop**, p
 
 Stavite žetone naredbi i vrijednosti u utore i pritisnite **▶ Start**. Robot će izvršiti program. LED diode između utora pokazuju koja se naredba izvršava.
 
-Ako je žeton pogrešno postavljen, na primjer žeton vrijednosti bez naredbe, uz polje se upali crvena LED dioda. Program se pritom nastavlja.
+Ako je žeton pogrešno postavljen, na primjer žeton vrijednosti bez naredbe, uz utor se upali crvena LED dioda. Program se pritom nastavlja.
 
 Ploča ima USB-C priključak za punjenje i zvučnik.
 
@@ -86,7 +86,7 @@ Mijenjaju vrijednosti naredbi kretanja:
 
 U kompletu nema žetona √, ^ i !, ali ih možete [sami izraditi](/en-hr/nfc).
 
-Aritmetika radi u rasponu od −5000 do 5000. U ovim slučajevima polje treperi crveno, a broj ostaje isti:
+Aritmetika radi u rasponu od −5000 do 5000. U ovim slučajevima utor treperi crveno, a broj ostaje isti:
 - rezultat je iznad 5000 ili ispod −5000;
 - dijeljenje s 0;
 - korijen negativnog broja;
@@ -104,7 +104,7 @@ Provjerite vezu: stavite žeton "Naprijed" i pritisnite **▶ Start**.
 
 Ako veze nema, ponovno pokrenite oba uređaja ili ih napunite. U blizini jakih izvora elektromagnetskog polja (mobitel, Wi-Fi pristupna točka) veza se može nakratko prekinuti.
 
-> **Nakon ažuriranja firmwarea** uređaje ćete možda morati ponovno spariti. Uključite robota, zatim ploču. Držite tipku **▶ Start** na ploči dulje od 10 sekundi. U 5. sekundi čut ćete kratki zvučni signal: nemojte pustiti tipku. Sparivanje počinje u 10. sekundi.
+> **Nakon ažuriranja firmwarea** uređaje ćete možda morati ponovno upariti. Uključite robota, zatim ploču. Držite tipku **▶ Start** na ploči dulje od 10 sekundi. U 5. sekundi čut ćete kratki zvučni signal: nemojte pustiti tipku. Uparivanje počinje u 10. sekundi.
 
 ### Upravljanje robotom naginjanjem upravljačke ploče
 
@@ -123,7 +123,7 @@ Upravljanje naginjanjem isključuje se čim stavite žeton u utor ili pritisnete
 
 Da biste programirali kretanje, stavite žetone naredbi u utore ploče, na primjer "Naprijed", "Lijevo", "Funkcija". Naredbama možete dodati broj ponavljanja, kutove, udaljenosti i aritmetičke operacije.
 
-Polja su povezana u parove "mostovima" s indikatorima. U jedno polje para stavlja se naredba, u drugo vrijednost ili ponavljanje.
+Utori su povezani u parove "mostovima" s indikatorima. U jedan utor para stavlja se naredba, u drugi vrijednost ili ponavljanje.
 
 _U nastavku je primjer programa s petljom: ona ponavlja isti dio programa. Robot vozi po kvadratu:_
 
@@ -157,7 +157,7 @@ Zadano:
 - Program možete **zaustaviti** ako ponovno pritisnete **▶ Start** tijekom kretanja.
 - Ploča pamti posljednju **zadanu vrijednost** (udaljenost ili kut) za svaku naredbu kretanja dok je ne isključite. Na primjer, ako je "Naprijed" dobio 100, i sve sljedeće naredbe "Naprijed" prijeći će 100 mm.
 - Vrijednosti nakon aritmetičkih operacija također se pamte.
-- **Zadani korak** mijenja servisni žeton "Zadani korak". On mijenja korak za "Naprijed" i "Natrag". Na primjer, za 12 cm stavite ga s brojem 120. Vrijednost se pamti i nakon isključivanja. Rade brojevi od 1 do 999. Žeton bez broja vraća korak na 150 mm. Uz aritmetiku ili nulu polje treperi crveno, a korak ostaje isti.
+- **Zadani korak** mijenja servisni žeton "Zadani korak". On mijenja korak za "Naprijed" i "Natrag". Na primjer, za 12 cm stavite ga s brojem 120. Vrijednost se pamti i nakon isključivanja. Rade brojevi od 1 do 999. Žeton bez broja vraća korak na 150 mm. Uz aritmetiku ili nulu utor treperi crveno, a korak ostaje isti.
 - Ploča i robot **isključuju se sami** ako se 15 minuta ništa ne događa.
 - Dok robot čeka naredbu, trepće očima. Tako se vidi da je uključen i spreman.
 - **Kratko pritisnite tipku robota** i on će očitati žeton ispod sebe i izgovoriti što je to.
@@ -165,28 +165,28 @@ Zadano:
 - **Zvuk ploče** isključuje se i uključuje ako držite **▶ Start** 5 sekundi. Pričekajte kratki zvučni signal i otpustite. To ne radi dok se program izvršava.
 - **Nakon ažuriranja firmwarea** robotu može trebati kalibracija kretanja.
 - **Vraćanje postavki robota na tvorničke**: držite tipku robota 10 sekundi (pojedinosti su u dijelu "Kalibracija robota" u nastavku).
-- **Sparivanje ploče i robota** može biti potrebno nakon ažuriranja firmwarea. Držite **▶ Start** na ploči dulje od 10 sekundi. Zvučni signal u 5. sekundi znači da treba nastaviti držati.
+- **Uparivanje ploče i robota** može biti potrebno nakon ažuriranja firmwarea. Držite **▶ Start** na ploči dulje od 10 sekundi. Zvučni signal u 5. sekundi znači da treba nastaviti držati.
 
 ### Kalibracija robota
 
 - Prije kalibracije ažurirajte robota i upravljačku ploču na najnoviji stabilni firmware na [update.primastem.com](https://update.primastem.com) ([kako ažurirati](/en-hr/update)). Kalibracija napravljena na starom firmwareu može biti netočna.
 - Prvo pokrenite žeton "Kalibracija" bez broja. Robot provjerava polaritet motora, uklanja zazor i podešava pravocrtno kretanje. To traje do 2 minute. Prvih pola minute robot mora mirovati, nemojte ga dirati. Tipka robota u to vrijeme ne radi.
 - Zatim kalibrirajte kutove okreta. Označite točnu orijentaciju robota na podlozi. Potrebna su 32 okreta od 90° u smjeru kazaljke na satu: sastavite program od žetona "Ponovi 8" i "Desno" i pokrenite ga četiri puta. Robot treba napraviti osam punih krugova (90 × 32 = 2880°) i vratiti se u početnu orijentaciju.
-- Procijenite odstupanje od oznake i primijenite ispravak žetonom "Kalibracija" s brojem. Ako se robot zaustavi prije oznake, dodajte "+", na primjer "Kalibracija" i "+5". Ako je prijeđe, dodajte "−", na primjer "Kalibracija" i "−5". Zatim pritisnite **▶ Start**. Broj je ukupno odstupanje u stupnjevima kroz sva 32 okreta zajedno. Robot prihvaća brojeve do 180. Ako je broj veći ili robot ne može spremiti ispravak, polje treperi crveno. Običan broj bez "+" ili "−" uz "Kalibraciju" ne radi: polje treperi crveno.
+- Procijenite odstupanje od oznake i primijenite ispravak žetonom "Kalibracija" s brojem. Ako se robot zaustavi prije oznake, dodajte "+", na primjer "Kalibracija" i "+5". Ako je prijeđe, dodajte "−", na primjer "Kalibracija" i "−5". Zatim pritisnite **▶ Start**. Broj je ukupno odstupanje u stupnjevima kroz sva 32 okreta zajedno. Robot prihvaća brojeve do 180. Ako je broj veći ili robot ne može spremiti ispravak, utor treperi crveno. Običan broj bez "+" ili "−" uz "Kalibraciju" ne radi: utor treperi crveno.
 - Ponavljajte dok se robot ne vrati točno u početnu orijentaciju.
 - Kalibracija se pamti i nakon isključivanja.
 - Pozor! Poništavanje kalibracije: držite tipku robota 10 sekundi, svjetla trepere crveno, zeleno, plavo i bijelo. Poništavanje briše sve kalibracije, glasnoću i isključeni zvuk. Nakon poništavanja isključite i uključite robota, pa kalibraciju ponovite od početka.
 
 <Accordion title="Kalibracija prve verzije uređaja (MVP) s robotom promjera 10 cm" icon="rectangle-terminal">
-  Ova metoda vrijedi samo za prvu verziju (MVP). Na novom firmwareu "Kalibracija" s običnim brojem ne radi: polje treperi crveno.
+  Ova metoda vrijedi samo za prvu verziju (MVP). Na novom firmwareu "Kalibracija" s običnim brojem ne radi: utor treperi crveno.
 
   1. Za kalibraciju žiroskopa stavite robota na vodoravnu podlogu, stavite žeton "Kalibracija" u ploču i pritisnite **▶ Start**.
-  2. Za kalibraciju udaljenosti izmjerite koliko je robot stvarno prešao naredbom "Naprijed". Stavite "Kalibraciju" i žeton s traženom vrijednošću, zatim pritisnite **▶ Start**. Vrijednost možete zapisati na bilo koji NFC čip mobitelom s NFC-om: kao tekst u obliku nXXX (na primjer, n095 za 95 mm). Nakon toga robot će prelaziti točnu udaljenost.
+  2. Za kalibraciju udaljenosti izmjerite koliko je robot stvarno prešao naredbom "Naprijed". Stavite "Kalibraciju" i žeton s traženom vrijednošću, zatim pritisnite **▶ Start**. Vrijednost možete zapisati na bilo koji NFC žeton mobitelom s NFC-om: kao tekst u obliku nXXX (na primjer, n095 za 95 mm). Nakon toga robot će prelaziti točnu udaljenost.
 </Accordion>
 
 ### Programiranje NFC žetona
 
-Možete izmijeniti žetone ili **izraditi vlastite**: naredbe, brojeve ili aritmetičke operacije. Trebate telefon s NFC-om i program za čitanje i pisanje NFC oznaka, na primjer "NFC Tools". Kod se zapisuje na prazni NFC čip kao običan tekst od 4 znaka.
+Možete izmijeniti žetone ili **izraditi vlastite**: naredbe, brojeve ili aritmetičke operacije. Trebate telefon s NFC-om i program za čitanje i pisanje NFC oznaka, na primjer "NFC Tools". Kod se zapisuje na praznu NFC naljepnicu kao običan tekst od 4 znaka.
 
 ## Važno
 

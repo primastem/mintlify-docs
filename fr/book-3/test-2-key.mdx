@@ -1,17 +1,19 @@
 ---
 title: "Corrigé du contrôle 2"
-description: "Livre 3, réponses pour l'enseignant."
+description: "Livre 3, réponses pour l'adulte."
 icon: "book"
 mode: "default"
 ---
 
 À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/test-2-key.pdf)
 
-Pour l'enseignant. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+Pour l'adulte. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
 
 ### Exercice 1
 
-Avancer retient 50, 70, 140, 140, 140, 150.
+Avancer retient 50, 70, 140, 140, 140, 150. La ligne 4 vérifie que Gauche ne change pas la mémoire d'Avancer. L'enfant s'est trompé à une ligne, puis a bien calculé à partir de son nombre ? Comptez les lignes suivantes comme justes.
+
+En abrégé : `F50 F+20 F*2 L F F+10`.
 
 Tableau de contrôle : rangée supérieure Avancer 50, Avancer +20, Avancer *2, Gauche, Avancer, Avancer +10.
 
@@ -26,50 +28,76 @@ Tableau de contrôle : rangée supérieure Avancer 50, Avancer +20, Avancer *2, 
   </Frame>
 </Columns>
 
+Pas réussi : refaites les activités 4.1 et 4.2. Le doublement `*2` est introduit en 4.2.
+
 ### Exercice 2
 
 Après chaque étape, « \*2 » donne 20, 40, 80, 160, 320, et « +50 » donne 60, 110, 160, 210, 260. À la 4e étape, « \*2 » est encore derrière (160 contre 210), à la 5e il est devant (320 contre 260). « \*2 » dépasse « +50 » à la 5e étape.
 
+Pas réussi : refaites l'activité 4.2.
+
 ### Exercice 3
 
-Les longueurs sont divisées par deux, les angles restent les mêmes : `L30 F50 L120 F`. Le dernier Avancer sans nombre répète 50.
+Les longueurs sont divisées par deux, les angles restent les mêmes. Le dernier Avancer sans nombre répète 50.
 
-Tableau de contrôle : rangée supérieure Gauche 30, Avancer 50, Gauche 120, Avancer.
+En abrégé : `L45 F50 L90 F`.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+Tableau de contrôle : rangée supérieure Gauche 45, Avancer 50, Gauche 90, Avancer.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Le chevron faisait 141 × 71 mm, il fait maintenant 71 × 35 mm. Aussi juste : `L45 F50 L90 F50`. Sur le tableau de contrôle, on ne peut pas mettre le deuxième 50 : le coffret n'a qu'un seul jeton 50, c'est pourquoi le deuxième Avancer est sans nombre. Erreurs fréquentes :
+- les angles aussi divisés par deux : virage tout en bas 45 au lieu de 90, angle entre les jambes 135° au lieu de 90° ;
+- `L45 F50 L F` : Gauche sans nombre répète 45, et non 90.
+
+Pas réussi : refaites l'activité 5.1.
 
 ### Exercice 4
 
-En LOGO : `repeat 5 [fd 100 rt 72]`.
+En LOGO : `repeat 6 [fd 50 lt 60]`.
 
-Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 100, Droite 72.
+En abrégé : `FN ×6 [F50 L60]`.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 50, Gauche 60.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Le robot dessine un hexagone à gauche du départ : 6 × 60 = 360. Acceptez aussi la traduction en Python : `for i in range(6):`, à l'intérieur `forward(50)` et `left(60)`. N'acceptez pas une commande sans nombre, par exemple `lt` sans 60 : dans le texte, on met toujours le nombre. Erreur fréquente : `rt` au lieu de `lt`, alors l'hexagone sort à droite du départ.
+
+Pas réussi : refaites l'activité 7.3.
+
+### Exercice 5
+
+Le groupe a tort. Un seul lancement ne montre pas ce qui arrive plus souvent, il faut beaucoup de lancements. Sur les 20 lancements du premier groupe, c'est 2 cases qui est sorti le plus souvent : 10 fois. Évaluez une réponse « le groupe a tort » sans raison comme « avec un indice ».
+
+Pas réussi : refaites l'activité 6.1.
 
 ### Comment noter
 
 Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-3/appendix) :
 
-- **seul** : réussi sans indice ;
-- **avec un indice** : réussi après une question de l'enseignant ;
-- **avec de l'aide** : fait avec l'enseignant.
+- **seul** : il a résolu juste sur la feuille avant la correction commune ;
+- **avec un indice** : il a trouvé et corrigé l'erreur lui-même pendant la correction commune ;
+- **avec de l'aide** : il a corrigé seulement avec l'adulte.
 
-Comptez aussi un autre programme, s'il est juste. Vérifiez-le dans le simulateur.
+Pendant la correction, les enfants n'effacent pas leur réponse : ils la barrent et écrivent à côté. On voit ainsi ce qui a été résolu avant la correction. Lancez les programmes des exercices 1, 3 et 4 dans le simulateur avec les liens du corrigé.
+
+Acceptez aussi un autre programme aux exercices 3 et 4 s'il est juste. Les variantes fréquentes sont citées dans les réponses.

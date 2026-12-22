@@ -20,16 +20,16 @@ We do not introduce the word “probability”. We say “experiment”, “more
 **The child can.** Runs an experiment, counts the results with tally marks and draws a conclusion from the count.
 
 **New.**
-- Experiment: one run tells you nothing, many runs show what happens more often.
+- Experiment: one run does not show what happens more often. Many runs do.
 - A bar chart from the count.
 
 ### Materials
 
-The 6 × 6 map from Book 1 with 15 cm cells on the floor (or the same grid made from masking tape), an ordinary die per group, a tally sheet with columns 0, 1, 2, 3, 4, 5, 6 and “off the map”, a large sheet for the class chart. Take the marker out of the robot: we do not draw on the map.
+The 6 × 6 map from Book 1 with 15 cm cells on the floor, one per group. No maps: before the lesson, make the same grid on the floor with masking tape. You also need a tally sheet per group, one die for the “Body” step and a large sheet for the class chart. Take the marker out of the robot: the robot does not draw on the map.
 
 Tokens:
 - Random Movement;
-- repeat × 6.
+- repeats × 6, × 5.
 
 ### For printing
 
@@ -37,37 +37,49 @@ Tokens:
 
 ### Lesson steps
 
-1. Opening, 5 min. Maps and kits. The teacher shows an empty tally sheet: “The robot will make 6 random steps. Where will it end up? Today the class gives the answer”.
-2. Body, 3 min. A child plays the robot and stands on a cell of the map. A neighbor rolls the die: 1 is a step forward, 2 is a step back, 3 is a turn to the left and a step, 4 is a turn to the right and a step, 5 and 6 mean roll again. Where is the child after 6 moves?
-3. Predict, 7 min. We count the finish in cells from the start along the grid, without diagonals: how many to the side and how many up or down. Guess: which column of the sheet will be the highest?
-4. Robot, 20 min. 10 runs per group. After each run, the Measurer counts the cells, the Checker puts a tally mark, and the Programmer puts the robot back on the start. Do not switch the board off between runs: memory plays no part in this program. Own task: 10 more runs from a start in a corner of the map. How many times did the robot go off the map?
-5. Show, 7 min. The groups write their tally marks on the whiteboard. The class adds them up and draws the chart on the large sheet. In the notebook: “One run tells you nothing. Many runs show what happens more often”. The chart goes on the wall.
+1. Opening, 5 min. Maps and kits. The adult shows an empty tally sheet: “The robot will make 6 random steps. Where will it end up? Today the class gives the answer”.
+2. Body, 3 min. A child plays the robot and stands on a cell of the map, a neighbor rolls the die: 1 is a step forward, 2 is a step back, 3 is a turn to the left and a step, 4 is a turn to the right and a step, 5 and 6 mean roll again. Where is the child after 6 moves? The Random Movement token does the same as the die: it chooses one of four moves by itself.
+3. Predict, 7 min. We count the finish in cells from the start along the grid, without diagonals: cells to the side plus cells up or down. An example on the whiteboard: 1 to the side and 3 down is column 4. The robot finished off the map: a tally mark only in the “off the map” column, we do not count cells. Guess: which column of the sheet will be the highest?
+4. Robot, 20 min. 10 runs per group. After each run, the Measurer counts the cells, the Checker puts a tally mark, and the Programmer puts the robot back on the start. Do not switch the board off between runs. Own task: put × 5 instead of × 6 and make 10 more runs from the same start. Put the tally marks in the “× 5” row. Which columns are empty now?
+5. Show, 7 min. Each group colors the chart on its sheet from its own tally marks with × 6. The groups write on the whiteboard the numbers from the “Total with × 6” row. The adult adds them up by column and draws a chart on the large sheet. Which column is the highest? Which columns are empty, and why? In the notebook: “One run does not show what happens more often. Many runs do”. The chart goes on the wall.
 
 ### Program
 
-Start: a cell near the center of the map, the robot faces up.
+Start: cell C3, third from the left and third from the top. The robot faces up, toward row 1.
 
 Shorthand: `? ×6`, the sign `?` means Random Movement.
 
 Board: top row Random Movement × 6.
 
-Each run goes its own way.
+Each run goes its own way. The picture shows one run: the robot finished in cell B2, that is 1 cell to the left and 1 up, column 2.
 
-[Run in the simulator](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+[Run in the simulator](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Robot's path in one run">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Random Movement drives the default step. It is 150 mm, exactly one cell of the map, if the step was not changed with the Default Step token. How to check it is in the introduction, in the section “Before the first lesson”.
 
 ### Answer
 
-There is no ready answer: this is an experiment. Usually you see two things.
-- Columns 1, 3 and 5 are empty if Random Movement moves to a neighboring cell each time and does not turn on the spot. Each step leads to a neighboring cell, and on a checkered map this cell has the other color. There are 6 steps, an even number, so the robot ends on a cell of the same color as the start.
-- Most often the finish is 2 cells from the start, less often 4. Least often it is on the start itself or 6 cells away: about 1 run in 10 or fewer. This is the calculation for the case when all four moves come up equally often.
+There is no ready answer, this is an experiment. Each time, the Random Movement token chooses one of four moves: a cell forward, a turn left and a cell, a turn right and a cell, a cell backward. All four moves come up equally often. The robot always moves to a neighboring cell. This is what a class usually sees.
+- Columns 1, 3 and 5 are empty. On a checkered map, white cells alternate with colored ones. Each step leads to a neighboring cell, and that cell has the other color: from white to colored, from colored to white. There are 6 steps, an even number. So the robot ends on a cell of the same color as the start. On a tape grid, color the cells in your head.
+- Most often the finish is 2 cells from the start: about 5 runs out of 10. 4 cells and off the map are about 2 out of 10 each, the start is 1 out of 10, 6 cells almost never. This is a calculation. In one group, the order of the columns can come out differently, look at the whole class.
+- Own task: with × 5, the number of steps is odd. Columns 0, 2, 4 and 6 become empty. 1 cell and 3 cells are about 4 runs out of 10 each, off the map is about 1 out of 10.
 
 ### Find the error
 
-A group did not put the robot back on the start and ran it from where it stopped. (The result is one walk of 60 steps, not 10 walks of 6 steps. The tally marks no longer count the right thing.)
+Each time the robot drives straight up and leaves the map on the third step. All the tally marks are in one column, “off the map”. On the board there is Forward × 6. Which token is to blame? (Forward, it must be Random Movement: without it there is no experiment.)
 
 ### For fast finishers
 
-Roll the die 30 times and put tally marks for the numbers 1–6. Did all numbers come up equally often? (On average, each number comes up 5 times, but exactly 5 each almost never happens. In a small experiment, the counts are not equal, and this is normal.)
+With × 5, the robot never finished on the start. Why? With which number of steps can it come back to the start? (With an even one: 2, 4, 6. With an odd number of steps, the robot always finishes on a cell of a different color from the start.)
 
 ## Activity 6.2. The endless spiral
 
@@ -83,29 +95,35 @@ Roll the die 30 times and put tally marks for the numbers 1–6. Did all numbers
 
 ### Materials
 
-One A2 sheet per group (the second run goes on the back), ruler, the “decision tree” sheet for fast finishers.
+One A2 sheet per group (the second run goes on the back), a ruler.
 
 Tokens:
 - Function (2);
 - Forward (2), Right, Pause;
 - number 10;
-- arithmetic +10.
-
-### For printing
-
-- [Decision tree](/en/book-3/sheet-decision-tree), for fast finishers.
+- arithmetic +10;
+- for “Find the error”: arithmetic +100.
 
 ### Lesson steps
 
-1. Opening, 5 min. Sheets and kits. The teacher runs the spiral in the simulator and stops it with the button: “Today we draw this. The program does not end by itself”.
-2. Body, 3 min. “Take a step and tell yourself this again.” When do you stop? Who decides?
-3. Predict, 7 min. The program is on the whiteboard. Where is the second Function? It is in the bottom row: the function calls itself. Stopping rule: the Checker stands at the far edge of the sheet and says “edge”, and the Operator presses ▶ during the pause. Guess: how many calls will the robot make before it reaches the edge of the sheet?
-4. Robot, 20 min. Run 1 goes to the edge of the sheet, and the Checker counts the calls out loud. Run 2 goes on the back, with a different Operator and the rule “exactly 10 calls”. The Measurer measures the last side. Own task: the group makes up its own stopping rule and tries it on a free part of the back.
-5. Show, 7 min. Who had more calls before the edge, and why? The teacher draws a decision tree on the whiteboard: a diamond “Is the robot at the edge of the sheet?”, a “yes” arrow to “stop”, a “no” arrow to “one more call”. This is how the rule would look if the robot could check. In the notebook: “A function can call itself. Then you need a stop, and a person decides when”. Sheets on the floor.
+1. Opening, 5 min. Sheets and kits. The adult runs the spiral in the simulator and stops it with the ▶ button: “Today we draw this. The program will not end by itself”.
+2. Body, 3 min. A child takes a step, turns to the right and says to themselves: “Once more, one step longer”. The child keeps going until the adult says “stop”. Who stopped it? (A person from outside. With this rule, the child will not stop on their own.)
+3. Predict, 7 min. The program is on the whiteboard.
+    - Where is the second Function? (In the bottom row: the function calls itself.) One pass through the bottom row is one call. Each call ends with a pause: the robot stands for 1 s.
+    - Stopping rule: the Checker watches all the edges of the sheet. The line is closer than 3 cm to any edge: the Checker says “edge”, the Operator presses ▶ in the next pause, and the robot stops.
+    - Guess: how many calls will the robot make? The closest one earns the point.
+4. Robot, 20 min.
+    - Run 1, up to the edge of the sheet. The Checker counts the pauses out loud.
+    - Run 2 on the back, with another Operator, the rule is “exactly 10 calls”. Before the run, the group works out the last side: 10 + 10 × 10 = 110 mm. The Measurer measures it: 110 means the stop was on time, 120 means one call late.
+    - Own task: the group chooses its own stopping rule and tries it from a new cross on the back: 15 cm from the left edge and 15 cm from the top edge, the robot faces right, along the long side. Examples: “after 6 calls”, “when the line reaches a mark drawn in advance”.
+5. Show, 7 min.
+    - Did the groups get the same number of calls? Why is it almost the same? (The program, the sheet and the start are the same. A difference of one or two calls: the Checker said “edge” earlier or later.)
+    - The adult draws a decision tree on the whiteboard: a diamond “Is the line at the edge of the sheet?”, a “yes” arrow to “stop”, a “no” arrow to “one more call”. This is how the rule would look if the robot could check.
+    - In the notebook: “A function can call itself. On the board, such a program will not end by itself: the robot cannot check. A person checks the stopping rule”. Sheets on the floor.
 
 ### Program
 
-Start: the cross in the center of the sheet, the robot faces right.
+Start: the cross in the center of the sheet, the robot faces right, along the long side of the sheet. The sheet is taped together from two A3 sheets: move the cross 3 cm to the right of the seam.
 
 Shorthand: `F10 FN [F+10 R W FN]`, `W` is Pause.
 
@@ -113,14 +131,27 @@ Board: top row Forward 10, Function. Bottom row: Forward +10, Right, Pause, Func
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
 
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws in 10 calls">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Answer
 
-This is the snail from 4.1 without a repeat: the function calls itself, and each side is 10 mm longer than the one before. After 10 calls, the last side is 110 mm, and the drawing is 100 × 110 mm. On A2, with the start in the center, the lines reach the edge after about 40 calls. Pause without a number waits 1 s: this is the Operator's time.
+This is the square snail from 4.1, only without a repeat: the function calls itself. The robot drives the first 10 and 20 mm in the same direction, and they merge into a 30 mm line, as in 4.1. Then the sides are 30, 40, 50 mm, each 10 mm longer than the one before. After 10 calls, the last side is 110 mm, the drawing is 100 × 110 mm.
+
+Run 1: the guess is 34 calls. The line gets closer than 3 cm to the edge at the 34th call, and the Operator presses ▶ in the pause of this call. The Operator missed the pause: 35 calls. The line would touch the edge of the sheet only at the 38th call, so there is some room.
+
+Pause without a number waits 1 s: remember, after you switch on the board, this is its number. This is the Operator's time.
 
 ### Find the error
 
-Someone took Pause out of the function. (The robot draws without stops. The Operator cannot press exactly on the 10th call, and the spiral comes out bigger. Pause gives a person time to check the rule.)
+The spiral reached the edge of the sheet almost at once. In the bottom row there is Forward +100, Right, Pause, Function. Which token is to blame? (+100, it must be +10. Forward remembers 110, 210, 310. The second side of 210 mm reaches the edge of the sheet: it is exactly 210 mm from the center to the long edge. The third side goes along the very edge.) If you run it with the robot, stop it at once.
 
 ### For fast finishers
 
-On the sheet, draw a decision tree for your own stopping rule, as on the whiteboard: a question diamond, arrows “yes” and “no”.
+How long is the side after 15 calls? At which call does the side become 200 mm? (10 + 15 × 10 = 160 mm. At the 19th: 10 + 19 × 10 = 200.)

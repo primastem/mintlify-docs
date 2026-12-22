@@ -20,16 +20,16 @@ Riječ „vjerojatnost” ne uvodimo. Govorimo „pokus”, „češće”, „r
 **Dijete zna.** Provodi pokus, bilježi rezultate crticama i donosi zaključak prema brojenju.
 
 **Novo.**
-- Pokus: jedno pokretanje ne govori ništa, mnogo pokretanja pokazuje što se događa češće.
+- Pokus: jedno pokretanje ne pokazuje što se događa češće. Mnogo pokretanja to pokazuje.
 - Stupčasti dijagram prema brojenju.
 
 ### Materijali
 
-Karta 6 × 6 iz Knjige 1 s poljima od 15 cm na podu (ili ista mreža od papirnate ljepljive trake), obična kocka za igru po skupini, list za brojenje sa stupcima 0, 1, 2, 3, 4, 5, 6 i „izvan karte”, veliki list za razredni dijagram. Izvadite flomaster iz robota: po karti ne crtamo.
+Karta 6 × 6 iz Knjige 1 s poljima od 15 cm na podu, jedna po skupini. Nemate karte: prije sata zalijepite na pod istu mrežu od papirnate ljepljive trake. Treba još list za brojenje po skupini, jedna kocka za igru za korak „Tijelo” i veliki list za razredni dijagram. Izvadite flomaster iz robota: po karti robot ne crta.
 
 Žetoni:
 - Nasumično kretanje;
-- ponavljanje × 6.
+- ponavljanja × 6, × 5.
 
 ### Za ispis
 
@@ -37,37 +37,49 @@ Karta 6 × 6 iz Knjige 1 s poljima od 15 cm na podu (ili ista mreža od papirnat
 
 ### Tijek aktivnosti
 
-1. Početak, 5 min. Karte i kompleti. Učitelj pokazuje prazan list za brojenje: „Robot će napraviti 6 nasumičnih koraka. Gdje će završiti? Danas će odgovor dati razred”.
-2. Tijelo, 3 min. Dijete-robot stoji na polju karte, susjed baca kocku: 1 korak naprijed, 2 korak natrag, 3 okret ulijevo i korak, 4 okret udesno i korak, 5 i 6 baci ponovno. Gdje je dijete nakon 6 poteza?
-3. Predvidi, 7 min. Cilj brojimo u poljima od starta po mreži, bez dijagonala: koliko u stranu i koliko gore ili dolje. Oklada: koji će stupac na listu biti najviši?
-4. Robot, 20 min. 10 pokretanja po skupini. Nakon svakog Mjeritelj broji polja, Kontrolor stavlja crticu, Programer vraća robota na start. Između pokretanja ploču ne isključuju: pamćenje u ovom programu ne sudjeluje. Vlastiti zadatak: još 10 pokretanja sa starta u kutu karte. Koliko je puta robot otišao izvan karte?
-5. Pokaži, 7 min. Skupine pišu crtice na školsku ploču, razred ih zbraja i crta dijagram na velikom listu. U bilježnicu: „Jedno pokretanje ne govori ništa. Mnogo pokretanja pokazuje što se događa češće”. Dijagram ide na zid.
+1. Početak, 5 min. Karte i kompleti. Odrasla osoba pokazuje prazan list za brojenje: „Robot će napraviti 6 nasumičnih koraka. Gdje će završiti? Danas će odgovor dati razred”.
+2. Tijelo, 3 min. Dijete-robot stoji na polju karte, susjed baca kocku: 1 korak naprijed, 2 korak natrag, 3 okret ulijevo i korak, 4 okret udesno i korak, 5 i 6 baci ponovno. Gdje je dijete nakon 6 poteza? Žeton Nasumično kretanje radi isto što i kocka: sam bira jedan od četiri poteza.
+3. Predvidi, 7 min. Cilj brojimo u poljima od starta po mreži, bez dijagonala: polja u stranu plus polja gore ili dolje. Primjer na školskoj ploči: 1 u stranu i 3 dolje, to je stupac 4. Ako je robot završio izvan karte: crtica samo u stupac „izvan karte”, polja ne brojimo. Oklada: koji će stupac na listu biti najviši?
+4. Robot, 20 min. 10 pokretanja po skupini. Nakon svakog Mjeritelj broji polja, Kontrolor stavlja crticu, Programer vraća robota na start. Između pokretanja ploču ne isključuju. Vlastiti zadatak: stavite × 5 umjesto × 6 i napravite još 10 pokretanja s istog starta. Crtice stavljajte u redak „× 5”. Koji su stupci sada prazni?
+5. Pokaži, 7 min. Svaka skupina oboji dijagram na svom listu prema svojim crticama s × 6. Skupine pišu na školsku ploču brojeve iz retka „Ukupno s × 6”. Odrasla osoba zbraja ih po stupcima i crta dijagram na velikom listu. Koji je stupac najviši? Koji su stupci prazni i zašto? U bilježnicu: „Jedno pokretanje ne pokazuje što se događa češće. Mnogo pokretanja to pokazuje”. Dijagram na zid.
 
 ### Program
 
-Start: polje uz središte karte, robot gleda prema gore.
+Start: polje C3, treće slijeva i treće odozgo. Robot gleda prema gore, prema redu 1.
 
 Zapis: `? ×6`, znak `?` znači nasumično kretanje.
 
 Ploča: gornji red Nasumično kretanje × 6.
 
-Svako pokretanje ide na svoj način.
+Svako pokretanje ide na svoj način. Na slici je jedno pokretanje: robot je završio na polju B2, to je 1 polje ulijevo i 1 gore, stupac 2.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Put robota u jednom pokretanju">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Nasumično kretanje vozi zadani korak. To je 150 mm, točno polje karte, ako korak nije mijenjan žetonom Zadani korak. Kako to provjeriti, piše u uvodu, u odjeljku „Prije prvog sata”.
 
 ### Odgovor
 
-Gotovog odgovora nema, ovo je pokus. Obično se vide dvije stvari.
-- Stupci 1, 3 i 5 su prazni ako Nasumično kretanje svaki put prelazi u susjedno polje i ne vrti se na mjestu. Svaki korak vodi u susjedno polje, a na šahovskoj karti to je polje druge boje. Koraka je 6, to je paran broj, zato robot završava na polju iste boje kao start.
-- Najčešće je cilj 2 polja od starta, rjeđe 4, a najrjeđe na samom startu i 6 polja od starta: otprilike 1 pokretanje od 10 ili manje. To je izračun za slučaj kad sva četiri poteza padaju jednako često.
+Gotovog odgovora nema, ovo je pokus. Žeton Nasumično kretanje svaki put bira jedan od četiri poteza: polje naprijed, okret ulijevo i polje, okret udesno i polje, polje natrag. Sva četiri poteza padaju jednako često. Robot uvijek prijeđe na susjedno polje. Razred obično vidi ovo.
+- Stupci 1, 3 i 5 su prazni. Na šahovskoj karti bijela polja izmjenjuju se s obojenima. Svaki korak vodi na susjedno polje, a ono je druge boje: s bijelog na obojeno, s obojenog na bijelo. Koraka je 6, to je paran broj. Zato robot završava na polju iste boje kao start. Na mreži od trake polja obojite u mislima.
+- Cilj je najčešće 2 polja od starta: otprilike 5 pokretanja od 10. 4 polja i izvan karte otprilike po 2 od 10, na startu 1 od 10, 6 polja gotovo nikad. To je izračun. Kod jedne skupine redoslijed stupaca može ispasti drukčiji, gledajte razred.
+- Vlastiti zadatak: s × 5 broj koraka je neparan. Prazni postaju stupci 0, 2, 4 i 6. 1 i 3 polja otprilike po 4 pokretanja od 10, izvan karte otprilike 1 od 10.
 
 ### Pronađi pogrešku
 
-Skupina nije vraćala robota na start i pokretala ga je ondje gdje je stao. (Ispala je jedna šetnja od 60 koraka, a ne 10 šetnji od po 6. Crtice sada broje nešto drugo.)
+Robot svaki put vozi ravno prema gore i s karte izlazi u trećem koraku. Sve crtice su u jednom stupcu „izvan karte”. Na ploči je Naprijed × 6. Koji je žeton kriv? (Naprijed, treba Nasumično kretanje: bez njega nema pokusa.)
 
 ### Za one koji brže završe
 
-Bacite kocku 30 puta i stavite crtice po brojevima 1–6. Je li svaki broj pao jednako često? (U prosjeku svaki broj padne 5 puta, ali točno po 5 gotovo se nikad ne dogodi. U malom pokusu jednako ne ispada, to je normalno.)
+S × 5 robot nijednom nije završio na startu. Zašto? S kojim se brojem koraka može vratiti na start? (S parnim: 2, 4, 6. S neparnim brojem koraka robot uvijek završava na polju druge boje nego start.)
 
 ## Aktivnost 6.2. Beskonačna spirala
 
@@ -83,29 +95,35 @@ Bacite kocku 30 puta i stavite crtice po brojevima 1–6. Je li svaki broj pao j
 
 ### Materijali
 
-List A2 po skupini (drugo pokretanje na poleđini), ravnalo, list „stablo odlučivanja” za one koji brže završe.
+List A2 po skupini (drugo pokretanje na poleđini), ravnalo.
 
 Žetoni:
 - Funkcija (dva);
 - Naprijed (dva), Desno, Pauza;
 - broj 10;
-- aritmetika +10.
-
-### Za ispis
-
-- [Stablo odlučivanja](/en-hr/book-3/sheet-decision-tree), za one koji brže završe.
+- aritmetika +10;
+- za „Pronađi pogrešku”: aritmetika +100.
 
 ### Tijek aktivnosti
 
-1. Početak, 5 min. Listovi i kompleti. Učitelj pokreće spiralu u simulatoru i zaustavlja je tipkom: „Danas crtamo ovo. Sam program neće završiti”.
-2. Tijelo, 3 min. „Napravi korak i reci si ovo još jednom”. Kada stati? Tko odlučuje?
-3. Predvidi, 7 min. Program na školskoj ploči. Gdje je druga Funkcija? U donjem je redu: funkcija poziva samu sebe. Pravilo zaustavljanja: Kontrolor stoji uz daljnji rub lista i kaže „rub”, Operater pritišće ▶ za vrijeme pauze. Oklada: koliko će poziva robot stići napraviti do ruba lista?
-4. Robot, 20 min. Pokretanje 1 do ruba lista, Kontrolor naglas broji pozive. Pokretanje 2 na poleđini, drugi Operater, pravilo „točno 10 poziva”. Mjeritelj mjeri zadnju stranicu. Vlastiti zadatak: skupina smišlja svoje pravilo zaustavljanja i isprobava ga na slobodnom dijelu poleđine.
-5. Pokaži, 7 min. Tko ima više poziva do ruba i zašto? Učitelj na školskoj ploči crta stablo odlučivanja: romb „Je li robot na rubu lista?”, strelica „da” prema „stop”, strelica „ne” prema „još jedan poziv”. Tako bi izgledalo pravilo kad bi robot znao provjeravati. U bilježnicu: „Funkcija može pozivati samu sebe. Tada treba stop, a o njemu odlučuje čovjek”. Listove stavite na pod.
+1. Početak, 5 min. Listovi i kompleti. Odrasla osoba pokreće spiralu u simulatoru i zaustavlja je gumbom ▶: „Danas crtamo ovo. Sam program neće završiti”.
+2. Tijelo, 3 min. Dijete napravi korak, okrene se udesno i kaže sebi: „Još jednom, korak dulje”. Ide dok odrasla osoba ne kaže „stop”. Tko je zaustavio? (Netko sa strane. Dijete se po tom pravilu samo neće zaustaviti.)
+3. Predvidi, 7 min. Program na školskoj ploči.
+    - Gdje je druga Funkcija? (U donjem redu: funkcija poziva samu sebe.) Jedan prolaz donjeg reda je jedan poziv. Svaki poziv završava pauzom: robot stoji 1 s.
+    - Pravilo zaustavljanja: Kontrolor prati sve rubove lista. Kad se linija primakne nekom rubu na manje od 3 cm, kaže „rub”, Operater pritisne ▶ u prvoj sljedećoj pauzi i robot stane.
+    - Oklada: koliko će poziva robot stići napraviti? Bod dobiva onaj tko je najbliže.
+4. Robot, 20 min.
+    - Pokretanje 1, do ruba lista. Kontrolor naglas broji pauze.
+    - Pokretanje 2 na poleđini, drugi Operater, pravilo „točno 10 poziva”. Prije pokretanja skupina računa zadnju stranicu: 10 + 10 × 10 = 110 mm. Mjeritelj je mjeri: 110 znači da su stali na vrijeme, 120 znači jedan poziv kasnije.
+    - Vlastiti zadatak: skupina bira svoje pravilo zaustavljanja i iskušava ga s novog križa na poleđini: 15 cm od lijevog i 15 cm od gornjeg ruba, robot gleda udesno, uzduž dulje strane. Primjeri: „nakon 6 poziva”, „kad linija dođe do crte koju smo nacrtali unaprijed”.
+5. Pokaži, 7 min.
+    - Je li broj poziva kod skupina isti? Zašto je gotovo jednak? (Program, list i start su isti. Razlika od jednog ili dva poziva: Kontrolor je „rub” rekao ranije ili kasnije.)
+    - Odrasla osoba crta na školskoj ploči stablo odlučivanja: romb „Je li linija na rubu lista?”, strelica „da” prema „stop”, strelica „ne” prema „još jedan poziv”. Tako bi izgledalo pravilo kad bi robot znao provjeravati.
+    - U bilježnicu: „Funkcija može pozivati samu sebe. Na ploči takav program ne završava sam: robot ne zna provjeravati. Pravilo zaustavljanja provjerava čovjek”. Listovi na pod.
 
 ### Program
 
-Start: križ u središtu lista, robot gleda udesno.
+Start: križ u središtu lista, robot gleda udesno, uzduž dulje strane lista. Ako je list slijepljen od dva A3: pomaknite križ 3 cm udesno od spoja.
 
 Zapis: `F10 FN [F+10 R W FN]`, `W` je Pauza.
 
@@ -113,14 +131,27 @@ Ploča: gornji red Naprijed 10, Funkcija. Donji red: Naprijed +10, Desno, Pauza,
 
 [Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
 
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati u 10 poziva">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Odgovor
 
-Ovo je puž iz 4.1 bez ponavljanja: funkcija poziva samu sebe, i svaka je stranica 10 mm dulja od prošle. Nakon 10 poziva zadnja stranica je 110 mm, crtež 100 × 110 mm. Na A2 sa starta u središtu crte dolaze do ruba za otprilike 40 poziva. Pauza bez broja čeka 1 s: to je vrijeme za Operatera.
+To je kvadratni puž iz 4.1, samo bez ponavljanja: funkcija poziva samu sebe. Prvih 10 i 20 mm robot vozi u istom smjeru i oni se stapaju u crtu od 30 mm, kao u 4.1. Dalje su stranice 30, 40, 50 mm, svaka 10 mm dulja od prošle. Nakon 10 poziva zadnja stranica je 110 mm, crtež 100 × 110 mm.
+
+Pokretanje 1: oklada 34 poziva. Linija se primiče rubu na manje od 3 cm u 34. pozivu, Operater pritišće ▶ u pauzi tog poziva. Zakasni li za pauzu: ispast će 35. Rub lista linija bi dotaknula tek u 38. pozivu, tako da ima rezerve.
+
+Pauza bez broja čeka 1 s: prisjetimo se, nakon uključivanja ploče to je njezin broj. To je vrijeme za Operatera.
 
 ### Pronađi pogrešku
 
-Iz funkcije su uklonili Pauzu. (Robot crta bez zaustavljanja, Operater ne stigne pritisnuti točno na 10. pozivu, i spirala ispadne veća. Pauza daje čovjeku vrijeme da provjeri pravilo.)
+Spirala je gotovo odmah došla do ruba lista. U donjem redu su Naprijed +100, Desno, Pauza, Funkcija. Koji je žeton kriv? (+100, treba +10. Naprijed pamti 110, 210, 310. Druga stranica od 210 mm doseže rub lista: od središta do duljeg ruba je baš 210 mm. Treća stranica ide po samom rubu.) Ako pokrećete robotom: zaustavite ga odmah.
 
 ### Za one koji brže završe
 
-Nacrtajte na listu stablo odlučivanja za svoje pravilo zaustavljanja, kao na školskoj ploči: romb s pitanjem, strelice „da” i „ne”.
+Koliko je duga stranica nakon 15 poziva? U kojem će pozivu stranica biti duga 200 mm? (10 + 15 × 10 = 160 mm. U 19.: 10 + 19 × 10 = 200.)

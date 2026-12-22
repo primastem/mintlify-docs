@@ -9,7 +9,7 @@ Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-doc
 
 Zadanie rozdziału: tarcza zegara z 12 promieni i wachlarz z 7 promieni.
 
-Kto przeszedł Książkę 2, zna 90, 180, 45 i 360 jako nazwy obrotów. Teraz dowiadujemy się, czym są te liczby.
+Kto przeszedł Książkę 2, zna obroty po nazwach: ćwierć 90, pół obrotu 180, ósma część 45, pełny obrót 360. Teraz dowiadujemy się, co to za liczby.
 
 ## Ćwiczenie 1.1. Stopień: jeżyk-zegar
 
@@ -21,24 +21,24 @@ Kto przeszedł Książkę 2, zna 90, 180, 45 i 360 jako nazwy obrotów. Teraz do
 
 **Nowe.**
 - 1° to 1/360 pełnego obrotu.
-- Obrót dla n promieni = 360 ÷ n.
+- Obrót dla n promieni dookoła całego koła = 360 ÷ n.
 
 ### Materiały
 
 Arkusz A3 na grupę.
 
 Żetony:
-- Funkcja, powtórzenia × 5, × 6, × 8, × 10, × 12;
+- Funkcja, powtórzenia × 5, × 8, × 9, × 10, × 12;
 - Naprzód, Wstecz, Prawo;
-- liczby 30, 36, 40, 60, 72, 100 (dwie).
+- liczby 30, 36, 40, 45, 72, 100 (dwie).
 
 ### Przebieg zajęć
 
 1. Początek, 5 min. Arkusze na stół, krzyżyk startu na środku. Pokazać gotową tarczę zegara.
 2. Ciało, 3 min. Obrócić się o ćwierć obrotu, o pół obrotu, o pełny obrót. Ile to „godzin” na tarczy zegara?
-3. Przewidywanie, 7 min. Pełny obrót to 360°. Ile stopni ma jedna godzina? A ćwierć? Zakład: ile promieni narysuje program?
+3. Przewidywanie, 7 min. Pełny obrót to 360°. Ile stopni ma jedna godzina? Ćwierć obrotu? Jaka część obrotu to 30°? Zakład: pierwszy promień patrzy w górę, na 12. Którą godzinę wskaże piąty promień?
 4. Robot, 20 min. Tarcza zegara. Podpisać promienie: pierwszy promień w górę to 12. Własne zadanie na odwrocie: jeżyk z 10 albo z 5 promieni. Jaką liczbę położyć w parze z Prawo? Zapisać obliczenie.
-5. Pokaz, 7 min. Do zeszytu: „Obrót dla n promieni = 360 ÷ n”. Tarcze zegara na podłogę.
+5. Pokaz, 7 min. Do zeszytu: „Obrót dla n promieni dookoła całego koła = 360 ÷ n”. Tarcze zegara na podłogę.
 
 ### Programy
 
@@ -101,11 +101,13 @@ Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 7
 
 ### Odpowiedź
 
-12 promieni po 100 mm, rysunek 200 × 200. Jedna godzina 360 ÷ 12 = 30°, ćwierć 90° = 3 godziny. 10 promieni: 360 ÷ 10 = 36, Prawo 36, Funkcja × 10. 5 promieni: 360 ÷ 5 = 72, Prawo 72, Funkcja × 5.
+12 promieni po 100 mm, rysunek 200 × 200. Jedna godzina to 360 ÷ 12 = 30°. Ćwierć obrotu 90° = 3 godziny, pół obrotu 180° = 6 godzin, pełny obrót 360° = 12 godzin. 30° to 1/12 obrotu. Piąty promień wskazuje godzinę 4: pierwszy promień to 12, dalej 1, 2, 3, 4. Od pierwszego promienia do piątego 4 × 30 = 120°. 10 promieni: 360 ÷ 10 = 36, Prawo 36, Funkcja × 10. 5 promieni: 360 ÷ 5 = 72, Prawo 72, Funkcja × 5.
 
 ### Znajdź błąd
 
-Dla 8 promieni ustawiono Prawo 40 i Funkcja × 8. Co wyszło? (8 × 40 = 320, do pełnego obrotu brakuje 40°. Jedna szpara między promieniami jest dwa razy szersza od innych.)
+Chcieliśmy 8 promieni z jednakowymi szparami, a jedna szpara wyszła dwa razy szersza. Która liczba jest błędna? (40 przy Prawo: 8 × 40 = 320, do pełnego obrotu brakuje 40°. Potrzebne jest Prawo 45: 360 ÷ 8 = 45.)
+
+Zapis: `FN ×8 [F100 B100 R40]`.
 
 Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 40.
 
@@ -122,34 +124,37 @@ Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 4
 
 ### Dla tych, którzy skończą szybciej
 
-Płatek śniegu z 6 promieni, gałązki na promieniach dorysować ręcznie. (360 ÷ 6 = 60.)
+W dolnym rzędzie jest Prawo 40. Ile promieni potrzeba, żeby robot zrobił dokładnie pełny obrót? (360 ÷ 40 = 9, Funkcja × 9. Dziewięć szpar po 40°. Dla 8 promieni 40 nie pasuje, a dla 9 pasuje.)
 
-Zapis: `FN ×6 [F100 B100 R60]`.
+Start jak przy tarczy zegara.
 
-Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 60.
+Zapis: `FN ×9 [F100 B100 R40]`.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Pilot: górny rząd Funkcja × 9. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 40.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## Ćwiczenie 1.2. Kątomierz i wachlarz
 
-**Rysujemy.** Wachlarz z 7 promieni. W domu arkusz można złożyć w harmonijkę wzdłuż promieni.
+**Rysujemy.** Wachlarz z 7 promieni.
 
 ### Cele
 
 **Dziecko potrafi.** Mierzy kątomierzem kąt, który narysował robot, i dodaje sąsiednie kąty.
 
 **Nowe.**
-- Kątomierz: środek na wierzchołek kąta, zero na pierwszy promień.
+- Kątomierz: środek na wierzchołek kąta, zero na pierwszy promień. Liczbę czyta się z tej skali, na której pierwszy promień stoi na zerze.
 - Kąty się dodaje: 30 + 30 + 30 = 90. Kąt półpełny ma 180°.
+- Promieni jest o jeden więcej niż przerw między nimi: przy 7 promieniach jest 6 przerw.
 
 ### Materiały
 
@@ -163,17 +168,17 @@ Arkusz A4 i arkusz A3 na grupę, kątomierz i linijka na parę dzieci.
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Arkusze na stół. Pokazać gotowy wachlarz.
-2. Ciało, 3 min. Ręce-wskazówki: kąt ostry, prosty, rozwarty, półpełny.
+1. Początek, 5 min. Arkusze na stół. „Dziś rysujemy wachlarz i mierzymy jego kąty”.
+2. Ciało, 3 min. Ręce-wskazówki: kąt ostry (mniejszy niż 90°), prosty (90°), rozwarty (większy niż 90° i mniejszy niż 180°), półpełny (180°).
 3. Przewidywanie, 7 min. Jak przyłożyć kątomierz. Zakład: jaki kąt jest między pierwszym a ostatnim promieniem wachlarza?
-4. Robot, 20 min. Kąt na A4, zmierzyć kątomierzem. Własne zadanie: zamienić 50 na 20, 40, 60, 120 albo 135, kąt mierzy sąsiednia grupa. Potem wachlarz na A3, zmierzyć kąt między sąsiednimi promieniami.
-5. Pokaz, 7 min. Do zeszytu: „Ostry jest mniejszy niż 90, prosty ma 90, rozwarty jest większy niż 90 i mniejszy niż 180”. Przy każdym promieniu wachlarza podpisać, ile stopni dzieli go od lewego promienia.
+4. Robot, 20 min. Kąt na A4, zmierzyć kątomierzem. Potem wachlarz na A3: zmierzyć kąt między dwoma sąsiednimi promieniami i kąt od pierwszego promienia do czwartego. Jeśli został czas: własne zadanie na odwrocie A4, zamienić 50 na 20, 40, 60, 120 albo 135, kąt mierzy sąsiednia grupa.
+5. Pokaz, 7 min. Do zeszytu: „Kąty się dodają: 30 + 30 + 30 = 90. W wachlarzu przerw jest o jedną mniej niż promieni. Dookoła całego koła jest ich po równo”. Przy każdym promieniu wachlarza podpisać, ile stopni dzieli go od lewego promienia.
 
 ### Programy
 
 #### Kąt
 
-Start: na środku arkusza, 10 cm od dolnej krawędzi, robot patrzy w górę.
+Start: arkusz A4 krótszym bokiem do siebie, na środku, 10 cm od dolnej krawędzi, robot patrzy w górę.
 
 Zapis: `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Pilot: górny rząd Lewo 90, Funkcja × 7. Dolny rząd: Naprzód 150, Wstecz, Pr
 
 ### Odpowiedź
 
-Między promieniami 50°. Robot wrócił do wierzchołka po pierwszym promieniu, dlatego jego obrót jest równy kątowi między promieniami. Różnicę do 2° uznajemy za zgodność: kątomierz i robot nie są dokładne. Wachlarz: promienie na 0, 30, 60, 90, 120, 150, 180 od lewego, rysunek 300 × 150 mm. Między pierwszym a ostatnim promieniem 6 × 30 = 180°.
+Między promieniami 50°. Wstecz bez liczby przejechał 150 mm: w tym programie Wstecz nie ma poprzedniej liczby, a po włączeniu pilota to 150. Robot wrócił do wierzchołka po pierwszym promieniu, dlatego jego obrót jest równy kątowi między promieniami. Różnicę do 2° uznajemy za zgodność: kątomierz i robot nie są dokładne. Wachlarz: promienie na 0, 30, 60, 90, 120, 150, 180 od lewego, rysunek 300 × 150 mm. Między pierwszym a ostatnim promieniem 6 × 30 = 180°. Promieni jest 7, przerw 6, dlatego powtórzenie × 7, a obrót 180 ÷ 6 = 30. Od pierwszego promienia do czwartego 30 + 30 + 30 = 90°.
 
 ### Znajdź błąd
 
-W wachlarzu ustawiono Funkcja × 6. Co wyszło? (Nie ma ostatniego promienia, w prawo. Od pierwszego promienia do ostatniego jest 150°, a nie 180.)
+W wachlarzu nie ma ostatniego promienia, w prawo. Który żeton zawinił? (Powtórzenie × 6, potrzebne × 7. Od pierwszego promienia do ostatniego 150°, a nie 180.)
+
+Zapis: `L90 FN ×6 [F150 B R30]`.
 
 Pilot: górny rząd Lewo 90, Funkcja × 6. Dolny rząd: Naprzód 150, Wstecz, Prawo 30.
 
@@ -232,7 +239,9 @@ Pilot: górny rząd Lewo 90, Funkcja × 6. Dolny rząd: Naprzód 150, Wstecz, Pr
 
 ### Dla tych, którzy skończą szybciej
 
-Wachlarz co 45°. Ile będzie promieni? (5: na 0, 45, 90, 135, 180.)
+Wachlarz co 45°. Ile będzie promieni? (180 ÷ 45 = 4 przerwy, promieni 5: na 0, 45, 90, 135, 180. Funkcja × 5.)
+
+Zapis: `L90 FN ×5 [F150 B R45]`.
 
 Pilot: górny rząd Lewo 90, Funkcja × 5. Dolny rząd: Naprzód 150, Wstecz, Prawo 45.
 

@@ -11,9 +11,9 @@ I slutet av kursen. 20 minuter, utan robot. Rutnätets ruta är 1 cm.
 
 Namn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupp \_\_\_\_\_\_ Klass \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
-### Uppgift 1. Förutse ritningen
+### Uppgift 1. Förutse teckningen
 
-Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger. Start: den gröna pricken, roboten tittar uppåt. Skriv över varje bricka utan tal vilket tal den tar. Rita på rutnätet vad som blir och markera målet med en pil.
+Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger. Start: den gröna pricken, roboten tittar uppåt. Skriv under varje bricka utan tal, i den tomma cellen, vilket tal den tar. Rita på rutnätet vad det blir och markera målet med en pil.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
@@ -26,25 +26,28 @@ Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: F
 
 ### Uppgift 2. Funktionsavtal
 
-Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 40, Vänster. Start: ramens övre vänstra hörn, roboten tittar åt höger. Fyll i avtalet: var roboten står och åt vilket håll den tittar före funktionsanropet och efter det. Var står roboten efter tredje anropet?
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 40, Vänster. Vid start tittar roboten åt höger. Fyll i funktionsavtalet.
 
 ![Programmet på kontrollpanelen](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Var roboten står | Åt vilket håll den tittar |
+| | Hur många mm och åt vilket håll den har flyttat sig från start | Åt vilket håll den tittar |
 |---|---|---|
-| Före anropet | | |
-| Efter anropet | | |
+| Efter det första anropet | | |
 | Efter tredje anropet | | |
+
+Samma program, men vid start tittar roboten nedåt. Åt vilket håll pekar kammens tänder? Åt vilket håll går stapeln från start och hur många millimeter?
+
+![Rader för svaret](../../images/book-2/tests/lines-2.svg)
 
 ### Uppgift 3. Spegelbild
 
-Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Höger, Framåt 50. Roboten ritade J. Start: ramens övre högra hörn, roboten tittar nedåt. Skriv programmet för ett spegelvänt J: skriv brickorna på den tomma kontrollpanelen, i varje dubbelcell står kommandot överst och talet under. Sätt ut starten för det spegelvända J:et i den tomma ramen och rita en pil.
+Kontrollpanel: övre raden Framåt 100, Bakåt 60, Höger, Framåt 100, Höger, Framåt 40. Roboten ritade en stol. Start: ramens nedre vänstra hörn, roboten tittar uppåt. Skriv programmet för en spegelvänd stol, speglad från vänster till höger, som i en spegel från sidan: skriv brickorna i den tomma kontrollpanelen, i varje dubbelcell står kommandot överst och talet under. Skriv kommandot med ord eller rita brickans symbol. Sätt ut starten för den spegelvända stolen i den tomma ramen och rita en pil.
 
 <Columns cols={2}>
   <Frame caption="Det roboten ritade">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Bokstaven J i en ram med start" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="En stol i en ram med start" />
   </Frame>
-  <Frame caption="Rita start för spegel-J">
+  <Frame caption="Rita starten för den spegelvända stolen">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tom ram på 10 × 10 rutor" />
   </Frame>
 </Columns>
@@ -53,18 +56,18 @@ Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Höger, Framåt 50.
 
 ### Uppgift 4. Hitta den första felaktiga dubbelcellen
 
-Vi ville ha bokstaven H. Kontrollpanel: övre raden Funktion, Vänster, Framåt 100, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60. Start: ramens vänstra sida, 60 mm från nederkanten, roboten tittar uppåt. Roboten ritade fel. Vilken dubbelcell är den första felaktiga? Vad ska ligga där i stället?
+Vi ville ha bokstaven H i en ram 100 × 100 mm. Kontrollpanel: övre raden Funktion, Höger, Framåt 50, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60. Start: ramens vänstra sida, 60 mm från nederkanten, roboten tittar uppåt. Roboten ritade fel. Vilken dubbelcell är den första felaktiga? Vad ska ligga där i stället? Vilken typ av fel är det: tal, vinkel eller håll?
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Det vi ville ha">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritade">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Rader för svaret](../../images/book-2/tests/lines-2.svg)
+![Rader för svaret](../../images/book-2/tests/b2r-lines-3.svg)

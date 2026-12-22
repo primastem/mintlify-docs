@@ -1,47 +1,53 @@
 ---
 title: "Soluzioni della verifica 1"
-description: "Libro 2, risposte per l'insegnante."
+description: "Libro 2, risposte per l'adulto."
 icon: "book"
 mode: "default"
 ---
 
 Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-1-key.pdf)
 
-Per l'insegnante. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
+Per l'adulto. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
 
 ### Esercizio 1
 
-Pulsantiera: riga in alto Avanti 100, Destra, Avanti 50, Destra, Avanti 100. Viene fuori un arco di 50 × 100 mm, come metà della M: in alto 100, a destra 50, in basso 100. L'arrivo è 50 mm a destra della partenza, il robot guarda in basso.
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 60, Destra, Avanti 40. Viene un gancio di 60 × 100 mm: 10 quadretti in alto, 6 a destra, 4 in basso. L'arrivo è 6 quadretti a destra e 6 quadretti sopra la partenza, il robot guarda in basso.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Se non ci è riuscito: ripeta l'attività 1.1.
 
 ### Esercizio 2
 
-Pulsantiera: riga in alto Avanti 100, Sinistra, Avanti 50, Indietro 100. Partenza a metà del lato in basso, il robot guarda in alto.
+Pulsantiera: riga in alto Avanti 100, Sinistra, Avanti 30, Indietro 60. Partenza a metà del lato inferiore della cornice, il robot guarda in alto. Una T alta 100 mm e larga 60 mm.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Va bene anche: Destra invece di Sinistra, il numero 90 sulla rotazione. Nella risposta c'è Avanti 50 e Indietro 100? È la T dell'attività 1.3, è più larga: chieda al bambino di contare i quadretti.
+
+Se non ci è riuscito: ripeta l'attività 1.3.
+
 ### Esercizio 3
 
-La prima coppia sbagliata è la 4: c'è Sinistra, serve Destra. È un lato sbagliato nella rotazione. Programma corretto: riga in alto Avanti 100, Destra, Avanti 100, Destra, Avanti 50. L'arrivo è sul lato sinistro della lettera, il robot guarda in alto.
+La prima coppia sbagliata è la 4: c'è Sinistra, serve Destra. Tipo di errore: lato. La risposta "la quinta coppia, Indietro 50 invece di Avanti 50" disegna la stessa J: accetti la riparazione e chieda dove ha girato il robot nella quarta coppia e dove doveva girare. Programma corretto: riga in alto Avanti 100, Destra, Avanti 100, Destra, Avanti 50. L'arrivo è sul lato sinistro della lettera, il robot guarda in alto.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ La prima coppia sbagliata è la 4: c'è Sinistra, serve Destra. È un lato sbagl
   </Frame>
 </Columns>
 
+Se non ci è riuscito: ripeta l'attività 4.1.
+
 ### Esercizio 4
 
-Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 50, Destra 60. In tutto 3 coppie invece di 12. L'esagono è di 87 × 100 mm, come in 3.3.
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 40, Destra 60. Ripetere 6 volte: 60 è un sesto di giro, 6 sesti sono un giro completo, e il robot è tornato alla partenza. Nel programma ci sono 3 coppie invece di 12. Il robot percorre 6 × 40 = 240 mm, è il perimetro. Viene un esagono di 69 × 80 mm.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Va bene anche: Sinistra 60 invece di Destra 60, l'esagono viene a sinistra della partenza.
+
+Se non ci è riuscito: ripeta l'attività 3.2.
+
+### Esercizio 5
+
+La coppia sbagliata è la terza della riga in basso: c'è Destra 90, serve Destra 45. Tipo di errore: angolo. La risposta "numero" va accettata se il bambino cambia 90 in 45. 90 è un quarto, in 8 rotazioni il robot ha fatto due giri completi. 45 è un ottavo, 8 ottavi sono un giro e 8 raggi diversi.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Se non ci è riuscito: ripeta le attività 2.2 e 4.1.
 
 ### Come valutare
 
 Valuti ogni esercizio su tre livelli, come nella tabella "Il bambino sa" nell'[Appendice. Mappa del corso e materiali](/it/book-2/appendix):
 
-- **da solo**: ha risolto bene senza suggerimenti;
-- **con un suggerimento**: ha risolto bene dopo una domanda dell'insegnante;
-- **con aiuto**: hanno risolto insieme all'insegnante.
+- **da solo**: ha risolto giusto sul foglio prima della correzione;
+- **con un suggerimento**: ha trovato e corretto l'errore da solo durante la correzione;
+- **con aiuto**: ha corretto solo insieme all'adulto.
+
+Durante la correzione i bambini non cancellano la loro risposta: la barrano e scrivono accanto. Così si vede cosa è stato risolto prima della correzione.
 
 Consideri valido anche un altro programma, se è giusto. Lo controlli nel simulatore.

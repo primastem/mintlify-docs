@@ -9,7 +9,9 @@ For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-
 
 The chapter task for the children: teach the robot to draw a frame of the right size.
 
-## Activity 0.0. For a class without Book 1 (optional, 20 minutes)
+## Activity 0.0. For a class without Book 1 (20 minutes)
+
+Run it as a separate short activity before 0.1. A class that has done Book 1 skips it.
 
 **We draw.** Nothing yet: the robot moves on the map without a marker.
 
@@ -19,39 +21,46 @@ The chapter task for the children: teach the robot to draw a frame of the right 
 
 ### Materials
 
-A map with 15 cm cells from Book 1. No map? Make 15 cm cells on the floor with masking tape (Book 1, “Which maps fit”).
+A map per group with 15 cm cells, at least 3 cells wide and 2 deep. One map is enough for the class: the groups take turns. No map: mark out cells with paper tape on a table or on the floor. Book 1, section “Which maps fit”, says which other maps will do. One roles card per group.
 
 Tokens:
 - Forward (2), Right, Left.
 
+### For printing
+
+- [Roles card](/en/book-2/card-roles), one per group.
+
 ### Lesson steps
 
-1. 5 min. The teacher shows the board: the top row has 6 pairs, a token goes into a pair, and the board says its name. ▶ runs the program. A second press of ▶ stops the robot.
-2. 10 min. The robot stands in a corner of the map. The program is Forward, Right, Forward. The children take turns: each child changes one token and predicts where the robot will stop.
-3. 5 min. Roles in the group: Programmer, Checker, Operator, Measurer. One trial run, with the roles changing.
+1. 5 min. The adult shows the board: the top row has 6 pairs, you put a token into a pair, and the board says its name. Forward drives the robot one cell. Right and Left turn it on the spot by a quarter turn. ▶ runs the program, and a second press of ▶ stops the robot.
+2. 10 min. The map lies with its long side towards the children. The robot stands in the near row, in the second cell from the left, and faces away from the children. Program: Forward, Right, Forward. The children point to the cell where the robot will stop and show which way it will face, then run it. Then they take turns to put Left in place of one of the three tokens and predict again.
+3. 5 min. Roles from the card: Programmer, Checker, Operator, Measurer. The group repeats two of the three swaps from step 2, and the roles move on after each run. The Checker follows the cells with a finger, and the Measurer names the finish cell.
 
 ### Program
 
-Start: a corner of the map, the robot faces along the edge.
+Start: the near row of the map, second cell from the left, the robot faces away from the children. In the picture, this is cell B4, and the robot faces up.
 
 Board: top row Forward, Right, Forward.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-375-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-525-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-0-0-0-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-board.svg" alt="" />
   </Frame>
   <Frame caption="Robot's path">
-    <img src="../../images/book-2/lessons/b2-0-0-0-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Answer
 
-The robot moves one cell forward, turns right and moves one more cell.
+Forward, Right, Forward: the robot drives one cell forward, turns right and drives one more cell. It stands one cell ahead and one cell to the right of the start and faces right.
 
-A class that has done Book 1 can use these 20 minutes as a warm-up before 0.1.
+Three swaps:
+- Left, Right, Forward. The robot turned left and back again, then drove one cell forward. It is one cell ahead of the start and faces away from the children.
+- Forward, Left, Forward. The robot is one cell ahead and one cell to the left of the start and faces left.
+- Forward, Right, Left. The robot drove one cell forward, turned right and turned back. It is one cell ahead of the start and faces away from the children.
 
 ## Activity 0.1. The robot draws
 
@@ -63,34 +72,52 @@ A class that has done Book 1 can use these 20 minutes as a warm-up before 0.1.
 
 **New.**
 - The marker, not a wheel, goes over the center of the cross.
-- Forward without a number moves 150 mm.
+- Without a number, the robot takes the last number of this command. After switching on, this is 150 mm and a quarter turn.
+- The part that repeats goes into the bottom row once. The token × 4 repeats it four times.
 
 ### Materials
 
-One A3 sheet per group, one 1 cm grid sheet per child, a marker, a pencil, a ruler, tape.
+One A4 sheet and one roles card per group, a 1 cm grid sheet without a frame per child and spares for fast finishers, a marker, a pencil, a ruler, tape. For the adult: a folding strip, 8 cells with the commands Forward, Right four times in a row. No printed strip: write one by hand on a strip of paper.
 
 Tokens:
-- the teacher places: Function, × 4;
-- the children place: Forward (2), Right;
+- the adult places: Function, × 4;
+- the children place: Forward, Right;
+- for “Find the error”: × 3.
 - for fast finishers: Left.
 
 ### For printing
 
-- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), the page without a frame, one per child.
 - [Roles card](/en/book-2/card-roles), one per group.
+- [Folding strip](/en/book-2/sheet-strip), one per class or one per group.
 
 ### Lesson steps
 
 1. Opening, 5 min. Show a finished window: “The robot draws the window, and you draw yourself in it.” Tape the sheets down by the corners.
-2. Body, 3 min. A child plays the robot and walks a square: “Forward, Right” four times. The class counts the turns.
-3. Predict, 7 min. On the grid sheet, draw the start cross 3 cm from the left edge and 6 cm from the bottom edge, with the arrow up. Draw a corner in pencil: 15 cells up, 15 right. Guess: how long will the line be?
-4. Robot, 20 min. The teacher shows the first run with one kit. The group runs the line, then the corner, on the A3 sheet from the same start: the corner lies on top of the line. Then each child runs the window on their own grid sheet: the square goes over the pencil corner.
-5. Show, 7 min. Measure the line. Rule for the notebook: “Forward without a number moves 150 mm.” Draw yourself in the window. The window goes home.
+2. Body, 3 min. Do not skip this step here: in it, children see why the Function is needed.
+    - A child plays the robot and walks a square, and the class commands “Forward, Right” four times.
+    - The adult shows the folding strip with these commands: it has 8 cells, and the top row of the board has 6 pairs. The square does not fit.
+    - Fold the strip like an accordion after each Right. One part, Forward and Right, is now on top, with four layers.
+    - This part goes into the bottom row once. One pair is left in the top row: the tokens Function and × 4. Function runs the bottom row, and × 4 says how many times.
+3. Predict, 7 min. The grid sheet lies with its short side towards the child.
+    - Draw the start cross in pencil: its center is 3 cm from the left edge of the sheet and 6 cm from the bottom. On the grid, this is 1 cell right and 4 cells up from its bottom-left corner. Make the lines up and to the right of the center 8 cells long: you use them to line up the robot. Short lines to the left and down are enough: they are hidden under the robot. Draw an arrow pointing up next to the cross.
+    - Guess: there is one Forward token on the board, with no number. How many cells will the robot drive? Everyone marks a dot on the grid sheet above the cross.
+4. Robot, 20 min. Roles from the card.
+    - Start. The adult shows on one kit how to place the robot: the marker over the center of the cross, the nose along the arrow.
+    - A line, on an A4 sheet. The group draws a start cross and an arrow pointing up: 10 cm from the left edge and 6 cm from the bottom. They put one Forward token in the top row, run it and measure the line: 15 cm, which is 15 cells on the grid sheet. A child whose dot is no more than one cell from the fifteenth gets a point.
+    - The window, on their own grid sheet. Each child draws the window in pencil, 15 cells up and 15 to the right from the cross. The group takes Forward out of the top row. The adult puts Function and × 4 there, and the children put Forward and Right in the bottom row. Each child runs the window on their own grid sheet.
+5. Show, 7 min.
+    - Rule for the notebook: “Without a number, the robot takes the last number of this command. After switching on, this is 150 mm and a quarter turn.”
+    - There were no numbers on the board today. So Forward drove 150 mm each time, that is 15 cm, and Right made a quarter turn. We put numbers on the board in activity 0.2.
+    - Draw yourself in the window. You can do this at home.
+
+**For the adult.** 150 mm is the default step. If someone has changed the step with the Default Step token (for example, to 100 for a map with 10 cm cells), the robot drives that step without a number. The step is saved even after the board is switched off. To get 150 mm back: put the Default Step token without a number on the board and press ▶. The board remembers the last numbers of the commands while it is on. Once it is off, it has forgotten them. That is why you switch off the board after each program.
 
 ### Programs
 
-The A3 sheet lies with its long side toward you. Start: the middle of the sheet, 6 cm from the bottom edge, the robot faces up.
-#### Line
+#### The line, on an A4 sheet
+
+A4 sheet with the short side towards you. Start: 10 cm from the left edge and 6 cm from the bottom edge, the robot faces up.
 
 Board: top row Forward.
 
@@ -105,22 +132,9 @@ Board: top row Forward.
   </Frame>
 </Columns>
 
-#### Corner
-
-Board: top row Forward, Right, Forward.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-0-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-0-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Window, on the grid sheet
+
+Start: the cross 3 cm from the left edge of the grid sheet and 6 cm from the bottom edge, the robot faces up.
 
 Board: top row Function × 4. Bottom row: Forward, Right.
 
@@ -137,11 +151,11 @@ Board: top row Function × 4. Bottom row: Forward, Right.
 
 ### Answer
 
-Line: 150 mm up. Corner: 150 up and 150 right. Window: a 150 × 150 square. The robot is back at the start and faces up.
+The line is 150 mm, that is 15 cm. Answer to the guess: 15 cells on the grid sheet. Window: a 150 × 150 mm square; the robot is back at the start and faces up.
 
 ### Find the error
 
-The group next to you got a window without the bottom side. What is on the repeat? (× 3: the function ran three times, not four.)
+The group next to you got a window without the bottom side. Which token is in the pair with Function? (× 3: the function ran three times, not four. The robot stands in the bottom-right corner and faces left.)
 
 Board: top row Function × 3. Bottom row: Forward, Right.
 
@@ -158,7 +172,7 @@ Board: top row Function × 3. Bottom row: Forward, Right.
 
 ### For fast finishers
 
-The bottom row has Forward, Left instead of Forward, Right. Where does the window come out? (To the left of the start. Draw the cross 3 cm from the right edge of the grid sheet.)
+The bottom row has Forward, Left instead of Forward, Right. Where does the window come out? (To the left of the start. You need a second grid sheet, with the cross 3 cm from the right edge and 6 cm from the bottom: 1 cell left and 4 cells up from the bottom-right corner of the grid.)
 
 Board: top row Function × 4. Bottom row: Forward, Left.
 
@@ -175,39 +189,52 @@ Board: top row Function × 4. Bottom row: Forward, Left.
 
 ## Activity 0.2. A number on the board
 
-**We draw.** A door or a phone. The child adds the handle or the screen by hand.
+**We draw.** A 10 × 15 cm door or a 6 × 15 cm phone; the child adds the handle or the screen by hand.
 
 ### Goals
 
 **The child can.** Put a number in the same pair as Forward and measure the sides of the frame in mm and cm.
 
 **New.**
-- A number in a pair with a command is millimeters: 100 mm = 10 cm.
+- A number in a pair with Forward is in millimeters: 100 mm = 10 cm.
 
 ### Materials
 
-One 1 cm grid sheet per child, a marker, a pencil, a ruler, tape.
+One 1 cm grid sheet without a frame per child and spares for fast finishers, a marker, a pencil, a ruler, tape.
 
 Tokens:
-- the teacher places: Function, × 2;
+- the adult places: Function, × 2;
 - the children place: Forward (2), Right (2);
-- numbers: 150, 100 (two), 60, 50, 15.
+- numbers: 150, 100, 60;
+- for “Find the error”: the number 15.
 
 ### For printing
 
-- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), the page without a frame, one per child.
 
 ### Lesson steps
 
-1. Opening, 5 min. Show a finished 10 × 15 cm door and a phone. “The robot draws the frame. You draw the handle or the screen.”
-2. Body, 3 min. Each child shows 10 cm with their fingers. A neighbor checks it with a ruler.
-3. Predict, 7 min. Each child picks a height (150 or 100) and a width (100, 60 or 50). They draw the frame in pencil on the grid sheet, 10 mm per cell. Guess: which side is longer, and by how many centimeters?
-4. Robot, 20 min. Each child puts their numbers in the bottom row and runs their frame on their own grid sheet. The number goes in the same pair as Forward. A number alone in an empty pair makes the board show a red light.
-5. Show, 7 min. Measure the sides. Rule: “The number with Forward is millimeters. 100 mm is 10 cm.” Draw the handle or the screen.
+1. Opening, 5 min. Show a finished 10 × 15 cm door and a 6 × 15 cm phone. “The robot draws the frame, and you draw the handle or the screen.” Tape the sheets down at the corners.
+2. Body, 3 min, optional. Each child shows 10 cm with their fingers, and a neighbor checks it with a ruler.
+3. Predict, 7 min.
+    - Each child chooses: a door (Forward 150 and Forward 100) or a phone (Forward 150 and Forward 60).
+    - Guess: in 0.1, Forward without a number drove 150 mm, that is 15 cells. How many cells will Forward 100 or Forward 60 drive?
+    - Each child draws the start cross on the grid sheet, as in 0.1, and their frame in pencil: 15 cells up, then as many cells to the right as they guessed, then down and left back to the start.
+4. Robot, 20 min. The children run in turn: the group has only one board and one 150 token.
+    - The adult puts Function and × 2 in the top row. The group puts Forward, Right, Forward, Right in the bottom row.
+    - Before their own run, each child adds the number 150 to the first Forward, and 100 or 60 to the second. The number goes into the same pair as Forward: the board shows a number in an empty pair with a red light.
+    - Each child runs the frame on their own grid sheet. The robot followed the pencil line: one point.
+5. Show, 7 min.
+    - Measure the sides with a ruler. Rule for the notebook: “The number with Forward is in millimeters. 100 mm is 10 cm.”
+    - A question for the class: after the door, we did not switch off the board, took the tokens off and put one Forward without a number in the top row. How far will the robot drive? (100 mm, not 150: that is the last number of Forward, the rule from 0.1. After switching the board off, it is 150 again.)
+    - If there is time, check it on one kit. Take the marker out and run the door on the table. Do not switch off the board: take the tokens off and put down one Forward. Put the marker in and draw the line on a spare grid sheet. It comes out 10 cells long.
+    - Add the handle or the screen. You can do this at home.
 
-### Program
+### Programs
 
-Door. Start: the cross 3 cm from the left edge of the grid sheet and 6 cm from the bottom edge, the robot faces up.
+The start is the same for both programs: the cross 3 cm from the left edge of the grid sheet and 6 cm from the bottom edge, the robot faces up. The grid sheet lies with its short side towards the child.
+
+#### Door
 
 Board: top row Function × 2. Bottom row: Forward 150, Right, Forward 100, Right.
 
@@ -222,13 +249,28 @@ Board: top row Function × 2. Bottom row: Forward 150, Right, Forward 100, Right
   </Frame>
 </Columns>
 
+#### Phone
+
+Board: top row Function × 2. Bottom row: Forward 150, Right, Forward 60, Right.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n150,crig,cfor.n060,crig&s=l1047402&r=270-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Answer
 
-A 100 × 150 mm door (width × height): the function draws two sides and runs twice. The robot is back at the start and faces up.
+Forward 100 drives 10 cells, Forward 60 drives 6 cells. The door is 100 × 150 mm (width × height), the phone is 60 × 150 mm. The function draws two sides and runs twice. The robot is back at the start and faces up.
 
 ### Find the error
 
-Misha wanted a door 15 cm high and put Forward 15. What came out? (A strip 1.5 cm by 10 cm: 15 is millimeters.)
+Misha wanted a door 15 cm high and put Forward 15. What came out? (A strip 15 mm high, that is one and a half centimeters, and 10 cm wide: 15 means millimeters. He needed 150.)
 
 Board: top row Function × 2. Bottom row: Forward 15, Right, Forward 100, Right.
 
@@ -245,7 +287,7 @@ Board: top row Function × 2. Bottom row: Forward 15, Right, Forward 100, Right.
 
 ### For fast finishers
 
-Swap 150 and 100. What comes out? (The same door lying on its side: 150 mm wide, 100 high.)
+Swap your two numbers. What comes out? (The same frame lying on its side. For the door: 150 mm wide, 100 high.) You need a second grid sheet, with the same start.
 
 Board: top row Function × 2. Bottom row: Forward 100, Right, Forward 150, Right.
 

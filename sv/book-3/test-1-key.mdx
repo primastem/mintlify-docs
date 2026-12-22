@@ -1,62 +1,74 @@
 ---
 title: "Facit till prov 1"
-description: "Bok 3, svar för läraren."
+description: "Bok 3, svar för den vuxna."
 icon: "book"
 mode: "default"
 ---
 
 För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/test-1-key.pdf)
 
-För läraren. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+För den vuxna. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
 
 ### Uppgift 1
 
-Sexhörning 60, åttahörning 45, stjärna med 5 uddar 144.
+Sexhörningen 60: 360 ÷ 6. Åttahörningen 45: 360 ÷ 8. Stjärnan med 9 uddar 80: på 2 varv svänger roboten 360 × 2 = 720 grader, 720 ÷ 9 = 80. Svaret 40 för stjärnan betyder att barnet glömde varven och räknade 360 ÷ 9, som för en polygon.
+
+Klarade inte uppgiften: upprepa aktiviteterna 2.1 och 2.3.
 
 ### Uppgift 2
 
-Figurens vinkel är 120. Robotens sväng och figurens vinkel blir tillsammans 180: 180 − 60 = 120.
+Figurens vinkel är 108. Robotens sväng och figurens vinkel blir tillsammans 180°: 180 − 72 = 108.
+
+Klarade inte uppgiften: upprepa aktivitet 2.2.
 
 ### Uppgift 3
 
-Kortskrift: `L90 FN ×7 [F150 B R30]`. Ritningen heter solfjäder. Mellan strålarna är det 30° och strålarna är 7, därför är det 180° mellan den första och den sista strålen.
+Kortskrift: `L60 FN ×5 [F150 B R30]`.
 
-Kontrollpanel: övre raden Vänster 90, Funktion × 7. Nedre raden: Framåt 150, Bakåt, Höger 30.
+Kontrollpanel: övre raden Vänster 60, Funktion × 5. Nedre raden: Framåt 150, Bakåt, Höger 30.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=clef.n060,cfun.r005&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Också rätt: `B150` i stället för `B`. Det är 5 strålar, mellanrummen mellan dem är 4: 4 × 30 = 120°. Vanligt fel: 5 × 30 = 150, barnet räknade strålarna och inte mellanrummen. Bedöm kortskriften och vinkeln var för sig. Räkna vinkeln som rätt även om det är fel i kortskriften.
+
+Klarade inte uppgiften: upprepa aktivitet 1.2.
 
 ### Uppgift 4
 
-Programmet `FN ×18 [F30 R10]` ritar en halvcirkel. Roboten svänger 18 × 10 = 180 grader.
+Kortskrift: `FN ×9 [F50 R20]`.
 
-Kontrollpanel: övre raden Funktion × 18. Nedre raden: Framåt 30, Höger 10.
+Kontrollpanel: övre raden Funktion × 9. Nedre raden: Framåt 50, Höger 20.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n020&s=l1047402&r=158-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Roboten svänger 9 × 20 = 180 grader. Teckningen: en halvcirkel. På bilden ligger den snett, den högra änden är 50 mm högre än den vänstra: i början finns ingen sväng, som i ”Hitta felet” i 3.2. Det påverkar inte svaret. Cirkeln i aktivitet 3.1 upprepar samma dubbelcell 18 gånger, här är upprepningarna hälften så många. Godkänn också ”en halv cirkel” och ”en båge på en halv cirkel”. Godkänn svaret ”en båge” utan ordet ”halv” om 180 är rätt angivet.
+
+Klarade inte uppgiften: upprepa aktiviteterna 3.1 och 3.2.
+
 ### Så bedömer du
 
-Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-3/appendix):
+Bedöm varje uppgift på tre nivåer (i uppgift 3 kortskriften och vinkeln var för sig), som i tabellen ”Barnet kan” i [bilagan](/sv/book-3/appendix):
 
-- **själv**: löste rätt utan ledtråd;
-- **med ledtråd**: löste rätt efter en fråga från läraren;
-- **med hjälp**: löste tillsammans med läraren.
+- **själv**: löste rätt på bladet före genomgången;
+- **med ledtråd**: hittade och rättade felet själv under genomgången;
+- **med hjälp**: rättade bara tillsammans med en vuxen.
 
-Räkna också ett annat program som rätt, om det är rätt. Kontrollera det i simulatorn.
+Under genomgången suddar barnen inte sitt svar: de stryker över och skriver bredvid. Då syns vad de löste före genomgången. Kör programmen till uppgifterna 3 och 4 i simulatorn med länkarna i facit.

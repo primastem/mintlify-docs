@@ -26,22 +26,22 @@ Programma: `F50 F+20 F*2 L F F+10`. Compila la tabella: quanto ricorda Avanti do
 
 ### Esercizio 2. Raddoppiare o aggiungere
 
-Due numeri cominciano da 10. Il primo dopo ogni passo si moltiplica per 2: "\*2". Il secondo dopo ogni passo aumenta di 50: "+50". A quale passo "\*2" supera "+50"?
+Due linee cominciano da 10 mm. La prima si raddoppia a ogni passo: "\*2". Alla seconda a ogni passo si aggiungono 50 mm: "+50". Dopo il primo passo la prima linea è 20 mm, la seconda 60 mm. A quale passo "\*2" supererà "+50"?
 
 ![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
 
 ### Esercizio 3. Grande la metà
 
-La lettera V della 5.1: `L30 F100 L120 F100`. Rendila grande la metà. Quali numeri vanno cambiati? Scrivi il nuovo programma.
+Segno di spunta: `L45 F100 L90 F100`. La partenza è all'estremità in alto a sinistra, il robot guarda in basso. Fai il segno di spunta grande la metà. Quali numeri cambiare? Scrivi il nuovo programma.
 
-Pulsantiera: riga in alto Sinistra 30, Avanti 100, Sinistra 120, Avanti 100.
+Pulsantiera: riga in alto Sinistra 45, Avanti 100, Sinistra 90, Avanti 100.
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Pulsantiera: riga in alto Sinistra 30, Avanti 100, Sinistra 120, Avanti 100.
 
 ### Esercizio 4. Traduci in Logo
 
-Traduci in Logo il programma `FN ×5 [F100 R72]`.
+Traduci il programma `FN ×6 [F50 L60]` in Logo. Puoi guardare la tabella "Pulsantiera, scrittura breve, Logo, Python".
+
+![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
+
+### Esercizio 5. Cosa succede più spesso
+
+Il robot faceva 6 passi casuali. Il primo gruppo l'ha avviato 20 volte e ha scritto dove ha finito.
+
+| Celle dalla partenza | 0 | 2 | 4 | 6 | fuori dalla mappa |
+|---|---|---|---|---|---|
+| Avvii | 2 | 10 | 4 | 0 | 4 |
+
+Il secondo gruppo ha avviato il robot una volta. Ha finito a 4 celle dalla partenza. Il gruppo dice: "Il più frequente è 4". Ha ragione? Perché?
 
 ![Righe per la risposta](../../images/book-2/tests/lines-2.svg)

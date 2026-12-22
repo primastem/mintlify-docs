@@ -17,34 +17,37 @@ Pour une classe qui n'a pas fait le Livre 2.
 
 ### Objectifs
 
-**L'enfant sait.** Construire un programme avec des paires et une fonction et prévoir combien de fois le robot va répéter la rangée inférieure.
+**L'enfant sait.** Construire un programme avec des paires et une fonction et prévoir où le robot s'arrêtera et où il regardera.
 
 **Nouveau.**
 - Paire : une commande et une seule valeur. Fonction × 8 exécute la rangée inférieure 8 fois.
+- Sans nombre, le robot prend le dernier nombre de cette commande. Après l'allumage, c'est 150 mm et un quart de tour.
 - 45, c'est la moitié d'un quart de tour.
 
 ### Matériel
 
-Une feuille A4 et une feuille A3 par groupe, du ruban adhésif.
+Une feuille A4 et une feuille A3 par groupe, du ruban adhésif. Un carré tout fait pour le montrer : l'adulte le fait dessiner par le robot à l'avance.
 
 Jetons :
 - Fonction ; répétitions × 4, × 6, × 8 ;
 - Avancer, Reculer, Droite ;
-- nombres : 45, 100 (deux), 150.
+- nombres : 45, 100 (deux).
 
 ### Déroulement
 
-1. Début, 5 min. Les feuilles sur la table, du ruban adhésif aux coins. Montrer le carré et le hérisson finis.
+1. Début, 5 min. Les feuilles sur la table, du ruban adhésif aux coins. Montrez le carré tout fait.
 2. Corps, 3 min. Un enfant parcourt le carré au sol : un pas, un virage à droite. La classe compte combien de fois il l'a fait.
-3. Prévois, 7 min. L'enseignant montre le tableau de contrôle du carré : la rangée supérieure appelle la rangée inférieure. Pari : combien de rayons a le hérisson et où regarde le premier rayon ?
-4. Robot, 20 min. Le carré sur A4, puis le hérisson sur A3. Sa propre tâche : un carré de côté 150 au dos de la feuille A4, changer un seul jeton.
-5. Présentation, 7 min. Dans le cahier : « Fonction × 8 exécute la rangée inférieure 8 fois ». Les hérissons au sol.
+3. Prévois, 7 min. L'adulte montre le tableau de contrôle du carré : la rangée supérieure appelle la rangée inférieure. Ensuite le tableau de contrôle du hérisson. Pari : où le robot s'arrêtera-t-il après le huitième rayon et où regardera-t-il ?
+4. Robot, 20 min. Le carré sur A4, puis le hérisson sur A3. Sa propre tâche : un carré de côté 150 mm au dos de la feuille A4. Avant cela, éteindre et rallumer le tableau de contrôle. Quel jeton retirer ? (Le nombre 100 : après l'allumage, Avancer sans nombre parcourt 150 mm.)
+5. Présentation, 7 min. Dans le cahier : « 8 virages de 45 font un tour complet : le robot regarde comme au début ». Les hérissons au sol.
+
+**Pour l'adulte.** 150 mm, c'est le pas par défaut. Si on a changé le pas avec le jeton Pas par défaut, sans nombre le robot parcourt ce pas. Le pas est conservé même après l'extinction. Pour revenir à 150 mm : placez sur le tableau de contrôle le jeton Pas par défaut sans nombre et appuyez sur ▶. Le tableau de contrôle retient les derniers nombres des commandes tant qu'il est allumé. Une fois éteint, il les a oubliés. C'est pourquoi on éteint le tableau de contrôle après chaque programme.
 
 ### Programmes
 
 #### Carré
 
-Départ : le coin inférieur gauche du carré, le robot regarde vers le haut.
+Le départ des deux carrés : la feuille A4 est debout, la croix à 3 cm du bord gauche et à 5 cm du bord inférieur. C'est le coin inférieur gauche du carré, le robot regarde vers le haut.
 
 Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Droite.
 
@@ -61,7 +64,7 @@ Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : 
 
 #### Hérisson
 
-Départ : le centre de la feuille, le robot regarde vers le haut.
+Départ : le centre de la feuille A3, le robot regarde vers le haut.
 
 Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Reculer 100, Droite 45.
 
@@ -78,26 +81,28 @@ Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : 
 
 #### Sa propre tâche, carré 150
 
-Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 150, Droite.
+Après le hérisson, éteindre et rallumer le tableau de contrôle.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Réponse
 
-Carré 100 × 100 mm, le robot est revenu au départ et regarde vers le haut. Hérisson : 8 rayons de 100 mm, dessin 200 × 200, le premier rayon vers le haut. 4 quarts et 8 huitièmes font un tour complet. Carré 150 : remplacer 100 par 150.
+Carré de 100 × 100 mm, le robot est revenu au départ et regarde vers le haut. Hérisson : 8 rayons de 100 mm, dessin de 200 × 200 mm, le premier rayon vers le haut. Après le huitième rayon, le robot est au centre et regarde vers le haut, comme au départ. 4 virages d'un quart de tour font un tour complet, 8 virages de 45 aussi. Carré 150 : retirer le nombre 100, Avancer sans nombre parcourt 150 mm. Si on n'a pas éteint le tableau de contrôle après le hérisson, Avancer prend le dernier nombre 100, Droite le dernier 45, et le carré ne sort pas.
 
 ### Trouve l'erreur
 
-Dans le hérisson, on a posé Fonction × 6 dans la rangée supérieure. Qu'est-ce qui est sorti ? (Un hérisson sans deux rayons : il manque le rayon vers la gauche et le rayon vers le haut à gauche. Le robot a fini en regardant vers la gauche.)
+On voulait un hérisson de 8 rayons, mais il en manque deux. Quel est le jeton fautif ? (La répétition × 6, il faut × 8. Il n'y a pas le rayon vers la gauche ni le rayon en haut à gauche. Le robot a fini tourné vers la gauche.)
 
 Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Reculer 100, Droite 45.
 
@@ -114,7 +119,7 @@ Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : 
 
 ### Pour ceux qui finissent vite
 
-Un hérisson à quatre rayons. Quels deux jetons faut-il changer ? (× 8 en × 4, enlever 45 à Droite.)
+Dans le hérisson, on a remplacé × 8 par × 4 et on a retiré le 45 de Droite. Qu'est-ce qui va sortir ? (On a éteint le tableau de contrôle après le hérisson : une croix de quatre rayons. On ne l'a pas éteint : Droite sans nombre prend le dernier nombre 45, et on obtient quatre rayons en éventail : en haut, en haut à droite, à droite, en bas à droite.)
 
 Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Reculer 100, Droite.
 
@@ -140,12 +145,13 @@ Pour une classe qui n'a pas fait le Livre 2.
 **L'enfant sait.** Remplir le contrat de la fonction : où le robot se trouve et où il regarde avant l'appel et après.
 
 **Nouveau.**
-- Contrat de la fonction : où est le robot avant l'appel et après.
+- Appel de la fonction : le robot exécute une fois la rangée inférieure.
+- Contrat de la fonction : où le robot se trouve et où il regarde avant l'appel et après.
 - On peut appeler la fonction à deux endroits du programme.
 
 ### Matériel
 
-Deux feuilles A4 par groupe, un cadre 100 × 100 mm au crayon, une carte du contrat « avant : … après : … ».
+Deux feuilles A4 par groupe, sur chacune un cadre de 100 × 100 mm au crayon. Des lettres F et H toutes faites pour les montrer : l'adulte les fait dessiner par le robot à l'avance. Le peigne se dessine au dos de la feuille du F, sans cadre : il fait 100 × 150 mm. Une carte du contrat par groupe.
 
 Jetons :
 - Fonction (deux) ; répétitions × 2, × 3 ;
@@ -159,16 +165,16 @@ Jetons :
 ### Déroulement
 
 1. Début, 5 min. Les feuilles sur la table, les cadres et les croix de départ au crayon. Montrer F et H finis.
-2. Corps, 3 min. « La dent » : le bras à droite, on le ramène, un pas vers le bas. Deux fois. Où se trouve l'enfant et où regarde-t-il après chaque dent ?
-3. Prévois, 7 min. Le contrat de la dent de F sur la carte. Pari : où le robot va-t-il finir H et où va-t-il regarder ?
-4. Robot, 20 min. F, puis H. Pendant que le robot roule, le Programmeur compte les appels à voix haute. Sa propre tâche : faire un peigne à partir de F, changer un seul jeton.
-5. Présentation, 7 min. Dans le cahier : « Contrat : où est le robot avant la fonction et où il est après ». Les lettres au sol.
+2. Corps, 3 min. Une dent comme celle du robot : un pas en avant, un pas en arrière, un virage à droite, un pas, un virage à gauche. Deux fois. Où est l'enfant et où regarde-t-il après chaque dent ? (Un pas plus à droite, il regarde dans la même direction qu'au début.) Ensuite la même chose sans le dernier virage.
+3. Prévois, 7 min. L'adulte montre le tableau de contrôle du F. Le groupe remplit la carte du contrat pour la dent du F : ce que dessine la fonction, ce qu'il y a dans la rangée inférieure, de combien le robot s'est déplacé et où il regarde avant l'appel et après. Ensuite l'adulte montre le tableau de contrôle du H. Pari : où le robot finira-t-il le H et où regardera-t-il ?
+4. Robot, 20 min. F, puis H. Sa propre tâche : faire un peigne à partir de F, changer un seul jeton.
+5. Présentation, 7 min. Dans le cahier : « Contrat : où est le robot et vers où il regarde avant la fonction et après ». Les lettres au sol.
 
 ### Programmes
 
 #### F
 
-Départ : le haut du montant, le robot regarde vers la droite.
+Départ : le coin supérieur gauche du cadre, le robot regarde vers la droite.
 
 Tableau de contrôle : rangée supérieure Fonction × 2. Rangée inférieure : Avancer 100, Reculer 100, Droite, Avancer 50, Gauche.
 
@@ -185,7 +191,7 @@ Tableau de contrôle : rangée supérieure Fonction × 2. Rangée inférieure : 
 
 #### H
 
-Départ : le montant de gauche, à 60 mm du bas, le robot regarde vers le haut.
+Départ : sur le côté gauche du cadre, à 60 mm du bas, le robot regarde vers le haut.
 
 Tableau de contrôle : rangée supérieure Fonction, Droite, Avancer 100, Gauche, Fonction. Rangée inférieure : Avancer 40, Reculer 100, Avancer 60.
 
@@ -202,7 +208,7 @@ Tableau de contrôle : rangée supérieure Fonction, Droite, Avancer 100, Gauche
 
 #### Sa propre tâche, peigne
 
-La rangée inférieure est la même que pour F.
+Départ : le dos de la feuille du F, la feuille est debout, la croix à 5 cm du bord gauche et à 7 cm du bord supérieur, le robot regarde vers la droite. La rangée inférieure est comme pour F.
 
 Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 100, Reculer 100, Droite, Avancer 50, Gauche.
 
@@ -219,11 +225,11 @@ Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : 
 
 ### Réponse
 
-Contrat de la dent : avant l'appel, le robot est sur le montant et regarde vers la droite ; après l'appel, il est 50 mm plus bas et regarde de nouveau vers la droite. C'est pourquoi on peut répéter la dent. F : 100 × 100 mm. H : la fonction dessine un montant et ramène le robot là où il était, tourné vers le haut. Droite, Avancer 100, Gauche dessine la barre et place le robot au début du deuxième montant. Arrivée sur le montant de droite, à 60 mm du bas, tourné vers le haut. Peigne : 100 × 150, trois dents.
+Contrat de la dent : avant l'appel, le robot est sur le montant et regarde vers la droite ; après l'appel, il est 50 mm plus bas et regarde de nouveau vers la droite. C'est pourquoi on peut répéter la dent. F : 100 × 100 mm. H : la fonction dessine un montant et ramène le robot là où il était, tourné vers le haut. Droite, Avancer 100, Gauche dessine la barre et place le robot sur le deuxième montant. Arrivée sur le montant de droite, à 60 mm du bas, tourné vers le haut. Peigne : 100 × 150 mm, trois dents.
 
 ### Trouve l'erreur
 
-Dans la fonction F, il manque la dernière paire Gauche. Qu'est-ce qui est sorti ? (Le contrat n'est pas respecté : après la première dent, le robot regarde vers le bas. Le montant s'est allongé jusqu'à 150 mm, la deuxième dent dépasse vers la gauche.)
+Les voisins voulaient un F, et voilà ce qui est sorti. Quelle paire manque dans la fonction ? (La dernière : Gauche. Le contrat n'est pas respecté : après la première dent, le robot regarde vers le bas. Le montant s'est allongé jusqu'à 150 mm, la deuxième dent dépasse vers la gauche.)
 
 Tableau de contrôle : rangée supérieure Fonction × 2. Rangée inférieure : Avancer 100, Reculer 100, Droite, Avancer 50.
 
@@ -240,37 +246,39 @@ Tableau de contrôle : rangée supérieure Fonction × 2. Rangée inférieure : 
 
 ### Pour ceux qui finissent vite
 
-Combien de paires prendrait H sans fonction ? (9 paires, alors que la rangée supérieure n'a que 6 places.)
+Dans H, remplace chaque Fonction par sa rangée inférieure. Combien de paires obtiens-tu ? (9 paires, alors que la rangée supérieure a 6 places.)
 
 ## Activité 0.3. Écriture abrégée
 
-**Nous dessinons.** Une étoile ou une lettre d'après l'écriture abrégée envoyée par un autre groupe.
+**Nous dessinons.** Une étoile ou la lettre U d'après l'écriture abrégée d'une carte, puis le programme du groupe voisin d'après son écriture abrégée.
 
 ### Objectifs
 
 **L'enfant sait.** Passer d'un programme sur le tableau de contrôle à l'écriture abrégée et inversement.
 
 **Nouveau.**
-- Écriture abrégée : F, B, L, R et FN ×N, la rangée inférieure entre crochets.
+- Écriture abrégée : F, B, L, R, FN et FN ×N. La rangée inférieure s'écrit entre crochets une seule fois, à la fin.
 
 | Tableau de contrôle | Écriture abrégée | Exemple |
 |---|---|---|
 | Avancer, Reculer, Gauche, Droite | F, B, L, R | `F100`, `R45` |
-| commande sans nombre | une lettre sans nombre | `R` = un quart de tour à droite |
+| commande sans nombre | une lettre sans nombre | `R` : le dernier nombre, après l'allumage un quart de tour |
+| Fonction sans répétition | FN | `FN` |
 | Fonction avec une répétition | FN ×N | `FN ×4` |
-| rangée inférieure | entre crochets | `FN ×4 [F100 R]` |
+| rangée inférieure | entre crochets, à la fin | `FN ×4 [F100 R]` |
+| Fonction à deux endroits | la rangée inférieure quand même une seule fois, à la fin | `FN R F100 L FN [F40 B100 F60]` |
 
 Nous avons choisi ces lettres exprès : LOGO (`fd`, `bk`, `lt`, `rt`) et Python (`forward`, `back`, `left`, `right`) ont les mêmes commandes, en anglais. Attention : `R` veut dire Droite, pas Reculer.
 
 ### Matériel
 
-Cahier, feuilles A4, cartes avec l'écriture abrégée de l'étoile et de U, simulateur au tableau de la classe.
+Un cahier, une feuille A4 par groupe, le simulateur au tableau. Une carte de l'écriture abrégée par groupe. Chaque groupe reçoit une carte avec une écriture abrégée : l'étoile ou U.
 
 Jetons :
 - Fonction ; répétitions × 3, × 8 ;
 - Avancer, Gauche, Droite ;
 - nombres : 100, 135, 150 ;
-- en plus, pour « Trouve l'erreur » et pour ceux qui finissent vite : une deuxième Fonction, deux Avancer, Reculer, une deuxième Droite, les nombres 40, 45, 60 et un deuxième 100.
+- en plus, pour sa propre tâche, « Trouve l'erreur » et ceux qui finissent vite : une deuxième Fonction, une répétition × 2, deux Avancer, Reculer, une deuxième Droite, les nombres 40, 50, 60 et un deuxième 100.
 
 ### À imprimer
 
@@ -278,17 +286,20 @@ Jetons :
 
 ### Déroulement
 
-1. Début, 5 min. Au tableau de la classe, l'étoile et son écriture abrégée `FN ×8 [F150 R135]`.
-2. Corps, 3 min. L'enseignant lit `FN ×4 [F R]`, la classe marche un carré.
-3. Prévois, 7 min. Écrire en abrégé le carré, le hérisson, F et H de 0.1 et 0.2. Une classe qui a fait le Livre 2 prend les mêmes dessins dans le Livre 2.
-4. Robot, 20 min. Le groupe reçoit une carte avec l'écriture abrégée, sans l'image du tableau de contrôle. Construire, pari, lancement. Sa propre tâche : écrire en abrégé son propre programme pour le groupe voisin et construire le programme écrit en abrégé par ce groupe.
-5. Présentation, 7 min. Dans le cahier : « L'écriture abrégée est plus courte que l'image du tableau de contrôle, les crochets montrent la rangée inférieure ».
+1. Début, 5 min. Question : comment transmettre un programme aux voisins sans dessiner le tableau de contrôle ? En une seule ligne. Au tableau, le tableau des signes et le carré : le dessin du tableau de contrôle et l'écriture `FN ×4 [F100 R]`.
+2. Corps, 3 min. L'adulte lit `FN ×4 [F R]`, la classe marche un carré.
+3. Prévois, 7 min. L'adulte montre au tableau le tableau de contrôle du hérisson et celui du F. Les enfants les écrivent en abrégé sur la carte. L'écriture du H est dans le tableau des signes, à la ligne « Fonction à deux endroits » : l'adulte la traite avec la classe, deux FN, des crochets une seule fois, à la fin. Une classe qui a fait le Livre 2 prend le hérisson de l'activité 2.2, F de 5.1 et H de 5.2 du Livre 2 : les programmes sont les mêmes. La ligne « Carré » se copie depuis le tableau.
+4. Robot, 20 min.
+    - Le groupe reçoit la deuxième carte : elle porte l'écriture abrégée de l'étoile ou du U, sans le dessin du tableau de contrôle. Construire le programme d'après l'écriture abrégée. Pari : qu'est-ce qui va sortir ? Chacun dessine à main levée. Lancement.
+    - Sa propre tâche : inventer une lettre ou une figure avec les jetons sur la table et l'écrire en abrégé à la ligne « Mon programme ». À côté, écrire le départ : où est la croix et où regarde le robot. Ne pas montrer le dessin.
+    - Le groupe voisin construit le programme d'après l'écriture abrégée et le lance au dos de sa feuille. Ensuite, comparer les dessins.
+5. Présentation, 7 min. Dans le cahier : « La rangée inférieure s'écrit entre crochets une seule fois, à la fin ».
 
 ### Programmes
 
 #### Étoile
 
-Départ : le robot regarde vers la droite.
+Départ : la feuille A4 est debout, la croix à 3 cm du bord gauche et à 10 cm du bord supérieur, le robot regarde vers la droite.
 
 En abrégé : `FN ×8 [F150 R135]`.
 
@@ -307,7 +318,7 @@ Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : 
 
 #### U
 
-Départ : le haut du montant de gauche, le robot regarde vers le bas.
+Départ : la feuille A4 est debout, la croix à 6 cm du bord gauche et à 10 cm du bord supérieur. C'est le haut du montant gauche, le robot regarde vers le bas.
 
 En abrégé : `FN ×3 [F100 L]`.
 
@@ -326,11 +337,13 @@ Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : 
 
 ### Réponse
 
-Carré `FN ×4 [F100 R]`. Hérisson `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Étoile à huit branches, 150 × 150 mm. U 100 × 100.
+Carré : `FN ×4 [F100 R]`. Hérisson : `FN ×8 [F100 B100 R45]`. Lettre F : `FN ×2 [F100 B100 R F50 L]`. Lettre H : `FN R F100 L FN [F40 B100 F60]`. Étoile à huit branches, 150 × 150 mm. U de 100 × 100 mm, le robot a fini en haut du montant de droite, tourné vers la gauche.
 
 ### Trouve l'erreur
 
-Les voisins ont envoyé l'écriture abrégée de H : `FN R F100 R FN [F40 B100 F60]`. Où est l'erreur ? (Le deuxième R doit être L. Le montant de droite est sorti 20 mm plus haut que celui de gauche, le robot a fini en regardant vers le bas.) La rangée inférieure est la même que pour H.
+Les voisins ont envoyé l'écriture abrégée de H avec une erreur. Où est l'erreur ? (Le deuxième R doit être L. Le montant de droite est sorti 20 mm plus haut que celui de gauche, le robot a fini en regardant vers le bas.) La rangée inférieure est comme pour H.
+
+En abrégé : `FN R F100 R FN [F40 B100 F60]`.
 
 Tableau de contrôle : rangée supérieure Fonction, Droite, Avancer 100, Droite, Fonction. Rangée inférieure : Avancer 40, Reculer 100, Avancer 60.
 
@@ -347,17 +360,21 @@ Tableau de contrôle : rangée supérieure Fonction, Droite, Avancer 100, Droite
 
 ### Pour ceux qui finissent vite
 
-L'enseignant donne seulement le dessin d'un octogone. Mesurer le côté, compter les angles et écrire le programme en abrégé. (`FN ×8 [F60 R45]` : côté 60 mm, 8 angles.)
+Les voisins ont envoyé une écriture longue : `F100 R F50 R F100 R F50 R`. Elle a 8 paires, et la rangée supérieure du tableau de contrôle a 6 places. Écris-la plus court avec FN, construis le programme et lance-le. (`FN ×2 [F100 R F50 R]` : un rectangle de 50 × 100 mm, le robot est revenu au départ.)
 
-Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 60, Droite 45.
+Départ : au dos de sa feuille, le coin inférieur gauche du rectangle, le robot regarde vers le haut.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+En abrégé : `FN ×2 [F100 R F50 R]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 2. Rangée inférieure : Avancer 100, Droite, Avancer 50, Droite.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n050,crig&s=l1047402&r=275-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-field.svg" alt="" />
   </Frame>
 </Columns>

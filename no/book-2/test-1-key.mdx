@@ -1,47 +1,53 @@
 ---
 title: "Fasit til prøve 1"
-description: "Bok 2, svar til læreren."
+description: "Bok 2, svar til den voksne."
 icon: "book"
 mode: "default"
 ---
 
 For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-1-key.pdf)
 
-Til læreren. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+Til den voksne. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
 
 ### Oppgave 1
 
-Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 50, Høyre, Fremover 100. Resultatet er en bue på 50 × 100 mm, som halvparten av M: opp 100, til høyre 50, ned 100. Målet er 50 mm til høyre for start, roboten ser nedover.
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 60, Høyre, Fremover 40. Det blir en krok på 60 × 100 mm: 10 ruter opp, 6 til høyre, 4 ned. Målet er 6 ruter til høyre for og 6 ruter over start, roboten ser nedover.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Fikk barnet det ikke til: gjenta aktivitet 1.1.
 
 ### Oppgave 2
 
-Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 50, Bakover 100. Start midt nederst, roboten ser oppover.
+Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 30, Bakover 60. Start midt på nederste side av rammen, roboten ser oppover. T er 100 mm høy og 60 mm bred.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Dette er også riktig: Høyre i stedet for Venstre, tallet 90 ved svingen. Står det Fremover 50 og Bakover 100 i svaret? Det er T fra aktivitet 1.3, den er bredere: be barnet telle rutene.
+
+Fikk barnet det ikke til: gjenta aktivitet 1.3.
+
 ### Oppgave 3
 
-Det første feile paret er 4: der ligger Venstre, det skal være Høyre. Feilen er i retningen på svingen. Rettet program: øverste rad Fremover 100, Høyre, Fremover 100, Høyre, Fremover 50. Målet er på venstre side av bokstaven, roboten ser oppover.
+Det første feile paret er 4: der ligger Venstre, det skal være Høyre. Typen feil: retning. Svaret «det femte paret, Bakover 50 i stedet for Fremover 50» tegner den samme J-en: godta rettingen og spør hvor roboten svingte i det fjerde paret, og hvor den skulle ha svingt. Rettet program: øverste rad Fremover 100, Høyre, Fremover 100, Høyre, Fremover 50. Målet er på venstre side av bokstaven, roboten ser oppover.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ Det første feile paret er 4: der ligger Venstre, det skal være Høyre. Feilen 
   </Frame>
 </Columns>
 
+Fikk barnet det ikke til: gjenta aktivitet 4.1.
+
 ### Oppgave 4
 
-Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Høyre 60. Til sammen 3 par i stedet for 12. Sekskanten er 87 × 100 mm, som i 3.3.
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 40, Høyre 60. Gjenta 6 ganger: 60 er en sjettedel av en omdreining, 6 sjettedeler er en hel omdreining, og roboten kommer tilbake til start. Programmet har 3 par i stedet for 12. Roboten kjører 6 × 40 = 240 mm, det er omkretsen. Det blir en sekskant på 69 × 80 mm.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Dette er også riktig: Venstre 60 i stedet for Høyre 60, sekskanten havner til venstre for start.
+
+Fikk barnet det ikke til: gjenta aktivitet 3.2.
+
+### Oppgave 5
+
+Det feile paret er det tredje i nederste rad: der ligger Høyre 90, det skal være Høyre 45. Typen feil: vinkel. Godta svaret «tall» hvis barnet bytter 90 mot 45. 90 er en kvart, på 8 svinger gjorde roboten to hele omdreininger. 45 er en åttedel, 8 åttedeler er én omdreining og 8 forskjellige stråler.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Fikk barnet det ikke til: gjenta aktivitetene 2.2 og 4.1.
 
 ### Slik vurderer du
 
 Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-2/appendix):
 
-- **selv**: løste riktig uten hint;
-- **med et hint**: løste riktig etter ett spørsmål fra læreren;
-- **med hjelp**: løste sammen med læreren.
+- **selv**: løste riktig på arket før gjennomgangen;
+- **med et hint**: fant og rettet feilen selv under gjennomgangen;
+- **med hjelp**: rettet bare sammen med den voksne.
+
+Under gjennomgangen visker barna ikke ut svaret sitt: de stryker over og skriver ved siden av. Slik ser man hva som ble løst før gjennomgangen.
 
 Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.

@@ -26,22 +26,22 @@ Programme : `F50 F+20 F*2 L F F+10`. Remplis le tableau : quel nombre retient Av
 
 ### Exercice 2. Doubler ou ajouter
 
-Deux nombres commencent à 10. Après chaque étape, on multiplie le premier par 2 : « \*2 ». Après chaque étape, on ajoute 50 au second : « +50 ». À quelle étape « \*2 » dépasse-t-il « +50 » ?
+Deux lignes commencent à 10 mm. À chaque étape, on double la première : « \*2 ». À la deuxième, on ajoute 50 mm à chaque étape : « +50 ». Après la première étape, la première ligne fait 20 mm, la deuxième 60 mm. À quelle étape « \*2 » dépassera-t-il « +50 » ?
 
 ![Lignes pour la réponse](../../images/book-2/tests/lines-2.svg)
 
 ### Exercice 3. Deux fois plus petit
 
-La lettre V de 5.1 : `L30 F100 L120 F100`. Rends-la deux fois plus petite. Quels nombres faut-il changer ? Écris le nouveau programme.
+Le chevron : `L45 F100 L90 F100`. Départ au bout gauche, en haut, le robot regarde vers le bas. Fais un chevron deux fois plus petit. Quels nombres faut-il changer ? Écris le nouveau programme.
 
-Tableau de contrôle : rangée supérieure Gauche 30, Avancer 100, Gauche 120, Avancer 100.
+Tableau de contrôle : rangée supérieure Gauche 45, Avancer 100, Gauche 90, Avancer 100.
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Tableau de contrôle : rangée supérieure Gauche 30, Avancer 100, Gauche 120, A
 
 ### Exercice 4. Traduis en LOGO
 
-Traduis le programme `FN ×5 [F100 R72]` en LOGO.
+Traduis le programme `FN ×6 [F50 L60]` en LOGO. Tu peux regarder le tableau « Tableau de contrôle, écriture abrégée, LOGO, Python ».
+
+![Lignes pour la réponse](../../images/book-2/tests/lines-2.svg)
+
+### Exercice 5. Ce qui arrive le plus souvent
+
+Le robot a fait 6 pas au hasard. Le premier groupe l'a lancé 20 fois et a noté où il a fini.
+
+| Cases depuis le départ | 0 | 2 | 4 | 6 | hors de la carte |
+|---|---|---|---|---|---|
+| Lancements | 2 | 10 | 4 | 0 | 4 |
+
+Le deuxième groupe a lancé le robot une seule fois. Il a fini à 4 cases du départ. Le groupe dit : « C'est 4 qui sort le plus souvent ». A-t-il raison ? Pourquoi ?
 
 ![Lignes pour la réponse](../../images/book-2/tests/lines-2.svg)

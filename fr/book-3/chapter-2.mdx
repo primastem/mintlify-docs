@@ -1,6 +1,6 @@
 ---
 title: "Chapitre 2. Les polygones et les étoiles"
-description: "Livre 3. Activités 2.1–2.4."
+description: "Livre 3. Activités 2.1–2.3."
 icon: "book"
 mode: "default"
 ---
@@ -16,19 +16,20 @@ mode: "default"
 **L'enfant sait.** Écrire le programme d'un polygone régulier avec deux paires dans la fonction et calculer le virage comme 360 ÷ n.
 
 **Nouveau.**
-- Le robot fait le tour de la figure et tourne d'exactement un tour. C'est pourquoi virage = 360 ÷ nombre de côtés.
-- Si 360 ne se divise pas par le nombre de côtés, la figure ne se fermera pas.
+- Un polygone régulier a tous ses côtés et tous ses angles égaux.
+- Le robot fait le tour de la figure et tourne d'exactement un tour. Tous les virages sont égaux, c'est pourquoi virage = 360 ÷ nombre de côtés.
+- Le tableau de contrôle ne connaît pas les fractions. Si 360 ne se divise pas par le nombre de côtés, il n'y a pas de virage exact, et le robot ne ferme pas la figure.
 
 ### Matériel
 
-Une feuille A3 par figure, le tableau « côtés, côté, virage, répétitions ».
+Une feuille A3 par figure, une règle, le tableau des polygones. Le simulateur au tableau.
 
 Jetons :
 - Fonction ;
 - répétitions × 3, × 4, × 5, × 6, × 8, × 9, × 12 ;
 - Avancer, Droite ;
 - nombres 30, 40, 45, 50, 60, 72, 90, 100, 120, 150 ;
-- pour « Trouve l'erreur » et « Pour ceux qui finissent vite » : × 7, × 10, × 18, nombres 20, 36.
+- pour « Pour ceux qui finissent vite » : × 10, × 18, nombres 20, 36.
 
 ### À imprimer
 
@@ -36,15 +37,109 @@ Jetons :
 
 ### Déroulement
 
-1. Début, 5 min. Montrez le triangle, le carré et le dodécagone terminés : « Aujourd'hui, nous dessinons toute la famille ». L'enseignant donne deux figures du tableau à chaque groupe, pour qu'aucune des sept ne soit oubliée. S'il y a moins de quatre groupes, certains en reçoivent trois.
+1. Début, 5 min. Montrez un triangle, un carré et un dodécagone terminés : « Aujourd'hui, nous dessinons toute la famille ». L'adulte distribue les figures du tableau de sorte qu'aucune des sept ne soit oubliée :
+    - sept groupes : une figure chacun. S'il y a plus de groupes, deux groupes dessinent la même figure et la comparent ensuite ;
+    - de quatre à six groupes : chacun prend deux figures. On compare ensuite la même figure de deux groupes ;
+    - trois groupes : un groupe reçoit trois figures ;
+    - deux groupes : trois figures chacun, et l'adulte montre l'ennéagone dans le simulateur ;
+    - un seul groupe : le robot dessine le triangle, l'hexagone et le dodécagone, les autres se regardent dans le simulateur.
 2. Corps, 3 min. Faire au sol le tour d'un triangle, puis d'un carré. Combien de fois avons-nous tourné ? De combien de degrés en tout ?
-3. Prévois, 7 min. Le côté est déjà dans le tableau. Écrire le virage et le nombre de répétitions pour ses figures, dessiner les figures au crayon. Pari : où le robot va-t-il regarder à la fin ?
-4. Robot, 20 min. Chaque groupe dessine ses deux figures. Le Mesureur vérifie si le robot est revenu sur la croix.
-5. Présentation, 7 min. Les feuilles au sol en ligne, de 3 côtés à 12. Dans le cahier : « Virage = 360 ÷ nombre de côtés ».
+3. Prévois, 7 min. Le côté est déjà dans le tableau. Écrire le virage et le nombre de répétitions pour ses figures, dessiner les figures au crayon. Pari : la ligne passera-t-elle sous la croix, et de combien de centimètres ?
+4. Robot, 20 min. Chaque groupe dessine ses figures. Le Mesureur vérifie si le robot est revenu sur la croix et mesure avec la règle de combien la ligne est descendue sous la croix.
+5. Présentation, 7 min.
+    - Les feuilles au sol en rang, de 3 côtés à 12. Écrire dans le tableau le virage des sept figures.
+    - Quelle figure manque entre l'hexagone et l'octogone ? L'heptagone. L'adulte le montre dans le simulateur : le robot ne retombe pas sur la croix, il reste un espace d'environ 20 mm. 360 ÷ 7 ne tombe pas juste.
+    - Question à tous : le périmètre de l'hexagone, c'est-à-dire la longueur de toute sa ligne, est de 600 mm. Quel est son côté ?
+    - Dans le cahier : « Un polygone régulier a tous ses côtés et tous ses angles égaux. Son virage = 360 ÷ nombre de côtés ». C'est comme pour les rayons en 1.1.
 
 ### Programmes
 
 Toutes les figures ont le même départ : la feuille A3, le grand côté vers soi, la croix à 10 cm du bord gauche et à 10 cm du bord inférieur, le robot regarde vers le haut.
+
+#### Triangle
+
+En abrégé : `FN ×3 [F150 R120]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 150, Droite 120.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Carré
+
+En abrégé : `FN ×4 [F100 R90]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Droite 90.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Pentagone
+
+En abrégé : `FN ×5 [F120 R72]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 120, Droite 72.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Hexagone
+
+En abrégé : `FN ×6 [F100 R60]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Droite 60.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Octogone
+
+En abrégé : `FN ×8 [F60 R45]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 60, Droite 45.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 #### Ennéagone
 
@@ -63,82 +158,9 @@ Tableau de contrôle : rangée supérieure Fonction × 9. Rangée inférieure : 
   </Frame>
 </Columns>
 
-#### Triangle
-
-Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 150, Droite 120.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Carré
-
-Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Droite 90.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Pentagone
-
-Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 120, Droite 72.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Hexagone
-
-Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Droite 60.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Octogone
-
-Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 60, Droite 45.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Dodécagone
+
+En abrégé : `FN ×12 [F50 R30]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 12. Rangée inférieure : Avancer 50, Droite 30.
 
@@ -153,13 +175,9 @@ Tableau de contrôle : rangée supérieure Fonction × 12. Rangée inférieure :
   </Frame>
 </Columns>
 
-### Réponse
+#### L'heptagone, seulement dans le simulateur
 
-Virage : triangle 120, carré 90, pentagone 72, hexagone 60, octogone 45, ennéagone 40, dodécagone 30. Il y a autant de répétitions que de côtés. À la fin, le robot est sur la croix et regarde vers le haut, comme au départ : il a tourné de 360.
-
-### Trouve l'erreur
-
-On a construit l'heptagone ainsi : dans la rangée supérieure Fonction × 7, dans la rangée inférieure Avancer 100, Droite 50. (La figure ne s'est pas fermée : 7 × 50 = 350, le robot a tourné de 10° trop peu. L'arrivée est à 20 mm de la croix. Pour l'heptagone, il n'y a pas de virage entier : 360 ÷ 7 = 51,4…)
+En abrégé : `FN ×7 [F100 R50]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 7. Rangée inférieure : Avancer 100, Droite 50.
 
@@ -174,11 +192,42 @@ Tableau de contrôle : rangée supérieure Fonction × 7. Rangée inférieure : 
   </Frame>
 </Columns>
 
+### Réponse
+
+Corps : dans chaque figure, on a tourné d'un tour, 360° : dans le triangle trois fois 120°, dans le carré quatre fois 90°.
+
+Virage : triangle 120, carré 90, pentagone 72, hexagone 60, octogone 45, ennéagone 40, dodécagone 30. Il y a autant de répétitions que de côtés. À la fin, le robot est sur la croix et regarde vers le haut, comme au départ : il a tourné de 360.
+
+Sous la croix : triangle 0, carré 0, pentagone 3,7 cm, hexagone 5, octogone 4,2, ennéagone 4,7, dodécagone 6,8.
+
+Heptagone : 7 × 50 = 350, le robot a tourné de 10° trop peu, arrivée à 20 mm de la croix. Côté de l'hexagone de périmètre 600 mm : 600 ÷ 6 = 100, comme dans le tableau.
+
+### Trouve l'erreur
+
+L'hexagone ne s'est pas fermé. Quel est le jeton fautif ? (La répétition × 5, il faut × 6. 5 × 60 = 300 : le robot s'est arrêté au sommet du bas, il manque un côté.)
+
+En abrégé : `FN ×5 [F100 R60]`.
+
+Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 100, Droite 60.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Pour ceux qui finissent vite
 
-Un polygone à 10 ou à 18 côtés. D'abord le construire dans le simulateur et vérifier s'il tient sur la feuille A3 avec le même départ.
+Un polygone à 10 côtés de 60 mm ou à 18 côtés de 40 mm. Quel virage faut-il ? D'abord le construire dans le simulateur et vérifier si la figure tient sur la feuille A3 avec le même départ.
 
 (10 côtés : dans la rangée supérieure Fonction × 10, dans la rangée inférieure Avancer 60, Droite 36, 185 × 194 mm, il tient.)
+
+En abrégé : `FN ×10 [F60 R36]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 10. Rangée inférieure : Avancer 60, Droite 36.
 
@@ -193,7 +242,9 @@ Tableau de contrôle : rangée supérieure Fonction × 10. Rangée inférieure :
   </Frame>
 </Columns>
 
-(18 côtés : dans la rangée supérieure Fonction × 18, dans la rangée inférieure Avancer 40, Droite 20, 227 × 230 mm. Il descend 95 mm sous la croix, et il reste 5 mm jusqu'au bord de la feuille : avec ce départ, il ne tient pas. Remonter la croix à 13 cm du bord inférieur.)
+(18 côtés : dans la rangée supérieure Fonction × 18, dans la rangée inférieure Avancer 40, Droite 20, 227 × 230 mm. La ligne descend 95 mm sous la croix, il reste 5 mm jusqu'au bord de la feuille : elle tient tout juste. Il est plus sûr de remonter la croix à 13 cm du bord inférieur.)
+
+En abrégé : `FN ×18 [F40 R20]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 18. Rangée inférieure : Avancer 40, Droite 20.
 
@@ -214,22 +265,22 @@ Tableau de contrôle : rangée supérieure Fonction × 18. Rangée inférieure :
 
 ### Objectifs
 
-**L'enfant sait.** Distinguer le virage du robot et l'angle de la figure, et savoir qu'ensemble ils font 180.
+**L'enfant sait.** Distinguer le virage du robot et l'angle de la figure, et savoir qu'ensemble ils font 180°.
 
 **Nouveau.**
-- Le virage du robot et l'angle de la figure font 180 ensemble.
-- Une figure se colle à sa voisine si l'on place le départ sur un sommet de la voisine.
+- Le virage du robot et l'angle de la figure font 180° ensemble.
+- Trois alvéoles se rejoignent en un point sans espace : 3 × 120 = 360.
 
 ### Matériel
 
-Deux feuilles A3 par groupe, un rapporteur, une règle, deux ficelles, le tableau « virage, angle de la figure, somme ».
+Deux feuilles A3 par groupe, un rapporteur, une règle, deux ficelles, du ruban de masquage ou de la craie pour le triangle au sol, le tableau des polygones de 2.1.
 
 Jetons :
 - Fonction ;
 - répétitions × 3, × 6 ;
 - Avancer, Droite ;
 - nombres 50, 60, 100 ;
-- pour « Trouve l'erreur » et « Pour ceux qui finissent vite » : × 8, nombres 45, 120.
+- pour « Trouve l'erreur » : le nombre 120.
 
 ### À imprimer
 
@@ -238,16 +289,18 @@ Jetons :
 ### Déroulement
 
 1. Début, 5 min. Montrez le nid d'abeilles terminé : « Aujourd'hui, nous dessinons un nid d'abeilles. D'abord, nous regardons le programme de Tom ».
-2. Corps, 3 min. Un enfant marche le long d'un côté d'un triangle au sol et tourne au coin. Un deuxième enfant pose au sol deux ficelles le long des côtés de cet angle. Le virage et l'angle de la figure, est-ce la même chose ?
+2. Corps, 3 min. Au sol, avec du ruban de masquage ou de la craie, un triangle aux côtés égaux. Un enfant marche le long d'un côté du triangle et tourne au coin. Un deuxième pose au sol deux ficelles le long des côtés de cet angle. Le virage et l'angle de la figure, est-ce la même chose ?
 3. Prévois, 7 min. Tom voulait un triangle avec des angles de 60° et a posé Droite 60. Que va dessiner le robot ? Le dessiner au crayon, pari.
-4. Robot, 20 min. Le programme de Tom. Le Mesureur mesure au rapporteur l'angle sur le dessin. Ensuite, le nid d'abeilles sur la deuxième feuille : un seul programme, cinq départs. S'il n'y a pas assez de temps, tout le monde fait trois alvéoles en ligne, et ceux qui finissent vite dessinent la deuxième ligne.
-5. Présentation, 7 min. Remplir le tableau pour le triangle, le carré, l'hexagone et l'octogone de 2.1. Dans le cahier : « Le virage du robot et l'angle de la figure font 180 ensemble ». Le nid d'abeilles va à l'exposition.
+4. Robot, 20 min. Le programme de Tom. Le Mesureur mesure au rapporteur l'angle sur le dessin. Ensuite, le nid d'abeilles sur la deuxième feuille : un seul programme, cinq départs. S'il n'y a pas assez de temps, tout le monde fait trois alvéoles : deux en ligne et une en dessous. Ceux qui finissent vite dessinent les deux autres.
+5. Présentation, 7 min. Remplir le tableau pour le triangle, le carré, l'hexagone et l'octogone de 2.1. Trouver sur le nid d'abeilles le point où trois alvéoles se sont rejointes. Combien de degrés autour de ce point ? Dans le cahier : « Le virage du robot et l'angle de la figure font 180 ensemble ». Le nid d'abeilles va à l'exposition.
 
 ### Programmes
 
 #### Le programme de Tom
 
-En abrégé : `FN ×3 [F100 R60]`. Départ : la feuille A3, le grand côté vers soi, à 10 cm du bord gauche et à 10 cm du bord inférieur, le robot regarde vers le haut.
+Départ : la feuille A3, le grand côté vers soi, à 10 cm du bord gauche et à 10 cm du bord inférieur, le robot regarde vers le haut.
+
+En abrégé : `FN ×3 [F100 R60]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 100, Droite 60.
 
@@ -264,7 +317,9 @@ Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : 
 
 #### Alvéole
 
-En abrégé : `FN ×6 [F50 R60]`. Le robot dessine une alvéole à droite de la croix et revient sur la croix. L'alvéole a deux parois verticales, à gauche et à droite. Premier départ : la feuille A3, le grand côté vers soi, à 8 cm du bord gauche et à 13 cm du bord inférieur, le robot regarde vers le haut.
+Le robot dessine une alvéole à droite de la croix et revient sur la croix. L'alvéole a deux parois verticales, à gauche et à droite. Premier départ : la feuille A3 avec le grand côté vers soi, à 8 cm du bord gauche et à 13 cm du bord inférieur, le robot regarde vers le haut.
+
+En abrégé : `FN ×6 [F50 R60]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 50, Droite 60.
 
@@ -283,15 +338,25 @@ Départs des alvéoles, le robot regarde toujours vers le haut :
 - première ligne, trois alvéoles : la croix suivante est au bout inférieur de la paroi droite de l'alvéole précédente ;
 - deuxième ligne, deux alvéoles : la croix est 50 mm juste sous les sommets inférieurs de la première et de la deuxième alvéole.
 
+S'il y a trois alvéoles, la deuxième est à droite de la première. La croix de la troisième est 50 mm juste sous le sommet du bas de la première.
+
 On ne pose pas le robot sur une ligne fraîche : pendant qu'elle sèche, le Mesureur mesure l'angle de l'alvéole. On place la croix à l'œil, un espace ou un chevauchement de 1–2 mm entre les alvéoles n'est pas grave.
 
 ### Réponse
 
-Tom a obtenu la moitié d'un hexagone : trois côtés, avec des angles de 120° entre eux. Le robot a tourné de 60, l'angle de la figure est 180 − 60 = 120. Pour un triangle avec des angles de 60, il faut un virage de 120. Tableau : triangle 120 et 60, carré 90 et 90, hexagone 60 et 120, octogone 45 et 135. À chaque sommet du nid d'abeilles, trois angles de 120° se rencontrent : 3 × 120 = 360, c'est pourquoi les alvéoles se posent sans espace.
+Corps : non. L'enfant a tourné de 120° au coin, alors que l'angle entre les ficelles fait 60°.
+
+Tom a obtenu la moitié d'un hexagone : trois côtés, avec des angles de 120° entre eux. Le robot a tourné de 60, l'angle de la figure est 180 − 60 = 120. Pour un triangle avec des angles de 60, il faut un virage de 120.
+
+Tableau : triangle 120 et 60, carré 90 et 90, hexagone 60 et 120, octogone 45 et 135.
+
+Là où trois alvéoles se rencontrent, trois angles de 120° se rejoignent : 3 × 120 = 360, il n'y a pas d'espace. Le dessin de cinq alvéoles a trois points de ce genre, le dessin de trois alvéoles en a un.
 
 ### Trouve l'erreur
 
-Pour une alvéole avec des angles de 120°, on a posé un virage de 120 : dans la rangée supérieure Fonction × 6, dans la rangée inférieure Avancer 50, Droite 120. (On obtient un petit triangle, le robot en a fait le tour deux fois. Le virage doit être 180 − 120 = 60.)
+On voulait une alvéole avec des angles de 120°, mais on a obtenu un petit triangle. Quel nombre est faux ? (120 sur Droite : c'est l'angle de l'alvéole, pas le virage. Virage 180 − 120 = 60. Le robot a fait deux fois le tour du triangle.)
+
+En abrégé : `FN ×6 [F50 R120]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 50, Droite 120.
 
@@ -308,20 +373,7 @@ Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : 
 
 ### Pour ceux qui finissent vite
 
-L'angle de la figure fait 135°. Quel virage faut-il et quelle figure va-t-on obtenir ? Vérifier avec le robot. (Virage 45, un octogone. Dans la rangée supérieure Fonction × 8, dans la rangée inférieure Avancer 60, Droite 45.)
-
-Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 60, Droite 45.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
-  </Frame>
-</Columns>
+Sans robot. Les carrés se posent-ils sans espace ? Les triangles ? Les pentagones ? Additionne les angles autour d'un point. (Carrés : 4 × 90 = 360, oui. Triangles : 6 × 60 = 360, oui. Pentagones : angle 180 − 72 = 108. 3 × 108 = 324, 4 × 108 = 432, non.)
 
 ## Activité 2.3. Les étoiles
 
@@ -332,12 +384,12 @@ Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : 
 **L'enfant sait.** Trouver le virage de l'étoile à partir du nombre de tours.
 
 **Nouveau.**
-- Une étoile est une figure où le robot tourne de plusieurs tours complets.
+- En dessinant une étoile, le robot fait plusieurs tours complets.
 - Virage de l'étoile = 360 × tours ÷ branches.
 
 ### Matériel
 
-Deux feuilles A3 par groupe, un rapporteur, des ciseaux.
+Deux feuilles A3 par groupe, un rapporteur, des ciseaux, cinq petites feuilles pour le sol. Le simulateur au tableau.
 
 Jetons :
 - Fonction ;
@@ -348,15 +400,20 @@ Jetons :
 
 ### Déroulement
 
-1. Début, 5 min. Montrez l'étoile à 5 branches sur la feuille et celle à 8 branches dans le simulateur : « Aujourd'hui, nous dessinons des étoiles ».
-2. Corps, 3 min. Dessiner du doigt dans l'air une étoile à cinq branches, sans lever la main. Combien de fois avons-nous tourné sur nous-mêmes ?
-3. Prévois, 7 min. Le robot a tourné de 2 tours en 5 angles. Quel est le virage à chaque angle ? Pari : que va dessiner le robot si la rangée supérieure du tableau de contrôle a Fonction × 8 et la rangée inférieure Avancer 150, Droite 135 ?
-4. Robot, 20 min. Vérifier dans le simulateur le pari sur l'étoile à 8 branches : la classe l'a déjà vue en 0.3, et l'a dessinée après le Livre 2. Avec le robot, l'étoile à 5 branches. Pendant que le robot roule, le Contrôleur compte les tours. Le robot part le nez vers la droite. Chaque fois que, dans un virage, le nez passe par cette direction, un tour est fait. Le dernier tour finit à l'arrivée. Sa propre tâche : une étoile à 10 branches en 3 tours ou à 12 branches en 5 tours. Le groupe calcule le virage lui-même.
-5. Présentation, 7 min. Mesurer au rapporteur l'angle à la pointe d'une branche de l'étoile à cinq branches. Dans le cahier : « Virage de l'étoile = 360 × tours ÷ branches ». Découper les étoiles ici ou à la maison.
+1. Début, 5 min. Montrez une étoile à 5 branches sur la feuille : « Aujourd'hui, nous dessinons des étoiles ».
+2. Corps, 3 min. Posez au sol cinq petites feuilles en cercle.
+    - Un enfant se place près de la première petite feuille, face à la troisième, et marche l'étoile : d'une petite feuille à l'autre en en sautant une. Aux coins, il tourne lentement. À la première petite feuille, il se tourne de nouveau face à la troisième.
+    - La classe compte combien de fois il s'est retrouvé tourné comme au départ. (Deux fois, la deuxième fois à l'arrivée.)
+3. Prévois, 7 min. Le robot a tourné de 2 tours en 5 angles. Quel est le virage à chaque angle ? Pari : le robot fait 8 angles de 135. Combien de tours cela fait-il ?
+4. Robot, 20 min.
+    - L'étoile à 5 branches. Pendant que le robot roule, le Mesureur ajoute 144 après chaque angle et écrit la somme. Combien de tours complets de 360 dans la dernière somme ?
+    - Vérifier le pari de la même façon : lancer l'étoile à 8 branches dans le simulateur et additionner des 135.
+    - Sa propre tâche : une étoile à 10 branches en 3 tours ou à 12 branches en 5 tours. Le groupe calcule le virage lui-même.
+5. Présentation, 7 min. Mesurer au rapporteur l'angle à la pointe d'une branche de l'étoile à cinq branches. Dans le cahier : « Virage de l'étoile = 360 × tours ÷ branches ». Découper les étoiles ici ou à la maison. On coupe le long du bord extérieur, les lignes à l'intérieur restent.
 
 ### Programmes
 
-Chaque étoile sur sa propre feuille A3, le grand côté vers soi. Départ : à 8 cm du bord gauche et à 10 cm du bord supérieur, le robot regarde vers la droite.
+Chaque étoile sur sa propre feuille A3, le grand côté vers soi. Départ : à 8 cm du bord gauche et à 10 cm du bord supérieur, le robot regarde vers la droite. Les étoiles à 5 et 12 branches tiennent aussi sur une feuille A4 debout : la croix à 3 cm du bord gauche et à 10 cm du bord supérieur.
 
 #### 5 branches
 
@@ -428,11 +485,17 @@ Tableau de contrôle : rangée supérieure Fonction × 12. Rangée inférieure :
 
 ### Réponse
 
-5 branches : 720 ÷ 5 = 144, deux tours, une étoile de 150 × 143 mm. 8 branches : 8 × 135 = 1080, trois tours, 150 × 150 mm. 10 branches : 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 branches : 360 × 5 ÷ 12 = 150, 100 × 100 mm. L'angle à la pointe d'une branche de l'étoile à cinq branches : 180 − 144 = 36°.
+5 branches : sommes 144, 288, 432, 576, 720. La dernière somme 720 = 2 × 360, ce sont deux tours. Virage 720 ÷ 5 = 144. Étoile de 150 × 143 mm.
+
+8 branches : 8 × 135 = 1080, trois tours, 150 × 150 mm. 10 branches : 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 branches : 360 × 5 ÷ 12 = 150, 100 × 100 mm.
+
+L'angle à la pointe d'une branche de l'étoile à cinq branches : 180 − 144 = 36°.
 
 ### Trouve l'erreur
 
-Pour l'étoile à cinq branches, on a posé dans la rangée supérieure Fonction × 5, dans la rangée inférieure Avancer 150, Droite 72. (On obtient un pentagone : 5 × 72 = 360, un seul tour, alors que l'étoile en demande deux. Il fait 243 × 231 mm et, avec ce départ, il sort par le bord inférieur de la feuille, c'est pourquoi nous le regardons dans le simulateur.)
+On voulait une étoile à cinq branches, mais on a obtenu un pentagone. Quel nombre est faux ? (72 sur Droite, il faut 144. 5 × 72 = 360, c'est un seul tour, alors que l'étoile en demande deux.) Le pentagone de 243 × 231 mm sort par le bord inférieur de la feuille avec ce départ, c'est pourquoi nous le regardons dans le simulateur.
+
+En abrégé : `FN ×5 [F150 R72]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 150, Droite 72.
 
@@ -449,156 +512,19 @@ Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : 
 
 ### Pour ceux qui finissent vite
 
-Calculer l'angle à la pointe d'une branche pour les étoiles à 8, 10 et 12 branches, le mesurer au rapporteur sur sa propre étoile. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+Une étoile à 10 branches en 2 tours. Quel est le virage et qu'est-ce qui va sortir ? Vérifier dans le simulateur. (360 × 2 ÷ 10 = 72. On obtient un pentagone, et le robot en fait deux fois le tour. 10 branches en 2 tours, c'est 5 branches en 1 tour, deux fois de suite. C'est ainsi qu'on a obtenu le triangle dans « Trouve l'erreur » de 2.2.)
 
-## Activité 2.4. Un mobile au même périmètre
+En abrégé : `FN ×10 [F150 R72]`.
 
-**Nous dessinons.** Cinq figures de 600 mm de périmètre. Deux groupes les dessinent ensemble, les découpent et assemblent un seul mobile.
+Tableau de contrôle : rangée supérieure Fonction × 10. Rangée inférieure : Avancer 150, Droite 72.
 
-### Objectifs
-
-**L'enfant sait.** Trouver le côté d'un polygone régulier à partir du périmètre.
-
-**Nouveau.**
-- Côté = périmètre ÷ nombre de côtés.
-- À périmètre égal, la figure qui a le plus de côtés a le plus de place à l'intérieur.
-
-### Matériel
-
-Une feuille A3 par figure, le tableau du mobile de l'annexe, un fil de 70 cm par groupe avec deux repères à 600 mm l'un de l'autre, des ciseaux, du fil et une baguette pour le mobile.
-
-Jetons :
-- Fonction ;
-- répétitions × 4, × 5, × 6, × 10, × 12 ;
-- Avancer, Droite ;
-- nombres 30, 36, 50, 60, 72, 90, 100, 120, 150 ;
-- pour « Pour ceux qui finissent vite » : nombre 144.
-
-### À imprimer
-
-- [Tableau du mobile](/fr/book-3/table-mobile).
-
-### Déroulement
-
-1. Début, 5 min. Montrez le fil de 600 mm et le mobile terminé ou son image : « Aujourd'hui, toutes les figures ont le même contour, 600 mm ».
-2. Corps, 3 min. Un enfant tient le fil pour que les deux repères se rejoignent. Les autres le tendent avec les doigts : d'abord en carré, puis en hexagone.
-3. Prévois, 7 min. Trouver le côté du carré, du pentagone, de l'hexagone, du décagone et du dodécagone de 600 de périmètre. Calculer le virage comme en 2.1. Pari : quelle figure a le plus de place à l'intérieur ?
-4. Robot, 20 min. Un mobile pour deux groupes. Le premier groupe dessine le carré de 150, le pentagone de 120 et l'hexagone de 100, le second le décagone de 60 et le dodécagone de 50. Chaque figure sur sa propre feuille. Le carré est à redessiner : en 2.1, son côté était de 100. Les autres figures que le groupe a déjà dessinées en 2.1, on les reprend de cette feuille : le programme et le départ sont les mêmes. S'il y a un nombre impair de groupes, un groupe dessine les trois figures du premier groupe et assemble un mobile de trois. Le Mesureur pose le fil d'un repère à l'autre le long de la ligne de chaque figure : le fil tombe-t-il juste ?
-5. Présentation, 7 min. Les feuilles des deux groupes au sol, du carré au dodécagone, comparer à l'œil. Dans le cahier : « Côté = périmètre ÷ nombre de côtés ». Découper les figures et assembler le mobile ici ou à la maison.
-
-### Programmes
-
-Départ : la feuille A3, le grand côté vers soi, à 10 cm du bord gauche et à 10 cm du bord inférieur, le robot regarde vers le haut.
-
-#### Carré
-
-Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 150, Droite 90.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Pentagone
-
-Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 120, Droite 72.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Hexagone
-
-Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 100, Droite 60.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Décagone
-
-Tableau de contrôle : rangée supérieure Fonction × 10. Rangée inférieure : Avancer 60, Droite 36.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Dodécagone
-
-Tableau de contrôle : rangée supérieure Fonction × 12. Rangée inférieure : Avancer 50, Droite 30.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Réponse
-
-Côtés 150, 120, 100, 60, 50. Le fil de 600 mm fait exactement le tour de chaque figure. Le dodécagone a le plus de place, le carré le moins. Un cercle de même longueur en contiendrait encore plus.
-
-### Trouve l'erreur
-
-Pour l'hexagone, on a pris le côté du pentagone : dans la rangée supérieure Fonction × 6, dans la rangée inférieure Avancer 120, Droite 60. (La figure s'est fermée, mais son contour fait 6 × 120 = 720 mm : le fil de 600 mm est trop court de 120.)
-
-Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 120, Droite 60.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Pour ceux qui finissent vite
-
-Sixième élément suspendu : une étoile à cinq branches dont toute la ligne fait 600 mm. Quel côté ? Départ comme en 2.3. (600 ÷ 5 = 120. Dans la rangée supérieure Fonction × 5, dans la rangée inférieure Avancer 120, Droite 144. Une étoile de 120 × 114 mm.)
-
-Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 120, Droite 144.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-field.svg" alt="" />
   </Frame>
 </Columns>

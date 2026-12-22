@@ -41,11 +41,11 @@ PrimaSTEM uczy dzieci w wieku 4–10+ lat programowania, logiki i matematyki bez
   </Step>
 </Steps>
 
-**Na początek.** Prosimy włożyć żeton **Naprzód** do pierwszej pary, do dowolnego z dwóch pól, i nacisnąć **▶ Start**. Robot przejedzie 15 cm do przodu i się zatrzyma. *Napisali Państwo pierwszy program z jednego polecenia.*
+**Na początek.** Prosimy włożyć żeton **Naprzód** do pierwszej pary, do dowolnego z dwóch gniazd, i nacisnąć **▶ Start**. Robot przejedzie 15 cm do przodu i się zatrzyma. *Napisali Państwo pierwszy program z jednego polecenia.*
 
 ## 3. Jak działa program
 
-Pilot ma **dwa rzędy gniazd połączonych w pary**. Żetony wkłada się do pól, które świecą na biało, i program jest gotowy. Po naciśnięciu **▶ Start** robot go wykona.
+Pilot ma **dwa rzędy gniazd połączonych w pary**. Żetony wkłada się do gniazd, które świecą na biało, i program jest gotowy. Po naciśnięciu **▶ Start** robot go wykona.
 
 <Frame caption="Układ pilota. Oznaczenia A–F opisujemy niżej">
   <img src="../images/book-1/control-labels.svg" alt="Schemat pilota z oznaczeniami od A do F" />
@@ -56,11 +56,11 @@ Pilot ma **dwa rzędy gniazd połączonych w pary**. Żetony wkłada się do pó
 | **A** | **Program główny**: 6 par gniazd, robot wykonuje je od lewej do prawej |
 | **B** | **▶ Start / Stop**: pierwsze naciśnięcie uruchamia program, naciśnięcie w trakcie programu go zatrzymuje |
 | **C** | **Funkcja**: 5 par gniazd, wywołuje je żeton Funkcja |
-| **D** | Jedno **pole** pary |
-| **E** | **Linia wykonania**, która łączy dwa pola w parę |
-| **F** | **Wielokolorowy wskaźnik** przy każdym polu |
+| **D** | Jedno **gniazdo** pary |
+| **E** | **Linia wykonania**, która łączy dwa gniazda w parę |
+| **F** | **Wielokolorowy wskaźnik** przy każdym gnieździe |
 
-**Para to dwa połączone pola.** Góra i dół nie mają znaczenia. Polecenie wkłada się do dowolnego pola pary, a żeton powtórzenia, liczby lub działania do drugiego. Jeśli drugie pole jest puste, polecenie używa ostatniej liczby, jaką dostało od włączenia pilota. Dopóki liczby nie ustawiono, robot robi krok 15 cm i obrót 90°. To wystarcza małym dzieciom.
+**Para to dwa połączone gniazda.** Góra i dół nie mają znaczenia. Polecenie wkłada się do dowolnego gniazda pary, a żeton powtórzenia, liczby lub działania do drugiego. Jeśli drugie gniazdo jest puste, polecenie używa ostatniej liczby, jaką dostało od włączenia pilota. Dopóki liczby nie ustawiono, robot robi krok 15 cm i obrót 90°. To wystarcza małym dzieciom.
 
 Kolory wskaźników podczas pracy:
 
@@ -68,7 +68,7 @@ Kolory wskaźników podczas pracy:
 | :---: | :---: | :---: | :---: |
 | Gniazdo wolne | W parze jest polecenie | Polecenie z liczbą, powtórzeniem lub działaniem | Błąd, para jest pomijana |
 
-Robot pomija puste gniazda i czerwone pary. Wskaźnik miga przy polu, które robot właśnie wykonuje.
+Robot pomija puste gniazda i czerwone pary. Wskaźnik miga przy gnieździe, które robot właśnie wykonuje.
 
 ## 4. Żetony według grup
 
@@ -90,7 +90,7 @@ Dopóki pilot jest włączony, każde polecenie ruchu zachowuje **własną** war
 
 - **liczba** w parze z poleceniem zastępuje ostatnią zapamiętaną wartość lub wartość domyślną;
 - **działanie arytmetyczne** zmienia ją (`+`, `−`, `×`, `÷`, `√`, `^`);
-- **puste pole** w parze z poleceniem zostawia ostatnią zapamiętaną wartość lub wartość domyślną.
+- **puste gniazdo** w parze z poleceniem zostawia ostatnią zapamiętaną wartość lub wartość domyślną.
 
 Po wyłączeniu pilota zapamiętane wartości są kasowane. Domyślny krok zostaje.
 

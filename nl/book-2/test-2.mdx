@@ -13,7 +13,7 @@ Naam \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Groep \_\_\_\_\_\_ Klas \_\_\_\_\_
 
 ### Opdracht 1. Voorspel de tekening
 
-Bediening: bovenste rij Vooruit 60, Rechts 120, Functie × 2. Onderste rij: Vooruit, Rechts. Start: groene stip, de robot kijkt naar boven. Schrijf boven elk kaartje zonder getal welk getal het neemt. Teken op het blad wat er komt en markeer de finish met een pijl.
+Bediening: bovenste rij Vooruit 60, Rechts 120, Functie × 2. Onderste rij: Vooruit, Rechts. Start: de groene stip, de robot kijkt naar boven. Schrijf onder elk kaartje zonder getal, in het lege vakje, welk getal het neemt. Teken op het blad wat eruit komt en markeer de finish met een pijl.
 
 <Columns cols={2}>
   <Frame caption="Programma op de bediening">
@@ -26,45 +26,48 @@ Bediening: bovenste rij Vooruit 60, Rechts 120, Functie × 2. Onderste rij: Voor
 
 ### Opdracht 2. Afspraak van de functie
 
-Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 40, Links. Start: linkerbovenhoek van het kader, de robot kijkt naar rechts. Vul de afspraak in: waar staat de robot en waar kijkt hij naar vóór de aanroep van de functie en erna. Waar staat de robot na de derde aanroep?
+Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 100, Achteruit 100, Rechts, Vooruit 40, Links. Op de start kijkt de robot naar rechts. Vul de afspraak van de functie in.
 
 ![Programma op de bediening](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Waar de robot staat | Waar hij naar kijkt |
+| | Hoeveel mm en welke kant op van de start verschoven | Waar kijkt hij naar |
 |---|---|---|
-| Vóór de aanroep | | |
-| Na de aanroep | | |
+| Na de eerste aanroep | | |
 | Na de derde aanroep | | |
+
+Het programma is hetzelfde, maar op de start kijkt de robot naar beneden. Waar wijzen de tanden van de kam naartoe? Welke kant op gaat de staander vanaf de start en hoeveel millimeter?
+
+![Regels voor het antwoord](../../images/book-2/tests/lines-2.svg)
 
 ### Opdracht 3. Spiegel
 
-Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 100, Rechts, Vooruit 50. De robot heeft een J getekend. Start: rechterbovenhoek, de robot kijkt naar beneden. Schrijf het programma van de gespiegelde J: schrijf de kaartjes op de lege bediening, in elk dubbel vakje staat het commando boven en het getal eronder. Zet in het lege kader de start van de gespiegelde J en een pijl.
+Bediening: bovenste rij Vooruit 100, Achteruit 60, Rechts, Vooruit 100, Rechts, Vooruit 40. De robot heeft een stoel getekend. Start: de linkerbenedenhoek van het kader, de robot kijkt naar boven. Schrijf het programma van de gespiegelde stoel, van links naar rechts gespiegeld, zoals in een spiegel aan de zijkant: schrijf de kaartjes op de lege bediening, in elk paar het commando boven, het getal eronder. Schrijf het commando als woord of teken het teken van het kaartje. Zet in het lege kader de start van de gespiegelde stoel en een pijl.
 
 <Columns cols={2}>
   <Frame caption="Wat de robot heeft getekend">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Letter J in het kader met de start" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Stoel in een kader met de start" />
   </Frame>
-  <Frame caption="Teken de start van de gespiegelde J">
+  <Frame caption="Teken de start van de gespiegelde stoel">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Leeg kader van 10 × 10 vakjes" />
   </Frame>
 </Columns>
 
-![Lege bediening: bovenste rij 6 dubbele vakjes, onderste rij 5 dubbele vakjes](../../images/book-1/attachment4-empty-board.svg)
+![Lege bediening: bovenste rij 6 paren, onderste rij 5 paren](../../images/book-1/attachment4-empty-board.svg)
 
-### Opdracht 4. Zoek het eerste foute dubbele vakje
+### Opdracht 4. Zoek het eerste foute paar
 
-We wilden de letter H. Bediening: bovenste rij Functie, Links, Vooruit 100, Links, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60. Start: linkerzijde van het kader, 60 mm van onderen, de robot kijkt naar boven. De robot tekende iets anders. Welk dubbel vakje is het eerste foute? Wat leg je in plaats daarvan?
+We wilden een letter H in een kader van 100 × 100 mm. Bediening: bovenste rij Functie, Rechts, Vooruit 50, Links, Functie. Onderste rij: Vooruit 40, Achteruit 100, Vooruit 60. Start: de linkerzijde van het kader, 60 mm van de onderkant, de robot kijkt naar boven. De robot tekende iets anders. Welk paar is het eerste foute? Wat moet daar liggen? Welk soort fout is het: getal, hoek of kant?
 
 <Columns cols={3}>
   <Frame caption="Programma op de bediening">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Dit wilden we">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Wat de robot heeft getekend">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Regels voor het antwoord](../../images/book-2/tests/lines-2.svg)
+![Regels voor het antwoord](../../images/book-2/tests/b2r-lines-3.svg)

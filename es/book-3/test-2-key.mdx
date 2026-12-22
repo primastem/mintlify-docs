@@ -1,17 +1,19 @@
 ---
 title: "Respuestas de la prueba 2"
-description: "Libro 3, respuestas para el docente."
+description: "Libro 3, respuestas para el adulto."
 icon: "book"
 mode: "default"
 ---
 
 Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/test-2-key.pdf)
 
-Para el docente. Las imágenes vienen del simulador: el programa en el tablero y lo que dibujará el robot. El enlace ejecuta el mismo programa.
+Para el adulto. Las imágenes vienen del simulador: el programa en el tablero y lo que dibujará el robot. El enlace ejecuta el mismo programa.
 
 ### Tarea 1
 
-Adelante recuerda 50, 70, 140, 140, 140, 150.
+Adelante recuerda 50, 70, 140, 140, 140, 150. La fila 4 comprueba que Izquierda no cambia la memoria de Adelante. ¿El niño se equivocó en una fila y después calculó bien a partir de su número? Dé por buenas las filas siguientes.
+
+Notación: `F50 F+20 F*2 L F F+10`.
 
 Tablero: fila superior Adelante 50, Adelante +20, Adelante *2, Izquierda, Adelante, Adelante +10.
 
@@ -26,50 +28,76 @@ Tablero: fila superior Adelante 50, Adelante +20, Adelante *2, Izquierda, Adelan
   </Frame>
 </Columns>
 
+Si no lo logró: repita las actividades 4.1 y 4.2. La duplicación `*2` se introduce en la 4.2.
+
 ### Tarea 2
 
 Después de cada paso, «\*2» da 20, 40, 80, 160, 320, y «+50» da 60, 110, 160, 210, 260. En el 4.º paso «\*2» todavía va detrás (160 contra 210), en el 5.º va delante (320 contra 260). «\*2» adelantará a «+50» en el 5.º paso.
 
+Si no lo logró: repita la actividad 4.2.
+
 ### Tarea 3
 
-Las longitudes, a la mitad; los ángulos, iguales: `L30 F50 L120 F`. El último Adelante sin número repetirá 50.
+Las longitudes, a la mitad; los ángulos, iguales. El último Adelante sin número repetirá 50.
 
-Tablero: fila superior Izquierda 30, Adelante 50, Izquierda 120, Adelante.
+Notación: `L45 F50 L90 F`.
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+Tablero: fila superior Izquierda 45, Adelante 50, Izquierda 90, Adelante.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
-    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-board.svg" alt="" />
   </Frame>
   <Frame caption="Lo que dibujará el robot">
-    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-field.svg" alt="" />
   </Frame>
 </Columns>
+
+La marca de verificación medía 141 × 71 mm y pasó a medir 71 × 35 mm. También es correcto: `L45 F50 L90 F50`. En el tablero no se puede poner el segundo 50: en el kit hay una sola ficha 50, por eso el segundo Adelante va sin número. Errores frecuentes:
+- los ángulos también a la mitad: en la punta de abajo un giro de 45 en lugar de 90, el ángulo entre los palos 135° en lugar de 90°;
+- `L45 F50 L F`: Izquierda sin número repetirá 45, no 90.
+
+Si no lo logró: repita la actividad 5.1.
 
 ### Tarea 4
 
-En Logo: `repeat 5 [fd 100 rt 72]`.
+En Logo: `repeat 6 [fd 50 lt 60]`.
 
-Tablero: fila superior Función × 5. Fila inferior: Adelante 100, Derecha 72.
+Notación: `FN ×6 [F50 L60]`.
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+Tablero: fila superior Función × 6. Fila inferior: Adelante 50, Izquierda 60.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
-    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-board.svg" alt="" />
   </Frame>
   <Frame caption="Lo que dibujará el robot">
-    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-field.svg" alt="" />
   </Frame>
 </Columns>
+
+El robot dibuja un hexágono a la izquierda de la salida: 6 × 60 = 360. Dé por buena también la traducción a Python: `for i in range(6):`, dentro `forward(50)` y `left(60)`. No dé por bueno un comando sin número, por ejemplo `lt` sin 60: en el texto siempre se pone el número. Error frecuente: `rt` en lugar de `lt`; entonces el hexágono sale a la derecha de la salida.
+
+Si no lo logró: repita la actividad 7.3.
+
+### Tarea 5
+
+No tiene razón. Una ejecución no muestra qué pasa más a menudo, hacen falta muchas ejecuciones. En las 20 ejecuciones del primer grupo, lo que más salió fue 2 casillas: 10 veces. La respuesta «no tiene razón» sin motivo evalúela como «con una pista».
+
+Si no lo logró: repita la actividad 6.1.
 
 ### Cómo evaluar
 
 Evalúe cada tarea en tres niveles, como en la tabla «El niño sabe» del [Anexo. Mapa del curso y materiales](/es/book-3/appendix):
 
-- **solo**: resolvió bien sin ayuda;
-- **con una pista**: resolvió bien después de una pregunta del docente;
-- **con ayuda**: resolvieron juntos con el docente.
+- **solo**: lo resolvió bien en la hoja antes de la corrección;
+- **con una pista**: encontró y corrigió él mismo el error durante la corrección;
+- **con ayuda**: lo corrigió solo junto con el adulto.
 
-Cuente también otro programa, si es correcto. Compruébelo en el simulador.
+Durante la corrección los niños no borran su respuesta: la tachan y escriben al lado. Así se ve lo que resolvieron antes de la corrección. Ejecute los programas de las tareas 1, 3 y 4 en el simulador con los enlaces de las respuestas.
+
+Dé por bueno también otro programa en las tareas 3 y 4 si es correcto. Las variantes frecuentes se nombran en las respuestas.

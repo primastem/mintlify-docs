@@ -1,47 +1,53 @@
 ---
 title: "Rješenja provjere 1"
-description: "Knjiga 2, rješenja za učitelja."
+description: "Knjiga 2, rješenja za odraslu osobu."
 icon: "book"
 mode: "default"
 ---
 
 Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-1-key.pdf)
 
-Za učitelja. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
+Za odraslu osobu. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
 
 ### Zadatak 1
 
-Ploča: gornji red Naprijed 100, Desno, Naprijed 50, Desno, Naprijed 100. Nastat će luk 50 × 100 mm, kao pola slova M: gore 100, desno 50, dolje 100. Cilj je 50 mm desno od starta, robot gleda prema dolje.
+Ploča: gornji red Naprijed 100, Desno, Naprijed 60, Desno, Naprijed 40. Ispast će kukica 60 × 100 mm: 10 kvadratića gore, 6 udesno, 4 dolje. Cilj je 6 kvadratića desnije i 6 kvadratića više od starta, robot gleda prema dolje.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Nije uspjelo: ponovite aktivnost 1.1.
 
 ### Zadatak 2
 
-Ploča: gornji red Naprijed 100, Lijevo, Naprijed 50, Natrag 100. Start na sredini donjeg ruba, robot gleda prema gore.
+Ploča: gornji red Naprijed 100, Lijevo, Naprijed 30, Natrag 60. Start na sredini donje stranice okvira, robot gleda prema gore. T visok 100 mm i širok 60 mm.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Također je točno: Desno umjesto Lijevo, broj 90 uz okret. U odgovoru su Naprijed 50 i Natrag 100? To je T iz aktivnosti 1.3, on je širi: zamolite dijete da prebroji kvadratiće.
+
+Nije uspjelo: ponovite aktivnost 1.3.
+
 ### Zadatak 3
 
-Prvi pogrešan par je par 4: na ploči je Lijevo, a treba Desno. To je pogrešna strana okreta. Ispravljeni program: gornji red Naprijed 100, Desno, Naprijed 100, Desno, Naprijed 50. Cilj je na lijevoj strani slova, robot gleda prema gore.
+Prvi pogrešan par je 4: leži Lijevo, a treba Desno. Vrsta pogreške: strana. Odgovor „peti par, Natrag 50 umjesto Naprijed 50” crta isti J: priznajte popravak i pitajte kamo se robot okrenuo u četvrtom paru i kamo je trebao. Ispravljeni program: gornji red Naprijed 100, Desno, Naprijed 100, Desno, Naprijed 50. Cilj je na lijevoj strani slova, robot gleda prema gore.
 
 [Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ Prvi pogrešan par je par 4: na ploči je Lijevo, a treba Desno. To je pogrešna
   </Frame>
 </Columns>
 
+Nije uspjelo: ponovite aktivnost 4.1.
+
 ### Zadatak 4
 
-Ploča: gornji red Funkcija × 6. Donji red: Naprijed 50, Desno 60. Ukupno 3 para umjesto 12. Šesterokut 87 × 100 mm, kao u 3.3.
+Ploča: gornji red Funkcija × 6. Donji red: Naprijed 40, Desno 60. Ponoviti 6 puta: 60 je šestina okreta, 6 šestina je puni okret i robot se vratio na start. U programu su 3 para umjesto 12. Robot će prijeći 6 × 40 = 240 mm, to je opseg. Ispast će šesterokut 69 × 80 mm.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Također je točno: Lijevo 60 umjesto Desno 60, šesterokut će ispasti lijevo od starta.
+
+Nije uspjelo: ponovite aktivnost 3.2.
+
+### Zadatak 5
+
+Pogrešan par je treći u donjem redu: leži Desno 90, a treba Desno 45. Vrsta pogreške: kut. Odgovor „broj” priznajte ako dijete mijenja 90 u 45. 90 je četvrtina, u 8 okreta robot je napravio dva puna okreta. 45 je osmina, 8 osmina je jedan okret i 8 različitih zraka.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Nije uspjelo: ponovite aktivnosti 2.2 i 4.1.
 
 ### Kako ocijeniti
 
 Svaki zadatak ocijenite prema tri razine, kao u tablici „Dijete zna” na stranici [Dodatak. Karta tečaja i materijali](/en-hr/book-2/appendix):
 
-- **samostalno**: točno riješeno bez natuknice;
-- **uz natuknicu**: točno riješeno nakon jednog pitanja učitelja;
-- **uz pomoć**: riješeno zajedno s učiteljem.
+- **samostalno**: riješio je točno na listu prije rasprave;
+- **uz natuknicu**: sam je pronašao i ispravio pogrešku tijekom rasprave;
+- **uz pomoć**: ispravio je tek zajedno s odraslom osobom.
+
+Tijekom rasprave djeca ne brišu svoj odgovor: precrtaju ga i pišu pokraj. Tako se vidi što je riješeno prije rasprave.
 
 Priznajte i drugačiji program ako je točan. Provjerite ga u simulatoru.

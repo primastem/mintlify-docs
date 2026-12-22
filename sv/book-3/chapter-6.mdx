@@ -13,23 +13,23 @@ Ordet ”sannolikhet” inför vi inte. Vi säger ”experiment”, ”oftare”
 
 ## Aktivitet 6.1. Slumpmässig promenad och tärning
 
-**Vi ritar.** Klassens diagram ”var robotens promenad slutade”. Det hänger på väggen bredvid ritningarna.
+**Vi ritar.** Klassens diagram ”var robotens promenad slutade”. Det hänger på väggen bredvid teckningarna.
 
 ### Mål
 
 **Barnet kan.** Gör ett experiment, räknar resultaten med streck och drar en slutsats av streckräkningen.
 
 **Nytt.**
-- Experiment: en körning säger ingenting, många körningar visar vad som händer oftare.
+- Experiment: en körning visar inte vad som händer oftare. Många körningar visar det.
 - Stapeldiagram efter streckräkningen.
 
 ### Material
 
-Kartan 6 × 6 från Bok 1 med rutor på 15 cm på golvet (eller likadana rutor av maskeringstejp), en vanlig tärning per grupp, blad för streckräkning med staplarna 0, 1, 2, 3, 4, 5, 6 och ”utanför kartan”, ett stort ark för klassens diagram. Ta ut tuschpennan ur roboten: vi ritar inte på kartan.
+Kartan 6 × 6 från Bok 1 med rutor på 15 cm på golvet, en per grupp. Inga kartor: tejpa upp samma rutnät på golvet med målartejp före lektionen. Dessutom behövs ett blad för streckräkning per grupp, en tärning till steget ”Kropp” och ett stort ark för klassens diagram. Ta ut tuschpennan ur roboten: roboten ritar inte på kartan.
 
 Brickor:
 - Slumpmässig rörelse;
-- upprepning × 6.
+- upprepningar × 6, × 5.
 
 ### För utskrift
 
@@ -37,37 +37,49 @@ Brickor:
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. Kartor och set. Läraren visar ett tomt blad för streckräkning: ”Roboten tar 6 slumpmässiga steg. Var hamnar den? I dag ger klassen svaret”.
-2. Kropp, 3 min. Ett barn är robot och står på en ruta på kartan, grannen kastar tärningen: 1 ett steg framåt, 2 ett steg bakåt, 3 sväng åt vänster och ett steg, 4 sväng åt höger och ett steg, 5 och 6 kasta igen. Var är barnet efter 6 drag?
-3. Förutse, 7 min. Målet räknar vi i rutor från starten längs rutorna, utan diagonaler: hur många åt sidan och hur många uppåt eller nedåt. Gissning: vilken stapel på bladet blir högst?
-4. Roboten, 20 min. 10 körningar per grupp. Efter varje körning räknar Mätaren rutorna, Kontrollanten sätter ett streck, Programmeraren ställer tillbaka roboten på starten. Kontrollpanelen stängs inte av mellan körningarna: minnet används inte i det här programmet. Egen uppgift: 10 körningar till med start i ett hörn av kartan. Hur många gånger hamnade roboten utanför kartan?
-5. Visa, 7 min. Grupperna skriver sina streck på tavlan, klassen lägger ihop dem och ritar diagrammet på det stora arket. I skrivboken: ”En körning säger ingenting. Många körningar visar vad som händer oftare”. Diagrammet på väggen.
+1. Start, 5 min. Kartor och set. Den vuxna visar ett tomt blad för streckräkning: ”Roboten tar 6 slumpmässiga steg. Var hamnar den? I dag ger klassen svaret”.
+2. Kropp, 3 min. Ett barn är robot och står på en ruta på kartan, grannen kastar tärningen: 1 ett steg framåt, 2 ett steg bakåt, 3 sväng åt vänster och ett steg, 4 sväng åt höger och ett steg, 5 och 6 kasta igen. Var är barnet efter 6 drag? Brickan Slumpmässig rörelse gör samma sak som tärningen: den väljer själv ett av fyra drag.
+3. Förutse, 7 min. Målet räknar vi i rutor från start längs rutnätet, utan diagonaler: rutor åt sidan plus rutor uppåt eller nedåt. Exempel på tavlan: 1 åt sidan och 3 nedåt, det är stapel 4. Slutade roboten utanför kartan: ett streck bara i stapeln ”utanför kartan”, rutorna räknar vi inte. Gissning: vilken stapel på bladet blir högst?
+4. Roboten, 20 min. 10 körningar per grupp. Efter varje körning räknar Mätaren rutorna, Kontrollanten sätter ett streck, Programmeraren ställer tillbaka roboten på start. Kontrollpanelen stängs inte av mellan körningarna. Egen uppgift: lägg × 5 i stället för × 6 och gör 10 körningar till från samma start. Sätt strecken på raden ”× 5”. Vilka staplar är tomma nu?
+5. Visa, 7 min. Varje grupp färglägger diagrammet på sitt blad efter sina streck med × 6. Grupperna skriver talen från raden ”Totalt med × 6” på tavlan. Den vuxna lägger ihop dem stapel för stapel och ritar diagrammet på det stora arket. Vilken stapel är högst? Vilka staplar är tomma och varför? I skrivboken: ”En körning visar inte vad som händer oftare. Många körningar visar det”. Diagrammet på väggen.
 
 ### Program
 
-Start: en ruta nära kartans mitt, roboten tittar uppåt.
+Start: ruta C3, den tredje från vänster och den tredje uppifrån. Roboten tittar uppåt, mot rad 1.
 
 Kortskrift: `? ×6`, tecknet `?` betyder slumpmässig rörelse.
 
 Kontrollpanel: övre raden Slumpmässig rörelse × 6.
 
-Varje körning går sin egen väg.
+Varje körning går på sitt eget sätt. Bilden visar en körning: roboten slutade i ruta B2, det är 1 ruta åt vänster och 1 uppåt, stapel 2.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Robotens väg i en körning">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Slumpmässig rörelse kör ett standardsteg. Det är 150 mm, precis en ruta på kartan, om steget inte har ändrats med brickan Standardsteg. Hur man kontrollerar det står i inledningen, i avsnittet ”Före första lektionen”.
 
 ### Svar
 
-Det finns inget färdigt svar, det här är ett experiment. Oftast syns två saker.
-- Staplarna 1, 3 och 5 är tomma, om Slumpmässig rörelse varje gång kör till en granruta och inte snurrar på stället. Varje steg leder till en granruta, på en schackrutig karta är det en ruta i den andra färgen. Stegen är 6, det är ett jämnt tal, därför slutar roboten på en ruta i samma färg som starten.
-- Oftast hamnar målet 2 rutor från starten, mer sällan 4, mest sällan på själva starten och 6 rutor bort: ungefär 1 körning av 10 eller färre. Det är en beräkning för fallet när alla fyra drag kommer lika ofta.
+Det finns inget färdigt svar, det här är ett experiment. Brickan Slumpmässig rörelse väljer varje gång ett av fyra drag: en ruta framåt, sväng åt vänster och en ruta, sväng åt höger och en ruta, en ruta bakåt. Alla fyra drag kommer lika ofta. Roboten flyttar alltid till en grannruta. Vanligen ser klassen det här.
+- Staplarna 1, 3 och 5 är tomma. På en schackrutig karta växlar vita rutor med färgade. Varje steg leder till en grannruta, och den har den andra färgen: från vit till färgad, från färgad till vit. Stegen är 6, det är ett jämnt tal. Därför slutar roboten på en ruta med samma färg som starten. På rutnätet av tejp får ni färglägga rutorna i tanken.
+- Oftast ligger målet 2 rutor från start: cirka 5 körningar av 10. På 4 rutor och utanför kartan cirka 2 av 10 vardera, på start 1 av 10, på 6 rutor nästan aldrig. Det är en beräkning. I en enskild grupp kan staplarnas ordning bli en annan, titta på hela klassen.
+- Egen uppgift: med × 5 är antalet steg udda. Staplarna 0, 2, 4 och 6 blir tomma. På 1 och på 3 rutor cirka 4 körningar av 10 vardera, utanför kartan cirka 1 av 10.
 
 ### Hitta felet
 
-En grupp ställde inte tillbaka roboten på starten och körde den från platsen där den stannade. (Det blev en promenad på 60 steg, inte 10 promenader på 6. Strecken räknar inte längre rätt sak.)
+Roboten kör varje gång rakt upp och lämnar kartan i det tredje steget. Alla streck står i en stapel, ”utanför kartan”. På kontrollpanelen ligger Framåt × 6. Vilken bricka är fel? (Framåt, det ska vara Slumpmässig rörelse: utan den blir det inget experiment.)
 
 ### För dem som blir klara snabbt
 
-Kasta tärningen 30 gånger och sätt streck för talen 1–6. Kom de lika ofta? (I genomsnitt kommer varje tal 5 gånger, men exakt 5 var blir det nästan aldrig. I ett litet experiment blir det inte lika ofta, det är normalt.)
+Med × 5 slutade roboten aldrig på start. Varför? Med vilket antal steg kan den komma tillbaka till start? (Med ett jämnt tal: 2, 4, 6. Med ett udda antal steg slutar roboten alltid på en ruta med en annan färg än starten.)
 
 ## Aktivitet 6.2. Den oändliga spiralen
 
@@ -83,29 +95,35 @@ Kasta tärningen 30 gånger och sätt streck för talen 1–6. Kom de lika ofta?
 
 ### Material
 
-Ett A2-ark per grupp (den andra körningen på baksidan), linjal, bladet ”beslutsträd” för dem som blir klara snabbt.
+Ett A2-blad per grupp (den andra körningen på baksidan), linjal.
 
 Brickor:
 - Funktion (två);
 - Framåt (två), Höger, Paus;
 - talet 10;
-- aritmetik +10.
-
-### För utskrift
-
-- [Beslutsträd](/sv/book-3/sheet-decision-tree), för dem som blir klara snabbt.
+- aritmetik: +10;
+- till ”Hitta felet”: aritmetik +100.
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. Ark och set. Läraren kör spiralen i simulatorn och stoppar den med knappen: ”I dag ritar vi det här. Programmet slutar inte av sig självt”.
-2. Kropp, 3 min. ”Ta ett steg och säg det här till dig själv en gång till”. När ska man stanna? Vem bestämmer?
-3. Förutse, 7 min. Programmet på tavlan. Var är den andra Funktion? Den ligger i nedre raden: funktionen anropar sig själv. Stoppregel: Kontrollanten står vid bladets bortre kant och säger ”kant”, Operatören trycker på ▶ under pausen. Gissning: hur många anrop hinner roboten göra innan den når bladets kant?
-4. Roboten, 20 min. Körning 1 till bladets kant, Kontrollanten räknar anropen högt. Körning 2 på baksidan, en annan Operatör, regeln ”exakt 10 anrop”. Mätaren mäter den sista sidan. Egen uppgift: gruppen hittar på en egen stoppregel och provar den på en ledig plats på baksidan.
-5. Visa, 7 min. Vem fick flest anrop före kanten och varför? Läraren ritar ett beslutsträd på tavlan: romben ”Är roboten vid bladets kant?”, pilen ”ja” till ”stopp”, pilen ”nej” till ”ett anrop till”. Så skulle regeln se ut om roboten kunde kontrollera. I skrivboken: ”En funktion kan anropa sig själv. Då behövs ett stopp, och det bestämmer en människa”. Bladen på golvet.
+1. Start, 5 min. Blad och set. Den vuxna kör spiralen i simulatorn och stoppar den med knappen ▶: ”I dag ritar vi det här. Programmet slutar inte av sig självt”.
+2. Kropp, 3 min. Ett barn tar ett steg, svänger åt höger och säger till sig själv: ”En gång till, ett steg längre”. Barnet går tills den vuxna säger ”stopp”. Vem stoppade? (Någon utifrån. Barnet stannar inte av sig själv med den regeln.)
+3. Förutse, 7 min. Programmet på tavlan.
+    - Var är den andra Funktionen? (I nedre raden: funktionen anropar sig själv.) Ett varv i nedre raden är ett anrop. Varje anrop slutar med en paus: roboten står still i 1 s.
+    - Stoppregel: Kontrollanten håller ögonen på bladets alla kanter. När linjen är närmare än 3 cm från någon kant säger Kontrollanten ”kant”, Operatören trycker på ▶ i nästa paus, och roboten stannar.
+    - Gissning: hur många anrop hinner roboten med? Den som är närmast får en poäng.
+4. Roboten, 20 min.
+    - Körning 1, till bladets kant. Kontrollanten räknar pauserna högt.
+    - Körning 2 på baksidan, en annan Operatör, regeln ”exakt 10 anrop”. Före körningen räknar gruppen ut den sista sidan: 10 + 10 × 10 = 110 mm. Mätaren mäter den: 110 betyder stopp i tid, 120 betyder ett anrop för sent.
+    - Egen uppgift: gruppen väljer en egen stoppregel och provar den från ett nytt kors på baksidan: 15 cm från vänsterkanten och 15 cm från överkanten, roboten tittar åt höger, längs långsidan. Exempel: ”efter 6 anrop”, ”när linjen har nått ett streck som ni har ritat i förväg”.
+5. Visa, 7 min.
+    - Fick grupperna lika många anrop? Varför är antalet nästan detsamma? (Programmet, bladet och starten är desamma. Skillnaden på ett eller två anrop: Kontrollanten sa ”kant” tidigare eller senare.)
+    - Den vuxna ritar ett beslutsträd på tavlan: romben ”Är linjen vid bladets kant?”, pilen ”ja” till ”stopp”, pilen ”nej” till ”ett anrop till”. Så skulle regeln se ut om roboten kunde kontrollera.
+    - I skrivboken: ”En funktion kan anropa sig själv. På kontrollpanelen slutar ett sådant program inte av sig självt: roboten kan inte kontrollera. En människa kontrollerar stoppregeln”. Bladen på golvet.
 
 ### Program
 
-Start: korset mitt på bladet, roboten tittar åt höger.
+Start: korset i mitten av bladet, roboten tittar åt höger, längs bladets långsida. Bladet är ihoptejpat av två A3: flytta korset 3 cm åt höger från skarven.
 
 Kortskrift: `F10 FN [F+10 R W FN]`, `W` är Paus.
 
@@ -113,14 +131,27 @@ Kontrollpanel: övre raden Framåt 10, Funktion. Nedre raden: Framåt +10, Höge
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
 
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar på 10 anrop">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Svar
 
-Det här är snäckan från 4.1 utan upprepning: funktionen anropar sig själv, och varje sida är 10 mm längre än den förra. Efter 10 anrop är den sista sidan 110 mm, ritningen är 100 × 110 mm. På A2 med start i mitten når linjerna kanten efter ungefär 40 anrop. Paus utan tal väntar 1 s: det är Operatörens tid.
+Det är den kvadratiska snäckan från 4.1, men utan upprepning: funktionen anropar sig själv. De första 10 och 20 mm kör roboten åt samma håll, och de smälter ihop till en linje på 30 mm, som i 4.1. Sedan kommer sidorna 30, 40, 50 mm, var och en 10 mm längre än den förra. Efter 10 anrop är den sista sidan 110 mm, teckningen 100 × 110 mm.
+
+Körning 1: gissningen är 34 anrop. Linjen kommer närmare än 3 cm från kanten vid det 34:e anropet, Operatören trycker på ▶ i det anropets paus. Missade Operatören pausen blir det 35. Linjen skulle nå bladets kant först vid det 38:e anropet, så det finns marginal.
+
+Paus utan tal väntar 1 s: kom ihåg att det är Pausens tal efter påslagning av kontrollpanelen. Det är Operatörens tid.
 
 ### Hitta felet
 
-Någon tog bort Paus ur funktionen. (Roboten ritar utan stopp, Operatören hinner inte trycka exakt vid det 10:e anropet, och spiralen blir större. Pausen ger människan tid att kontrollera regeln.)
+Spiralen nådde bladets kant nästan direkt. I nedre raden Framåt +100, Höger, Paus, Funktion. Vilken bricka är fel? (+100, det ska vara +10. Framåt minns 110, 210, 310. Den andra sidan på 210 mm når bladets kant: från mitten till långsidans kant är det precis 210 mm. Den tredje sidan går längs själva kanten.) Kör ni med roboten: stoppa direkt.
 
 ### För dem som blir klara snabbt
 
-Rita ett beslutsträd för er egen stoppregel på bladet, som på tavlan: en frågeromb, pilarna ”ja” och ”nej”.
+Hur lång är sidan efter 15 anrop? Vid vilket anrop blir sidan 200 mm? (10 + 15 × 10 = 160 mm. Vid det 19:e: 10 + 19 × 10 = 200.)

@@ -9,7 +9,7 @@ Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/ra
 
 Skyriaus užduotis: ciferblatas iš 12 spindulių ir vėduoklė iš 7 spindulių.
 
-Kas išėjo 2 knygą, žino 90, 180, 45 ir 360 kaip posūkių vardus. Dabar sužinome, kas tai per skaičiai.
+Kas išėjo 2 knygą, žino posūkius iš vardų: ketvirtadalis 90, pusė apsisukimo 180, aštuntadalis 45, pilnas apsisukimas 360. Dabar sužinome, kas tai per skaičiai.
 
 ## 1.1 užsiėmimas. Laipsnis: ežiukas ciferblatas
 
@@ -21,24 +21,24 @@ Kas išėjo 2 knygą, žino 90, 180, 45 ir 360 kaip posūkių vardus. Dabar suž
 
 **Nauja.**
 - 1° yra 1/360 pilno apsisukimo.
-- Posūkis n spindulių = 360 ÷ n.
+- Posūkis n spindulių per visą apskritimą = 360 ÷ n.
 
 ### Priemonės
 
 A3 lapas grupei.
 
 Žetonai:
-- Funkcija, kartojimai × 5, × 6, × 8, × 10, × 12;
+- Funkcija, kartojimai × 5, × 8, × 9, × 10, × 12;
 - Pirmyn, Atgal, Dešinėn;
-- skaičiai 30, 36, 40, 60, 72, 100 (du).
+- skaičiai 30, 36, 40, 45, 72, 100 (du).
 
 ### Eiga
 
 1. Pradžia, 5 min. Lapai ant stalo, starto kryželis centre. Parodykite gatavą ciferblatą.
 2. Kūnas, 3 min. Pasisukite ketvirtadaliu, puse apsisukimo, pilnu apsisukimu. Kiek tai „valandų“ ciferblate?
-3. Nuspėk, 7 min. Pilnas apsisukimas 360°. Kiek laipsnių vienoje valandoje? Ketvirtadalyje? Spėjimas: kiek spindulių nupieš programa?
+3. Nuspėk, 7 min. Pilnas apsisukimas yra 360°. Kiek laipsnių vienoje valandoje? Ketvirtadalyje apsisukimo? Kokia apsisukimo dalis yra 30°? Spėjimas: pirmas spindulys žiūri aukštyn, į 12. Į kurią valandą rodys penktas spindulys?
 4. Robotas, 20 min. Ciferblatas. Užrašykite valandas prie spindulių: pirmas spindulys aukštyn yra 12. Sava užduotis kitoje lapo pusėje: ežiukas iš 10 arba 5 spindulių. Kokį skaičių dėti į porą su Dešinėn? Užrašykite skaičiavimą.
-5. Parodymas, 7 min. Į sąsiuvinį: „Posūkis n spindulių = 360 ÷ n“. Ciferblatai ant grindų.
+5. Parodymas, 7 min. Į sąsiuvinį: „Posūkis n spindulių per visą apskritimą = 360 ÷ n“. Ciferblatus ant grindų.
 
 ### Programos
 
@@ -101,11 +101,13 @@ Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 100, Atgal 100, 
 
 ### Atsakymas
 
-12 spindulių po 100 mm, piešinys 200 × 200. Viena valanda 360 ÷ 12 = 30°, ketvirtadalis 90° = 3 valandos. 10 spindulių: 360 ÷ 10 = 36, Dešinėn 36, Funkcija × 10. 5 spinduliai: 360 ÷ 5 = 72, Dešinėn 72, Funkcija × 5.
+12 spindulių po 100 mm, piešinys 200 × 200. Viena valanda 360 ÷ 12 = 30°. Ketvirtadalis apsisukimo 90° = 3 valandos, pusė apsisukimo 180° = 6 valandos, pilnas apsisukimas 360° = 12 valandų. 30° yra 1/12 apsisukimo. Penktas spindulys rodo į 4 valandą: pirmas spindulys yra 12, toliau 1, 2, 3, 4. Nuo pirmo spindulio iki penkto 4 × 30 = 120°. 10 spindulių: 360 ÷ 10 = 36, Dešinėn 36, Funkcija × 10. 5 spinduliai: 360 ÷ 5 = 72, Dešinėn 72, Funkcija × 5.
 
 ### Rask klaidą
 
-8 spindulių programoje pastatė Dešinėn 40 ir Funkcija × 8. Kas išėjo? (8 × 40 = 320, iki pilno apsisukimo trūksta 40°. Vienas tarpas tarp spindulių dvigubai platesnis už kitus.)
+Norėjome 8 spindulių su vienodais tarpais, o vienas tarpas išėjo dvigubai platesnis. Kuris skaičius neteisingas? (40 prie Dešinėn: 8 × 40 = 320, iki pilno apsisukimo trūksta 40°. Reikia Dešinėn 45: 360 ÷ 8 = 45.)
+
+Užrašas: `FN ×8 [F100 B100 R40]`.
 
 Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 40.
 
@@ -122,34 +124,37 @@ Pultas: viršutinė eilė Funkcija × 8. Apatinė eilė: Pirmyn 100, Atgal 100, 
 
 ### Greitesniems
 
-Snaigė iš 6 spindulių, šakeles ant spindulių pridėkite ranka. (360 ÷ 6 = 60.)
+Apatinėje eilėje Dešinėn 40. Kiek spindulių reikia, kad robotas apsisuktų lygiai vieną pilną kartą? (360 ÷ 40 = 9, Funkcija × 9. Devyni tarpai po 40°. 8 spinduliams 40 netinka, o 9 tinka.)
 
-Užrašas: `FN ×6 [F100 B100 R60]`.
+Startas kaip ciferblato.
 
-Pultas: viršutinė eilė Funkcija × 6. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 60.
+Užrašas: `FN ×9 [F100 B100 R40]`.
 
-[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Pultas: viršutinė eilė Funkcija × 9. Apatinė eilė: Pirmyn 100, Atgal 100, Dešinėn 40.
+
+[Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa pulte">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="Ką nupieš robotas">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## 1.2 užsiėmimas. Matlankis ir vėduoklė
 
-**Piešiame.** Vėduoklę iš 7 spindulių. Namuose lapą galima sulankstyti kaip armoniką pagal spindulius.
+**Piešiame.** Vėduoklę iš 7 spindulių.
 
 ### Tikslai
 
 **Vaikas moka.** Matlankiu išmatuoja kampą, kurį nupiešė robotas, ir sudeda gretimus kampus.
 
 **Nauja.**
-- Matlankis: centras į kampo viršūnę, nulis ant pirmo spindulio.
+- Matlankis: centras į kampo viršūnę, nulis ant pirmo spindulio. Skaičių skaito toje skalėje, kurioje pirmas spindulys stovi ties nuliu.
 - Kampai sudedami: 30 + 30 + 30 = 90. Ištiestinis kampas yra 180°.
+- Spindulių vienu daugiau nei tarpų: tarp 7 spindulių yra 6 tarpai.
 
 ### Priemonės
 
@@ -163,17 +168,17 @@ A4 ir A3 lapas grupei, matlankis ir liniuotė kiekvienai vaikų porai.
 
 ### Eiga
 
-1. Pradžia, 5 min. Lapai ant stalo. Parodykite gatavą vėduoklę.
-2. Kūnas, 3 min. Rankos kaip rodyklės: smailusis kampas, statusis, bukasis, ištiestinis.
+1. Pradžia, 5 min. Lapai ant stalo. „Šiandien piešiame vėduoklę ir matuojame jos kampus“.
+2. Kūnas, 3 min. Rankos kaip rodyklės: smailusis kampas (mažesnis už 90°), statusis (90°), bukasis (didesnis už 90° ir mažesnis už 180°), ištiestinis (180°).
 3. Nuspėk, 7 min. Kaip pridėti matlankį. Spėjimas: koks kampas tarp pirmo ir paskutinio vėduoklės spindulio?
-4. Robotas, 20 min. Kampas ant A4, išmatuokite matlankiu. Sava užduotis: 50 pakeiskite į 20, 40, 60, 120 arba 135, kampą matuoja kaimyninė grupė. Paskui vėduoklė ant A3, išmatuokite kampą tarp gretimų spindulių.
-5. Parodymas, 7 min. Į sąsiuvinį: „Smailusis mažesnis už 90, statusis lygus 90, bukasis didesnis už 90 ir mažesnis už 180“. Prie kiekvieno vėduoklės spindulio užrašykite, kiek laipsnių nuo kairiojo spindulio.
+4. Robotas, 20 min. Kampas ant A4, išmatuoti matlankiu. Paskui vėduoklė ant A3: išmatuoti kampą tarp dviejų gretimų spindulių ir kampą nuo pirmo spindulio iki ketvirto. Liko laiko: sava užduotis kitoje A4 pusėje, pakeisti 50 į 20, 40, 60, 120 arba 135, kampą matuoja kaimyninė grupė.
+5. Parodymas, 7 min. Į sąsiuvinį: „Kampai sudedami: 30 + 30 + 30 = 90. Vėduoklėje tarpų vienu mažiau nei spindulių. Per visą apskritimą jų po lygiai“. Prie kiekvieno vėduoklės spindulio užrašyti, kiek laipsnių nuo kairiojo spindulio.
 
 ### Programos
 
 #### Kampas
 
-Startas: lapo viduryje, 10 cm nuo apatinio krašto, robotas žiūri aukštyn.
+Startas: A4 lapas trumpąja kraštine į save, per vidurį, 10 cm nuo apatinio krašto, robotas žiūri aukštyn.
 
 Užrašas: `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Pultas: viršutinė eilė Kairėn 90, Funkcija × 7. Apatinė eilė: Pirmyn 150,
 
 ### Atsakymas
 
-Tarp spindulių 50°. Robotas grįžo į viršūnę pirmuoju spinduliu, todėl jo posūkis lygus kampui tarp spindulių. Skirtumą iki 2° laikome sutapimu: matlankis ir robotas netikslūs. Vėduoklė: spinduliai ties 0, 30, 60, 90, 120, 150, 180 nuo kairiojo, piešinys 300 × 150 mm. Tarp pirmo ir paskutinio spindulio 6 × 30 = 180°.
+Tarp spindulių 50°. Atgal be skaičiaus nuvažiavo 150 mm: ankstesnio Atgal skaičiaus šioje programoje nėra, o įjungus pultą tai 150. Robotas grįžo į viršūnę pirmuoju spinduliu, todėl jo posūkis lygus kampui tarp spindulių. Skirtumą iki 2° laikome sutapimu: matlankis ir robotas netikslūs. Vėduoklė: spinduliai ties 0, 30, 60, 90, 120, 150, 180 nuo kairiojo, piešinys 300 × 150 mm. Tarp pirmo ir paskutinio spindulio 6 × 30 = 180°. Spindulių 7, tarpų 6, todėl kartojimas × 7, o posūkis 180 ÷ 6 = 30. Nuo pirmo spindulio iki ketvirto 30 + 30 + 30 = 90°.
 
 ### Rask klaidą
 
-Vėduoklėje pastatė Funkcija × 6. Kas išėjo? (Nėra paskutinio spindulio, dešinėje. Nuo pirmo iki paskutinio spindulio 150°, o ne 180.)
+Vėduoklei trūksta paskutinio spindulio, į dešinę. Kuris žetonas kaltas? (Kartojimas × 6, reikia × 7. Nuo pirmo spindulio iki paskutinio 150°, o ne 180.)
+
+Užrašas: `L90 FN ×6 [F150 B R30]`.
 
 Pultas: viršutinė eilė Kairėn 90, Funkcija × 6. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 30.
 
@@ -232,7 +239,9 @@ Pultas: viršutinė eilė Kairėn 90, Funkcija × 6. Apatinė eilė: Pirmyn 150,
 
 ### Greitesniems
 
-Vėduoklė kas 45°. Kiek bus spindulių? (5: ties 0, 45, 90, 135, 180.)
+Vėduoklė kas 45°. Kiek bus spindulių? (180 ÷ 45 = 4 tarpai, spindulių 5: ties 0, 45, 90, 135, 180. Funkcija × 5.)
+
+Užrašas: `L90 FN ×5 [F150 B R45]`.
 
 Pultas: viršutinė eilė Kairėn 90, Funkcija × 5. Apatinė eilė: Pirmyn 150, Atgal, Dešinėn 45.
 

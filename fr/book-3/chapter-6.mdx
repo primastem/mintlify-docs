@@ -20,16 +20,16 @@ Nous n'introduisons pas le mot « probabilité ». Nous disons « expérience »
 **L'enfant sait.** Mener une expérience, compter les résultats avec des bâtons et tirer une conclusion du comptage.
 
 **Nouveau.**
-- Expérience : un seul lancement ne dit rien, beaucoup de lancements montrent ce qui arrive plus souvent.
+- Expérience : un seul lancement ne montre pas ce qui arrive plus souvent. Beaucoup de lancements le montrent.
 - Un diagramme en barres d'après le comptage.
 
 ### Matériel
 
-La carte 6 × 6 du Livre 1 avec des cases de 15 cm, au sol (ou la même grille en ruban de masquage), un dé ordinaire par groupe, une feuille de comptage avec les colonnes 0, 1, 2, 3, 4, 5, 6 et « hors de la carte », une grande feuille pour le diagramme de la classe. Retirez le feutre du robot : on ne dessine pas sur la carte.
+La carte 6 × 6 du Livre 1 avec des cases de 15 cm au sol, une par groupe. Pas de cartes : avant l'activité, collez au sol la même grille en ruban de masquage. Il faut aussi une feuille de comptage par groupe, un dé ordinaire pour l'étape « Corps » et une grande feuille pour le diagramme de la classe. Retirez le feutre du robot : sur la carte, le robot ne dessine pas.
 
 Jetons :
 - Mouvement aléatoire ;
-- répétition × 6.
+- répétitions × 6, × 5.
 
 ### À imprimer
 
@@ -37,37 +37,49 @@ Jetons :
 
 ### Déroulement
 
-1. Début, 5 min. Les cartes et les coffrets. L'enseignant montre une feuille de comptage vide : « Le robot va faire 6 pas au hasard. Où va-t-il arriver ? Aujourd'hui, c'est la classe qui donne la réponse. »
-2. Corps, 3 min. Un enfant-robot se tient sur une case de la carte, son voisin lance le dé : 1 un pas en avant, 2 un pas en arrière, 3 un virage à gauche et un pas, 4 un virage à droite et un pas, 5 et 6 on relance. Où est-il après 6 coups ?
-3. Prévois, 7 min. L'arrivée se compte en cases depuis le départ, le long de la grille, sans diagonales : combien de cases sur le côté et combien vers le haut ou vers le bas. Pari : quelle colonne de la feuille sera la plus haute ?
-4. Robot, 20 min. 10 lancements par groupe. Après chaque lancement, le Mesureur compte les cases, le Contrôleur trace un bâton, le Programmeur remet le robot au départ. Entre les lancements, on n'éteint pas le tableau de contrôle : la mémoire ne joue aucun rôle dans ce programme. Sa propre tâche : encore 10 lancements depuis un départ dans le coin de la carte. Combien de fois le robot est-il sorti de la carte ?
-5. Présentation, 7 min. Les groupes écrivent leurs bâtons au tableau, la classe les additionne et dessine le diagramme sur la grande feuille. Dans le cahier : « Un seul lancement ne dit rien. Beaucoup de lancements montrent ce qui arrive plus souvent. » Le diagramme va au mur.
+1. Début, 5 min. Les cartes et les coffrets. L'adulte montre une feuille de comptage vide : « Le robot va faire 6 pas au hasard. Où va-t-il arriver ? Aujourd'hui, c'est la classe qui donne la réponse ».
+2. Corps, 3 min. Un enfant-robot se tient sur une case de la carte, son voisin lance le dé : 1 un pas en avant, 2 un pas en arrière, 3 un virage à gauche et un pas, 4 un virage à droite et un pas, 5 et 6 on relance. Où est-il après 6 coups ? Le jeton Mouvement aléatoire fait la même chose que le dé : il choisit lui-même un des quatre coups.
+3. Prévois, 7 min. L'arrivée se compte en cases depuis le départ, le long de la grille, sans diagonales : les cases sur le côté plus les cases vers le haut ou vers le bas. Exemple au tableau : 1 sur le côté et 3 vers le bas, c'est la colonne 4. Le robot a fini hors de la carte : un bâton seulement dans la colonne « hors de la carte », on ne compte pas les cases. Pari : quelle colonne de la feuille sera la plus haute ?
+4. Robot, 20 min. 10 lancements par groupe. Après chaque lancement, le Mesureur compte les cases, le Contrôleur trace un bâton, le Programmeur remet le robot au départ. Entre les lancements, on n'éteint pas le tableau de contrôle. Sa propre tâche : posez × 5 au lieu de × 6 et faites encore 10 lancements depuis le même départ. Mettez les bâtons à la ligne « × 5 ». Quelles colonnes sont vides maintenant ?
+5. Présentation, 7 min. Chaque groupe colorie le diagramme sur sa feuille d'après ses bâtons avec × 6. Les groupes écrivent au tableau les nombres de la ligne « Total avec × 6 ». L'adulte les additionne par colonne et dessine le diagramme sur la grande feuille. Quelle colonne est la plus haute ? Quelles colonnes sont vides et pourquoi ? Dans le cahier : « Un seul lancement ne montre pas ce qui arrive plus souvent. Beaucoup de lancements le montrent ». Le diagramme va au mur.
 
 ### Programme
 
-Départ : une case près du centre de la carte, le robot regarde vers le haut.
+Départ : la case C3, la troisième à partir de la gauche et la troisième à partir du haut. Le robot regarde vers le haut, vers la rangée 1.
 
 En abrégé : `? ×6`, le signe `?` veut dire Mouvement aléatoire.
 
 Tableau de contrôle : rangée supérieure Mouvement aléatoire × 6.
 
-Chaque lancement suit son propre chemin.
+Chaque lancement se passe à sa façon. L'image montre un seul lancement : le robot a fini sur la case B2, c'est 1 case à gauche et 1 en haut, colonne 2.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Chemin du robot lors d'un lancement">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Mouvement aléatoire avance du pas par défaut. C'est 150 mm, exactement une case de la carte, si on n'a pas changé le pas avec le jeton Pas par défaut. La façon de le vérifier est dans l'introduction, à la section « Avant la première séance ».
 
 ### Réponse
 
-Il n'y a pas de réponse toute prête, c'est une expérience. En général, on voit deux choses.
-- Les colonnes 1, 3 et 5 sont vides, si Mouvement aléatoire passe à chaque fois dans une case voisine et ne tourne pas sur place. Chaque pas mène dans une case voisine, et sur une carte en damier, c'est une case d'une autre couleur. Il y a 6 pas, c'est un nombre pair, c'est pourquoi le robot finit sur une case de la même couleur que le départ.
-- Le plus souvent, l'arrivée est à 2 cases du départ, moins souvent à 4, et le moins souvent sur le départ lui-même et à 6 cases : à peu près 1 lancement sur 10 ou moins. C'est le calcul pour le cas où les quatre mouvements sortent aussi souvent les uns que les autres.
+Il n'y a pas de réponse toute faite, c'est une expérience. Le jeton Mouvement aléatoire choisit à chaque fois un des quatre coups : une case en avant, un virage à gauche et une case, un virage à droite et une case, une case en arrière. Les quatre coups sortent aussi souvent les uns que les autres. Le robot passe toujours à une case voisine. Voici ce que la classe voit en général.
+- Les colonnes 1, 3 et 5 sont vides. Sur une carte en damier, les cases blanches alternent avec les cases colorées. Chaque pas mène à une case voisine, et elle est d'une autre couleur : de la blanche à la colorée, de la colorée à la blanche. Il y a 6 pas, c'est un nombre pair. C'est pourquoi le robot finit sur une case de la même couleur que le départ. Sur une grille en ruban, coloriez les cases dans votre tête.
+- Le plus souvent, l'arrivée est à 2 cases du départ : environ 5 lancements sur 10. À 4 cases et hors de la carte, environ 2 sur 10 chacun, au départ 1 sur 10, à 6 cases presque jamais. C'est un calcul. Dans un groupe, l'ordre des colonnes peut être différent, regardez l'ensemble de la classe.
+- Sa propre tâche : avec × 5, le nombre de pas est impair. Les colonnes 0, 2, 4 et 6 restent vides. À 1 et à 3 cases, environ 4 lancements sur 10 chacune, hors de la carte environ 1 sur 10.
 
 ### Trouve l'erreur
 
-Un groupe ne remettait pas le robot au départ et le relançait là où il s'était arrêté. (On a obtenu une seule promenade de 60 pas, et non 10 promenades de 6. Les bâtons ne comptent plus la même chose.)
+Le robot va à chaque fois tout droit vers le haut et sort de la carte au troisième pas. Tous les bâtons sont dans la seule colonne « hors de la carte ». Sur le tableau de contrôle, Avancer × 6. Quel est le jeton fautif ? (Avancer, il faut Mouvement aléatoire : sans lui, il n'y a pas d'expérience.)
 
 ### Pour ceux qui finissent vite
 
-Lancez le dé 30 fois et tracez des bâtons pour les nombres 1–6. Les nombres sont-ils sortis autant de fois ? (En moyenne, chaque nombre sort 5 fois, mais exactement 5 fois chacun, cela n'arrive presque jamais. Dans une petite expérience, on n'obtient pas « autant de fois », c'est normal.)
+Avec × 5, le robot n'a jamais fini au départ. Pourquoi ? Avec quel nombre de pas peut-il revenir au départ ? (Avec un nombre pair : 2, 4, 6. Avec un nombre impair de pas, le robot finit toujours sur une case d'une autre couleur que le départ.)
 
 ## Activité 6.2. La spirale sans fin
 
@@ -83,29 +95,35 @@ Lancez le dé 30 fois et tracez des bâtons pour les nombres 1–6. Les nombres 
 
 ### Matériel
 
-Une feuille A2 par groupe (le deuxième lancement au dos), règle, la feuille « arbre de décision » pour ceux qui finissent vite.
+Une feuille A2 par groupe (le deuxième lancement au dos), une règle.
 
 Jetons :
 - Fonction (deux) ;
 - Avancer (deux), Droite, Pause ;
 - nombre 10 ;
-- arithmétique +10.
-
-### À imprimer
-
-- [Arbre de décision](/fr/book-3/sheet-decision-tree), pour ceux qui finissent vite.
+- arithmétique +10 ;
+- pour « Trouve l'erreur » : arithmétique +100.
 
 ### Déroulement
 
-1. Début, 5 min. Les feuilles et les coffrets. L'enseignant lance la spirale dans le simulateur et l'arrête avec le bouton : « Aujourd'hui, nous dessinons ceci. Le programme ne s'arrêtera pas tout seul. »
-2. Corps, 3 min. « Fais un pas et redis-toi cette phrase. » Quand faut-il s'arrêter ? Qui décide ?
-3. Prévois, 7 min. Le programme est au tableau. Où est la deuxième Fonction ? Dans la rangée inférieure : la fonction s'appelle elle-même. Règle d'arrêt : le Contrôleur se tient près du bord opposé de la feuille et dit « bord », l'Opérateur appuie sur ▶ pendant la pause. Pari : combien d'appels le robot fera-t-il avant d'atteindre le bord de la feuille ?
-4. Robot, 20 min. Lancement 1 jusqu'au bord de la feuille, le Contrôleur compte les appels à voix haute. Lancement 2 au dos, un autre Opérateur, la règle « exactement 10 appels ». Le Mesureur mesure le dernier côté. Sa propre tâche : le groupe invente sa propre règle d'arrêt et l'essaie sur la place libre au dos.
-5. Présentation, 7 min. Qui a fait le plus d'appels avant le bord, et pourquoi ? L'enseignant dessine au tableau un arbre de décision : un losange « Le robot est-il au bord de la feuille ? », une flèche « oui » vers « stop », une flèche « non » vers « encore un appel ». Voilà à quoi ressemblerait la règle si le robot savait vérifier. Dans le cahier : « Une fonction peut s'appeler elle-même. Il faut alors un stop, et c'est une personne qui le décide. » Les feuilles au sol.
+1. Début, 5 min. Les feuilles et les coffrets. L'adulte lance la spirale dans le simulateur et l'arrête avec le bouton ▶ : « Aujourd'hui, nous dessinons ceci. Le programme ne s'arrêtera pas tout seul ».
+2. Corps, 3 min. Un enfant fait un pas, tourne à droite et se dit : « Encore une fois, un pas de plus ». Il marche tant que l'adulte n'a pas dit « stop ». Qui l'a arrêté ? (Une personne de l'extérieur. L'enfant seul, avec cette règle, ne s'arrête pas.)
+3. Prévois, 7 min. Le programme au tableau.
+    - Où est la deuxième Fonction ? (Dans la rangée inférieure : la fonction s'appelle elle-même.) Un passage de la rangée inférieure est un appel. Chaque appel finit par une pause : le robot s'arrête 1 s.
+    - Règle d'arrêt : le Contrôleur surveille tous les bords de la feuille. La ligne s'est approchée à moins de 3 cm d'un bord : il dit « bord », l'Opérateur appuie sur ▶ à la pause la plus proche, et le robot s'arrête.
+    - Pari : combien d'appels le robot aura-t-il le temps de faire ? Un point à celui qui est le plus près.
+4. Robot, 20 min.
+    - Lancement 1, jusqu'au bord de la feuille. Le Contrôleur compte les pauses à voix haute.
+    - Lancement 2 au dos, un autre Opérateur, la règle « exactement 10 appels ». Avant le lancement, le groupe calcule le dernier côté : 10 + 10 × 10 = 110 mm. Le Mesureur le mesure : 110 veut dire un stop à temps, 120 veut dire un appel trop tard.
+    - Sa propre tâche : le groupe choisit sa propre règle d'arrêt et l'essaie depuis une nouvelle croix au dos : à 15 cm du bord gauche et à 15 cm du bord supérieur, le robot regarde vers la droite, le long du grand côté. Exemples : « après 6 appels », « quand la ligne atteint un trait tracé à l'avance ».
+5. Présentation, 7 min.
+    - Les groupes ont-ils eu le même nombre d'appels ? Pourquoi est-il presque le même ? (Le programme, la feuille et le départ sont les mêmes. La différence d'un ou deux appels : le Contrôleur a dit « bord » plus tôt ou plus tard.)
+    - L'adulte dessine au tableau un arbre de décision : un losange « La ligne est-elle au bord de la feuille ? », une flèche « oui » vers « stop », une flèche « non » vers « encore un appel ». Voilà à quoi ressemblerait la règle si le robot savait vérifier.
+    - Dans le cahier : « Une fonction peut s'appeler elle-même. Sur le tableau de contrôle, un tel programme ne se termine pas tout seul : le robot ne sait pas vérifier. C'est une personne qui vérifie la règle d'arrêt ». Les feuilles au sol.
 
 ### Programme
 
-Départ : la croix au centre de la feuille, le robot regarde vers la droite.
+Départ : la croix au centre de la feuille, le robot regarde vers la droite, le long du grand côté. La feuille est faite de deux A3 collées : décalez la croix de 3 cm à droite de la jointure.
 
 En abrégé : `F10 FN [F+10 R W FN]`, `W`, c'est Pause.
 
@@ -113,14 +131,27 @@ Tableau de contrôle : rangée supérieure Avancer 10, Fonction. Rangée inféri
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
 
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner en 10 appels">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Réponse
 
-C'est l'escargot de 4.1 sans répétition : la fonction s'appelle elle-même, et chaque côté est 10 mm plus long que le précédent. Après 10 appels, le dernier côté fait 110 mm, le dessin 100 × 110 mm. Sur une feuille A2, avec un départ au centre, les lignes atteignent le bord après environ 40 appels. Pause sans nombre attend 1 s : c'est le temps de l'Opérateur.
+C'est l'escargot carré de 4.1, mais sans répétition : la fonction s'appelle elle-même. Le robot parcourt les premiers 10 et 20 mm dans le même sens, et ils se fondent en un trait de 30 mm, comme en 4.1. Ensuite les côtés 30, 40, 50 mm, chacun 10 mm plus long que le précédent. Après 10 appels, le dernier côté fait 110 mm, le dessin 100 × 110 mm.
+
+Lancement 1 : le pari est 34 appels. La ligne s'approche à moins de 3 cm du bord au 34e appel, l'Opérateur appuie sur ▶ à la pause de cet appel. S'il rate la pause : on obtient 35. La ligne n'aurait touché le bord de la feuille qu'au 38e appel, il y a donc de la marge.
+
+Pause sans nombre attend 1 s : rappelons-le, après l'allumage du tableau de contrôle, c'est son nombre. C'est le temps de l'Opérateur.
 
 ### Trouve l'erreur
 
-On a retiré Pause de la fonction. (Le robot dessine sans s'arrêter, l'Opérateur n'a pas le temps d'appuyer juste au 10e appel, et la spirale sort plus grande. Pause donne à la personne le temps de vérifier la règle.)
+La spirale est arrivée presque tout de suite au bord de la feuille. La rangée inférieure a Avancer +100, Droite, Pause, Fonction. Quel est le jeton fautif ? (+100, il faut +10. Avancer retient 110, 210, 310. Le deuxième côté de 210 mm atteint le bord de la feuille : du centre au grand bord, il y a justement 210 mm. Le troisième côté longe le bord lui-même.) Si vous lancez avec le robot : arrêtez-le tout de suite.
 
 ### Pour ceux qui finissent vite
 
-Sur la feuille, dessinez l'arbre de décision de votre propre règle d'arrêt, comme au tableau : un losange-question, des flèches « oui » et « non ».
+Quelle est la longueur du côté après 15 appels ? À quel appel le côté fera-t-il 200 mm ? (10 + 15 × 10 = 160 mm. Au 19e : 10 + 19 × 10 = 200.)

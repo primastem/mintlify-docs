@@ -1,13 +1,13 @@
 ---
 title: "Kapitel 3. Cirklar och bågar"
-description: "Bok 3. Aktiviteterna 3.1–3.3."
+description: "Bok 3. Aktiviteterna 3.1–3.2."
 icon: "book"
 mode: "default"
 ---
 
 För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/book-3.pdf)
 
-Kapitlets uppgift: två cirklar, en regnbåge av tre bågar, ett löv och en vindsnurra.
+Kapitlets uppgift: två cirklar, en halvcirkel och ett löv av två bågar.
 
 ## Aktivitet 3.1. En cirkel av små steg
 
@@ -15,7 +15,7 @@ Kapitlets uppgift: två cirklar, en regnbåge av tre bågar, ett löv och en vin
 
 ### Mål
 
-**Barnet kan.** Ritar en cirkel som en polygon med korta sidor och jämför cirkelns omkrets med diametern.
+**Barnet kan.** Ritar en cirkel som en polygon med små sidor och jämför cirkelns omkrets med diametern.
 
 **Nytt.**
 - Roboten kör bara rakt, och cirkeln blir av många korta sidor.
@@ -23,7 +23,7 @@ Kapitlets uppgift: två cirklar, en regnbåge av tre bågar, ett löv och en vin
 
 ### Material
 
-Ett A2-ark per grupp, linjal.
+Ett A2-blad per grupp, två linjaler 30 cm.
 
 Brickor:
 - Funktion, upprepningar × 18, × 36;
@@ -34,10 +34,10 @@ Brickor:
 ### Så går aktiviteten till
 
 1. Start, 5 min. Visa en färdig cirkel: ”Roboten kör bara rakt. I dag ritar den en cirkel”.
-2. Kropp, 3 min. Gå runt en cirkel med små steg och sväng lite efter varje steg. Hur många steg tar det tillbaka till starten?
-3. Förutse, 7 min. En polygon med 36 sidor: vilken sväng? Sidan är 30, alltså är cirkelns omkrets 36 × 30 = 1080 mm. Gissning: hur stor blir diametern?
-4. Roboten, 20 min. Den stora cirkeln, Mätaren mäter diametern. Sedan en mindre cirkel från samma kors. Egen uppgift: räkna ut den mindre cirkelns omkrets före körningen.
-5. Visa, 7 min. Dela varje cirkels omkrets med dess diameter. I skrivboken: ”Cirkelns omkrets är lite mer än tre diametrar”. Till läraren: det här talet möter barnen på högstadiet som π, ordet π inför vi inte här.
+2. Kropp, 3 min. Gå runt en cirkel med små steg och sväng lite efter varje steg. Hur många varv har ni vridit er runt er själva när ni kommer till start? (Ett, ett helt varv.)
+3. Förutse, 7 min. En polygon med 36 sidor: vilken sväng? Cirkelns linje kallas också cirkelns omkrets. Diametern är cirkelns bredd: en sträcka genom mittpunkten från kant till kant. Sidan är 30, alltså är cirkelns omkrets 36 × 30 = 1080 mm. Gissning: är diametern större än 30 cm eller mindre? Räcker en linjal?
+4. Roboten, 20 min. Den stora cirkeln. Mätaren mäter diametern: från korset åt höger tvärs över cirkeln till linjen, med två linjaler kant i kant. När linjen har torkat ritar ni en mindre cirkel från samma kors. Egen uppgift: programmet för den mindre cirkeln står på tavlan, räkna ut cirkelns omkrets före körningen.
+5. Visa, 7 min. Multiplicera varje cirkels diameter med 3 och med 4 och jämför med cirkelns omkrets. I skrivboken: ”Cirkelns omkrets är lite mer än tre diametrar”. Till den vuxna: det här talet möter barnen på högstadiet som π, ordet π inför vi inte här.
 
 ### Program
 
@@ -83,11 +83,19 @@ Kontrollpanel: övre raden Funktion × 18. Nedre raden: Framåt 50, Höger 20.
 
 ### Svar
 
-Svängen är 360 ÷ 36 = 10. Den stora cirkeln har diametern 343 mm och omkretsen 1080: 1080 ÷ 343 ≈ 3,1. Den mindre cirkeln har diametern 284–288 mm, beroende på hur man lägger linjalen, och omkretsen 18 × 50 = 900: 900 ÷ 286 ≈ 3,1.
+Svängen är 360 ÷ 36 = 10. Diametern är större än 30 cm, en linjal räcker inte.
+
+Den stora cirkeln: diametern 343 mm, cirkelns omkrets 1080 mm. 3 × 343 = 1029, 4 × 343 = 1372. Omkretsen 1080 är lite mer än tre diametrar.
+
+Den mindre cirkeln: diametern 284 mm, cirkelns omkrets 18 × 50 = 900 mm. 3 × 284 = 852, 4 × 284 = 1136. Omkretsen 900 är också lite mer än tre diametrar.
+
+Mer exakt: 1080 ÷ 343 ≈ 3,1 och 900 ÷ 284 ≈ 3,2.
 
 ### Hitta felet
 
-För den stora cirkeln lade gruppen Funktion × 36 i övre raden och Framåt 30, Höger 20 i nedre. Vad blev det? (36 × 20 = 720: roboten gick två gånger runt en mindre cirkel, 170 × 173 mm.)
+Vi ville ha en stor cirkel, men roboten körde två varv runt en liten. Vilket tal är fel? (20 vid Höger, det ska vara 10. 36 × 20 = 720, det är två varv. Det blev en cirkel med 18 sidor, 170 × 173 mm.)
+
+Kortskrift: `FN ×36 [F30 R20]`.
 
 Kontrollpanel: övre raden Funktion × 36. Nedre raden: Framåt 30, Höger 20.
 
@@ -104,7 +112,9 @@ Kontrollpanel: övre raden Funktion × 36. Nedre raden: Framåt 30, Höger 20.
 
 ### För dem som blir klara snabbt
 
-En cirkel av 72 steg: Funktion × 72 i övre raden, Framåt 15, Höger 5 i nedre. Är den större än den stora cirkeln, mindre eller lika stor? Kontrollera i simulatorn eller på baksidan av arket. (Lika stor: 72 × 15 = 1080, diametern 344 mm. Stegen är mindre, därför blir cirkeln jämnare.)
+En cirkel av 72 steg: i övre raden Funktion × 72, i nedre Framåt 15, Höger 5. Är den större än den stora cirkeln, mindre eller lika stor? Kontrollera i simulatorn eller på baksidan av bladet, med samma start. (Lika stor: 72 × 15 = 1080, samma diameter, cirka 343 mm. Stegen är mindre, därför blir cirkeln jämnare.)
+
+Kortskrift: `FN ×72 [F15 R5]`.
 
 Kontrollpanel: övre raden Funktion × 72. Nedre raden: Framåt 15, Höger 5.
 
@@ -119,42 +129,45 @@ Kontrollpanel: övre raden Funktion × 72. Nedre raden: Framåt 15, Höger 5.
   </Frame>
 </Columns>
 
-## Aktivitet 3.2. Bågar och regnbåge
+## Aktivitet 3.2. Båge och ett löv av bågar
 
-**Vi ritar.** En regnbåge av tre bågar med gemensam mittpunkt på ett A2-ark.
+**Vi ritar.** En halvcirkel på ett A2-blad och ett löv av två bågar med 2 tryck på ▶.
 
 ### Mål
 
-**Barnet kan.** Får en båge med rätt del av cirkeln genom antalet upprepningar.
+**Barnet kan.** Får en båge som är rätt del av cirkeln genom antalet upprepningar och upprepar hela programmet med ett tryck på ▶.
 
 **Nytt.**
 - En båge är en del av cirkelns upprepningar: hälften av upprepningarna ger en halvcirkel.
+- För att halvcirkeln ska ligga rakt svänger roboten först halva svängen för ett steg: Höger 5, eftersom svängen i cirkeln är 10.
+- ▶ en gång till är en upprepning som Operatören gör: roboten ritar samma program från platsen där den står.
+- Mellan trycken på samma program stänger man inte av kontrollpanelen och rör inte roboten.
 
 ### Material
 
-Ett A2-ark per grupp, linjal, färgpennor.
+Ett A2-blad och ett A4-blad per grupp, linjal. Ett A4-blad till för dem som blir klara snabbt.
 
 Brickor:
-- Funktion, upprepning × 18;
+- Funktion, upprepningar × 9, × 18;
 - Framåt, Höger (två);
-- tal 5, 10, 20, 30, 40;
-- för dem som blir klara snabbt: talet 15.
+- tal: 5, 10, 20, 30, 90;
+- till dem som blir klara snabbt: talen 40, 135.
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. Visa en färdig regnbåge: ”I dag ritar vi en regnbåge av tre bågar”.
-2. Kropp, 3 min. Gå en halvcirkel med små steg. Åt vilket håll tittar ni i slutet?
-3. Förutse, 7 min. En hel cirkel är 36 upprepningar. Hur många upprepningar behövs för en halv? För en fjärdedel? Hur många grader svänger roboten? Gissning: hur bred blir den mellersta bågen? Ledtråd: den stora cirkelns diameter från 3.1.
-4. Roboten, 20 min. Den mellersta bågen, sedan den lilla och den stora. Före varje båge sätter Mätaren ett kors enligt markeringarna.
-5. Visa, 7 min. I skrivboken: ”En halvcirkel är hälften av upprepningarna och en sväng på 180°”. Färglägg regnbågen, den går till utställningen.
+1. Start, 5 min. Visa en bild av en halvcirkel: ”I dag ritar vi en halv cirkel och sedan ett löv av bågar”.
+2. Kropp, 3 min. Gå en halv cirkel med små steg. Åt vilket håll tittar ni i slutet? (Åt motsatt håll.)
+3. Förutse, 7 min. Den stora cirkeln från 3.1 är 36 upprepningar med svängen 10. Hur många upprepningar behövs för en halv sådan cirkel? För en fjärdedel? Gissning: hur bred blir halvcirkeln? Rita den i skrivboken med blyertspenna.
+4. Roboten, 20 min. Mätaren mäter upp A2-bladet och sätter korset så som det står i avsnittet ”Program”. Roboten ritar en halvcirkel. Sedan går gruppen igenom ”Hitta felet”: varför står Höger 5 i början. Därefter lövet på A4. Med ett tryck på ▶ ritar roboten en fjärdedels cirkel och svänger Höger 90. Hur mycket svänger den på ett tryck? Gissning: efter hur många tryck sluts lövet? Gruppen trycker på ▶ i tur och ordning tills lövet sluts. Tryck när roboten är klar och kontrollpanelen har spelat melodin.
+5. Visa, 7 min. I skrivboken: ”En halv cirkel är hälften så många upprepningar som cirkeln. ▶ en gång till upprepar programmet från den plats där roboten står”. Halvcirklarna och löven till utställningen.
 
 ### Program
 
-Markeringar: A2-arket med långsidan mot dig, en blyertslinje 8 cm från nederkanten, på den ett märke för mittpunkten mitt på arket. Korsen för alla bågar står på den här linjen till vänster om mittpunkten. Mellan två bågar bredvid varandra är det 57 mm.
+Stäng av och slå på kontrollpanelen före lövet, som före varje nytt program. Länken kör programmet en gång. Gör de följande trycken med knappen ▶ i simulatorn. Bilden av fältet visar alla tryck.
 
-#### Mellersta bågen
+#### Halvcirkel
 
-Start: korset 172 mm till vänster om mittpunkten, roboten tittar uppåt.
+Markeringar: A2-bladet med långsidan mot dig, en blyertslinje 8 cm från nederkanten. Start: ett kors på den linjen 12,5 cm från vänsterkanten, roboten tittar uppåt.
 
 Kortskrift: `R5 FN ×18 [F30 R10]`.
 
@@ -171,47 +184,38 @@ Kontrollpanel: övre raden Höger 5, Funktion × 18. Nedre raden: Framåt 30, H�
   </Frame>
 </Columns>
 
-#### Lilla bågen
+#### Löv
 
-Övre raden som för den mellersta bågen. Start: korset 115 mm till vänster om mittpunkten, roboten tittar uppåt.
+Start: A4-bladet med kortsidan mot dig, 5 cm från vänsterkanten och 8 cm från nederkanten, roboten tittar uppåt. ▶ två gånger.
 
-Kontrollpanel: övre raden Höger 5, Funktion × 18. Nedre raden: Framåt 20, Höger 10.
+Kortskrift: `FN ×9 R90 [F20 R10]`.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+Kontrollpanel: övre raden Funktion × 9, Höger 90. Nedre raden: Framåt 20, Höger 10.
 
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Stora bågen
-
-Övre raden som för den mellersta bågen. Start: korset 230 mm till vänster om mittpunkten, roboten tittar uppåt.
-
-Kontrollpanel: övre raden Höger 5, Funktion × 18. Nedre raden: Framåt 40, Höger 10.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-leaf-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-leaf-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Svar
 
-En halvcirkel är 18 upprepningar, svängen är 18 × 10 = 180. En fjärdedel är 9 upprepningar, 90. Bågarna är 229, 344 och 459 mm breda och 115, 172 och 229 mm höga. Den stora bågen skulle inte få plats på A3 (420 mm), därför ritas regnbågen på A2. Höger 5 i början lägger bågens båda ändar på samma linje. Efter bågen tittar roboten nästan nedåt.
+En halv cirkel är 18 upprepningar, svängen 18 × 10 = 180. En fjärdedel är 9 upprepningar, svängen 90.
+
+Halvcirkeln är cirka 343 mm bred, som den stora cirkelns diameter, och 172 mm hög. Höger 5 är halva svängen 10. Den första sidan lutar lika mycket åt höger som den sista åt vänster, därför ligger båda ändarna på samma linje. Sammanlagt svängde roboten 5 + 180 = 185 och tittar i slutet nästan nedåt.
+
+Lövet: på ett tryck svänger roboten 90 + 90 = 180, på två 360. Lövet slöts vid det andra trycket, 104 × 124 mm.
 
 ### Hitta felet
 
-Den mellersta bågen byggdes utan Höger 5: Funktion × 18 i övre raden, Framåt 30, Höger 10 i nedre. Vad blev det? (Bågens högra ände hamnade 30 mm högre än den vänstra, bågen blev sned.)
+Halvcirkeln hamnade snett: den högra änden är 30 mm högre än den vänstra. Vilken dubbelcell saknas i övre raden? (Den första: Höger 5.)
+
+Kortskrift: `FN ×18 [F30 R10]`.
 
 Kontrollpanel: övre raden Funktion × 18. Nedre raden: Framåt 30, Höger 10.
 
@@ -228,114 +232,57 @@ Kontrollpanel: övre raden Funktion × 18. Nedre raden: Framåt 30, Höger 10.
 
 ### För dem som blir klara snabbt
 
-En fjärde båge inne i regnbågen med sidan 15. Var ska korset stå? Höger 5, Funktion × 18 i övre raden, Framåt 15, Höger 10 i nedre. (Bågen är 172 mm bred, korset står 86 mm till vänster om mittpunkten.)
+**Regnbåge.** När halvcirkelns linje har torkat bygger ni en regnbåge på samma A2-blad: en liten båge med sidan 20 innanför och en stor med sidan 40 utanför. Övre raden är densamma. Gissning: hur breda blir bågarna? Alla bågar har en gemensam mittpunkt mitt på bladet, korsen står på samma linje. Var ska korsen stå? (Bredden växer med sidan: sidorna 20, 30, 40 ger bågar på 229, 343 och 459 mm. Korset står halva bredden till vänster om mitten: för den lilla bågen 115 mm, för den stora 229 mm. Från vänsterkanten är det 18,2 cm och 6,8 cm.)
 
-Kontrollpanel: övre raden Höger 5, Funktion × 18. Nedre raden: Framåt 15, Höger 10.
+#### Lilla bågen
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+Kortskrift: `R5 FN ×18 [F20 R10]`.
 
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
-  </Frame>
-</Columns>
+Kontrollpanel: övre raden Höger 5, Funktion × 18. Nedre raden: Framåt 20, Höger 10.
 
-## Aktivitet 3.3. Löv och vindsnurra av bågar
-
-**Vi ritar.** Ett löv med 2 tryck på ▶ och en vindsnurra av 8 bågar med 8 tryck.
-
-### Mål
-
-**Barnet kan.** Använder ett nytt tryck på ▶ som en upprepning av hela programmet.
-
-**Nytt.**
-- ▶ en gång till är en upprepning som Operatören gör: roboten ritar samma program från platsen där den står.
-- Mellan trycken på samma program stänger man inte av kontrollpanelen och rör inte roboten.
-
-### Material
-
-Ett A3-ark per grupp, ett till för dem som blir klara snabbt.
-
-Brickor:
-- Funktion, upprepning × 9;
-- Framåt, Höger (två);
-- tal 10, 20, 90, 135;
-- för dem som blir klara snabbt: talet 180.
-
-### Så går aktiviteten till
-
-1. Start, 5 min. Visa en färdig vindsnurra: ”I dag en ritning med åtta tryck”.
-2. Kropp, 3 min. Gå en båge på ett kvarts varv, vänd dig vid spetsen, gå bågen tillbaka.
-3. Förutse, 7 min. Ett tryck: en båge på 90° och en sväng på 90. Hur mycket har roboten svängt efter ett tryck? Efter två? Rita lövet med blyertspenna. Gissning: efter hur många tryck sluts vindsnurran, som har Höger 135 i slutet?
-4. Roboten, 20 min. Lövet: ▶ två gånger. Sedan vindsnurran: ▶ åtta gånger. Gruppen trycker på ▶ i tur och ordning, i en grupp med fyra trycker var och en två gånger. Tryck när roboten är klar och kontrollpanelen har spelat en melodi. Om grupperna inte hinner ritar bara de som blir klara snabbt vindsnurran, de andra ritar lövet.
-5. Visa, 7 min. I skrivboken: ”▶ en gång till är en upprepning som jag gör själv”. Vindsnurrorna går till utställningen.
-
-### Program
-
-Båda ritningarna på samma A3-ark med långsidan mot dig. Före vindsnurran stänger du av och slår på kontrollpanelen, som före varje nytt program. I simulatorn trycker du på ▶ lika många gånger.
-
-#### Löv
-
-Start: 6 cm från vänsterkanten och 5 cm från nederkanten, roboten tittar uppåt. ▶ två gånger.
-
-Kortskrift: `FN ×9 R90 [F20 R10]`.
-
-Kontrollpanel: övre raden Funktion × 9, Höger 90. Nedre raden: Framåt 20, Höger 10.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
   </Frame>
 </Columns>
+
+#### Stora bågen
+
+Kortskrift: `R5 FN ×18 [F40 R10]`.
+
+Kontrollpanel: övre raden Höger 5, Funktion × 18. Nedre raden: Framåt 40, Höger 10.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+**Vindsnurra.** Ett nytt A4-blad med kortsidan mot dig, start 8 cm från vänsterkanten och 5 cm från nederkanten, roboten tittar uppåt. Nedre raden som för lövet, sist i övre raden Höger 135 i stället för Höger 90. Stäng av och slå på kontrollpanelen före vindsnurran. Gissning: efter hur många tryck på ▶ sluts vindsnurran? (Efter åtta. På ett tryck svänger roboten 90 + 135 = 225. 8 × 225 = 1800, det är fem varv. Vindsnurran är 168 × 168 mm.) Till den vuxna: gissningen kontrolleras genom att räkna. Lägg till 225 tills summan blir 360, 720, 1080, 1440 eller 1800, alltså ett helt antal varv.
 
 #### Vindsnurra
-
-Nedre raden som för lövet. Start: 26 cm från vänsterkanten och 5 cm från nederkanten, roboten tittar uppåt. ▶ åtta gånger.
 
 Kortskrift: `FN ×9 R135 [F20 R10]`.
 
 Kontrollpanel: övre raden Funktion × 9, Höger 135. Nedre raden: Framåt 20, Höger 10.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=274-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-spin-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Svar
-
-Efter ett tryck har roboten svängt 90 + 90 = 180, efter två 360: lövet slöts, 104 × 124 mm. I vindsnurran svänger roboten 90 + 135 = 225 per tryck. 8 × 225 = 1800, det är fem varv: vindsnurran slöts vid det åttonde trycket, 168 × 168 mm.
-
-### Hitta felet
-
-Vindsnurran kördes åtta gånger, men i slutet av övre raden låg Höger 90 kvar. (Det är lövets program: alla åtta tryck ritar samma löv ovanpå det första.)
-
-### För dem som blir klara snabbt
-
-Vilken sväng ska ligga i slutet i stället för 135 för att figuren ska slutas efter 4 tryck? Ledtråd: 4 × (90 + sväng) är delbart med 360. Start mitt på ett nytt A3-ark, 3 cm från nederkanten. (Höger 180: 4 × 270 = 1080, tre varv. Det blir en stjärna av fyra bågar, 229 × 229 mm, den går 229 mm upp över korset. Funktion × 9, Höger 180 i övre raden, Framåt 20, Höger 10 i nedre. Med Höger 90 går det också jämnt ut, men det är lövet, och det slöts redan vid det andra trycket. Höger 360 ger en cirkel 229 × 229 mm, den går nedåt och åt höger från korset och får inte plats från den här starten: titta i simulatorn.)
-
-Kontrollpanel: övre raden Funktion × 9, Höger 180. Nedre raden: Framåt 20, Höger 10.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-spin-field.svg" alt="" />
   </Frame>
 </Columns>

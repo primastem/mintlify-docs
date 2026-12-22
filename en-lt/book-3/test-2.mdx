@@ -26,22 +26,22 @@ Programa: `F50 F+20 F*2 L F F+10`. Užpildyk lentelę: kiek įsimena Pirmyn po k
 
 ### 2 uždavinys. Padvigubinti ar pridėti
 
-Du skaičiai prasideda nuo 10. Pirmąjį po kiekvieno žingsnio padauginame iš 2: „\*2“. Antrąjį po kiekvieno žingsnio padidiname 50: „+50“. Kuriame žingsnyje „\*2“ aplenks „+50“?
+Dvi linijos prasideda nuo 10 mm. Pirmą kiekviename žingsnyje dvigubina: „\*2“. Prie antros kiekviename žingsnyje prideda 50 mm: „+50“. Po pirmo žingsnio pirma linija 20 mm, antra 60 mm. Kuriame žingsnyje „\*2“ aplenks „+50“?
 
 ![Atsakymo eilutės](../../images/book-2/tests/lines-2.svg)
 
 ### 3 uždavinys. Dvigubai mažesnė
 
-Raidė V iš 5.1: `L30 F100 L120 F100`. Padaryk ją dvigubai mažesnę. Kuriuos skaičius reikia pakeisti? Parašyk naują programą.
+Varnelė: `L45 F100 L90 F100`. Startas viršutiniame kairiajame gale, robotas žiūri žemyn. Padaryk varnelę dvigubai mažesnę. Kuriuos skaičius pakeisti? Parašyk naują programą.
 
-Pultas: viršutinė eilė Kairėn 30, Pirmyn 100, Kairėn 120, Pirmyn 100.
+Pultas: viršutinė eilė Kairėn 45, Pirmyn 100, Kairėn 90, Pirmyn 100.
 
 <Columns cols={2}>
   <Frame caption="Programa pulte">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Ką nupieš robotas">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Pultas: viršutinė eilė Kairėn 30, Pirmyn 100, Kairėn 120, Pirmyn 100.
 
 ### 4 uždavinys. Išversk į Logo
 
-Išversk programą `FN ×5 [F100 R72]` į Logo.
+Išversk programą `FN ×6 [F50 L60]` į Logo. Galima žiūrėti į lentelę „Pultas, užrašas, Logo, Python“.
+
+![Atsakymo eilutės](../../images/book-2/tests/lines-2.svg)
+
+### 5 uždavinys. Kas būna dažniau
+
+Robotas padarė 6 atsitiktinius žingsnius. Pirma grupė paleido jį 20 kartų ir užrašė, kur jis baigė.
+
+| Langelių nuo starto | 0 | 2 | 4 | 6 | už žemėlapio |
+|---|---|---|---|---|---|
+| Paleidimų | 2 | 10 | 4 | 0 | 4 |
+
+Antra grupė paleido robotą vieną kartą. Jis baigė 4 langeliai nuo starto. Grupė sako: „Dažniausiai būna 4“. Ar ji teisi? Kodėl?
 
 ![Atsakymo eilutės](../../images/book-2/tests/lines-2.svg)

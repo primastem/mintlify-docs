@@ -1,6 +1,6 @@
 ---
 title: "Kapitel 2. Polygoner och stjärnor"
-description: "Bok 3. Aktiviteterna 2.1–2.4."
+description: "Bok 3. Aktiviteterna 2.1–2.3."
 icon: "book"
 mode: "default"
 ---
@@ -16,19 +16,20 @@ För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-d
 **Barnet kan.** Skriver programmet för en regelbunden polygon med två dubbelceller i funktionen och räknar ut svängen som 360 ÷ n.
 
 **Nytt.**
-- Roboten går runt figuren och svänger exakt ett varv. Därför är sväng = 360 ÷ antal sidor.
-- Om 360 inte går jämnt upp med antal sidor sluts inte figuren.
+- I en regelbunden polygon är alla sidor och alla vinklar lika stora.
+- Roboten går runt figuren och svänger exakt ett varv. Alla svängar är lika stora, därför är sväng = 360 ÷ antal sidor.
+- Kontrollpanelen har inga bråktal. Går 360 inte att dela jämnt med antalet sidor finns ingen exakt sväng, och roboten sluter inte figuren.
 
 ### Material
 
-Ett A3-ark per figur, tabellen ”sidor, sida, sväng, upprepningar”.
+Ett A3-ark per figur, linjal, polygontabell. Simulatorn på tavlan.
 
 Brickor:
 - Funktion;
 - upprepningar × 3, × 4, × 5, × 6, × 8, × 9, × 12;
 - Framåt, Höger;
 - tal 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
-- för ”Hitta felet” och ”För dem som blir klara snabbt”: × 7, × 10, × 18, tal 20, 36.
+- till ”För dem som blir klara snabbt”: × 10, × 18, tal 20, 36.
 
 ### För utskrift
 
@@ -36,15 +37,109 @@ Brickor:
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. Visa en färdig triangel, kvadrat och tolvhörning: ”I dag ritar vi hela familjen”. Läraren ger varje grupp två figurer från tabellen så att ingen av de sju faller bort. Om det är färre än fyra grupper får någon grupp tre.
+1. Start, 5 min. Visa en färdig triangel, kvadrat och tolvhörning: ”I dag ritar vi hela familjen”. Den vuxna delar ut figurerna från tabellen så att ingen av de sju faller bort:
+    - sju grupper: en figur var. Fler grupper: två grupper ritar samma figur och jämför sedan;
+    - fyra till sex grupper: varje grupp tar två figurer. Två gruppers likadana figur jämförs sedan;
+    - tre grupper: en grupp får tre figurer;
+    - två grupper: tre var, och niohörningen visar den vuxna i simulatorn;
+    - en grupp: roboten ritar triangeln, sexhörningen och tolvhörningen, resten tittar man på i simulatorn.
 2. Kropp, 3 min. Gå runt en triangel på golvet, sedan en kvadrat. Hur många gånger svängde ni? Hur många grader sammanlagt?
-3. Förutse, 7 min. Sidan står redan i tabellen. Skriv in svängen och antal upprepningar för era figurer, rita figurerna med blyertspenna. Gissning: åt vilket håll tittar roboten i slutet?
-4. Roboten, 20 min. Varje grupp ritar sina två figurer. Mätaren kontrollerar om roboten kom tillbaka till korset.
-5. Visa, 7 min. Bladen på golvet i en rad, från 3 sidor till 12. I skrivboken: ”Sväng = 360 ÷ antal sidor”.
+3. Förutse, 7 min. Sidan står redan i tabellen. Skriv in svängen och antalet upprepningar för era figurer, rita figurerna med blyertspenna. Gissning: går linjen nedanför korset, och i så fall hur många centimeter?
+4. Roboten, 20 min. Varje grupp ritar sina figurer. Mätaren kontrollerar om roboten kom tillbaka till korset och mäter med linjal hur långt nedanför korset linjen gick.
+5. Visa, 7 min.
+    - Bladen på golvet i en rad, från 3 sidor till 12. Skriv in svängen för alla sju figurerna i tabellen.
+    - Vilken figur saknas mellan sexhörningen och åttahörningen? Sjuhörningen. Den vuxna visar den i simulatorn: roboten träffar inte korset, det blir en glipa på cirka 20 mm. 360 ÷ 7 går inte jämnt ut.
+    - Fråga till alla: sexhörningens omkrets, alltså längden på hela linjen, är 600 mm. Hur lång är sidan?
+    - I skrivboken: ”I en regelbunden polygon är alla sidor och alla vinklar lika stora. Dess sväng = 360 ÷ antal sidor”. Det är som för strålarna i 1.1.
 
 ### Program
 
 Alla figurer från samma start: A3-arket med långsidan mot dig, korset 10 cm från vänsterkanten och 10 cm från nederkanten, roboten tittar uppåt.
+
+#### Triangel
+
+Kortskrift: `FN ×3 [F150 R120]`.
+
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 150, Höger 120.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat
+
+Kortskrift: `FN ×4 [F100 R90]`.
+
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Höger 90.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Femhörning
+
+Kortskrift: `FN ×5 [F120 R72]`.
+
+Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 120, Höger 72.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sexhörning
+
+Kortskrift: `FN ×6 [F100 R60]`.
+
+Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Höger 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Åttahörning
+
+Kortskrift: `FN ×8 [F60 R45]`.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 60, Höger 45.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 #### Niohörning
 
@@ -63,82 +158,9 @@ Kontrollpanel: övre raden Funktion × 9. Nedre raden: Framåt 50, Höger 40.
   </Frame>
 </Columns>
 
-#### Triangel
-
-Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 150, Höger 120.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Kvadrat
-
-Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Höger 90.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Femhörning
-
-Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 120, Höger 72.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Sexhörning
-
-Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Höger 60.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Åttahörning
-
-Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 60, Höger 45.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Tolvhörning
+
+Kortskrift: `FN ×12 [F50 R30]`.
 
 Kontrollpanel: övre raden Funktion × 12. Nedre raden: Framåt 50, Höger 30.
 
@@ -153,13 +175,9 @@ Kontrollpanel: övre raden Funktion × 12. Nedre raden: Framåt 50, Höger 30.
   </Frame>
 </Columns>
 
-### Svar
+#### Sjuhörning, bara i simulatorn
 
-Svängen: triangel 120, kvadrat 90, femhörning 72, sexhörning 60, åttahörning 45, niohörning 40, tolvhörning 30. Antal upprepningar är lika med antal sidor. I slutet står roboten på korset och tittar uppåt, som vid starten: den har svängt 360.
-
-### Hitta felet
-
-En sjuhörning byggdes så här: i övre raden Funktion × 7, i nedre Framåt 100, Höger 50. (Figuren slöts inte: 7 × 50 = 350, roboten svängde 10° för lite. Målet ligger 20 mm från korset. Det finns ingen hel sväng för en sjuhörning: 360 ÷ 7 = 51,4…)
+Kortskrift: `FN ×7 [F100 R50]`.
 
 Kontrollpanel: övre raden Funktion × 7. Nedre raden: Framåt 100, Höger 50.
 
@@ -174,11 +192,42 @@ Kontrollpanel: övre raden Funktion × 7. Nedre raden: Framåt 100, Höger 50.
   </Frame>
 </Columns>
 
+### Svar
+
+Kropp: i varje figur svängde ni ett varv, 360°: i triangeln tre gånger 120°, i kvadraten fyra gånger 90°.
+
+Svängen: triangel 120, kvadrat 90, femhörning 72, sexhörning 60, åttahörning 45, niohörning 40, tolvhörning 30. Antal upprepningar är lika med antal sidor. I slutet står roboten på korset och tittar uppåt, som vid starten: den har svängt 360.
+
+Nedanför korset: triangeln 0, kvadraten 0, femhörningen 3,7 cm, sexhörningen 5, åttahörningen 4,2, niohörningen 4,7, tolvhörningen 6,8.
+
+Sjuhörningen: 7 × 50 = 350, roboten svängde 10° för lite, målet ligger 20 mm från korset. Sidan i en sexhörning med omkretsen 600 mm: 600 ÷ 6 = 100, som i tabellen.
+
+### Hitta felet
+
+Sexhörningen slöts inte. Vilken bricka är fel? (Upprepningen × 5, det ska vara × 6. 5 × 60 = 300: roboten stannade i det nedre hörnet, en sida saknas.)
+
+Kortskrift: `FN ×5 [F100 R60]`.
+
+Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 100, Höger 60.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Det roboten ritar">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### För dem som blir klara snabbt
 
-En polygon med 10 eller 18 sidor. Bygg den först i simulatorn och kontrollera om den får plats på A3 från samma start.
+En polygon med 10 sidor på 60 mm eller med 18 sidor på 40 mm. Vilken sväng behövs? Bygg den först i simulatorn och kontrollera om figuren får plats på A3 från samma start.
 
 (10 sidor: i övre raden Funktion × 10, i nedre Framåt 60, Höger 36, 185 × 194 mm, den får plats.)
+
+Kortskrift: `FN ×10 [F60 R36]`.
 
 Kontrollpanel: övre raden Funktion × 10. Nedre raden: Framåt 60, Höger 36.
 
@@ -193,7 +242,9 @@ Kontrollpanel: övre raden Funktion × 10. Nedre raden: Framåt 60, Höger 36.
   </Frame>
 </Columns>
 
-(18 sidor: i övre raden Funktion × 18, i nedre Framåt 40, Höger 20, 227 × 230 mm. Den går 95 mm nedanför korset, till bladets kant är det 5 mm kvar: från den här starten får den inte plats. Flytta upp korset till 13 cm från nederkanten.)
+(18 sidor: i övre raden Funktion × 18, i nedre Framåt 40, Höger 20, 227 × 230 mm. Linjen går 95 mm nedanför korset, till bladets kant är det 5 mm kvar: den får precis plats. Säkrare är att flytta upp korset till 13 cm från nederkanten.)
+
+Kortskrift: `FN ×18 [F40 R20]`.
 
 Kontrollpanel: övre raden Funktion × 18. Nedre raden: Framåt 40, Höger 20.
 
@@ -214,22 +265,22 @@ Kontrollpanel: övre raden Funktion × 18. Nedre raden: Framåt 40, Höger 20.
 
 ### Mål
 
-**Barnet kan.** Skiljer på robotens sväng och figurens vinkel och vet att de tillsammans blir 180.
+**Barnet kan.** Skiljer på robotens sväng och figurens vinkel och vet att de tillsammans blir 180°.
 
 **Nytt.**
-- Robotens sväng och figurens vinkel blir tillsammans 180.
-- En figur hamnar tätt intill grannfiguren om du sätter starten i grannfigurens hörn.
+- Robotens sväng och figurens vinkel blir tillsammans 180°.
+- Tre bikaksceller möts i en punkt utan glipa: 3 × 120 = 360.
 
 ### Material
 
-Två A3-ark per grupp, gradskiva, linjal, två snören, tabellen ”sväng, figurens vinkel, summa”.
+Två A3-ark per grupp, gradskiva, linjal, två snören, målartejp eller krita till triangeln på golvet, polygontabellen från 2.1.
 
 Brickor:
 - Funktion;
 - upprepningar × 3, × 6;
 - Framåt, Höger;
 - tal 50, 60, 100;
-- för ”Hitta felet” och ”För dem som blir klara snabbt”: × 8, tal 45, 120.
+- till ”Hitta felet”: talet 120.
 
 ### För utskrift
 
@@ -238,16 +289,18 @@ Brickor:
 ### Så går aktiviteten till
 
 1. Start, 5 min. Visa en färdig bikaka: ”I dag ritar vi en bikaka. Först går vi igenom Toms program”.
-2. Kropp, 3 min. Ett barn går längs en sida av en triangel på golvet och svänger i hörnet. Ett annat barn lägger två snören på golvet längs den vinkelns sidor. Är svängen och figurens vinkel samma sak?
+2. Kropp, 3 min. Gör en triangel med lika långa sidor på golvet med tejp eller krita. Ett barn går längs en sida av triangeln och svänger i hörnet. Ett annat barn lägger två snören på golvet längs det hörnets sidor. Är svängen och figurens vinkel samma sak?
 3. Förutse, 7 min. Tom ville ha en triangel med vinklar på 60° och lade Höger 60. Vad ritar roboten? Rita med blyertspenna, gissning.
-4. Roboten, 20 min. Toms program. Mätaren mäter vinkeln på ritningen med gradskivan. Sedan bikakan på det andra arket: ett program, fem starter. Om tiden inte räcker ritar alla tre bikaksceller i en rad, den andra raden ritar de som blir klara snabbt.
-5. Visa, 7 min. Fyll i tabellen för triangeln, kvadraten, sexhörningen och åttahörningen från 2.1. I skrivboken: ”Robotens sväng och figurens vinkel blir tillsammans 180”. Bikakan till utställningen.
+4. Roboten, 20 min. Toms program. Mätaren mäter vinkeln på teckningen med gradskivan. Sedan bikakan på det andra bladet: ett program, fem starter. Om tiden inte räcker ritar alla tre bikaksceller: två i en rad och en under dem. Två celler till ritar de som blir klara snabbt.
+5. Visa, 7 min. Fyll i tabellen för triangeln, kvadraten, sexhörningen och åttahörningen från 2.1. Leta upp punkten på bikakan där tre celler möts. Hur många grader är det runt den? I skrivboken: ”Robotens sväng och figurens vinkel blir tillsammans 180”. Bikakan till utställningen.
 
 ### Program
 
 #### Toms program
 
-Kortskrift: `FN ×3 [F100 R60]`. Start: A3-arket med långsidan mot dig, 10 cm från vänsterkanten och 10 cm från nederkanten, roboten tittar uppåt.
+Start: A3-arket med långsidan mot dig, 10 cm från vänsterkanten och 10 cm från nederkanten, roboten tittar uppåt.
+
+Kortskrift: `FN ×3 [F100 R60]`.
 
 Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Höger 60.
 
@@ -264,7 +317,9 @@ Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Höger 60.
 
 #### Bikakscell
 
-Kortskrift: `FN ×6 [F50 R60]`. Roboten ritar cellen till höger om korset och kommer tillbaka till korset. Cellen har två lodräta väggar, en vänster och en höger. Första starten: A3-arket med långsidan mot dig, 8 cm från vänsterkanten och 13 cm från nederkanten, roboten tittar uppåt.
+Roboten ritar cellen till höger om korset och kommer tillbaka till korset. Cellen har två lodräta väggar, en vänster och en höger. Första starten: A3-arket med långsidan mot dig, 8 cm från vänsterkanten och 13 cm från nederkanten, roboten tittar uppåt.
+
+Kortskrift: `FN ×6 [F50 R60]`.
 
 Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 50, Höger 60.
 
@@ -283,15 +338,25 @@ Starter för cellerna, roboten tittar alltid uppåt:
 - första raden, tre celler: nästa kors i nedre änden av den förra cellens högra vägg;
 - andra raden, två celler: korset 50 mm rakt under det nedre hörnet på den första och den andra cellen.
 
+Med tre celler står den andra till höger om den första. Den tredje cellens kors ligger 50 mm rakt under den första cellens nedre hörn.
+
 Ställ inte roboten på en färsk linje: medan den torkar mäter Mätaren cellens vinkel. Korset sätts ut på ögonmått, en glipa eller en överlappning på 1–2 mm mellan cellerna gör inget.
 
 ### Svar
 
-Tom fick en halv sexhörning: tre sidor med vinklar på 120° mellan dem. Roboten svängde 60, figurens vinkel är 180 − 60 = 120. En triangel med vinklar på 60 behöver svängen 120. Tabellen: triangel 120 och 60, kvadrat 90 och 90, sexhörning 60 och 120, åttahörning 45 och 135. I varje hörn i bikakan möts tre vinklar på 120°: 3 × 120 = 360, därför ligger cellerna utan glipor.
+Kropp: nej. Barnet svängde 120° i hörnet, men vinkeln mellan snörena är 60°.
+
+Tom fick en halv sexhörning: tre sidor med vinklar på 120° mellan dem. Roboten svängde 60, figurens vinkel är 180 − 60 = 120. En triangel med vinklar på 60 behöver svängen 120.
+
+Tabellen: triangel 120 och 60, kvadrat 90 och 90, sexhörning 60 och 120, åttahörning 45 och 135.
+
+Där tre celler möttes möts tre vinklar på 120°: 3 × 120 = 360, ingen glipa. På teckningen med fem celler finns tre sådana punkter, på teckningen med tre celler en.
 
 ### Hitta felet
 
-För en cell med vinklar på 120° lade någon svängen 120: i övre raden Funktion × 6, i nedre Framåt 50, Höger 120. (Det blev en liten triangel, roboten ritade den två gånger. Svängen ska vara 180 − 120 = 60.)
+Vi ville ha en bikakscell med vinklar på 120°, men det blev en liten triangel. Vilket tal är fel? (120 vid Höger: det är cellens vinkel, inte svängen. Svängen är 180 − 120 = 60. Roboten ritade triangeln två gånger.)
+
+Kortskrift: `FN ×6 [F50 R120]`.
 
 Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 50, Höger 120.
 
@@ -308,20 +373,7 @@ Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 50, Höger 120.
 
 ### För dem som blir klara snabbt
 
-Figurens vinkel är 135°. Vilken sväng behövs och vilken figur blir det? Kontrollera med roboten. (Sväng 45, åttahörning. I övre raden Funktion × 8, i nedre Framåt 60, Höger 45.)
-
-Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 60, Höger 45.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
-  </Frame>
-</Columns>
+Utan robot. Kan kvadrater läggas utan glipor? Trianglar? Femhörningar? Lägg ihop vinklarna runt en punkt. (Kvadrater: 4 × 90 = 360, ja. Trianglar: 6 × 60 = 360, ja. Femhörningar: vinkeln är 180 − 72 = 108. 3 × 108 = 324, 4 × 108 = 432, nej.)
 
 ## Aktivitet 2.3. Stjärnor
 
@@ -332,12 +384,12 @@ Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 60, Höger 45.
 **Barnet kan.** Hittar stjärnans sväng med hjälp av antal varv.
 
 **Nytt.**
-- En stjärna är en figur där roboten svänger flera hela varv.
+- När roboten ritar en stjärna gör den flera hela varv.
 - Stjärnans sväng = 360 × varv ÷ uddar.
 
 ### Material
 
-Två A3-ark per grupp, gradskiva, sax.
+Två A3-ark per grupp, gradskiva, sax, fem små papper till golvet. Simulatorn på tavlan.
 
 Brickor:
 - Funktion;
@@ -348,15 +400,20 @@ Brickor:
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. Visa en stjärna med 5 uddar på ett blad och en med 8 uddar i simulatorn: ”I dag ritar vi stjärnor”.
-2. Kropp, 3 min. Rita en femuddig stjärna i luften med fingret utan att lyfta handen. Hur många gånger vände ni er runt?
-3. Förutse, 7 min. Roboten svängde 2 varv på 5 hörn. Hur stor är svängen i varje hörn? Gissning: vad ritar roboten om kontrollpanelens övre rad har Funktion × 8 och den nedre Framåt 150, Höger 135?
-4. Roboten, 20 min. Kontrollera gissningen om stjärnan med 8 uddar i simulatorn: barnen såg den redan i 0.3, och en klass som har gått igenom Bok 2 har ritat den. Med roboten ritar ni stjärnan med 5 uddar. Medan roboten kör räknar Kontrollanten varven. Roboten startar med nosen åt höger. Varje gång nosen passerar den riktningen i en sväng har ett varv gått. Det sista varvet slutar vid målet. Egen uppgift: en stjärna med 10 uddar på 3 varv eller med 12 uddar på 5 varv. Gruppen räknar ut svängen själv.
-5. Visa, 7 min. Mät vinkeln i uddens spets på den femuddiga stjärnan med gradskivan. I skrivboken: ”Stjärnans sväng = 360 × varv ÷ uddar”. Klipp ut stjärnorna här eller hemma.
+1. Start, 5 min. Visa en stjärna med 5 uddar på ett blad: ”I dag ritar vi stjärnor”.
+2. Kropp, 3 min. Lägg fem små papper i en ring på golvet.
+    - Ett barn ställer sig vid det första papperet, vänt mot det tredje, och går stjärnan: från papper till papper, vartannat. I hörnen svänger barnet långsamt. Vid det första papperet vänder det sig mot det tredje igen.
+    - Klassen räknar hur många gånger barnet åter har tittat åt samma håll som vid start. (Två gånger, andra gången vid målet.)
+3. Förutse, 7 min. Roboten svängde 2 varv på 5 hörn. Hur stor är svängen i varje hörn? Gissning: roboten gör 8 hörn på 135. Hur många varv är det?
+4. Roboten, 20 min.
+    - Stjärna med 5 uddar. Medan roboten kör lägger Mätaren till 144 efter varje hörn och skriver summan. Hur många hela varv på 360 finns i den sista summan?
+    - Kontrollera gissningen på samma sätt: kör stjärnan med 8 uddar i simulatorn och lägg ihop 135 i taget.
+    - Egen uppgift: en stjärna med 10 uddar på 3 varv eller med 12 uddar på 5 varv. Gruppen räknar ut svängen själv.
+5. Visa, 7 min. Mät vinkeln i uddens spets på den femuddiga stjärnan med gradskivan. I skrivboken: ”Stjärnans sväng = 360 × varv ÷ uddar”. Klipp ut stjärnorna här eller hemma. Vi klipper längs ytterkanten, linjerna inuti får vara kvar.
 
 ### Program
 
-Varje stjärna på ett eget A3-ark med långsidan mot dig. Start: 8 cm från vänsterkanten och 10 cm från överkanten, roboten tittar åt höger.
+Varje stjärna på ett eget A3-ark med långsidan mot dig. Start: 8 cm från vänsterkanten och 10 cm från överkanten, roboten tittar åt höger. Stjärnorna med 5 och 12 uddar får också plats på ett stående A4-blad: korset 3 cm från vänsterkanten och 10 cm från överkanten.
 
 #### 5 uddar
 
@@ -428,11 +485,17 @@ Kontrollpanel: övre raden Funktion × 12. Nedre raden: Framåt 100, Höger 150.
 
 ### Svar
 
-5 uddar: 720 ÷ 5 = 144, två varv, stjärnan är 150 × 143 mm. 8 uddar: 8 × 135 = 1080, tre varv, 150 × 150 mm. 10 uddar: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 uddar: 360 × 5 ÷ 12 = 150, 100 × 100 mm. Vinkeln i uddens spets på den femuddiga stjärnan är 180 − 144 = 36°.
+5 uddar: summorna 144, 288, 432, 576, 720. Den sista summan 720 = 2 × 360, det är två varv. Svängen är 720 ÷ 5 = 144. Stjärnan är 150 × 143 mm.
+
+8 uddar: 8 × 135 = 1080, tre varv, 150 × 150 mm. 10 uddar: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 uddar: 360 × 5 ÷ 12 = 150, 100 × 100 mm.
+
+Vinkeln i uddens spets på den femuddiga stjärnan är 180 − 144 = 36°.
 
 ### Hitta felet
 
-För den femuddiga stjärnan lade någon i övre raden Funktion × 5, i nedre Framåt 150, Höger 72. (Det blev en femhörning: 5 × 72 = 360, ett varv, men stjärnan behöver två. Den är 243 × 231 mm och går från den här starten utanför bladets nederkant, därför tittar vi i simulatorn.)
+Vi ville ha en femuddig stjärna, men det blev en femhörning. Vilket tal är fel? (72 vid Höger, det ska vara 144. 5 × 72 = 360, det är ett varv, men stjärnan behöver två.) Femhörningen är 243 × 231 mm och går från den här starten utanför bladets nederkant, därför tittar vi i simulatorn.
+
+Kortskrift: `FN ×5 [F150 R72]`.
 
 Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 150, Höger 72.
 
@@ -449,156 +512,19 @@ Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 150, Höger 72.
 
 ### För dem som blir klara snabbt
 
-Räkna ut vinkeln i uddens spets för stjärnorna med 8, 10 och 12 uddar, mät den på din egen stjärna med gradskivan. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+En stjärna med 10 uddar på 2 varv. Vilken sväng, och vad blir det? Kontrollera i simulatorn. (360 × 2 ÷ 10 = 72. Det blir en femhörning, och roboten ritar den två gånger. 10 uddar på 2 varv är 5 uddar på 1 varv, två gånger i rad. Så kom också triangeln i ”Hitta felet” i 2.2 till.)
 
-## Aktivitet 2.4. En mobil med samma omkrets
+Kortskrift: `FN ×10 [F150 R72]`.
 
-**Vi ritar.** Fem figurer med omkretsen 600 mm. Två grupper ritar dem tillsammans, klipper ut dem och sätter ihop en mobil.
+Kontrollpanel: övre raden Funktion × 10. Nedre raden: Framåt 150, Höger 72.
 
-### Mål
-
-**Barnet kan.** Hittar sidan i en regelbunden polygon utifrån omkretsen.
-
-**Nytt.**
-- Sida = omkrets ÷ antal sidor.
-- Med samma omkrets har figuren med fler sidor mer plats inuti.
-
-### Material
-
-Ett A3-ark per figur, tabellen för mobilen från bilagan, en tråd på 70 cm per grupp med två märken 600 mm från varandra, sax, tråd och en pinne till mobilen.
-
-Brickor:
-- Funktion;
-- upprepningar × 4, × 5, × 6, × 10, × 12;
-- Framåt, Höger;
-- tal 30, 36, 50, 60, 72, 90, 100, 120, 150;
-- för ”För dem som blir klara snabbt”: tal 144.
-
-### För utskrift
-
-- [Tabell för mobilen](/sv/book-3/table-mobile).
-
-### Så går aktiviteten till
-
-1. Start, 5 min. Visa tråden på 600 mm och en färdig mobil eller en bild av den: ”I dag har alla figurer samma väg runt, 600 mm”.
-2. Kropp, 3 min. Ett barn håller tråden så att de två märkena möts. De andra spänner ut den med fingrarna: först en kvadrat, sedan en sexhörning.
-3. Förutse, 7 min. Hitta sidan i en kvadrat, femhörning, sexhörning, tiohörning och tolvhörning med omkretsen 600. Räkna ut svängen som i 2.1. Gissning: vilken figur har mest plats inuti?
-4. Roboten, 20 min. En mobil per två grupper. Den första gruppen ritar kvadrat 150, femhörning 120 och sexhörning 100, den andra tiohörning 60 och tolvhörning 50. Varje figur på ett eget ark. Kvadraten ritas på nytt: i 2.1 hade den sidan 100. De andra figurerna som gruppen redan ritade i 2.1 tar ni från det bladet: programmet och starten är desamma. Om antalet grupper är udda ritar en grupp den första gruppens tre figurer och sätter ihop en mobil av tre. Mätaren lägger tråden från märke till märke längs varje figurs linje: räcker den exakt?
-5. Visa, 7 min. De två gruppernas blad på golvet från kvadrat till tolvhörning, jämför med ögonen. I skrivboken: ”Sida = omkrets ÷ antal sidor”. Klipp ut figurerna och sätt ihop mobilen här eller hemma.
-
-### Program
-
-Start: A3-arket med långsidan mot dig, 10 cm från vänsterkanten och 10 cm från nederkanten, roboten tittar uppåt.
-
-#### Kvadrat
-
-Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 150, Höger 90.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Femhörning
-
-Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 120, Höger 72.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Sexhörning
-
-Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Höger 60.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Tiohörning
-
-Kontrollpanel: övre raden Funktion × 10. Nedre raden: Framåt 60, Höger 36.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Tolvhörning
-
-Kontrollpanel: övre raden Funktion × 12. Nedre raden: Framåt 50, Höger 30.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Svar
-
-Sidorna är 150, 120, 100, 60, 50. Tråden på 600 mm går exakt runt varje figur. Mest plats har tolvhörningen, minst kvadraten. En cirkel med samma längd skulle rymma ännu mer.
-
-### Hitta felet
-
-För sexhörningen tog någon femhörningens sida: i övre raden Funktion × 6, i nedre Framåt 120, Höger 60. (Figuren slöts, men vägen runt är 6 × 120 = 720 mm: tråden på 600 mm är 120 för kort.)
-
-Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 120, Höger 60.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### För dem som blir klara snabbt
-
-Den sjätte hängande delen: en femuddig stjärna där hela linjen är 600 mm. Vilken sida? Start som i 2.3. (600 ÷ 5 = 120. I övre raden Funktion × 5, i nedre Framåt 120, Höger 144. Stjärnan är 120 × 114 mm.)
-
-Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 120, Höger 144.
-
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-field.svg" alt="" />
   </Frame>
 </Columns>

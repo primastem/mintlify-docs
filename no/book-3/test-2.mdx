@@ -26,22 +26,22 @@ Program: `F50 F+20 F*2 L F F+10`. Fyll ut tabellen: hvor mye Fremover husker ett
 
 ### Oppgave 2. Doble eller legge til
 
-To tall begynner med 10. Det første tallet ganges med 2 etter hvert steg: «\*2». Det andre tallet økes med 50 etter hvert steg: «+50». På hvilket steg går «\*2» forbi «+50»?
+To linjer begynner med 10 mm. Den første dobles på hvert steg: «\*2». Til den andre legger vi 50 mm på hvert steg: «+50». Etter det første steget er den første linjen 20 mm, den andre 60 mm. På hvilket steg går «\*2» forbi «+50»?
 
 ![Linjer til svaret](../../images/book-2/tests/lines-2.svg)
 
 ### Oppgave 3. Halvparten så stor
 
-Bokstaven V fra 5.1: `L30 F100 L120 F100`. Gjør den halvparten så stor. Hvilke tall må endres? Skriv det nye programmet.
+Hake: `L45 F100 L90 F100`. Start i den øvre venstre enden, roboten ser nedover. Lag en hake som er halvparten så stor. Hvilke tall skal byttes? Skriv det nye programmet.
 
-Kontrollpanel: øverste rad Venstre 30, Fremover 100, Venstre 120, Fremover 100.
+Kontrollpanel: øverste rad Venstre 45, Fremover 100, Venstre 90, Fremover 100.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Kontrollpanel: øverste rad Venstre 30, Fremover 100, Venstre 120, Fremover 100.
 
 ### Oppgave 4. Oversett til Logo
 
-Oversett programmet `FN ×5 [F100 R72]` til Logo.
+Oversett programmet `FN ×6 [F50 L60]` til Logo. Du kan se i tabellen «Kontrollpanel, kortskrift, Logo, Python».
+
+![Linjer til svaret](../../images/book-2/tests/lines-2.svg)
+
+### Oppgave 5. Hva skjer oftest
+
+Roboten tok 6 tilfeldige steg. Den første gruppen kjørte den 20 ganger og skrev ned hvor den stoppet.
+
+| Ruter fra start | 0 | 2 | 4 | 6 | utenfor kartet |
+|---|---|---|---|---|---|
+| Kjøringer | 2 | 10 | 4 | 0 | 4 |
+
+Den andre gruppen kjørte roboten én gang. Den stoppet 4 ruter fra start. Gruppen sier: «Oftest blir det 4». Har gruppen rett? Hvorfor?
 
 ![Linjer til svaret](../../images/book-2/tests/lines-2.svg)

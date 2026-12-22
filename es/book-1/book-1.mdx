@@ -83,7 +83,7 @@ Las actividades sirven para distintos fines y contextos educativos. Todas las ac
 ### Para quién
 
 - Niños a partir de 4 años.
-- Grupos de preescolar y primaria (1º y 2º grado).
+- Últimos cursos de preescolar, 1º y 2º de primaria.
 
 ### Orden de las actividades
 
@@ -150,23 +150,23 @@ Tiene tres puntos de apoyo: dos ruedas y un soporte en la parte trasera. Con ell
 | Derecha | ![](../../images/book-1/right-tile.svg)    | El robot gira 90° a la derecha                                                               |
 | Atrás   | ![](../../images/book-1/back-tile.svg)     | El robot retrocede una casilla, es decir, un paso lógico por defecto                         |
 | Función | ![](../../images/book-1/function-tile.svg) | El robot ejecuta los comandos de la fila de la función                     |
-| Repetir N | ![](../../images/book-1/repeatN-tile.svg)  | El robot repite N veces el comando de la misma celda emparejada |
+| Repetir N | ![](../../images/book-1/repeatN-tile.svg)  | El robot repite N veces el comando de la misma pareja de celdas |
 
 ### Tablero
 
 En el tablero usted controla el robot: coloca las fichas de comando en las celdas libres (D).
 
-La fila superior (A) tiene 6 celdas dobles conectadas por una línea de ejecución (E) y es el programa principal. El programa empieza en la celda de la izquierda (D) y termina sobre el botón **▶ Inicio** (B). Este botón envía los comandos al robot e inicia el programa.
+La fila superior (A) tiene 6 parejas de celdas conectadas por una línea de ejecución (E) y es el programa principal. El programa empieza en la celda de la izquierda (D) y termina sobre el botón **▶ Inicio** (B). Este botón envía los comandos al robot e inicia el programa.
 
 ![](../../images/book-1/control-labels.svg)
 
-La fila inferior (C) tiene 5 celdas dobles y fija los movimientos de la ficha "Función" ("[ ]"). Cada celda doble tiene un LED (F). Se enciende al colocar una ficha y parpadea mientras el robot ejecuta ese comando.
+La fila inferior (C) tiene 5 parejas de celdas y fija los movimientos de la ficha "Función" ("[ ]"). Cada pareja tiene un LED (F). Se enciende al colocar una ficha y parpadea mientras el robot ejecuta ese comando.
 
 #### Colores de los LED
 
 Si la ficha está bien colocada en la celda, el LED se enciende en verde.
 Si junto a un comando de movimiento se coloca un comando de repetición en la celda emparejada, el LED se enciende en azul.
-Si las fichas están mal colocadas, por ejemplo dos comandos de movimiento en una celda emparejada, se enciende un LED rojo. El robot ignora ese comando.
+Si las fichas están mal colocadas, por ejemplo dos comandos de movimiento en una misma pareja de celdas, se enciende un LED rojo. El robot ignora ese comando.
 
 ### Batería y botón de encendido
 
@@ -193,7 +193,7 @@ El programa ("secuencia de movimientos") empieza a la izquierda del tablero. Sig
 
 Si hay una celda vacía antes de una ficha, el robot salta la celda vacía y ejecuta el comando de esa ficha.
 
-Si una ficha está mal colocada, el LED se enciende en rojo y el robot omite esa parte del programa. Pasa, por ejemplo, cuando "Repetir" está en una celda emparejada sin comando o cuando hay dos fichas de comando en la misma celda emparejada.
+Si una ficha está mal colocada, el LED se enciende en rojo y el robot omite esa parte del programa. Pasa, por ejemplo, cuando "Repetir" está en una pareja de celdas sin comando o cuando hay dos fichas de comando en la misma pareja.
 
 ![](../../images/book-1/control-with-tokens-board.svg)
 
@@ -207,7 +207,7 @@ Mientras el robot ejecuta el programa, los LED del tablero se apagan uno tras ot
 
 La ficha "Función" ("[ ]") sustituye a una secuencia de comandos.
 
-Con ella puede crear programas más largos y resolver tareas más difíciles. Para crear una función, coloque los movimientos en la fila inferior del tablero: son 5 celdas dobles. El robot ejecuta esa fila de izquierda a derecha cada vez que encuentra una ficha "Función" en el programa principal (arriba).
+Con ella puede crear programas más largos y resolver tareas más difíciles. Para crear una función, coloque los movimientos en la fila inferior del tablero: son 5 parejas de celdas. El robot ejecuta esa fila de izquierda a derecha cada vez que encuentra una ficha "Función" en el programa principal (arriba).
 
 ![](../../images/book-1/control-function-board.svg)
 
@@ -225,13 +225,13 @@ Resultado del movimiento:
 
 ### Qué mapas sirven
 
-En las primeras actividades los niños aprenden algoritmos, programación y números. Para ello el robot se mueve por un mapa con cuadrícula. Conviene usar un mapa con celdas de 15 cm: es lo que recorre el robot en un paso por defecto.
+En las primeras actividades los niños aprenden algoritmos, programación y números. Para ello el robot se mueve por un mapa con cuadrícula. Conviene usar un mapa con casillas de 15 cm: es lo que recorre el robot en un paso por defecto.
 
-También sirven los mapas de otros robots, si el tamaño de la celda es adecuado para este robot.
+También sirven los mapas de otros robots, si el tamaño de la casilla es adecuado para este robot.
 
-> Puede cambiar el paso por defecto de 15 cm al tamaño de la celda de su mapa, por ejemplo 10 cm o 12 cm. Para ello coloque la ficha especial "Paso predeterminado" con un número en milímetros: 100 para 10 cm, 120 para 12 cm.
+> Puede cambiar el paso por defecto de 15 cm al tamaño de la casilla de su mapa, por ejemplo 10 cm o 12 cm. Para ello coloque la ficha especial "Paso predeterminado" con un número en milímetros: 100 para 10 cm, 120 para 12 cm.
 
-Si no tiene un mapa, fabrique uno usted mismo: 6 × 6 casillas de 15 cm. Pegue cinta adhesiva fina de papel sobre una mesa o un suelo plano. También puede usar lona de banner gruesa y un marcador. El mapa terminado mide 90 × 90 cm. Una sola cartulina se queda pequeña, así que pegue varias.
+Si no tiene un mapa, fabrique uno usted mismo: 6 × 6 casillas de 15 cm. Pegue cinta adhesiva fina de papel sobre una mesa o un suelo plano. También puede usar lona de banner gruesa y un rotulador. El mapa terminado mide 90 × 90 cm. Una sola cartulina se queda pequeña, así que pegue varias.
 
 El mapa tipo ajedrez, o un mapa vacío con cuadrículas, sirve para practicar el desplazamiento de un punto a otro. Los colores no distraen.
 
@@ -255,7 +255,7 @@ El tablero y el robot tienen microcontroladores y baterías de Li-Ion. Se comuni
 
 La placa del robot controla todo su comportamiento. Controla dos motores de corriente continua de 5V y dos LED multicolores, reproduce sonidos, se comunica con el tablero, etc.
 
-La placa del tablero identifica las fichas en las celdas, reproduce sonidos y controla 11 LED multicolores, uno por cada celda doble.
+La placa del tablero identifica las fichas en las celdas, reproduce sonidos y controla 11 LED multicolores, uno por cada pareja de celdas.
 
 Cada ficha lleva un chip NFC adhesivo con el código del comando. El tablero lee ese código cuando se coloca la ficha en una celda.
 
@@ -409,7 +409,7 @@ Luego los niños trabajan con el tablero por turnos. Déles solo 3 fichas: **"Ad
 
 Cuando el robot termine el movimiento, los niños pueden presionar **▶ Inicio** otra vez y repetir su programa.
 
-Deje que los niños comprueben que las fichas se pueden colocar en cualquier celda de la fila superior. Lo único que no se puede es poner dos comandos en la misma celda doble. El robot los ejecuta por turnos, de izquierda a derecha.
+Deje que los niños comprueben que las fichas se pueden colocar en cualquier celda de la fila superior. Lo único que no se puede es poner dos comandos en la misma pareja de celdas. El robot los ejecuta por turnos, de izquierda a derecha.
 
 > Para detener el programa, presione de nuevo **▶ Inicio / Parada** mientras el robot se mueve.
 
@@ -440,7 +440,7 @@ Hacen falta un mapa con casillas de 15 cm, de al menos 6 × 6 casillas, el robot
 
 Siente a los niños a un mismo lado del mapa. Llame "arriba" al borde del mapa más alejado de ellos y "abajo" al más cercano.
 
-Marque en el mapa la salida y la meta. En trozos de papel o pegatinas, dibuje con un marcador un círculo para la salida y una bandera para la meta. También puede usar cubos o figuritas: colóquelos en una esquina de la casilla para que el robot no los toque. En cualquier otro mapa, marque la salida y la meta de la misma forma.
+Marque en el mapa la salida y la meta. En trozos de papel o pegatinas, dibuje con un rotulador un círculo para la salida y una bandera para la meta. También puede usar cubos o figuritas: colóquelos en una esquina de la casilla para que el robot no los toque. En cualquier otro mapa, marque la salida y la meta de la misma forma.
 
 - Salida: el círculo está en la cuarta fila desde arriba, en la tercera casilla desde la izquierda. La marca de salida se queda en su sitio durante toda la actividad.
 - Bandera: cada misión tiene su propia casilla, marcada en la tarjeta. Cambie la bandera de sitio cuando los niños cojan una tarjeta nueva.

@@ -9,7 +9,7 @@ Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify
 
 Ziel des Kapitels: ein Zifferblatt mit 12 Strahlen und ein Fächer mit 7 Strahlen.
 
-Wer Buch 2 durchgearbeitet hat, kennt 90, 180, 45 und 360 als Namen von Drehungen. Jetzt lernen wir, was diese Zahlen bedeuten.
+Wer Buch 2 durchgearbeitet hat, kennt die Drehungen beim Namen: ein Viertel 90, eine halbe Drehung 180, ein Achtel 45, eine volle Drehung 360. Jetzt lernen wir, was diese Zahlen bedeuten.
 
 ## Aktivität 1.1. Grad: der Zifferblatt-Igel
 
@@ -21,24 +21,24 @@ Wer Buch 2 durchgearbeitet hat, kennt 90, 180, 45 und 360 als Namen von Drehunge
 
 **Neu.**
 - 1° ist 1/360 einer vollen Drehung.
-- Drehung für n Strahlen = 360 ÷ n.
+- Drehung für n Strahlen rund um den ganzen Kreis = 360 ÷ n.
 
 ### Material
 
 Ein A3-Blatt pro Gruppe.
 
 Tokens:
-- Funktion, Wiederholungen × 5, × 6, × 8, × 10, × 12;
+- Funktion, Wiederholungen × 5, × 8, × 9, × 10, × 12;
 - Vorwärts, Rückwärts, Rechts;
-- Zahlen 30, 36, 40, 60, 72, 100 (zwei).
+- Zahlen 30, 36, 40, 45, 72, 100 (zwei).
 
 ### Ablauf
 
 1. Einstieg, 5 Min. Blätter auf den Tisch, das Startkreuz in der Mitte. Zeigen Sie ein fertiges Zifferblatt.
 2. Körper, 3 Min. Sich um ein Viertel drehen, um eine halbe Drehung, um eine volle Drehung. Wie viele „Stunden“ auf dem Zifferblatt sind das?
-3. Vorhersage, 7 Min. Eine volle Drehung hat 360°. Wie viel Grad hat eine Stunde? Ein Viertel? Tipp: Wie viele Strahlen zeichnet das Programm?
+3. Vorhersage, 7 Min. Eine volle Drehung hat 360°. Wie viel Grad hat eine Stunde? Und eine Vierteldrehung? Welcher Teil einer Drehung sind 30°? Tipp: Der erste Strahl zeigt nach oben, auf die 12. Auf welche Stunde zeigt der fünfte Strahl?
 4. Roboter, 20 Min. Zifferblatt. Die Strahlen beschriften: Der erste Strahl nach oben ist die 12. Eigene Aufgabe auf der Rückseite: ein Igel mit 10 oder mit 5 Strahlen. Welche Zahl kommt ins Paar mit Rechts? Die Rechnung aufschreiben.
-5. Vorführung, 7 Min. Ins Heft: „Drehung für n Strahlen = 360 ÷ n“. Die Zifferblätter auf den Boden.
+5. Vorführung, 7 Min. Ins Heft: „Drehung für n Strahlen rund um den ganzen Kreis = 360 ÷ n“. Die Zifferblätter auf den Boden.
 
 ### Programme
 
@@ -101,11 +101,13 @@ Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 100, Rückwärts
 
 ### Antwort
 
-12 Strahlen zu 100 mm, Zeichnung 200 × 200. Eine Stunde: 360 ÷ 12 = 30°, ein Viertel: 90° = 3 Stunden. 10 Strahlen: 360 ÷ 10 = 36, Rechts 36, Funktion × 10. 5 Strahlen: 360 ÷ 5 = 72, Rechts 72, Funktion × 5.
+12 Strahlen zu je 100 mm, Zeichnung 200 × 200 mm. Eine Stunde sind 360 ÷ 12 = 30°. Eine Vierteldrehung 90° = 3 Stunden, eine halbe Drehung 180° = 6 Stunden, eine volle Drehung 360° = 12 Stunden. 30° sind 1/12 einer Drehung. Der fünfte Strahl zeigt auf 4 Uhr: Der erste Strahl ist die 12, dann kommen 1, 2, 3, 4. Vom ersten bis zum fünften Strahl sind es 4 × 30 = 120°. 10 Strahlen: 360 ÷ 10 = 36, Rechts 36, Funktion × 10. 5 Strahlen: 360 ÷ 5 = 72, Rechts 72, Funktion × 5.
 
 ### Finde den Fehler
 
-Für 8 Strahlen hat jemand Rechts 40 und Funktion × 8 gelegt. Was ist herausgekommen? (8 × 40 = 320, bis zur vollen Drehung fehlen 40°. Eine Lücke zwischen den Strahlen ist doppelt so breit wie die anderen.)
+Gewollt waren 8 Strahlen mit gleichen Lücken, aber eine Lücke ist doppelt so breit geworden. Welche Zahl ist falsch? (Die 40 bei Rechts: 8 × 40 = 320, zur vollen Drehung fehlen 40°. Richtig ist Rechts 45: 360 ÷ 8 = 45.)
+
+Kurzschreibweise: `FN ×8 [F100 B100 R40]`.
 
 Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 40.
 
@@ -122,34 +124,37 @@ Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts
 
 ### Für Schnelle
 
-Eine Schneeflocke mit 6 Strahlen, die Zweige an den Strahlen von Hand dazuzeichnen. (360 ÷ 6 = 60.)
+In der unteren Reihe liegt Rechts 40. Wie viele Strahlen braucht man, damit der Roboter genau eine volle Drehung macht? (360 ÷ 40 = 9, Funktion × 9. Neun Lücken zu je 40°. Für 8 Strahlen passt 40 nicht, für 9 passt es.)
 
-Kurzschreibweise: `FN ×6 [F100 B100 R60]`.
+Start wie beim Zifferblatt.
 
-Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 60.
+Kurzschreibweise: `FN ×9 [F100 B100 R40]`.
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Steuerboard: obere Reihe Funktion × 9. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 40.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="Das zeichnet der Roboter">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## Aktivität 1.2. Winkelmesser und Fächer
 
-**Wir zeichnen.** Einen Fächer mit 7 Strahlen. Zu Hause kann man das Blatt entlang der Strahlen wie eine Ziehharmonika falten.
+**Wir zeichnen.** Einen Fächer mit 7 Strahlen.
 
 ### Ziele
 
 **Das Kind kann.** Misst mit dem Winkelmesser den Winkel, den der Roboter gezeichnet hat, und addiert benachbarte Winkel.
 
 **Neu.**
-- Winkelmesser: die Mitte auf den Scheitel des Winkels, die Null auf den ersten Strahl.
+- Winkelmesser: die Mitte auf den Scheitel des Winkels, die Null auf den ersten Strahl. Die Zahl liest man auf der Skala ab, bei der der erste Strahl auf null liegt.
 - Winkel kann man addieren: 30 + 30 + 30 = 90. Ein gestreckter Winkel hat 180°.
+- Es gibt einen Strahl mehr als Zwischenräume: 7 Strahlen haben 6 Zwischenräume.
 
 ### Material
 
@@ -163,17 +168,17 @@ Tokens:
 
 ### Ablauf
 
-1. Einstieg, 5 Min. Blätter auf den Tisch. Zeigen Sie einen fertigen Fächer.
-2. Körper, 3 Min. Die Arme sind Uhrzeiger: spitzer Winkel, rechter, stumpfer, gestreckter.
+1. Einstieg, 5 Min. Blätter auf den Tisch. „Heute zeichnen wir einen Fächer und messen seine Winkel“.
+2. Körper, 3 Min. Die Arme sind Uhrzeiger: spitzer Winkel (kleiner als 90°), rechter (90°), stumpfer (größer als 90° und kleiner als 180°), gestreckter (180°).
 3. Vorhersage, 7 Min. Wie man den Winkelmesser anlegt. Tipp: Welcher Winkel liegt zwischen dem ersten und dem letzten Strahl des Fächers?
-4. Roboter, 20 Min. Ein Winkel auf A4, mit dem Winkelmesser messen. Eigene Aufgabe: 50 durch 20, 40, 60, 120 oder 135 ersetzen, den Winkel misst die Nachbargruppe. Dann der Fächer auf A3, den Winkel zwischen benachbarten Strahlen messen.
-5. Vorführung, 7 Min. Ins Heft: „Ein spitzer Winkel ist kleiner als 90, ein rechter ist 90, ein stumpfer ist größer als 90 und kleiner als 180“. An jeden Strahl des Fächers schreiben, wie viel Grad er vom linken Strahl entfernt ist.
+4. Roboter, 20 Min. Ein Winkel auf A4, mit dem Winkelmesser messen. Dann der Fächer auf A3: den Winkel zwischen zwei benachbarten Strahlen messen und den Winkel vom ersten bis zum vierten Strahl. Bleibt Zeit: eigene Aufgabe auf der Rückseite des A4-Blatts, 50 durch 20, 40, 60, 120 oder 135 ersetzen, den Winkel misst die Nachbargruppe.
+5. Vorführung, 7 Min. Ins Heft: „Winkel kann man addieren: 30 + 30 + 30 = 90. Beim Fächer gibt es einen Zwischenraum weniger als Strahlen. Rund um den ganzen Kreis sind es gleich viele“. An jeden Strahl des Fächers schreiben, wie viel Grad er vom linken Strahl entfernt ist.
 
 ### Programme
 
 #### Winkel
 
-Start: in der Mitte des Blatts, 10 cm vom unteren Rand, der Roboter schaut nach oben.
+Start: das A4-Blatt mit der kurzen Seite zu Ihnen, in der Mitte, 10 cm vom unteren Rand, der Roboter schaut nach oben.
 
 Kurzschreibweise: `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Steuerboard: obere Reihe Links 90, Funktion × 7. Untere Reihe: Vorwärts 150, R
 
 ### Antwort
 
-Zwischen den Strahlen liegen 50°. Der Roboter ist auf dem ersten Strahl zum Scheitel zurückgefahren, deshalb ist seine Drehung gleich dem Winkel zwischen den Strahlen. Einen Unterschied bis 2° zählen wir als Übereinstimmung: Winkelmesser und Roboter sind nicht genau. Fächer: Strahlen bei 0, 30, 60, 90, 120, 150, 180 vom linken aus, Zeichnung 300 × 150 mm. Zwischen dem ersten und dem letzten Strahl liegen 6 × 30 = 180°.
+Zwischen den Strahlen liegen 50°. Rückwärts ohne Zahl ist 150 mm gefahren: Eine letzte Zahl für Rückwärts gibt es in diesem Programm nicht, und nach dem Einschalten des Steuerboards sind es 150. Der Roboter ist auf dem ersten Strahl zum Scheitel zurückgefahren, deshalb ist seine Drehung gleich dem Winkel zwischen den Strahlen. Einen Unterschied bis 2° zählen wir als Übereinstimmung: Winkelmesser und Roboter sind nicht genau. Fächer: Strahlen bei 0, 30, 60, 90, 120, 150, 180 vom linken aus, Zeichnung 300 × 150 mm. Zwischen dem ersten und dem letzten Strahl liegen 6 × 30 = 180°. Es sind 7 Strahlen und 6 Zwischenräume, deshalb Wiederholung × 7 und Drehung 180 ÷ 6 = 30. Vom ersten bis zum vierten Strahl sind es 30 + 30 + 30 = 90°.
 
 ### Finde den Fehler
 
-Im Fächer hat jemand Funktion × 6 gelegt. Was ist herausgekommen? (Der letzte Strahl fehlt, der nach rechts. Vom ersten bis zum letzten Strahl sind es 150°, nicht 180.)
+Dem Fächer fehlt der letzte Strahl, der nach rechts. Welcher Token ist schuld? (Wiederholung × 6, nötig ist × 7. Vom ersten bis zum letzten Strahl sind es 150°, nicht 180.)
+
+Kurzschreibweise: `L90 FN ×6 [F150 B R30]`.
 
 Steuerboard: obere Reihe Links 90, Funktion × 6. Untere Reihe: Vorwärts 150, Rückwärts, Rechts 30.
 
@@ -232,7 +239,9 @@ Steuerboard: obere Reihe Links 90, Funktion × 6. Untere Reihe: Vorwärts 150, R
 
 ### Für Schnelle
 
-Ein Fächer mit Strahlen im Abstand von 45°. Wie viele Strahlen hat er? (5: bei 0, 45, 90, 135, 180.)
+Ein Fächer mit Strahlen im Abstand von 45°. Wie viele Strahlen hat er? (180 ÷ 45 = 4 Zwischenräume, 5 Strahlen: bei 0, 45, 90, 135, 180. Funktion × 5.)
+
+Kurzschreibweise: `L90 FN ×5 [F150 B R45]`.
 
 Steuerboard: obere Reihe Links 90, Funktion × 5. Untere Reihe: Vorwärts 150, Rückwärts, Rechts 45.
 

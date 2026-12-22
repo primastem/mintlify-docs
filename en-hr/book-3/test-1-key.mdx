@@ -1,62 +1,74 @@
 ---
 title: "Rješenja provjere 1"
-description: "Knjiga 3, rješenja za učitelja."
+description: "Knjiga 3, rješenja za odraslu osobu."
 icon: "book"
 mode: "default"
 ---
 
 Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/test-1-key.pdf)
 
-Za učitelja. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
+Za odraslu osobu. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
 
 ### Zadatak 1
 
-Šesterokut 60, osmerokut 45, zvijezda s 5 krakova 144.
+Šesterokut 60: 360 ÷ 6. Osmerokut 45: 360 ÷ 8. Zvijezda s 9 krakova 80: u 2 puna okreta robot se okrene za 360 × 2 = 720 stupnjeva, 720 ÷ 9 = 80. Odgovor 40 kod zvijezde znači da je dijete zaboravilo na pune okrete i izračunalo 360 ÷ 9, kao kod mnogokuta.
+
+Nije uspjelo: ponovite aktivnosti 2.1 i 2.3.
 
 ### Zadatak 2
 
-Kut lika je 120. Okret robota i kut lika zajedno daju 180: 180 − 60 = 120.
+Kut lika je 108. Okret robota i kut lika zajedno daju 180°: 180 − 72 = 108.
+
+Nije uspjelo: ponovite aktivnost 2.2.
 
 ### Zadatak 3
 
-Zapis: `L90 FN ×7 [F150 B R30]`. Crtež se zove lepeza. Između zraka je 30°, zraka ima 7, zato je između prve i posljednje zrake 180°.
+Zapis: `L60 FN ×5 [F150 B R30]`.
 
-Ploča: gornji red Lijevo 90, Funkcija × 7. Donji red: Naprijed 150, Natrag, Desno 30.
+Ploča: gornji red Lijevo 60, Funkcija × 5. Donji red: Naprijed 150, Natrag, Desno 30.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n060,cfun.r005&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Također točno: `B150` umjesto `B`. Zraka je 5, razmaka među njima 4: 4 × 30 = 120°. Česta pogreška: 5 × 30 = 150, dijete je brojilo zrake, a ne razmake. Zapis i kut ocijenite odvojeno. Kut smatrajte točnim i ako je u zapisu pogreška.
+
+Nije uspjelo: ponovite aktivnost 1.2.
 
 ### Zadatak 4
 
-Program `FN ×18 [F30 R10]` crta polukrug. Robot će se okrenuti za 18 × 10 = 180 stupnjeva.
+Zapis: `FN ×9 [F50 R20]`.
 
-Ploča: gornji red Funkcija × 18. Donji red: Naprijed 30, Desno 10.
+Ploča: gornji red Funkcija × 9. Donji red: Naprijed 50, Desno 20.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n020&s=l1047402&r=158-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Robot će se okrenuti za 9 × 20 = 180 stupnjeva. Crtež: polukrug. Na slici leži ukoso, desni kraj je 50 mm viši od lijevog: na početku nema okreta, kao u „Pronađi pogrešku” u 3.2. Na odgovor to ne utječe. Krug iz aktivnosti 3.1 ponavlja isti par 18 puta, ovdje je ponavljanja upola manje. Priznajte i „polovica kruga” i „luk od pola kruga”. Odgovor „luk” bez riječi „polovica” priznajte ako je točno navedeno 180.
+
+Nije uspjelo: ponovite aktivnosti 3.1 i 3.2.
+
 ### Kako ocijeniti
 
-Svaki zadatak ocijenite prema tri razine, kao u tablici „Dijete zna” na stranici [Dodatak. Karta tečaja i materijali](/en-hr/book-3/appendix):
+Svaki zadatak ocijenite prema tri razine (u zadatku 3 zapis i kut odvojeno), kao u tablici „Dijete zna” u [dodatku](/en-hr/book-3/appendix):
 
-- **samostalno**: točno riješeno bez natuknice;
-- **uz natuknicu**: točno riješeno nakon jednog pitanja učitelja;
-- **uz pomoć**: riješeno zajedno s učiteljem.
+- **samostalno**: riješio je točno na listu prije rasprave;
+- **uz natuknicu**: sam je pronašao i ispravio pogrešku tijekom rasprave;
+- **uz pomoć**: ispravio je tek zajedno s odraslom osobom.
 
-Priznajte i drugačiji program ako je točan. Provjerite ga u simulatoru.
+Tijekom rasprave djeca ne brišu svoj odgovor: precrtaju ga i pišu pokraj. Tako se vidi što je riješeno prije rasprave. Programe zadataka 3 i 4 pokrenite u simulatoru preko poveznica iz rješenja.

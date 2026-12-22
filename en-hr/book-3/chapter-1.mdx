@@ -9,7 +9,7 @@ Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw
 
 Zadatak poglavlja: brojčanik od 12 zraka i lepeza od 7 zraka.
 
-Tko je prošao Knjigu 2, zna 90, 180, 45 i 360 kao imena okreta. Sada saznajemo što su ti brojevi.
+Tko je prošao Knjigu 2, zna okrete po imenima: četvrtina 90, pola okreta 180, osmina 45, puni okret 360. Sada saznajemo kakvi su to brojevi.
 
 ## Aktivnost 1.1. Stupanj: jež-brojčanik
 
@@ -21,24 +21,24 @@ Tko je prošao Knjigu 2, zna 90, 180, 45 i 360 kao imena okreta. Sada saznajemo 
 
 **Novo.**
 - 1° je 1/360 punog okreta.
-- Okret za n zraka = 360 ÷ n.
+- Okret za n zraka u punom krugu = 360 ÷ n.
 
 ### Materijali
 
 List A3 po skupini.
 
 Žetoni:
-- Funkcija, ponavljanja × 5, × 6, × 8, × 10, × 12;
+- Funkcija, ponavljanja × 5, × 8, × 9, × 10, × 12;
 - Naprijed, Natrag, Desno;
-- brojevi 30, 36, 40, 60, 72, 100 (dva).
+- brojevi 30, 36, 40, 45, 72, 100 (dva).
 
 ### Tijek aktivnosti
 
 1. Početak, 5 min. Listove na stol, križ starta u sredini. Pokažite gotov brojčanik.
 2. Tijelo, 3 min. Okrenite se za četvrtinu, za pola okreta, za puni okret. Koliko je to „sati” na brojčaniku?
-3. Predvidi, 7 min. Puni okret je 360°. Koliko stupnjeva ima jedan sat? A četvrtina? Oklada: koliko će zraka program nacrtati?
+3. Predvidi, 7 min. Puni okret je 360°. Koliko stupnjeva ima jedan sat? A četvrtina okreta? Koji je dio okreta 30°? Oklada: prva zraka gleda prema gore, na 12. Na koji će sat pokazivati peta zraka?
 4. Robot, 20 min. Brojčanik. Označite zrake: prva zraka prema gore je 12. Vlastiti zadatak na poleđini: jež od 10 ili od 5 zraka. Koji broj staviti u par s Desno? Zapišite račun.
-5. Pokaži, 7 min. U bilježnicu: „Okret za n zraka = 360 ÷ n”. Brojčanici na pod.
+5. Pokaži, 7 min. U bilježnicu: „Okret za n zraka u punom krugu = 360 ÷ n”. Brojčanici na pod.
 
 ### Programi
 
@@ -101,11 +101,13 @@ Ploča: gornji red Funkcija × 5. Donji red: Naprijed 100, Natrag 100, Desno 72.
 
 ### Odgovor
 
-12 zraka od po 100 mm, crtež 200 × 200. Jedan sat je 360 ÷ 12 = 30°, četvrtina 90° = 3 sata. 10 zraka: 360 ÷ 10 = 36, Desno 36, Funkcija × 10. 5 zraka: 360 ÷ 5 = 72, Desno 72, Funkcija × 5.
+12 zraka po 100 mm, crtež 200 × 200. Jedan sat 360 ÷ 12 = 30°. Četvrtina okreta 90° = 3 sata, pola okreta 180° = 6 sati, puni okret 360° = 12 sati. 30° je 1/12 okreta. Peta zraka pokazuje na 4 sata: prva zraka je 12, zatim 1, 2, 3, 4. Od prve zrake do pete je 4 × 30 = 120°. 10 zraka: 360 ÷ 10 = 36, Desno 36, Funkcija × 10. 5 zraka: 360 ÷ 5 = 72, Desno 72, Funkcija × 5.
 
 ### Pronađi pogrešku
 
-Za 8 zraka stavili su Desno 40 i Funkcija × 8. Što je ispalo? (8 × 40 = 320, do punog okreta nedostaje 40°. Jedan razmak između zraka dvostruko je širi od ostalih.)
+Htjeli smo 8 zraka s jednakim razmacima, a jedan je razmak ispao dvostruko širi. Koji je broj pogrešan? (40 uz Desno: 8 × 40 = 320, do punog okreta nedostaje 40°. Treba Desno 45: 360 ÷ 8 = 45.)
+
+Zapis: `FN ×8 [F100 B100 R40]`.
 
 Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 40.
 
@@ -122,34 +124,37 @@ Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 40.
 
 ### Za one koji brže završe
 
-Pahuljica od 6 zraka, grančice na zrakama docrtajte rukom. (360 ÷ 6 = 60.)
+U donjem redu je Desno 40. Koliko zraka treba da robot napravi točno puni okret? (360 ÷ 40 = 9, Funkcija × 9. Devet razmaka po 40°. Za 8 zraka 40 ne odgovara, a za 9 odgovara.)
 
-Zapis: `FN ×6 [F100 B100 R60]`.
+Start kao kod brojčanika.
 
-Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Natrag 100, Desno 60.
+Zapis: `FN ×9 [F100 B100 R40]`.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Ploča: gornji red Funkcija × 9. Donji red: Naprijed 100, Natrag 100, Desno 40.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## Aktivnost 1.2. Kutomjer i lepeza
 
-**Crtamo.** Lepezu od 7 zraka. Kod kuće se list može presaviti kao harmonika po zrakama.
+**Crtamo.** Lepezu od 7 zraka.
 
 ### Ciljevi
 
 **Dijete zna.** Kutomjerom mjeri kut koji je robot nacrtao i zbraja susjedne kutove.
 
 **Novo.**
-- Kutomjer: središte na vrh kuta, nulu na prvu zraku.
+- Kutomjer: središte na vrh kuta, nulu na prvu zraku. Broj se čita na ljestvici na kojoj prva zraka stoji na nuli.
 - Kutovi se zbrajaju: 30 + 30 + 30 = 90. Ispruženi kut je 180°.
+- Zraka je jedna više nego razmaka: kod 7 zraka ima 6 razmaka.
 
 ### Materijali
 
@@ -163,17 +168,17 @@ List A4 i list A3 po skupini, kutomjer i ravnalo po paru djece.
 
 ### Tijek aktivnosti
 
-1. Početak, 5 min. Listove na stol. Pokažite gotovu lepezu.
-2. Tijelo, 3 min. Ruke kao kazaljke: šiljasti kut, pravi, tupi, ispruženi.
+1. Početak, 5 min. Listovi na stol. „Danas crtamo lepezu i mjerimo njezine kutove”.
+2. Tijelo, 3 min. Ruke kao kazaljke: šiljasti kut (manji od 90°), pravi (90°), tupi (veći od 90° i manji od 180°), ispruženi (180°).
 3. Predvidi, 7 min. Kako prisloniti kutomjer. Oklada: koliki je kut između prve i zadnje zrake lepeze?
-4. Robot, 20 min. Kut na A4, izmjerite ga kutomjerom. Vlastiti zadatak: zamijenite 50 s 20, 40, 60, 120 ili 135, a kut mjeri susjedna skupina. Zatim lepeza na A3, izmjerite kut između susjednih zraka.
-5. Pokaži, 7 min. U bilježnicu: „Šiljasti je manji od 90, pravi je 90, tupi je veći od 90 i manji od 180”. Uz svaku zraku lepeze napišite koliko je stupnjeva od lijeve zrake.
+4. Robot, 20 min. Kut na A4, izmjeriti ga kutomjerom. Zatim lepeza na A3: izmjeriti kut između dviju susjednih zraka i kut od prve zrake do četvrte. Ostane li vremena: vlastiti zadatak na poleđini lista A4, zamijeniti 50 s 20, 40, 60, 120 ili 135, a kut mjeri susjedna skupina.
+5. Pokaži, 7 min. U bilježnicu: „Kutovi se zbrajaju: 30 + 30 + 30 = 90. U lepezi ima jedan razmak manje nego zraka. U punom krugu ih je jednako”. Uz svaku zraku lepeze napisati koliko je stupnjeva od lijeve zrake.
 
 ### Programi
 
 #### Kut
 
-Start: na sredini lista, 10 cm od donjeg ruba, robot gleda prema gore.
+Start: list A4 kraćom stranom prema sebi, po sredini, 10 cm od donjeg ruba, robot gleda prema gore.
 
 Zapis: `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Ploča: gornji red Lijevo 90, Funkcija × 7. Donji red: Naprijed 150, Natrag, De
 
 ### Odgovor
 
-Između zraka je 50°. Robot se po prvoj zraci vratio u vrh, zato je njegov okret jednak kutu između zraka. Razliku do 2° smatramo podudaranjem: kutomjer i robot nisu točni. Lepeza: zrake su na 0, 30, 60, 90, 120, 150, 180 od lijeve, crtež 300 × 150 mm. Između prve i zadnje zrake je 6 × 30 = 180°.
+Između zraka je 50°. Natrag bez broja prešao je 150 mm: Natrag u ovom programu nema prošlog broja, a nakon uključivanja ploče to je 150. Robot se po prvoj zraci vratio u vrh, zato je njegov okret jednak kutu između zraka. Razliku do 2° smatramo podudaranjem: kutomjer i robot nisu točni. Lepeza: zrake su na 0, 30, 60, 90, 120, 150, 180 od lijeve, crtež 300 × 150 mm. Između prve i zadnje zrake je 6 × 30 = 180°. Zraka je 7, razmaka 6, zato je ponavljanje × 7, a okret 180 ÷ 6 = 30. Od prve zrake do četvrte 30 + 30 + 30 = 90°.
 
 ### Pronađi pogrešku
 
-U lepezi su stavili Funkcija × 6. Što je ispalo? (Nema zadnje zrake, one udesno. Od prve do zadnje zrake je 150°, a ne 180.)
+U lepezi nema zadnje zrake, one udesno. Koji je žeton kriv? (Ponavljanje × 6, treba × 7. Od prve do zadnje zrake je 150°, a ne 180.)
+
+Zapis: `L90 FN ×6 [F150 B R30]`.
 
 Ploča: gornji red Lijevo 90, Funkcija × 6. Donji red: Naprijed 150, Natrag, Desno 30.
 
@@ -232,7 +239,9 @@ Ploča: gornji red Lijevo 90, Funkcija × 6. Donji red: Naprijed 150, Natrag, De
 
 ### Za one koji brže završe
 
-Lepeza sa zrakama svakih 45°. Koliko će biti zraka? (5: na 0, 45, 90, 135, 180.)
+Lepeza sa zrakama svakih 45°. Koliko će biti zraka? (180 ÷ 45 = 4 razmaka, zraka 5: na 0, 45, 90, 135, 180. Funkcija × 5.)
+
+Zapis: `L90 FN ×5 [F150 B R45]`.
 
 Ploča: gornji red Lijevo 90, Funkcija × 5. Donji red: Naprijed 150, Natrag, Desno 45.
 

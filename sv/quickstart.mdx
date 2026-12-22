@@ -25,7 +25,7 @@ PrimaSTEM lär barn från 4 till 10+ år programmering, logik och matematik utan
   </Card>
 </CardGroup>
 
-<Tip>Uppdatera roboten och kontrollpanelen till den senaste firmwaren när du har fått satsen: [så uppdaterar du](/sv/update).</Tip>
+<Tip>Uppdatera roboten och kontrollpanelen till den senaste firmwaren när du har fått setet: [så uppdaterar du](/sv/update).</Tip>
 
 ## 2. Slå på
 
@@ -57,10 +57,10 @@ Kontrollpanelen har **två rader med parade celler**. Lägg brickor i de celler 
 | **B** | **▶ Start / Stopp**: första trycket startar programmet, ett tryck under rörelse stoppar det |
 | **C** | **Funktion**: 5 par celler, brickan «Funktion» anropar dem |
 | **D** | En **cell** i ett par |
-| **E** | **Exekveringslinje** som kopplar ihop två celler till ett par |
+| **E** | **Utförandelinje** som kopplar ihop två celler till ett par |
 | **F** | **Flerfärgad indikator** på varje cell |
 
-**Ett par består av två sammankopplade celler.** Topp och botten spelar ingen roll. Du lägger kommandot i någon av cellerna i paret och upprepning, tal eller aritmetik i den andra. Är den andra cellen tom, använder kommandot det senaste tal det har fått sedan kontrollpanelen slogs på. Så länge inget tal har angetts tar roboten ett steg på 15 cm och vänder 90°. Det räcker för små barn.
+**Ett par (en dubbelcell) består av två sammankopplade celler.** Topp och botten spelar ingen roll. Du lägger kommandot i någon av cellerna i paret och upprepning, tal eller aritmetik i den andra. Är den andra cellen tom, använder kommandot det senaste tal det har fått sedan kontrollpanelen slogs på. Så länge inget tal har angetts tar roboten ett steg på 15 cm och vänder 90°. Det räcker för små barn.
 
 Indikatorernas färger under utförandet:
 
@@ -77,7 +77,7 @@ Roboten hoppar över tomma celler och röda par. Indikatorn blinkar vid den cell
 | **Rörelse** | Framåt, Bakåt, Vänster, Höger |
 | **Upprepning** | Två pilar i en cirkel, inuti punkter från 2 till 6 (som på en tärning, för de små) eller siffror. I par med ett kommando upprepar de det. |
 | **Tal** | Från `1` till `999`. Anger sträckan i millimeter eller vridningsvinkeln i grader. |
-| **Aritmetik** | `+N` `−N` `×N` `÷N` `√` `^N`. En bricka bär operationen och talet. Den ändrar det sparade värdet för rörelse eller vridning. Om resultatet är negativt kör eller vänder roboten åt motsatt håll. Satsen har inga brickor för √ och ^, men du kan [göra dem själv](/sv/nfc). |
+| **Aritmetik** | `+N` `−N` `×N` `÷N` `√` `^N`. En bricka bär operationen och talet. Den ändrar det sparade värdet för rörelse eller vridning. Om resultatet är negativt kör eller vänder roboten åt motsatt håll. Setet har inga brickor för √ och ^, men du kan [göra dem själv](/sv/nfc). |
 | **Funktion** | Anropar nedre raden som subprogram. Med en upprepningsbricka körs nedre raden angivet antal gånger. |
 | **Standardsteg** | Servicebricka. Tillsammans med ett tal ändrar den standardsteget. För ett rutnät på 10 cm lägger du till exempel talet 100 (i millimeter). Steget behålls efter avstängning. |
 
@@ -145,11 +145,11 @@ Fler exempel finns på sidan [Ritexempel](/sv/mathdrawings).
 5. Tal
 6. Aritmetik
 
-Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den fullständiga planen med 12 lektioner för de små, med ålder, längd och material, finns i [Bok 1](/sv/book-1/book-1).
+Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den fullständiga planen med 12 aktiviteter för de små, med ålder, längd och material, finns i [Bok 1](/sv/book-1/book-1).
 
 **Grupparbete.** Vi rekommenderar ett set per **2–3 barn**.
 
-**Spelplaner.** Spelplanen från vilken annan utbildningsrobot som helst fungerar. **«Standardsteg»**-brickan med ett tal bestämmer cellstorleken, till exempel 100, 120 eller 150 mm.
+**Spelplaner.** Spelplanen från vilken annan utbildningsrobot som helst fungerar. **«Standardsteg»**-brickan med ett tal bestämmer rutstorleken, till exempel 100, 120 eller 150 mm.
 
 **Så får du 10 steg i stället för 6.** Lägg brickan **Funktion [ ]** i sista (6:e) paret på övre raden och fäst den med målartejp. Nu körs programmet som en kedja: 5 steg upptill och 5 nedtill, **10 steg i rad**. Det är praktiskt för de små som behöver ett längre program men ännu inte är redo för funktionskonceptet.
 </Tip>
@@ -181,7 +181,7 @@ Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den ful
     Pedagogik, användning i klassrummet, grunderna i programmering genom lek.
   </Card>
   <Card title="Bok 1. Lektioner" icon="graduation-cap" href="/sv/book-1/book-1">
-    12 färdiga lektioner för små barn, med ålder, längd och utskriftsmaterial.
+    12 färdiga aktiviteter för små barn, med ålder, längd och utskriftsmaterial.
   </Card>
   <Card title="Kommandobrickor" icon="nfc" href="/sv/nfc">
     Alla NFC-koder, för att skapa egna brickor med telefonen.

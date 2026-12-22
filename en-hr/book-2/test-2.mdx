@@ -13,7 +13,7 @@ Ime \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Skupina \_\_\_\_\_\_ Razred \_\_\_\
 
 ### Zadatak 1. Predvidi crtež
 
-Ploča: gornji red Naprijed 60, Desno 120, Funkcija × 2. Donji red: Naprijed, Desno. Start: zelena točka, robot gleda prema gore. Iznad svakog žetona bez broja napiši koji će broj uzeti. Na listu nacrtaj što će nastati i strelicom označi cilj.
+Ploča: gornji red Naprijed 60, Desno 120, Funkcija × 2. Donji red: Naprijed, Desno. Start: zelena točka, robot gleda prema gore. Pod svakim žetonom bez broja, u praznom utoru, napiši koji će broj uzeti. Nacrtaj na listu s mrežom što će ispasti i strelicom označi cilj.
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -26,25 +26,28 @@ Ploča: gornji red Naprijed 60, Desno 120, Funkcija × 2. Donji red: Naprijed, D
 
 ### Zadatak 2. Dogovor funkcije
 
-Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 40, Lijevo. Start: gornji lijevi kut okvira, robot gleda udesno. Ispuni dogovor: gdje je robot i kamo gleda prije poziva funkcije i nakon njega. Gdje je robot nakon trećeg poziva?
+Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 40, Lijevo. Na startu robot gleda udesno. Ispuni dogovor funkcije.
 
 ![Program na ploči](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Gdje je robot | Kamo gleda |
+| | Za koliko se mm i kamo pomaknuo od starta | Kamo gleda |
 |---|---|---|
-| Prije poziva | | |
-| Nakon poziva | | |
+| Nakon prvog poziva | | |
 | Nakon trećeg poziva | | |
+
+Program je isti, ali na startu robot gleda prema dolje. Kamo će gledati zupci češlja? Kamo će od starta ići stup i koliko milimetara?
+
+![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
 
 ### Zadatak 3. Zrcalo
 
-Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Desno, Naprijed 50. Robot je nacrtao J. Start: gornji desni kut, robot gleda prema dolje. Napiši program za zrcalno J: upiši žetone na praznu ploču, u svakom paru naredba je gore, a broj ispod nje. U prazni okvir ucrtaj start zrcalnog J i strelicu.
+Ploča: gornji red Naprijed 100, Natrag 60, Desno, Naprijed 100, Desno, Naprijed 40. Robot je nacrtao stolac. Start: donji lijevi kut okvira, robot gleda prema gore. Napiši program za zrcalni stolac, preslikan slijeva nadesno, kao u zrcalu sa strane: upiši žetone na praznu ploču, u svakom paru naredba je gore, a broj ispod nje. Naredbu napiši riječju ili nacrtaj znak sa žetona. U prazni okvir ucrtaj start zrcalnog stolca i strelicu.
 
 <Columns cols={2}>
   <Frame caption="Što je robot nacrtao">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Slovo J u okviru sa startom" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Stolac u okviru sa startom" />
   </Frame>
-  <Frame caption="Nacrtaj start zrcalnog J">
+  <Frame caption="Nacrtaj start zrcalnog stolca">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Prazan okvir 10 × 10 kvadratića" />
   </Frame>
 </Columns>
@@ -53,18 +56,18 @@ Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Desno, Naprijed 50. Robot 
 
 ### Zadatak 4. Pronađi prvi pogrešan par
 
-Htjeli smo slovo H. Ploča: gornji red Funkcija, Lijevo, Naprijed 100, Lijevo, Funkcija. Donji red: Naprijed 40, Natrag 100, Naprijed 60. Start: lijeva strana okvira, 60 mm od donjeg ruba, robot gleda prema gore. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što treba staviti umjesto njega?
+Htjeli smo slovo H u okviru 100 × 100 mm. Ploča: gornji red Funkcija, Desno, Naprijed 50, Lijevo, Funkcija. Donji red: Naprijed 40, Natrag 100, Naprijed 60. Start: lijeva stranica okvira, 60 mm od dna, robot gleda prema gore. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što staviti umjesto njega? Koja je to vrsta pogreške: broj, kut ili strana?
 
 <Columns cols={3}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Što smo htjeli">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Što je robot nacrtao">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
+![Crte za odgovor](../../images/book-2/tests/b2r-lines-3.svg)

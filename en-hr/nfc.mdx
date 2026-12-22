@@ -42,13 +42,13 @@ mode: "default"
 | Kvadratni korijen od X | `sqrt` |
 | Faktorijel | `fact` |
 
-Aritmetika računa u rasponu od −5000 do 5000. Dijeljenje i korijen zaokružuju se na najbliži cijeli broj. Ako rezultata nema (iznad 5000, dijeljenje s 0, korijen negativnog broja, faktorijel iznad 6), polje treperi crveno, a broj ostaje isti.
+Aritmetika računa u rasponu od −5000 do 5000. Dijeljenje i korijen zaokružuju se na najbliži cijeli broj. Ako rezultata nema (iznad 5000, dijeljenje s 0, korijen negativnog broja, faktorijel iznad 6), utor treperi crveno, a broj ostaje isti.
 
 ## ⚙️ Postavke
 
 | Naredba | NFC kod |
 | --- | --- |
-| Kalibracija. Bez broja robot podešava motore i žiroskop, to traje oko 2 minute. Prvih pola minute nemojte dirati robota. Sa žetonom `+N` ili `−N` robot ispravlja zakrete nakon provjere s 32 okreta. S običnim brojem žeton ne radi, polje svijetli crveno. | `ccal` |
+| Kalibracija. Bez broja robot podešava motore i žiroskop, to traje oko 2 minute. Prvih pola minute nemojte dirati robota. Sa žetonom `+N` ili `−N` robot ispravlja zakrete nakon provjere s 32 okreta. S običnim brojem žeton ne radi, utor svijetli crveno. | `ccal` |
 | Zadani korak. Postavlja duljinu koraka za "Naprijed" i "Natrag". Istu duljinu koristi i "Nasumično kretanje" (1–999 mm). Bez broja žeton vraća korak na 150 mm. | `clen` |
 
 ## 🔧 Napredno
@@ -61,7 +61,7 @@ Aritmetika računa u rasponu od −5000 do 5000. Dijeljenje i korijen zaokružuj
 
 ## Kako zapisati podatke na NFC naljepnicu
 
-Možete izraditi vlastiti žeton: zapišite tekstualni kod na NFC naljepnicu ili NFC čip. Možete koristiti bilo koje brojeve od 1 do 999, bilo koja ponavljanja i bilo koje brojeve za aritmetičke operacije.
+Možete izraditi vlastiti žeton: zapišite tekstualni kod na NFC naljepnicu. Možete koristiti bilo koje brojeve od 1 do 999, bilo koja ponavljanja i bilo koje brojeve za aritmetičke operacije.
 
 Za zapisivanje instalirajte na telefon aplikaciju **RFID NFC Reader** ili **NFC Tools** iz trgovine Google Play.
 

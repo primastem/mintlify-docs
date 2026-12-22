@@ -13,7 +13,7 @@ Navn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppe \_\_\_\_\_\_ Klasse \_\_\_\
 
 ### Oppgave 1. Forutsi tegningen
 
-Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre. Start: den grønne prikken, roboten ser oppover. Over hver brikke uten tall skriver du hvilket tall den tar. Tegn på arket det som blir resultatet, og marker målet med en pil.
+Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre. Start: den grønne prikken, roboten ser oppover. Under hver brikke uten tall, i den tomme cellen, skriver du hvilket tall den tar. Tegn på arket det som blir resultatet, og marker målet med en pil.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -26,25 +26,28 @@ Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad
 
 ### Oppgave 2. Funksjonsavtale
 
-Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 40, Venstre. Start: øvre venstre hjørne av rammen, roboten ser til høyre. Fyll ut avtalen: hvor roboten er og hvor den ser før funksjonskallet og etter det. Hvor er roboten etter det tredje kallet?
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 40, Venstre. Ved start ser roboten mot høyre. Fyll ut funksjonsavtalen.
 
 ![Programmet på kontrollpanelet](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Hvor roboten er | Hvor den ser |
+| | Hvor mange mm og hvilken vei den har flyttet seg fra start | Hvor den ser |
 |---|---|---|
-| Før kallet | | |
-| Etter kallet | | |
+| Etter det første kallet | | |
 | Etter det tredje kallet | | |
+
+Programmet er det samme, men ved start ser roboten nedover. Hvilken vei kommer tennene på kammen til å peke? Hvilken vei fra start går stolpen, og hvor mange millimeter?
+
+![Linjer til svaret](../../images/book-2/tests/lines-2.svg)
 
 ### Oppgave 3. Speilbilde
 
-Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100, Høyre, Fremover 50. Roboten tegnet J. Start: øvre høyre hjørne, roboten ser nedover. Skriv programmet for en speilvendt J: skriv brikkene inn på det tomme kontrollpanelet, i hvert par står kommandoen øverst og tallet under. I den tomme rammen setter du start for den speilvendte J-en og en pil.
+Kontrollpanel: øverste rad Fremover 100, Bakover 60, Høyre, Fremover 100, Høyre, Fremover 40. Roboten tegnet en stol. Start: nedre venstre hjørne av rammen, roboten ser oppover. Skriv programmet for en speilvendt stol, speilet fra venstre mot høyre, som i et speil på siden: skriv brikkene inn på det tomme kontrollpanelet, i hvert par står kommandoen øverst og tallet under. Skriv kommandoen med ord eller tegn symbolet på brikken. I den tomme rammen setter du start for den speilvendte stolen og en pil.
 
 <Columns cols={2}>
   <Frame caption="Hva roboten tegnet">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Bokstaven J i rammen med start" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="En stol i rammen med start" />
   </Frame>
-  <Frame caption="Tegn starten for den speilvendte J-en">
+  <Frame caption="Tegn starten for den speilvendte stolen">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tom ramme på 10 × 10 ruter" />
   </Frame>
 </Columns>
@@ -53,18 +56,18 @@ Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100, Høyre, Fremover
 
 ### Oppgave 4. Finn det første feile paret
 
-Vi ville ha bokstaven H. Kontrollpanel: øverste rad Funksjon, Venstre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60. Start: venstre side av rammen, 60 mm fra bunnen, roboten ser oppover. Roboten tegnet noe annet. Hvilket par er det første feile? Hva skal ligge der i stedet?
+Vi ville ha bokstaven H i en ramme på 100 × 100 mm. Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 50, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60. Start: venstre side av rammen, 60 mm fra bunnen, roboten ser oppover. Roboten tegnet noe annet. Hvilket par er det første feile? Hva skal ligge der i stedet? Hva slags feil er det: tall, vinkel eller retning?
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Dette ville vi ha">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegnet">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Linjer til svaret](../../images/book-2/tests/lines-2.svg)
+![Linjer til svaret](../../images/book-2/tests/b2r-lines-3.svg)

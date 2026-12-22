@@ -13,7 +13,7 @@ Nome \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppo \_\_\_\_\_\_ Classe \_\_\_\
 
 ### Esercizio 1. Prevedi il disegno
 
-Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: Avanti, Destra. Partenza: punto verde, il robot guarda in alto. Sopra ogni tessera senza numero scrivi quale numero prende. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
+Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: Avanti, Destra. Partenza: punto verde, il robot guarda in alto. Sotto ogni tessera senza numero, nella cella vuota, scrivi quale numero prende. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
@@ -26,25 +26,28 @@ Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: A
 
 ### Esercizio 2. Accordo della funzione
 
-Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 40, Sinistra. Partenza: angolo in alto a sinistra della cornice, il robot guarda a destra. Compila l'accordo: dove sta il robot e dove guarda prima e dopo la chiamata della funzione. Dove sta il robot dopo la terza chiamata?
+Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 40, Sinistra. Alla partenza il robot guarda a destra. Compila l'accordo della funzione.
 
 ![Programma sulla pulsantiera](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Dove sta il robot | Dove guarda |
+| | Di quanti mm e verso dove si è spostato dalla partenza | Dove guarda |
 |---|---|---|
-| Prima della chiamata | | |
-| Dopo la chiamata | | |
+| Dopo la prima chiamata | | |
 | Dopo la terza chiamata | | |
+
+Il programma è lo stesso, ma alla partenza il robot guarda in basso. Dove guarderanno i denti del pettine? Dove andrà l'asta dalla partenza e di quanti millimetri?
+
+![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
 
 ### Esercizio 3. Specchio
 
-Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Destra, Avanti 50. Il robot ha disegnato la J. Partenza: angolo in alto a destra, il robot guarda in basso. Scrivi il programma della J speculare: metti le tessere sulla pulsantiera vuota, in ogni coppia il comando sta sopra, il numero sotto. Nella cornice vuota segna la partenza della J speculare e la freccia.
+Pulsantiera: riga in alto Avanti 100, Indietro 60, Destra, Avanti 100, Destra, Avanti 40. Il robot ha disegnato una sedia. Partenza: angolo in basso a sinistra della cornice, il robot guarda in alto. Scrivi il programma della sedia allo specchio, riflessa da sinistra a destra, come in uno specchio di lato: scrivi le tessere nella pulsantiera vuota, in ogni coppia il comando sta sopra, il numero sotto. Il comando scrivilo a parole o disegna il simbolo della tessera. Nella cornice vuota segna la partenza della sedia allo specchio e la freccia.
 
 <Columns cols={2}>
   <Frame caption="Cosa ha disegnato il robot">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Lettera J nella cornice con la partenza" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Sedia nella cornice con la partenza" />
   </Frame>
-  <Frame caption="Disegna la partenza della J speculare">
+  <Frame caption="Disegna la partenza della sedia allo specchio">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Cornice vuota di 10 × 10 quadretti" />
   </Frame>
 </Columns>
@@ -53,18 +56,18 @@ Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Destra, Avanti 50. Il 
 
 ### Esercizio 4. Trova la prima coppia sbagliata
 
-Volevamo la lettera H. Pulsantiera: riga in alto Funzione, Sinistra, Avanti 100, Sinistra, Funzione. Riga in basso: Avanti 40, Indietro 100, Avanti 60. Partenza: lato sinistro della cornice, a 60 mm dal basso, il robot guarda in alto. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto?
+Volevamo la lettera H nella cornice 100 × 100 mm. Pulsantiera: riga in alto Funzione, Destra, Avanti 50, Sinistra, Funzione. Riga in basso: Avanti 40, Indietro 100, Avanti 60. Partenza: lato sinistro della cornice, a 60 mm dal basso, il robot guarda in alto. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto? Che tipo di errore è: numero, angolo o lato?
 
 <Columns cols={3}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa volevamo">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Cosa ha disegnato il robot">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
+![Righe per la risposta](../../images/book-2/tests/b2r-lines-3.svg)

@@ -150,23 +150,23 @@ Hij heeft drie steunpunten: twee wielen en een steun aan de achterkant. Daarop h
 | Rechts   | ![](../../images/book-1/right-tile.svg)    | De robot draait 90° naar rechts                                                              |
 | Achteruit| ![](../../images/book-1/back-tile.svg)     | De robot rijdt één vakje achteruit, dus een standaard logische stap                          |
 | Functie  | ![](../../images/book-1/function-tile.svg) | De robot voert de commando's van de functieregel uit                          |
-| Herhaal N| ![](../../images/book-1/repeatN-tile.svg)  | De robot herhaalt het commando van hetzelfde dubbele vakje N keer |
+| Herhaal N| ![](../../images/book-1/repeatN-tile.svg)  | De robot herhaalt het commando van hetzelfde paar N keer |
 
 ### Bediening
 
-Met de bediening stuurt u de robot: u legt de commandokaartjes in de vrije vakjes (D).
+Met de bediening stuurt u de robot: u legt de commandokaartjes in de vrije cellen (D).
 
-De bovenste rij (A) heeft 6 dubbele vakjes, verbonden door een uitvoeringslijn (E), en is het hoofdprogramma. Het programma begint in het vakje links (D) en eindigt boven de **▶ Start**-knop (B). Deze knop stuurt de commando's naar de robot en start het programma.
+De bovenste rij (A) heeft 6 paren cellen, verbonden door een uitvoeringslijn (E), en is het hoofdprogramma. Het programma begint in de cel links (D) en eindigt boven de **▶ Start**-knop (B). Deze knop stuurt de commando's naar de robot en start het programma.
 
 ![](../../images/book-1/control-labels.svg)
 
-De onderste rij (C) heeft 5 dubbele vakjes en legt de bewegingen vast voor het kaartje "Functie" ("[ ]"). Elk dubbel vakje heeft een led (F). Die licht op als u een kaartje legt en knippert terwijl de robot dat commando uitvoert.
+De onderste rij (C) heeft 5 paren cellen en legt de bewegingen vast voor het kaartje "Functie" ("[ ]"). Elk paar heeft een led (F). Die licht op als u een kaartje legt en knippert terwijl de robot dat commando uitvoert.
 
 #### Kleuren van de leds
 
-Ligt het kaartje goed in het vakje, dan licht de led groen op.
-Legt u bij een bewegingscommando in hetzelfde dubbele vakje een herhaalcommando, dan licht de led blauw op.
-Liggen de kaartjes verkeerd, bijvoorbeeld twee bewegingskaartjes in één dubbel vakje, dan brandt een rode led. De robot slaat dat commando over.
+Ligt het kaartje goed in de cel, dan licht de led groen op.
+Legt u bij een bewegingscommando in hetzelfde paar een herhaalcommando, dan licht de led blauw op.
+Liggen de kaartjes verkeerd, bijvoorbeeld twee bewegingskaartjes in één paar, dan brandt een rode led. De robot slaat dat commando over.
 
 ### Accu en aan/uit-knop
 
@@ -189,11 +189,11 @@ De robot en de bediening zijn verbonden via Bluetooth, met een bereik van ongeve
 
 ### Hoe u een programma maakt en start
 
-Het programma ("reeks bewegingen") begint links op de bediening. Het volgt de gegraveerde pijlen ">". Dat is de uitvoeringslijn, die de dubbele vakjes horizontaal verbindt.
+Het programma ("reeks bewegingen") begint links op de bediening. Het volgt de gegraveerde pijlen ">". Dat is de uitvoeringslijn, die de paren horizontaal verbindt.
 
-Als er voor een kaartje een leeg vakje ligt, slaat de robot het lege vakje over en voert het commando van dat kaartje uit.
+Als er voor een kaartje een lege cel ligt, slaat de robot de lege cel over en voert het commando van dat kaartje uit.
 
-Als een kaartje verkeerd ligt, brandt de led rood en slaat de robot dat deel van het programma over. Dat gebeurt bijvoorbeeld als "Herhaal" in een dubbel vakje zonder commando ligt, of als er twee commandokaartjes in één dubbel vakje liggen.
+Als een kaartje verkeerd ligt, brandt de led rood en slaat de robot dat deel van het programma over. Dat gebeurt bijvoorbeeld als "Herhaal" in een paar zonder commando ligt, of als er twee commandokaartjes in één paar liggen.
 
 ![](../../images/book-1/control-with-tokens-board.svg)
 
@@ -207,7 +207,7 @@ Terwijl de robot het programma uitvoert, gaan de leds op de bediening een voor e
 
 Het kaartje "Functie" ("[ ]") vervangt een reeks commando's.
 
-Daarmee maakt u langere programma's en lost u moeilijkere taken op. Om een functie te maken, legt u de bewegingen in de onderste rij van de bediening: dat zijn 5 dubbele vakjes. De robot voert die rij van links naar rechts uit, telkens als hij in het hoofdprogramma (bovenaan) een kaartje "Functie" tegenkomt.
+Daarmee maakt u langere programma's en lost u moeilijkere taken op. Om een functie te maken, legt u de bewegingen in de onderste rij van de bediening: dat zijn 5 paren cellen. De robot voert die rij van links naar rechts uit, telkens als hij in het hoofdprogramma (bovenaan) een kaartje "Functie" tegenkomt.
 
 ![](../../images/book-1/control-function-board.svg)
 
@@ -255,9 +255,9 @@ De bediening en de robot hebben microcontrollers en Li-Ion accu's. Ze zijn via r
 
 De printplaat van de robot regelt al zijn gedrag. Hij bestuurt twee 5V gelijkstroommotoren en twee meerkleurige leds, speelt geluiden af, communiceert met de bediening, enz.
 
-De printplaat van de bediening herkent de kaartjes in de vakjes, speelt geluiden af en bestuurt 11 meerkleurige leds, één voor elk dubbel vakje.
+De printplaat van de bediening herkent de kaartjes in de cellen, speelt geluiden af en bestuurt 11 meerkleurige leds, één voor elk paar.
 
-In elk kaartje zit een NFC-sticker met de code van het commando. De bediening leest die code als u het kaartje in een vakje legt.
+In elk kaartje zit een NFC-sticker met de code van het commando. De bediening leest die code als u het kaartje in een cel legt.
 
 Als de bediening de kaartjes heeft herkend en u het programma start, stuurt de bediening de commando's draadloos naar de robot.
 
@@ -373,7 +373,7 @@ Eerst de **kaart**. Dat is hetzelfde raster als bij activiteit 1, maar groter.
 
 Dan de **lieveheersbeestje-robot**. Hij kan rijden.
 
-De robot wordt bestuurd met de **bediening**. Hij doet wat de kaartjes in de vakjes van de bediening aangeven.
+De robot wordt bestuurd met de **bediening**. Hij doet wat de kaartjes in de cellen van de bediening aangeven.
 
 De **kaartjes** zijn commando's: vooruit gaan, naar links draaien of naar rechts draaien.
 
@@ -385,7 +385,7 @@ Als de kinderen de woorden kennen, doet u het zelf voor. Leg een kaartje op de b
 | -------------------------------------------------- | ---------------------------------------------------------------------------- |
 | ![](../../images/book-1/forward-tile.svg) | Het kaartje **"Vooruit"** laat de robot één vakje vooruit gaan |
 
-Zet de robot op een vakje in het midden van de kaart. Leg het kaartje in het eerste vakje van het programma, zoals in het schema hieronder. Druk daarna op de witte knop **▶ Start**.
+Zet de robot op een vakje in het midden van de kaart. Leg het kaartje in de eerste cel van het programma, zoals in het schema hieronder. Druk daarna op de witte knop **▶ Start**.
 
 ![](../../images/book-1/control-forward-board.svg)
 
@@ -397,7 +397,7 @@ De robot gaat één vakje vooruit.
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![](../../images/book-1/left-tile.svg) | Het kaartje **"Links"**, met een pijl in een boog, laat de robot naar links draaien, tegen de klok in. De standaard draaistap is 90 graden. |
 
-Haal het kaartje "Vooruit" van de bediening en geef het kaartje "Links". Laat een kind het in het eerste vakje van het programma leggen en op de witte knop **▶ Start** drukken. De robot blijft op zijn plaats en maakt een kwartslag naar links.
+Haal het kaartje "Vooruit" van de bediening en geef het kaartje "Links". Laat een kind het in de eerste cel van het programma leggen en op de witte knop **▶ Start** drukken. De robot blijft op zijn plaats en maakt een kwartslag naar links.
 
 | Afbeelding                                       | Beschrijving                                                 |
 | ------------------------------------------------ | ------------------------------------------------------------ |
@@ -409,7 +409,7 @@ Daarna werken de kinderen om de beurt met de bediening. Geef hen alleen 3 kaartj
 
 Als de robot klaar is met bewegen, kunnen de kinderen nogmaals op **▶ Start** drukken en hun programma herhalen.
 
-Laat de kinderen zelf zien dat de kaartjes in elk vakje van de bovenste rij kunnen liggen. Alleen twee commando's in één dubbel vakje mag niet. De robot voert ze een voor een uit, van links naar rechts.
+Laat de kinderen zelf zien dat de kaartjes in elke cel van de bovenste rij kunnen liggen. Alleen twee commando's in één paar mag niet. De robot voert ze een voor een uit, van links naar rechts.
 
 > Om het programma te stoppen, drukt u nogmaals op **▶ Start / Stop** terwijl de robot rijdt.
 
@@ -568,7 +568,7 @@ De kinderen krijgen een blad met een programma van enkele commando's. Ze tekenen
 
 Deze oefening op papier kan moeilijk blijken te zijn.
 Heeft een kind moeite met de draaiingen van de robot en de volgorde van de bewegingen, pak dan de PrimaSTEM-set erbij. Vraag het kind de programma's van de bladen op de bediening te leggen.
-Door aan te raken en te kijken begrijpt u het beter.
+Als de kinderen kunnen aanraken en kijken, begrijpen ze het beter.
 
 ### Oplossingen voor de begeleider
 

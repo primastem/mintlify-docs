@@ -1,6 +1,6 @@
 ---
 title: "Chapter 4. Debugging step by step"
-description: "Book 2. Activities 4.1 and 4.2."
+description: "Book 2. Activity 4.1."
 icon: "book"
 mode: "default"
 ---
@@ -9,7 +9,7 @@ For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-
 
 Chapter task: a repair workshop. A drawing came out faulty. The workshop finds the pair that spoiled it and changes one token.
 
-In Book 1 the children looked for a wrong, missing or extra command. Here there are three new types of errors: wrong number, wrong angle, wrong side of the turn.
+In Book 1, children looked for a wrong, missing or extra command. Now a command has a number, and it can also be wrong: a wrong number or a wrong angle. A turn to the wrong side (Left instead of Right) is the familiar wrong command.
 
 The [Debugging steps card](/en/book-2/card-protocol) stays on each group's table until the end of the course:
 1. Predict: draw in pencil what should come out.
@@ -18,274 +18,165 @@ The [Debugging steps card](/en/book-2/card-protocol) stays on each group's table
 4. Find the first pair after which the robot went wrong.
 5. Change one token and run again.
 
-## Activity 4.1. The first wrong pair
+## Activity 4.1. The workshop
 
-**We draw.** A fixed digit 4.
+**We draw.** A 1 with a top stroke, and a flag: first faulty, then fixed.
 
 ### Goals
 
-**The child can.** Go through the debugging steps and name the number of the first wrong pair.
+**The child can.** Follow the debugging steps: name the first wrong pair and the type of error (number, angle, side), then fix it with one token.
 
 **New.**
 - The five debugging steps.
+- The first wrong pair: it holds the wrong token. A turn draws nothing, so its error shows only on the next line.
+- Three types of errors. Number: how many millimeters to drive or how many times to repeat. Angle: how far to turn. Side: Left or Right.
 
 ### Materials
 
-Debugging steps card, a 1 cm grid sheet with a frame 100 × 100, one A3 sheet for the faulty drawing and two A4 sheets per group, a pencil, a ruler.
+One debugging steps card per group. 1 cm grid sheets with a frame: one per child and one spare per group for the faulty version. 1 cm grid sheets without a frame: two per group for the flag, three if the group repairs both orders. Slips with the programs of orders 2 and 3: copy the “Board” lines of orders 2 and 3 from the “Programs” section, one slip per group. A marker, a pencil, a ruler, tape.
 
-Tokens: Forward (3), Backward (2, the second one for “Find the error”), Left, Right (2); numbers 100 (2), 40, 60. For the own task, the tokens of a letter from chapter 1. For fast finishers, Function, × 3, × 4.
+Tokens: Forward (3), Backward (2, the second one for “Find the error”), Left (2), Right, Function, × 3; numbers 100 (2), 15, 40, 50, 90, 120, 135, 150.
 
 ### For printing
 
 - [Debugging steps card](/en/book-2/card-protocol), one per group.
-- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
+- [1 cm grid sheet](/en/book-2/sheet-blank-1cm): with a frame, one per child and one spare per group; without a frame, two per group (three if the group repairs both orders).
 
 ### Lesson steps
 
-1. Opening, 5 min. The teacher shows the digit 4 from 1.3 and the faulty drawing next to it: “A customer brought us this. Today we fix it.”
-2. Body, 3 min, optional. The teacher plays the robot and walks the correct 4 by the program on the whiteboard. After the third pair the class says which way the teacher faces.
-3. Predict, 7 min. Debugging step 1: draw the correct 4 on the grid sheet. Guess: at which pair does the robot go wrong?
-4. Robot, 20 min. Steps 2–5 on the program with an error. The Checker moves a finger along the prediction and says “stop”. The Programmer names the pair that blinks. If there is time left, own task: the group changes one token in its letter from chapter 1 (Left to Right, one length number to another, or one repeat to another). The group gives it to the neighbors with a drawing of the correct letter. The neighbors fix it with the debugging steps.
-5. Show, 7 min. For the notebook: “I look for the first wrong pair. I change one token.” The fixed 4s go on the floor, then home.
+1. Opening, 5 min. Sheets and kits, the debugging steps card on the table. Show a 1 with a top stroke and a flag, and next to them the faulty version of order 1: “The workshop is open. A customer ordered a 1, and the robot drew this. We repair it with the card.” Read the five steps of the card with the children.
+2. Body, 3 min, optional. Everyone stands facing the whiteboard. A quarter to the left and a step forward. Go back. A quarter to the right and a step forward. What would the turn alone draw? (Nothing: the robot stands still.) And the step after it? (A line in another direction.)
+3. Predict, 7 min. Step 1 of the card.
+    - The 1: each child draws it on a grid sheet with a frame. The start cross is in the bottom-left corner of the frame, with the arrow to the right. The base runs along the bottom of the frame, the stem goes from the middle of the base to the top of the frame, and the top stroke goes from the top of the stem down and to the left, almost three cells diagonally.
+    - The flag: one child in the group draws it on a grid sheet without a frame. The start cross is 10 cm from the left edge and 2 cm from the bottom edge, with the arrow up. That is the bottom line of the grid, 8 cells to the right of its corner. The pole goes 15 cm up from the start, and on it is a small triangle from 3.2 with a corner pointing right, side 5 cells. The whole flag is 20 cm high.
+    - The faulty program of order 1 is written on the whiteboard. Guess: which pair holds the wrong token?
+4. Robot, 20 min. Steps 2–5 of the card.
+    - Order 1, all groups. Run the faulty program on the spare grid sheet. The Checker follows the prediction with a finger and says “stop”, and the Programmer names the pair that is flashing. The stop comes at the sixth pair: the top stroke went to the right.
+    - Ask: what did the robot do just before this line? It turned the wrong way. The group changes one token in the fifth pair and runs the 1 on the grid sheet with the prediction. If there is time, the others run it on their own grid sheets.
+    - Orders 2 and 3, the flag. Half of the groups get the slip with order 2, half the slip with order 3. Run the faulty program on a clean grid sheet with the same cross, and the repaired flag on the grid sheet with the prediction. The Measurer writes on the back which token was changed to which.
+    - Is a group stuck? Give a hint: “The line went the wrong way: look at the turn before it. The line has the wrong length: look at its number.”
+    - A group that repairs both orders does them one after another on its own kit.
+5. Show, 7 min.
+    - Put the faulty drawings of orders 2 and 3 side by side: both customers ordered a flag, but the faults are different. Each group names its pair.
+    - Name the three types of errors: order 1 has the wrong side, order 2 the wrong number, order 3 the wrong angle.
+    - Rule for the notebook: “I look for the first wrong pair. I change one token. The error can be in the number, in the angle or in the side.” The drawings go home.
 
-### Program with an error
+### Programs
 
-It should be a 4. Start: the top-right corner of the frame, the robot faces down.
+The 1. Start: the bottom-left corner of the frame, the robot faces right.
 
-Board: top row Forward 100, Backward 40, Left, Forward 100, Right, Forward 60.
+The flag. A grid sheet without a frame, with the short side towards you. Start: 10 cm from the left edge and 2 cm from the bottom edge, the robot faces up.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cfor.n100,crig,cfor.n060&s=l1047402&r=250-240-180&run)
+Every command here has its own number, and Left 90 is a quarter. This way the board's old numbers do not get in the way when you run a program several times in a row.
+
+#### Order 1, the faulty 1
+
+Board: top row Forward 100, Backward 50, Left 90, Forward 100, Right 135, Forward 40.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cfor.n040&s=l1047402&r=250-350-90&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-1-0-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-4-1-onebad-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-1-0-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-4-1-onebad-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Fixed program
+#### The 1 after repair
 
-Same start.
+Board: top row Forward 100, Backward 50, Left 90, Forward 100, Left 135, Forward 40.
 
-Board: top row Forward 100, Backward 40, Right, Forward 100, Right, Forward 60.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,crig,cfor.n100,crig,cfor.n060&s=l1047402&r=350-250-180&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,clef.n135,cfor.n040&s=l1047402&r=250-350-90&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-1-1-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-4-1-one-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-1-1-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-4-1-one-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Order 2, the faulty flag
+
+Board: top row Forward 15, Function × 3. Bottom row: Forward 50, Right 120.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n015,cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-333-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2r-4-1-flag15-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2r-4-1-flag15-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Order 3, the faulty flag
+
+Board: top row Forward 150, Function × 3. Bottom row: Forward 50, Right 90.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n150,cfun.r003&fn=cfor.n050,crig.n090&s=l1047402&r=275-400-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2r-4-1-flag90-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2r-4-1-flag90-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### The flag after repair
+
+Board: top row Forward 150, Function × 3. Bottom row: Forward 50, Right 120.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n150,cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-400-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/lessons/b2r-4-1-flag-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot draws">
+    <img src="../../images/book-2/lessons/b2r-4-1-flag-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Answer
 
-The first wrong pair is the third one: Left instead of Right. It draws nothing itself, but on it the robot turns the wrong way, and you can see that. The crossbar went to the right of the upright, and the stick went down: the result is a hook 100 × 120 mm. After the repair the digit is 100 × 100. The robot stands on the top end of the left stick and faces up.
+Guess: the fifth pair.
+
+Order 1. The first wrong pair is the fifth: it has Right, and it needs Left. The number 135 is correct, the error is in the side. The pair itself draws nothing, because the robot turns on the spot. You can see it from the robot's nose, but on paper only from the sixth pair: the top stroke of the 1 went to the right. After the repair, the 1 is 100 × 100 mm. The robot stands at the end of the top stroke and faces down and to the left.
+
+Order 2. The wrong pair is the first one in the top row: 15 instead of 150, an error in the number. The pole came out 15 mm instead of 150, and the robot started the triangle at once. The result is a flag with almost no pole, 43 × 65 mm instead of 43 × 200. The triangle is correct, only the pole is short: look at the number in the pair that draws it.
+
+Order 3. The wrong pair is the second one in the bottom row: 90 instead of 120, an error in the angle. Instead of a triangle, three sides of a square came out, and the flag did not close. The drawing is 50 × 200 mm, and the robot stands 5 cm to the right of the pole and faces it. Again the turn draws nothing: the fault shows on the next line.
+
+After the repair, the flag is 43 × 200 mm. The robot stands on the pole 15 cm from the start and faces up.
 
 ### Find the error
 
-Petya saw that the crossbar went the wrong way on the fourth pair. He changed Forward 100 in it to Backward 100. What came out? (The crossbar lay to the left, as it should, but the stick went down: the robot still faces right, the turn is still wrong. Fix the first wrong pair, the third one.)
+Kirill repaired order 1. He saw that the top stroke went the wrong way at the sixth pair, and in that pair he changed Forward 40 to Backward 40. What came out? (The top stroke is now to the left of the stem, but it points up and sticks 28 mm out of the frame. The drawing is 100 × 128 mm. The robot still faces the wrong way: the turn is still wrong. You need to repair the first wrong pair, the fifth one.)
 
-Board: top row Forward 100, Backward 40, Left, Backward 100, Right, Forward 60.
+The start is the same as for the 1.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n040,clef,cbac.n100,crig,cfor.n060&s=l1047402&r=350-240-180&run)
+Board: top row Forward 100, Backward 50, Left 90, Forward 100, Right 135, Backward 40.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cbac.n040&s=l1047402&r=250-364-90&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-1-2-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-4-1-oneback-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-1-2-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### For fast finishers
 
-It should be a C, but an O came out. Start: the top-right corner of the frame, the robot faces left. How many sides are extra? Which token causes this? (One extra side. The repeat in the first pair causes it: you need Function × 3. This is a wrong number. We fix the same kind of wrong number in 4.2.)
-
-Board: top row Function × 4. Bottom row: Forward 100, Left.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-1-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-1-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-## Activity 4.2. Repair workshop
-
-**We draw.** A fixed hedgehog, star and letter L.
-
-### Goals
-
-**The child can.** Name the type of error (number, angle, side) and fix it with one token.
-
-**New.**
-- Three types of errors: number, angle, side. Number here means how many: how many times to repeat or how many millimeters to drive.
-
-### Materials
-
-Debugging steps card, two A3 sheets (hedgehog and star) and one A4 sheet (L) per group, a 1 cm grid sheet, a pencil, the simulator on the whiteboard.
-
-Tokens: Function; × 4, × 8, × 6; Forward (2), Backward, Left, Right; numbers 100 (2), 45, 90, 135, 150.
-
-### For printing
-
-- [Debugging steps card](/en/book-2/card-protocol), one per group.
-- [1 cm grid sheet](/en/book-2/sheet-blank-1cm), one per child.
-
-### Lesson steps
-
-1. Opening, 5 min. The teacher opens three faulty orders in the simulator: half a hedgehog, a square instead of a star, a mirrored L. “The workshop is open. We fix everything by the end of the lesson.” Without a projector, show the three faulty drawings from the book.
-2. Body, 3 min, optional. Everyone stands up and makes four eighth turns on the spot. Where do we face? (Backwards.) And after eight?
-3. Predict, 7 min. Debugging step 1 for each order: what drawing should come out? Find the first wrong pair and the type of error. Guess: which of the three orders do the children fix first?
-4. Robot, 20 min. The group lays out the program of an order, changes one token and runs it. The customer already showed the faulty drawing in the simulator, so the group runs each order only once, already fixed. The Measurer writes on the back of the sheet: the pair number, the type of error, what they changed.
-5. Show, 7 min. For the notebook: “Three types of errors: number, angle, side.” The three drawings go on the floor, then home.
-
-### Programs with an error
-
-#### Should be a hedgehog
-
-Start: the center of the A3 sheet, the robot faces up.
-
-Board: top row Function × 4. Bottom row: Forward 100, Backward 100, Right 45.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=250-315-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-0-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-0-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Should be a star
-
-Start as in 2.3: A3 sheet, 10 cm from the left edge and 10 cm from the top edge, the robot faces right.
-
-Board: top row Function × 8. Bottom row: Forward 150, Right 90.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n090&s=l1047402&r=225-225-90&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Should be an L
-
-Start: the top-left corner of the frame, the robot faces down.
-
-Board: top row Forward 100, Right, Forward 100.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=350-250-180&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Fixed programs
-
-#### Hedgehog
-
-Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 45.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Star
-
-Board: top row Function × 8. Bottom row: Forward 150, Right 135.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n150,crig.n135&s=l1047402&r=225-269-90&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### L
-
-Board: top row Forward 100, Left, Forward 100.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100&s=l1047402&r=250-250-180&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Answer
-
-Hedgehog: the first pair, × 4 instead of × 8, wrong number. The result is four rays on one side, 100 × 171 mm, and 200 × 200 after the repair. Star: the second pair of the bottom row, 90 instead of 135, wrong angle. The result is a 150 × 150 square, and the robot went around it twice. L: the second pair, Right instead of Left, wrong side. The result is a mirrored L, with the bar to the left of the upright.
-
-### Find the error
-
-Kirill fixed the hedgehog. He changed Right 45 to Right 90 but kept × 4. What came out? (A cross of four rays, 200 × 200 mm. The drawing is whole, but it is not a hedgehog. The first pair was wrong, and Kirill changed a different one.)
-
-Board: top row Function × 4. Bottom row: Forward 100, Backward 100, Right 90.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,cbac.n100,crig.n090&s=l1047402&r=300-300-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-6-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-6-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### For fast finishers
-
-An order for the neighbors. Take the program of a hedgehog, a star or a polygon from chapters 2–3 and change one token: the repeat or the turn number. Draw on paper what should come out and give it to the neighbors. Example: a hedgehog with Function × 6 instead of × 8. You get six rays out of eight, 171 × 200 mm.
-
-Board: top row Function × 6. Bottom row: Forward 100, Backward 100, Right 45.
-
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=285-300-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program on the board">
-    <img src="../../images/book-2/lessons/b2-4-2-7-board.svg" alt="" />
-  </Frame>
-  <Frame caption="What the robot draws">
-    <img src="../../images/book-2/lessons/b2-4-2-7-field.svg" alt="" />
-  </Frame>
-</Columns>
+An order for your neighbors. Take the program of your letter from chapter 1 or of the triangle from 3.2 and change one token: Left to Right, a length number, an angle or a repeat. Draw the correct drawing. Write the program with the error on a slip of paper and give it to your neighbors together with the drawing. The neighbors build it on their board, repair it with the card and name the pair and the type of error.
 
 Next activity: [Test 1](/en/book-2/test-1).

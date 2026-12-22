@@ -1,13 +1,13 @@
 ---
 title: "Tabela: pilot, zapis, Logo, Python"
-description: "Książka 3, karta pracy 15, ćwiczenie 7.4."
+description: "Książka 3, ćwiczenie 7.3."
 icon: "book"
 mode: "default"
 ---
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/table-languages.pdf)
 
-Ćwiczenie 7.4. Logo i Python: te same polecenia jako tekst.
+Ćwiczenie 7.3. Te same polecenia jako tekst: Logo na zajęciach, Python opcjonalnie.
 
 | Pilot | Zapis | Logo | Python turtle |
 |---|---|---|---|
@@ -15,10 +15,11 @@ Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/boo
 | Wstecz 50 | `B50` | `bk 50` | `back(50)` |
 | Lewo 90 | `L90` | `lt 90` | `left(90)` |
 | Prawo 90 | `R90` | `rt 90` | `right(90)` |
-| Pauza | `W` | `wait 60` | `time.sleep(1)`, `import time` na początku programu |
+| Pauza | `W` | `wait 60` (w Logo 60 sześćdziesiątych części sekundy, to 1 sekunda) | `time.sleep(1)`, na początku programu `import time` |
 | Losowy ruch | `?` | nie ma jednego polecenia | nie ma jednego polecenia |
 | polecenie bez liczby | litera bez liczby: `F` | wartość ze zmiennej | wartość ze zmiennej |
 | Funkcja × 4, w dolnym rzędzie pilota Naprzód 100, Prawo | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` | `for i in range(4):`, w środku `forward(100)` i `right(90)` |
+| Naprzód 10, a dalej w programie Naprzód +10 | `F10` | `make "a 10 fd :a` | `a = 10`, potem `forward(a)` |
 | Naprzód +10 | `F+10` | `make "a :a + 10 fd :a` | `a = a + 10`, potem `forward(a)` |
 | Naprzód \*2 | `F*2` | `make "a :a * 2 fd :a` | `a = a * 2`, potem `forward(a)` |
 

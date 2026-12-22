@@ -26,22 +26,22 @@ Program: `F50 F+20 F*2 L F F+10`. Ispuni tablicu: koliko Naprijed pamti nakon sv
 
 ### Zadatak 2. Udvostručiti ili dodati
 
-Dva broja počinju od 10. Prvi se nakon svakog koraka množi s 2: „\*2”. Drugi se nakon svakog koraka povećava za 50: „+50”. Na kojem će koraku „\*2” prestići „+50”?
+Dvije linije počinju s 10 mm. Prva se u svakom koraku udvostručuje: „\*2”. Drugoj se u svakom koraku dodaje 50 mm: „+50”. Nakon prvog koraka prva je linija 20 mm, druga 60 mm. U kojem će koraku „\*2” prestići „+50”?
 
 ![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
 
 ### Zadatak 3. Upola manje
 
-Slovo V iz 5.1: `L30 F100 L120 F100`. Napravi ga upola manjim. Koje brojeve treba promijeniti? Napiši novi program.
+Kvačica: `L45 F100 L90 F100`. Start je na gornjem lijevom kraju, robot gleda prema dolje. Napravi kvačicu upola manju. Koje brojeve treba promijeniti? Napiši novi program.
 
-Ploča: gornji red Lijevo 30, Naprijed 100, Lijevo 120, Naprijed 100.
+Ploča: gornji red Lijevo 45, Naprijed 100, Lijevo 90, Naprijed 100.
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Ploča: gornji red Lijevo 30, Naprijed 100, Lijevo 120, Naprijed 100.
 
 ### Zadatak 4. Prevedi u Logo
 
-Prevedi program `FN ×5 [F100 R72]` u Logo.
+Prevedi program `FN ×6 [F50 L60]` u Logo. Smiješ gledati u tablicu „Ploča, zapis, Logo, Python”.
+
+![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
+
+### Zadatak 5. Što se događa češće
+
+Robot je radio 6 nasumičnih koraka. Prva skupina pokrenula ga je 20 puta i zapisala gdje je završio.
+
+| Polja od starta | 0 | 2 | 4 | 6 | izvan karte |
+|---|---|---|---|---|---|
+| Pokretanja | 2 | 10 | 4 | 0 | 4 |
+
+Druga skupina pokrenula je robota jednom. Završio je 4 polja od starta. Skupina kaže: „Najčešće se događa 4”. Je li u pravu? Zašto?
 
 ![Crte za odgovor](../../images/book-2/tests/lines-2.svg)

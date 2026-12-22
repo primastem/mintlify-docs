@@ -1,47 +1,53 @@
 ---
 title: "Lösungen zu Test 1"
-description: "Buch 2, Antworten für die Lehrkraft."
+description: "Buch 2, Antworten für Erwachsene."
 icon: "book"
 mode: "default"
 ---
 
 Zum Ausdrucken: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/test-1-key.pdf)
 
-Für die Lehrkraft. Die Bilder stammen aus dem Simulator: das Programm auf dem Steuerboard und das, was der Roboter zeichnet. Der Link startet dasselbe Programm.
+Für Erwachsene. Die Bilder stammen aus dem Simulator: das Programm auf dem Steuerboard und das, was der Roboter zeichnet. Der Link startet dasselbe Programm.
 
 ### Aufgabe 1
 
-Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 50, Rechts, Vorwärts 100. Es entsteht ein Bogen von 50 × 100 mm, wie die Hälfte eines M: 100 hoch, 50 nach rechts, 100 nach unten. Das Ziel liegt 50 mm rechts vom Start, der Roboter schaut nach unten.
+Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 60, Rechts, Vorwärts 40. Es entsteht ein Haken 60 × 100 mm: 10 Kästchen nach oben, 6 nach rechts, 4 nach unten. Das Ziel liegt 6 Kästchen rechts und 6 Kästchen über dem Start, der Roboter schaut nach unten.
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Das zeichnet der Roboter">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Nicht geschafft: Wiederholen Sie Aktivität 1.1.
 
 ### Aufgabe 2
 
-Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 50, Rückwärts 100. Start in der Mitte unten, der Roboter schaut nach oben.
+Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 30, Rückwärts 60. Start in der Mitte des unteren Rahmenrands, der Roboter schaut nach oben. T 100 mm hoch und 60 mm breit.
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="Das zeichnet der Roboter">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Auch richtig: Rechts statt Links, die Zahl 90 bei der Drehung. Steht in der Antwort Vorwärts 50 und Rückwärts 100? Das ist das T aus Aktivität 1.3, es ist breiter: Bitten Sie das Kind, die Kästchen zu zählen.
+
+Nicht geschafft: Wiederholen Sie Aktivität 1.3.
+
 ### Aufgabe 3
 
-Das erste falsche Paar ist Paar 4: Dort liegt Links, richtig ist Rechts. Falsche Richtung der Drehung. Korrigiertes Programm: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Rechts, Vorwärts 50. Das Ziel liegt an der linken Seite des Buchstabens, der Roboter schaut nach oben.
+Das erste falsche Paar ist Paar 4: Dort liegt Links, richtig ist Rechts. Fehlerart: Richtung. Die Antwort „fünftes Paar, Rückwärts 50 statt Vorwärts 50“ zeichnet dasselbe J: Lassen Sie die Reparatur gelten und fragen Sie, wohin der Roboter beim vierten Paar gedreht hat und wohin er sollte. Korrigiertes Programm: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Rechts, Vorwärts 50. Das Ziel liegt an der linken Seite des Buchstabens, der Roboter schaut nach oben.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ Das erste falsche Paar ist Paar 4: Dort liegt Links, richtig ist Rechts. Falsche
   </Frame>
 </Columns>
 
+Nicht geschafft: Wiederholen Sie Aktivität 4.1.
+
 ### Aufgabe 4
 
-Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 50, Rechts 60. Insgesamt 3 Paare statt 12. Ein Sechseck von 87 × 100 mm, wie in 3.3.
+Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 40, Rechts 60. 6-mal wiederholen: 60 ist ein Sechstel einer Drehung, 6 Sechstel sind eine volle Drehung, und der Roboter ist zurück am Start. Das Programm hat 3 Paare statt 12. Der Roboter fährt 6 × 40 = 240 mm, das ist der Umfang. Es entsteht ein Sechseck 69 × 80 mm.
 
-[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="Das zeichnet der Roboter">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Auch richtig: Links 60 statt Rechts 60, das Sechseck entsteht links vom Start.
+
+Nicht geschafft: Wiederholen Sie Aktivität 3.2.
+
+### Aufgabe 5
+
+Das falsche Paar ist das dritte in der unteren Reihe: Dort liegt Rechts 90, richtig ist Rechts 45. Fehlerart: Winkel. Lassen Sie die Antwort „Zahl“ gelten, wenn das Kind 90 gegen 45 tauscht. 90 ist ein Viertel, bei 8 Drehungen hat der Roboter zwei volle Drehungen gemacht. 45 ist ein Achtel, 8 Achtel sind eine Drehung und 8 verschiedene Strahlen.
+
+[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Das zeichnet der Roboter">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Nicht geschafft: Wiederholen Sie die Aktivitäten 2.2 und 4.1.
 
 ### So bewerten Sie
 
 Bewerten Sie jede Aufgabe auf drei Stufen, wie in der Tabelle „Das Kind kann“ im [Anhang. Kursübersicht und Materialien](/de/book-2/appendix):
 
-- **allein**: richtig gelöst ohne Hinweis;
-- **mit Hinweis**: richtig gelöst nach einer Frage der Lehrkraft;
-- **mit Hilfe**: gemeinsam mit der Lehrkraft gelöst.
+- **allein**: vor der Besprechung richtig auf dem Blatt gelöst;
+- **mit Hinweis**: während der Besprechung selbst den Fehler gefunden und korrigiert;
+- **mit Hilfe**: erst gemeinsam mit dem Erwachsenen korrigiert.
+
+Während der Besprechung radieren die Kinder ihre Antwort nicht aus: Sie streichen sie durch und schreiben daneben. So sieht man, was vor der Besprechung gelöst war.
 
 Zählen Sie auch ein anderes Programm, wenn es richtig ist. Prüfen Sie es im Simulator.

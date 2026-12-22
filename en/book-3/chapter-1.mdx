@@ -9,7 +9,7 @@ For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-
 
 Chapter goal: a clock face with 12 rays and a fan with 7 rays.
 
-Children who did Book 2 know 90, 180, 45 and 360 as the names of turns. Now we learn what these numbers are.
+Children who did Book 2 know the turns by name: a quarter is 90, a half turn is 180, an eighth turn is 45, a full turn is 360. Now we learn what these numbers are.
 
 ## Activity 1.1. The degree: a clock-face hedgehog
 
@@ -21,24 +21,24 @@ Children who did Book 2 know 90, 180, 45 and 360 as the names of turns. Now we l
 
 **New.**
 - 1° is 1/360 of a full turn.
-- Turn for n rays = 360 ÷ n.
+- Turn for n rays over a full circle = 360 ÷ n.
 
 ### Materials
 
 One A3 sheet per group.
 
 Tokens:
-- Function, repeats × 5, × 6, × 8, × 10, × 12;
+- Function, repeats × 5, × 8, × 9, × 10, × 12;
 - Forward, Backward, Right;
-- numbers 30, 36, 40, 60, 72, 100 (2).
+- numbers 30, 36, 40, 45, 72, 100 (two).
 
 ### Lesson steps
 
 1. Opening, 5 min. Sheets on the table, the start cross in the center. Show the finished clock face.
 2. Body, 3 min. Make a quarter turn, a half turn, a full turn. How many “hours” on the clock face is that?
-3. Predict, 7 min. A full turn is 360°. How many degrees are in one hour? In a quarter? Guess: how many rays will the program draw?
+3. Predict, 7 min. A full turn is 360°. How many degrees are in one hour? In a quarter turn? What part of a turn is 30°? Guess: the first ray points up, at 12. Which hour does the fifth ray point to?
 4. Robot, 20 min. The clock face. Label the rays: the first ray points up, and it is 12. Own task on the back: a hedgehog with 10 or 5 rays. Which number goes in the pair with Right? Write down the calculation.
-5. Show, 7 min. In the notebook: “Turn for n rays = 360 ÷ n”. The clock faces go on the floor.
+5. Show, 7 min. In the notebook: “Turn for n rays over a full circle = 360 ÷ n”. The clock faces go on the floor.
 
 ### Programs
 
@@ -101,11 +101,13 @@ Board: top row Function × 5. Bottom row: Forward 100, Backward 100, Right 72.
 
 ### Answer
 
-12 rays of 100 mm each, the drawing is 200 × 200. One hour is 360 ÷ 12 = 30°, a quarter is 90° = 3 hours. 10 rays: 360 ÷ 10 = 36, Right 36, Function × 10. 5 rays: 360 ÷ 5 = 72, Right 72, Function × 5.
+12 rays of 100 mm, the drawing is 200 × 200. One hour is 360 ÷ 12 = 30°. A quarter turn 90° = 3 hours, a half turn 180° = 6 hours, a full turn 360° = 12 hours. 30° is 1/12 of a turn. The fifth ray points to 4 o'clock: the first ray is 12, then come 1, 2, 3, 4. From the first ray to the fifth, 4 × 30 = 120°. 10 rays: 360 ÷ 10 = 36, Right 36, Function × 10. 5 rays: 360 ÷ 5 = 72, Right 72, Function × 5.
 
 ### Find the error
 
-For 8 rays, someone put Right 40 and Function × 8. What came out? (8 × 40 = 320, 40° short of a full turn. One gap between the rays is twice as wide as the others.)
+We wanted 8 rays with equal gaps, but one gap came out twice as wide. Which number is wrong? (The 40 on Right: 8 × 40 = 320, 40° are missing to make a full turn. It must be Right 45: 360 ÷ 8 = 45.)
+
+Shorthand: `FN ×8 [F100 B100 R40]`.
 
 Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 40.
 
@@ -122,34 +124,37 @@ Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 40.
 
 ### For fast finishers
 
-A snowflake with 6 rays. Draw the twigs on the rays by hand. (360 ÷ 6 = 60.)
+The bottom row has Right 40. How many rays do you need so that the robot makes exactly a full turn? (360 ÷ 40 = 9, Function × 9. Nine gaps of 40°. 40 does not work for 8 rays, but it works for 9.)
 
-Shorthand: `FN ×6 [F100 B100 R60]`.
+Start as for the clock face.
 
-Board: top row Function × 6. Bottom row: Forward 100, Backward 100, Right 60.
+Shorthand: `FN ×9 [F100 B100 R40]`.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,cbac.n100,crig.n060&s=l1047402&r=300-300-0&run)
+Board: top row Function × 9. Bottom row: Forward 100, Backward 100, Right 40.
+
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n100,cbac.n100,crig.n040&s=l1047402&r=300-303-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-3/lessons/b3-1-1-4-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-3/lessons/b3-1-1-4-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-1-1-nine-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ## Activity 1.2. Protractor and fan
 
-**We draw.** A fan with 7 rays. At home, you can fold the sheet like an accordion along the rays.
+**We draw.** A fan with 7 rays.
 
 ### Goals
 
 **The child can.** Uses a protractor to measure the angle that the robot drew. Adds neighboring angles.
 
 **New.**
-- Protractor: the center on the vertex of the angle, zero on the first ray.
+- Protractor: the center on the vertex of the angle, zero on the first ray. Read the number on the scale where the first ray is at zero.
 - Angles add up: 30 + 30 + 30 = 90. A straight angle is 180°.
+- There is one more ray than there are gaps: 7 rays have 6 gaps.
 
 ### Materials
 
@@ -163,17 +168,17 @@ Tokens:
 
 ### Lesson steps
 
-1. Opening, 5 min. Sheets on the table. Show the finished fan.
-2. Body, 3 min. Arms as clock hands: an acute angle, a right one, an obtuse one, a straight one.
+1. Opening, 5 min. Sheets on the table. “Today we draw a fan and measure its angles”.
+2. Body, 3 min. Arms as clock hands: an acute angle (less than 90°), a right one (90°), an obtuse one (more than 90° and less than 180°), a straight one (180°).
 3. Predict, 7 min. How to put the protractor on the angle. Guess: what is the angle between the first and the last ray of the fan?
-4. Robot, 20 min. The angle on A4, measure it with the protractor. Own task: change 50 to 20, 40, 60, 120 or 135, and the neighboring group measures the angle. Then the fan on A3: measure the angle between neighboring rays.
-5. Show, 7 min. In the notebook: “Acute is less than 90, right is 90, obtuse is more than 90 and less than 180”. At each ray of the fan, write how many degrees it is from the left ray.
+4. Robot, 20 min. The angle on A4, measure it with the protractor. Then the fan on A3: measure the angle between two neighboring rays and the angle from the first ray to the fourth. If there is time left: own task on the back of the A4 sheet, change 50 to 20, 40, 60, 120 or 135, and the neighboring group measures the angle.
+5. Show, 7 min. In the notebook: “Angles add up: 30 + 30 + 30 = 90. A fan has one gap fewer than it has rays. Over a full circle, there are as many gaps as rays”. At each ray of the fan, write how many degrees it is from the left ray.
 
 ### Programs
 
 #### Angle
 
-Start: the middle of the sheet, 10 cm from the bottom edge, the robot faces up.
+Start: the A4 sheet with the short side toward you, in the middle, 10 cm from the bottom edge, the robot faces up.
 
 Shorthand: `F150 B R50 F100`.
 
@@ -211,11 +216,13 @@ Board: top row Left 90, Function × 7. Bottom row: Forward 150, Backward, Right 
 
 ### Answer
 
-The angle between the rays is 50°. The robot came back to the vertex along the first ray, so its turn equals the angle between the rays. A difference of up to 2° counts as a match: the protractor and the robot are not exact. Fan: the rays are at 0, 30, 60, 90, 120, 150, 180 from the left ray, the drawing is 300 × 150 mm. Between the first and the last ray: 6 × 30 = 180°.
+The angle between the rays is 50°. Backward without a number drove 150 mm: Backward has no last number in this program, and after you switch on the board it is 150. The robot came back to the vertex along the first ray, so its turn equals the angle between the rays. A difference of up to 2° counts as a match: the protractor and the robot are not exact. Fan: the rays are at 0, 30, 60, 90, 120, 150, 180 from the left one, the drawing is 300 × 150 mm. Between the first and the last ray, 6 × 30 = 180°. There are 7 rays and 6 gaps, so the repeat is × 7 and the turn is 180 ÷ 6 = 30. From the first ray to the fourth, 30 + 30 + 30 = 90°.
 
 ### Find the error
 
-In the fan, someone put Function × 6. What came out? (The last ray, the one to the right, is missing. From the first ray to the last ray it is 150°, not 180.)
+The fan has no last ray, the one to the right. Which token is to blame? (The repeat × 6, it must be × 7. From the first ray to the last there are 150°, not 180.)
+
+Shorthand: `L90 FN ×6 [F150 B R30]`.
 
 Board: top row Left 90, Function × 6. Bottom row: Forward 150, Backward, Right 30.
 
@@ -232,7 +239,9 @@ Board: top row Left 90, Function × 6. Bottom row: Forward 150, Backward, Right 
 
 ### For fast finishers
 
-A fan with a ray every 45°. How many rays will it have? (5: at 0, 45, 90, 135, 180.)
+A fan with a ray every 45°. How many rays will there be? (180 ÷ 45 = 4 gaps, 5 rays: at 0, 45, 90, 135, 180. Function × 5.)
+
+Shorthand: `L90 FN ×5 [F150 B R45]`.
 
 Board: top row Left 90, Function × 5. Bottom row: Forward 150, Backward, Right 45.
 

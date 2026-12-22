@@ -1,47 +1,53 @@
 ---
 title: "Corrigé du contrôle 1"
-description: "Livre 2, réponses pour l'enseignant."
+description: "Livre 2, réponses pour l'adulte."
 icon: "book"
 mode: "default"
 ---
 
 À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-1-key.pdf)
 
-Pour l'enseignant. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+Pour l'adulte. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
 
 ### Exercice 1
 
-Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 50, Droite, Avancer 100. On obtient une arche de 50 × 100 mm, comme une moitié de M : vers le haut 100, vers la droite 50, vers le bas 100. L'arrivée est 50 mm à droite du départ, le robot regarde vers le bas.
+Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 60, Droite, Avancer 40. On obtient un crochet de 60 × 100 mm : 10 carreaux vers le haut, 6 vers la droite, 4 vers le bas. L'arrivée est 6 carreaux à droite et 6 carreaux au-dessus du départ, le robot regarde vers le bas.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Pas réussi : refaites l'activité 1.1.
 
 ### Exercice 2
 
-Tableau de contrôle : rangée supérieure Avancer 100, Gauche, Avancer 50, Reculer 100. Départ au milieu du bas, le robot regarde vers le haut.
+Tableau de contrôle : rangée supérieure Avancer 100, Gauche, Avancer 30, Reculer 60. Départ au milieu du bas du cadre, le robot regarde vers le haut. Un T de 100 mm de haut et 60 mm de large.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Également juste : Droite à la place de Gauche, le nombre 90 avec le virage. La réponse contient Avancer 50 et Reculer 100 ? C'est le T de l'activité 1.3, il est plus large : demandez à l'enfant de compter les carreaux.
+
+Pas réussi : refaites l'activité 1.3.
+
 ### Exercice 3
 
-La première paire fausse est la paire 4 : il y a Gauche, il faut Droite. Le côté du virage est faux. Programme corrigé : rangée supérieure Avancer 100, Droite, Avancer 100, Droite, Avancer 50. L'arrivée est sur le côté gauche de la lettre, le robot regarde vers le haut.
+La première paire fausse est la 4 : il y a Gauche, il faut Droite. Type d'erreur : côté. La réponse « la cinquième paire, Reculer 50 au lieu d'Avancer 50 » dessine le même J : acceptez la réparation et demandez de quel côté le robot a tourné à la quatrième paire et de quel côté il devait tourner. Programme corrigé : rangée supérieure Avancer 100, Droite, Avancer 100, Droite, Avancer 50. L'arrivée est sur le côté gauche de la lettre, le robot regarde vers le haut.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ La première paire fausse est la paire 4 : il y a Gauche, il faut Droite. Le cô
   </Frame>
 </Columns>
 
+Pas réussi : refaites l'activité 4.1.
+
 ### Exercice 4
 
-Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 50, Droite 60. Cela fait 3 paires au lieu de 12. L'hexagone mesure 87 × 100 mm, comme en 3.3.
+Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 40, Droite 60. Répéter 6 fois : 60 est un sixième de tour, 6 sixièmes font un tour complet, et le robot est revenu au départ. Le programme a 3 paires au lieu de 12. Le robot parcourt 6 × 40 = 240 mm, c'est le périmètre. On obtient un hexagone de 69 × 80 mm.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Également juste : Gauche 60 à la place de Droite 60, l'hexagone sort alors à gauche du départ.
+
+Pas réussi : refaites l'activité 3.2.
+
+### Exercice 5
+
+La paire fausse est la troisième de la rangée inférieure : il y a Droite 90, il faut Droite 45. Type d'erreur : angle. Acceptez la réponse « nombre » si l'enfant change 90 en 45. 90 est un quart de tour, en 8 virages le robot a fait deux tours complets. 45 est un huitième, 8 huitièmes font un tour et 8 rayons différents.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Pas réussi : refaites les activités 2.2 et 4.1.
 
 ### Comment noter
 
 Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-2/appendix) :
 
-- **seul** : réussi sans indice ;
-- **avec un indice** : réussi après une question de l'enseignant ;
-- **avec de l'aide** : fait avec l'enseignant.
+- **seul** : il a résolu juste sur la feuille avant la correction commune ;
+- **avec un indice** : il a trouvé et corrigé l'erreur lui-même pendant la correction commune ;
+- **avec de l'aide** : il a corrigé seulement avec l'adulte.
+
+Pendant la correction commune, les enfants n'effacent pas leur réponse : ils la barrent et écrivent à côté. On voit ainsi ce qui a été résolu avant la correction.
 
 Comptez aussi un autre programme, s'il est juste. Vérifiez-le dans le simulateur.

@@ -1,13 +1,13 @@
 ---
 title: "Fasit til prøve 2"
-description: "Bok 2, svar til læreren."
+description: "Bok 2, svar til den voksne."
 icon: "book"
 mode: "default"
 ---
 
 For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-2-key.pdf)
 
-Til læreren. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+Til den voksne. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
 
 ### Oppgave 1
 
@@ -24,9 +24,22 @@ Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad
   </Frame>
 </Columns>
 
+Godta svaret hvis det står 60 og 120 under brikkene, den første siden går 6 ruter opp, det tredje hjørnet er 3 ruter over start og omtrent 5 ruter til høyre, trekanten er lukket, og målpilen ved start peker oppover. En feil på inntil en halv rute i hjørnet teller ikke.
+
+Fikk barnet det ikke til: gjenta aktivitet 6.1.
+
 ### Oppgave 2
 
-Før kallet: i begynnelsen av tannen, ser til høyre. Etter kallet: 40 mm lavere enn før kallet, ser til høyre. Etter det tredje kallet er roboten 120 mm under start og ser til høyre. En kam med tre tenner, 100 × 120 mm.
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 40, Venstre.
+
+| | Hvor mange mm og hvilken vei den har flyttet seg fra start | Hvor den ser |
+|---|---|---|
+| Etter det første kallet | 40 mm ned | mot høyre |
+| Etter det tredje kallet | 120 mm ned | mot høyre |
+
+Etter kallet ser roboten samme vei som før kallet, derfor kan funksjonen gjentas. En kam med tre tenner, 100 × 120 mm.
+
+Roboten ser nedover ved start: tennene peker nedover, stolpen går 120 mm mot venstre. Startpilen snudde seg, og hele figuren snudde seg.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
 
@@ -39,24 +52,28 @@ Før kallet: i begynnelsen av tannen, ser til høyre. Etter kallet: 40 mm lavere
   </Frame>
 </Columns>
 
+Fikk barnet det ikke til: gjenta aktivitetene 5.1 og 5.3.
+
 ### Oppgave 3
 
-Kontrollpanel: øverste rad Fremover 100, Venstre, Fremover 100, Venstre, Fremover 50. Start: øvre venstre hjørne av rammen, roboten ser nedover. Alle Høyre ble til Venstre, og starten flyttet seg til et annet hjørne.
+Kontrollpanel: øverste rad Fremover 100, Bakover 60, Venstre, Fremover 100, Venstre, Fremover 40. Start: nedre høyre hjørne av rammen, roboten ser oppover. Begge Høyre ble til Venstre, og starten flyttet seg til det andre nedre hjørnet.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,cbac.n060,clef,cfor.n100,clef,cfor.n040&s=l1047402&r=350-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-chairmirror-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-chairmirror-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Fikk barnet det ikke til: gjenta aktivitet 5.3.
+
 ### Oppgave 4
 
-Det første feile paret er 2: der ligger Venstre, det skal være Høyre. Feilen er i retningen på svingen. Tverrstreken gikk ut av rammen til venstre, 100 mm, og den andre stolpen stikker 20 mm over rammen. Den rettede H-en ender på den høyre stolpen, roboten ser oppover.
+Det første feile paret er 3: der ligger Fremover 50, det skal være Fremover 100. Typen feil: tall. H-en ble smal, 50 × 100 mm: den andre stolpen står midt i rammen. Rettet program: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60. Den rettede H-en slutter på den høyre stolpen, roboten ser oppover.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
 
@@ -69,12 +86,16 @@ Det første feile paret er 2: der ligger Venstre, det skal være Høyre. Feilen 
   </Frame>
 </Columns>
 
+Fikk barnet det ikke til: gjenta aktivitetene 4.1 og 5.2.
+
 ### Slik vurderer du
 
 Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-2/appendix):
 
-- **selv**: løste riktig uten hint;
-- **med et hint**: løste riktig etter ett spørsmål fra læreren;
-- **med hjelp**: løste sammen med læreren.
+- **selv**: løste riktig på arket før gjennomgangen;
+- **med et hint**: fant og rettet feilen selv under gjennomgangen;
+- **med hjelp**: rettet bare sammen med den voksne.
+
+Under gjennomgangen visker barna ikke ut svaret sitt: de stryker over og skriver ved siden av. Slik ser man hva som ble løst før gjennomgangen.
 
 Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.

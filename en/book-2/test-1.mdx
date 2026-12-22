@@ -1,23 +1,23 @@
 ---
 title: "Test 1"
-description: "Book 2, after chapter 4. 20 minutes, no robot."
+description: "Book 2, after chapter 4. 25 minutes, no robot."
 icon: "book"
 mode: "default"
 ---
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-2/files/test-1.pdf)
 
-After chapter 4. 20 minutes, no robot. The grid sheet has 1 cm cells.
+After chapter 4. 25 minutes, no robot. The grid sheet has 1 cm cells.
 
 Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Group \_\_\_\_\_\_ Class \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
 
 ### Task 1. Predict the drawing
 
-Board: top row Forward 100, Right, Forward 50, Right, Forward 100. Start: the bottom-left corner of the frame, the robot faces up. Draw on the sheet what comes out and mark the finish with an arrow.
+Board: top row Forward 100, Right, Forward 60, Right, Forward 40. Start: the bottom-left corner of the frame, the robot faces up. Draw on the grid sheet what comes out and mark the finish with an arrow.
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Draw here">
     <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Grid sheet of 12 × 12 cells with a frame and a start" />
@@ -26,11 +26,11 @@ Board: top row Forward 100, Right, Forward 50, Right, Forward 100. Start: the bo
 
 ### Task 2. Write the program for the drawing
 
-The robot drew the letter T in the frame. Start: the green dot in the middle of the bottom edge, the robot faces up. Write the program on the empty board: in each pair, the command goes on top and the number below it.
+The robot drew a narrow letter T. The frame in the picture is 100 × 100 mm, and one cell is 10 mm: count the cells, do not measure with a ruler. Start: the green dot in the middle of the bottom of the frame, the robot faces up. Write the program on the empty board: in each pair, the command goes on top and the number below it. Write the command as a word or draw the token symbol.
 
 <Columns cols={2}>
   <Frame caption="What the robot drew">
-    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Letter T in a frame" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="A narrow letter T in a frame" />
   </Frame>
   <Frame caption="Write the program">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Empty board: top row 6 pairs, bottom row 5 pairs" />
@@ -39,7 +39,7 @@ The robot drew the letter T in the frame. Start: the green dot in the middle of 
 
 ### Task 3. Find the first wrong pair
 
-We wanted the letter J. Board: top row Forward 100, Right, Forward 100, Left, Forward 50. Start: the top-right corner of the letter, the robot faces down. The robot drew something else. Which pair is the first wrong one? What do you put in its place?
+You wanted the letter J. Board: top row Forward 100, Right, Forward 100, Left, Forward 50. Start: the top-right corner of the letter, the robot faces down. The robot drew something else. Which pair is the first wrong one? What do you put in its place? What type of error is it: number, angle or side?
 
 <Columns cols={3}>
   <Frame caption="Program on the board">
@@ -53,10 +53,30 @@ We wanted the letter J. Board: top row Forward 100, Right, Forward 100, Left, Fo
   </Frame>
 </Columns>
 
-![Lines for the answer](../../images/book-2/tests/lines-2.svg)
+![Lines for the answer](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Task 4. Fold it into a function
+### Task 4. Make it shorter
 
-The hexagon is written the long way: Forward 50, Right 60 six times, that is 12 pairs. The top row of the board has only 6 pairs, so the program does not fit. Write it shorter: write the tokens on the empty board. In each pair, the command goes on top and the number below it. The bottom row of the board is the function.
+The robot draws a shape: Forward 40, Right 60, Forward 40, Right 60 and so on, until it comes back to the start. This program does not fit in the top row of the board. Write it with a Function: write the tokens on the empty board. Write the command on top as a word or a symbol, the number below it, and the repeat under Function with the × sign. How many times do you repeat? Why? How many millimeters will the robot drive?
 
 ![Empty board: top row 6 pairs, bottom row 5 pairs](../../images/book-1/attachment4-empty-board.svg)
+
+![Lines for the answer](../../images/book-2/tests/b2r-lines-3.svg)
+
+### Task 5. Find the error in the hedgehog
+
+You wanted a hedgehog with 8 rays. Board: top row Function × 8. Bottom row: Forward 100, Backward 100, Right 90. Only 4 rays came out: the robot went over each one twice. Which pair is wrong? What do you put in its place? What type of error is it: number, angle or side?
+
+<Columns cols={3}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-board.svg" alt="" />
+  </Frame>
+  <Frame caption="What we wanted">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+  <Frame caption="What the robot drew">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Lines for the answer](../../images/book-2/tests/b2r-lines-3.svg)

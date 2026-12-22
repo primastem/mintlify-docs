@@ -9,7 +9,9 @@ Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-d
 
 Il compito del capitolo per i bambini: insegnare al robot a disegnare una cornice della misura giusta.
 
-## Attività 0.0. Per una classe senza il Libro 1 (facoltativa, 20 minuti)
+## Attività 0.0. Per una classe senza il Libro 1 (20 minuti)
+
+La svolga come una breve attività a parte prima della 0.1. Una classe che ha fatto il Libro 1 la salta.
 
 **Disegniamo.** Per ora niente: il robot si muove sulla mappa senza pennarello.
 
@@ -19,39 +21,46 @@ Il compito del capitolo per i bambini: insegnare al robot a disegnare una cornic
 
 ### Materiali
 
-La mappa con celle da 15 cm del Libro 1; se non c'è una mappa, faccia celle da 15 cm sul pavimento con il nastro carta (Libro 1, "Quali mappe vanno bene").
+Una mappa per gruppo con celle da 15 cm, di almeno 3 celle in larghezza e 2 in profondità. Una sola mappa per la classe: i gruppi lavorano a turno. Se non ha una mappa, faccia le celle con il nastro di carta sul tavolo o sul pavimento. Quali altre mappe vanno bene è scritto nel Libro 1, sezione "Quali mappe sono adatte". Una scheda dei ruoli per gruppo.
 
 Tessere:
 - Avanti (2), Destra, Sinistra.
 
+### Da stampare
+
+- [Scheda dei ruoli](/it/book-2/card-roles), una per gruppo.
+
 ### Svolgimento
 
-1. 5 min. L'insegnante mostra la pulsantiera: la riga in alto ha 6 coppie, la tessera si mette in una coppia e la pulsantiera ne dice il nome. ▶ avvia il programma, una seconda pressione di ▶ ferma il robot.
-2. 10 min. Il robot è in un angolo della mappa. Il programma è Avanti, Destra, Avanti. A turno i bambini cambiano una tessera e prevedono dove si fermerà il robot.
-3. 5 min. Ruoli nel gruppo: Programmatore, Controllore, Operatore, Misuratore. Un avvio di prova con il cambio dei ruoli.
+1. 5 min. L'adulto mostra la pulsantiera: la riga in alto ha 6 coppie, la tessera si mette in una coppia e la pulsantiera ne dice il nome. Avanti fa avanzare il robot di una cella. Destra e Sinistra lo fanno girare sul posto di un quarto di giro. ▶ avvia il programma, una seconda pressione di ▶ ferma il robot.
+2. 10 min. La mappa sta con il lato lungo verso i bambini. Il robot sta nella fila vicina, nella seconda cella da sinistra, e guarda nella direzione opposta ai bambini. Programma: Avanti, Destra, Avanti. I bambini indicano con il dito in quale cella si fermerà il robot e dove guarderà, poi avviano. Quindi, a turno, mettono Sinistra al posto di una delle tre tessere e prevedono di nuovo.
+3. 5 min. Ruoli dalla scheda: Programmatore, Controllore, Operatore, Misuratore. Il gruppo ripete due delle tre sostituzioni del punto 2, dopo ogni avvio i ruoli si scambiano. Il Controllore segue le celle con il dito, il Misuratore dice la cella di arrivo.
 
 ### Programma
 
-Partenza: angolo della mappa, il robot guarda lungo il bordo.
+Partenza: fila vicina della mappa, seconda cella da sinistra, il robot guarda nella direzione opposta ai bambini. Nell'immagine è la cella B4, il robot guarda in alto.
 
 Pulsantiera: riga in alto Avanti, Destra, Avanti.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-375-0&run)
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-525-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/lessons/b2-0-0-0-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-board.svg" alt="" />
   </Frame>
   <Frame caption="Percorso del robot">
-    <img src="../../images/book-2/lessons/b2-0-0-0-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Risposta
 
-Il robot avanza di una cella, gira a destra e avanza di un'altra cella.
+Avanti, Destra, Avanti: il robot avanza di una cella, gira a destra e avanza di un'altra cella. Si trova una cella più avanti e una cella a destra della partenza e guarda a destra.
 
-Per una classe che ha fatto il Libro 1 questi 20 minuti servono come riscaldamento prima della 0.1.
+Tre sostituzioni:
+- Sinistra, Destra, Avanti. Il robot ha girato a sinistra e poi è tornato, quindi è avanzato di una cella. Si trova una cella più avanti della partenza e guarda nella direzione opposta ai bambini.
+- Avanti, Sinistra, Avanti. Il robot è una cella più avanti e una cella a sinistra della partenza, guarda a sinistra.
+- Avanti, Destra, Sinistra. Il robot è avanzato di una cella, ha girato a destra ed è tornato. Si trova una cella più avanti della partenza e guarda nella direzione opposta ai bambini.
 
 ## Attività 0.1. Il robot disegna
 
@@ -63,34 +72,52 @@ Per una classe che ha fatto il Libro 1 questi 20 minuti servono come riscaldamen
 
 **Novità.**
 - Sopra il centro della croce c'è il pennarello, non la ruota.
-- Avanti senza numero percorre 150 mm.
+- Senza numero il robot prende l'ultimo numero di quel comando. Dopo l'accensione sono 150 mm e un quarto di giro.
+- Il pezzo che si ripete lo mettiamo una sola volta nella riga in basso. La tessera × 4 lo ripete quattro volte.
 
 ### Materiali
 
-Un foglio A3 per gruppo, un foglio con griglia da 1 cm per bambino, pennarello, matita, righello, nastro adesivo.
+Un foglio A4 e una scheda dei ruoli per gruppo, un foglio con griglia da 1 cm senza cornice per bambino e fogli di scorta per chi finisce prima, pennarello, matita, righello, nastro adesivo. Per l'adulto: una striscia a fisarmonica, 8 celle con i comandi Avanti, Destra quattro volte di seguito. Se non ha la striscia stampata, la scriva a mano su una striscia di carta.
 
 Tessere:
-- le mette l'insegnante: Funzione, × 4;
-- le mettono i bambini: Avanti (2), Destra;
+- le mette l'adulto: Funzione, × 4;
+- le mettono i bambini: Avanti, Destra;
+- per "Trova l'errore": × 3;
 - per chi finisce prima: Sinistra.
 
 ### Da stampare
 
-- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), pagina senza cornice, uno per bambino.
 - [Scheda dei ruoli](/it/book-2/card-roles), una per gruppo.
+- [Striscia a fisarmonica](/it/book-2/sheet-strip), una per la classe o una per gruppo.
 
 ### Svolgimento
 
 1. Inizio, 5 min. Mostri la finestrella pronta: "Il robot disegna una finestrella e voi ci disegnate dentro voi stessi". Fissi i fogli agli angoli con il nastro adesivo.
-2. Corpo, 3 min. Un bambino-robot percorre un quadrato: "Avanti, Destra" quattro volte. La classe conta le rotazioni.
-3. Prevedi, 7 min. Sul foglio con griglia metta la croce di partenza a 3 cm dal bordo sinistro e a 6 cm da quello inferiore, con la freccia verso l'alto. Disegni a matita un angolo: 15 quadretti in alto, 15 a destra. Ipotesi: quanto sarà lunga la linea?
-4. Robot, 20 min. L'insegnante mostra il primo avvio su un solo kit. Il gruppo avvia la linea, poi l'angolo sul foglio A3 dalla stessa partenza: l'angolo si sovrappone alla linea. Poi ognuno avvia la finestrella sul proprio foglio: il quadrato passa sopra l'angolo disegnato.
-5. Mostra, 7 min. Misuri la linea. Regola sul quaderno: "Avanti senza numero percorre 150 mm". Ognuno disegna sé stesso nella finestrella e la porta a casa.
+2. Corpo, 3 min. Qui non salti questa fase: in essa i bambini vedono a che cosa serve la Funzione.
+    - Un bambino-robot percorre un quadrato, la classe comanda: "Avanti, Destra" quattro volte.
+    - L'adulto mostra la striscia a fisarmonica con questi comandi: 8 celle, mentre la riga in alto della pulsantiera ha 6 coppie. Il quadrato non ci sta.
+    - La striscia si piega a fisarmonica dopo ogni Destra. In cima resta un solo pezzo, Avanti e Destra, con quattro strati.
+    - Questo pezzo lo mettiamo una sola volta nella riga in basso. Nella riga in alto resta una sola coppia: le tessere Funzione e × 4. La Funzione avvia la riga in basso, × 4 dice quante volte.
+3. Prevedi, 7 min. Il foglio con griglia sta con il lato corto verso il bambino.
+    - Disegnare a matita la croce di partenza: il centro a 3 cm dal bordo sinistro del foglio e a 6 cm dal bordo inferiore. Contando sulla griglia, è 1 quadretto a destra e 4 in alto dall'angolo in basso a sinistra della griglia. In alto e a destra del centro si tracciano linee di 8 quadretti, con cui si allinea il robot. A sinistra e in basso bastano linee corte: sotto il robot non si vedono. Accanto, una freccia verso l'alto.
+    - Ipotesi: sulla pulsantiera c'è una sola tessera Avanti, senza numero. Di quanti quadretti avanzerà il robot? Ognuno mette un punto sul foglio sopra la croce.
+4. Robot, 20 min. Ruoli dalla scheda.
+    - Partenza. L'adulto mostra con un kit come si mette il robot: il pennarello sopra il centro della croce, il muso nella direzione della freccia.
+    - Linea, foglio A4. Il gruppo disegna la croce di partenza e la freccia verso l'alto: a 10 cm dal bordo sinistro e a 6 cm dal bordo inferiore. Mette nella riga in alto una sola tessera Avanti, avvia e misura la linea: 15 cm, cioè 15 quadretti del foglio con griglia. Chi ha messo il punto a non più di un quadretto dal quindicesimo prende un punto.
+    - Finestrella, ognuno il suo foglio. Ognuno disegna a matita la finestrella, 15 quadretti in alto e 15 a destra della croce. Il gruppo toglie Avanti dalla riga in alto. L'adulto vi mette Funzione e × 4, i bambini mettono nella riga in basso Avanti e Destra. Ognuno avvia la finestrella sul suo foglio.
+5. Mostra, 7 min.
+    - Regola sul quaderno: "Senza numero il robot prende l'ultimo numero di quel comando. Dopo l'accensione sono 150 mm e un quarto di giro".
+    - Oggi sulla pulsantiera non c'erano numeri. Per questo Avanti percorreva ogni volta 150 mm, cioè 15 cm, e Destra girava di un quarto di giro. I numeri li mettiamo sulla pulsantiera nell'attività 0.2.
+    - Disegnare se stessi nella finestrella, si può fare a casa.
+
+**Per l'adulto.** 150 mm è il passo predefinito. Se il passo è stato cambiato con la tessera Passo predefinito (per esempio 100 per una mappa con celle da 10 cm), senza numero il robot percorre quel passo. Il passo si conserva anche dopo lo spegnimento. Per tornare a 150 mm: metta nella pulsantiera la tessera Passo predefinito senza numero e prema ▶. La pulsantiera ricorda gli ultimi numeri dei comandi finché è accesa. Spenta, la pulsantiera li dimentica. Per questo dopo ogni programma si spegne la pulsantiera.
 
 ### Programmi
 
-Foglio A3 con il lato lungo verso di sé. Partenza: metà del foglio, a 6 cm dal bordo inferiore, il robot guarda in alto.
-#### Linea
+#### Linea, su un foglio A4
+
+Foglio A4 con il lato corto verso di sé. Partenza: a 10 cm dal bordo sinistro e a 6 cm dal bordo inferiore, il robot guarda in alto.
 
 Pulsantiera: riga in alto Avanti.
 
@@ -105,22 +132,9 @@ Pulsantiera: riga in alto Avanti.
   </Frame>
 </Columns>
 
-#### Angolo
-
-Pulsantiera: riga in alto Avanti, Destra, Avanti.
-
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-2/lessons/b2-0-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-2/lessons/b2-0-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Finestrella, sul foglio con griglia
+
+Partenza: croce a 3 cm dal bordo sinistro del foglio con griglia e a 6 cm da quello inferiore, il robot guarda in alto.
 
 Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti, Destra.
 
@@ -137,11 +151,11 @@ Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti, Destra.
 
 ### Risposta
 
-Linea di 150 mm verso l'alto. Angolo: 150 in alto e 150 a destra. Finestrella: quadrato 150 × 150, il robot è tornato alla partenza e guarda in alto.
+La linea è di 150 mm, cioè 15 cm. Risposta all'ipotesi: 15 quadretti del foglio. Finestrella: quadrato 150 × 150 mm, il robot è tornato alla partenza e guarda in alto.
 
 ### Trova l'errore
 
-Ai vicini la finestrella è venuta senza il lato in basso. Quale ripetizione c'è sulla pulsantiera? (× 3: la funzione è passata tre volte, non quattro.)
+Ai vicini la finestrella è venuta senza il lato in basso. Quale tessera c'è nella coppia con la Funzione? (× 3: la funzione è passata tre volte, non quattro. Il robot si trova nell'angolo in basso a destra e guarda a sinistra.)
 
 Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti, Destra.
 
@@ -158,7 +172,7 @@ Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti, Destra.
 
 ### Per chi finisce prima
 
-Nella riga in basso Avanti, Sinistra invece di Avanti, Destra. Dove viene la finestrella? (A sinistra della partenza. La croce si mette a 3 cm dal bordo destro del foglio.)
+Nella riga in basso Avanti, Sinistra invece di Avanti, Destra. Dove viene la finestrella? (A sinistra della partenza. Serve un secondo foglio con griglia, croce a 3 cm dal bordo destro e a 6 cm da quello inferiore: dall'angolo in basso a destra della griglia 1 quadretto a sinistra e 4 in alto.)
 
 Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti, Sinistra.
 
@@ -175,39 +189,52 @@ Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti, Sinistra.
 
 ## Attività 0.2. Il numero sulla pulsantiera
 
-**Disegniamo.** Una porta o un telefono; il bambino aggiunge a mano la maniglia o lo schermo.
+**Disegniamo.** Una porta di 10 × 15 cm o un telefono di 6 × 15 cm; il bambino aggiunge a mano la maniglia o lo schermo.
 
 ### Obiettivi
 
 **Il bambino sa.** Mettere un numero nella stessa coppia di Avanti e misurare i lati della cornice in mm e cm.
 
 **Novità.**
-- Il numero nella coppia di un comando indica i millimetri: 100 mm = 10 cm.
+- Il numero nella coppia con Avanti indica i millimetri: 100 mm = 10 cm.
 
 ### Materiali
 
-Un foglio con griglia da 1 cm per bambino, pennarello, matita, righello, nastro adesivo.
+Un foglio con griglia da 1 cm senza cornice per bambino e fogli di scorta per chi finisce prima, pennarello, matita, righello, nastro adesivo.
 
 Tessere:
-- le mette l'insegnante: Funzione, × 2;
+- le mette l'adulto: Funzione, × 2;
 - le mettono i bambini: Avanti (2), Destra (2);
-- numeri: 150, 100 (due), 60, 50, 15.
+- numeri: 150, 100, 60;
+- per "Trova l'errore": il numero 15.
 
 ### Da stampare
 
-- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), uno per bambino.
+- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm), pagina senza cornice, uno per bambino.
 
 ### Svolgimento
 
-1. Inizio, 5 min. Mostri una porta 10 × 15 cm e un telefono già pronti. "Il robot disegna la cornice, la maniglia o lo schermo li disegnate voi".
-2. Corpo, 3 min. Ognuno mostra 10 cm con le dita, il vicino controlla con il righello.
-3. Prevedi, 7 min. Ognuno sceglie l'altezza (150 o 100) e la larghezza (100, 60 o 50) e disegna la cornice a matita sul foglio con griglia, 10 mm per quadretto. Ipotesi: quale lato è più lungo e di quanti centimetri?
-4. Robot, 20 min. Ognuno mette i propri numeri nella riga in basso e avvia la propria cornice sul proprio foglio. Il numero va nella stessa coppia di Avanti: se un numero è da solo in una coppia vuota, la pulsantiera accende una luce rossa.
-5. Mostra, 7 min. Misuri i lati. Regola: "Il numero con Avanti indica i millimetri. 100 mm sono 10 cm". I bambini aggiungono la maniglia o lo schermo.
+1. Inizio, 5 min. Mostrare una porta di 10 × 15 cm e un telefono di 6 × 15 cm già pronti. "Il robot disegna la cornice, la maniglia o lo schermo li disegnate voi". Fissare i fogli agli angoli con il nastro adesivo.
+2. Corpo, 3 min, facoltativo. Ognuno mostra 10 cm con le dita, il vicino controlla con il righello.
+3. Prevedi, 7 min.
+    - Ognuno sceglie: la porta (Avanti 150 e Avanti 100) o il telefono (Avanti 150 e Avanti 60).
+    - Ipotesi: nella 0.1 Avanti senza numero ha percorso 150 mm, cioè 15 quadretti. Di quanti quadretti avanzerà Avanti 100 o Avanti 60?
+    - Ognuno disegna sul foglio con griglia la croce di partenza, come nella 0.1, e la sua cornice a matita: 15 quadretti in alto, a destra quanti ne ha ipotizzati, poi in basso e a sinistra fino alla partenza.
+4. Robot, 20 min. Si avvia a turno: nel gruppo ci sono una sola pulsantiera e una sola tessera 150.
+    - L'adulto mette nella riga in alto Funzione e × 2. Il gruppo mette nella riga in basso Avanti, Destra, Avanti, Destra.
+    - Prima del suo avvio ognuno mette con il primo Avanti il numero 150, con il secondo 100 o 60. Il numero si mette nella stessa coppia di Avanti: un numero in una coppia vuota la pulsantiera lo segnala con una luce rossa.
+    - Ognuno avvia la cornice sul suo foglio. Se il robot ha seguito la matita: un punto.
+5. Mostra, 7 min.
+    - Misurare i lati con il righello. Regola sul quaderno: "Il numero con Avanti indica i millimetri. 100 mm sono 10 cm".
+    - Domanda alla classe: dopo la porta la pulsantiera non è stata spenta, sono state tolte le tessere e nella riga in alto è stato messo un solo Avanti senza numero. Quanto percorrerà il robot? (100 mm, non 150: è l'ultimo numero di Avanti, la regola della 0.1. Dopo lo spegnimento di nuovo 150.)
+    - Se c'è tempo: controllate con un kit. Togliete il pennarello e avviate la porta sul tavolo. Non spegnete la pulsantiera: togliete le tessere e mettete un solo Avanti. Rimettete il pennarello e disegnate la linea su un foglio di scorta. Vengono 10 quadretti.
+    - Aggiungere la maniglia o lo schermo, si può fare a casa.
 
-### Programma
+### Programmi
 
-Porta. Partenza: croce a 3 cm dal bordo sinistro del foglio e a 6 cm da quello inferiore, il robot guarda in alto.
+La partenza è uguale per i due programmi: croce a 3 cm dal bordo sinistro del foglio con griglia e a 6 cm da quello inferiore, il robot guarda in alto. Il foglio sta con il lato corto verso il bambino.
+
+#### Porta
 
 Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 150, Destra, Avanti 100, Destra.
 
@@ -222,13 +249,28 @@ Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 150, Destra, Avan
   </Frame>
 </Columns>
 
+#### Telefono
+
+Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 150, Destra, Avanti 60, Destra.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n150,crig,cfor.n060,crig&s=l1047402&r=270-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Cosa disegna il robot">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Risposta
 
-Porta 100 × 150 mm (larghezza × altezza): la funzione disegna due lati e passa due volte. Il robot è tornato alla partenza e guarda in alto.
+Avanti 100 percorre 10 quadretti, Avanti 60 ne percorre 6. Porta 100 × 150 mm (larghezza × altezza), telefono 60 × 150 mm. La funzione disegna due lati e passa due volte. Il robot è tornato alla partenza e guarda in alto.
 
 ### Trova l'errore
 
-Misha voleva una porta alta 15 cm e ha messo Avanti 15. Cosa è venuto fuori? (Una striscia di 1,5 cm per 10 cm: 15 sono millimetri.)
+Misha voleva una porta alta 15 cm e ha messo Avanti 15. Cosa è venuto fuori? (Una striscia alta 15 mm, cioè un centimetro e mezzo, e larga 10 cm: 15 sono millimetri. Bisognava mettere 150.)
 
 Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 15, Destra, Avanti 100, Destra.
 
@@ -245,7 +287,7 @@ Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 15, Destra, Avant
 
 ### Per chi finisce prima
 
-Scambia di posto 150 e 100. Cosa viene fuori? (La stessa porta sdraiata: 150 mm in larghezza, 100 in altezza.)
+Scambia di posto i tuoi due numeri. Cosa viene fuori? (La stessa cornice sdraiata. Per la porta: 150 mm in larghezza, 100 in altezza.) Serve un secondo foglio con griglia, la partenza è la stessa.
 
 Pulsantiera: riga in alto Funzione × 2. Riga in basso: Avanti 100, Destra, Avanti 150, Destra.
 

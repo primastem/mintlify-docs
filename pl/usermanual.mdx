@@ -86,7 +86,7 @@ Zmieniają wartości poleceń ruchu:
 
 W zestawie nie ma żetonów √, ^ i !, ale można [zrobić je samodzielnie](/pl/nfc).
 
-Arytmetyka liczy w zakresie od −5000 do 5000. W tych przypadkach pole mignie na czerwono, a liczba się nie zmieni:
+Arytmetyka liczy w zakresie od −5000 do 5000. W tych przypadkach gniazdo mignie na czerwono, a liczba się nie zmieni:
 - wynik jest większy niż 5000 lub mniejszy niż −5000;
 - dzielenie przez 0;
 - pierwiastek z liczby ujemnej;
@@ -157,7 +157,7 @@ Domyślnie:
 - Program można **zatrzymać**, naciskając ponownie **▶ Start** w trakcie ruchu.
 - Pilot pamięta ostatnią **ustawioną wartość** (odległość lub kąt) każdego polecenia ruchu do wyłączenia zasilania. Na przykład jeśli „Naprzód” dostało 100, wszystkie kolejne „Naprzód” też przejadą 100 mm.
 - Wartości po działaniach arytmetycznych też są zapamiętywane.
-- **Domyślny krok** zmienia żeton serwisowy „Domyślny krok”. Zmienia on krok dla „Naprzód” i „Wstecz”. Na przykład dla 12 cm należy włożyć go z liczbą 120. Wartość zostaje po wyłączeniu zasilania. Pasują liczby od 1 do 999. Bez liczby żeton przywraca 150 mm. Z działaniem arytmetycznym albo zerem pole mignie na czerwono, a krok się nie zmieni.
+- **Domyślny krok** zmienia żeton serwisowy „Domyślny krok”. Zmienia on krok dla „Naprzód” i „Wstecz”. Na przykład dla 12 cm należy włożyć go z liczbą 120. Wartość zostaje po wyłączeniu zasilania. Pasują liczby od 1 do 999. Bez liczby żeton przywraca 150 mm. Z działaniem arytmetycznym albo zerem gniazdo mignie na czerwono, a krok się nie zmieni.
 - Pilot i robot **wyłączają się same**, jeśli przez 15 minut nic się nie dzieje.
 - Gdy robot czeka na polecenie, mruga oczami. Widać wtedy, że jest włączony i gotowy.
 - **Gdy krótko nacisną Państwo przycisk robota**, robot odczyta żeton pod sobą i powie, co to jest.
@@ -172,13 +172,13 @@ Domyślnie:
 - Przed kalibracją prosimy zaktualizować robota i pilota do najnowszej stabilnej wersji oprogramowania na [update.primastem.com](https://update.primastem.com) ([jak zaktualizować](/pl/update)). Na starym oprogramowaniu kalibracja może wyjść niedokładna.
 - Najpierw należy uruchomić żeton „Kalibracja” bez liczby. Robot sprawdzi biegunowość silników, usunie luzy i ustawi jazdę po linii prostej. Trwa to do 2 minut. Przez pierwsze pół minuty robot musi stać nieruchomo, prosimy go nie dotykać. Przycisk robota w tym czasie nie działa.
 - Potem należy skalibrować kąty obrotu. Na blacie należy zaznaczyć dokładne ustawienie robota. Potrzeba 32 obrotów o 90° w prawo: należy zbudować program z żetonów „Powtórzenie 8” i „Prawo” i uruchomić go cztery razy. Robot powinien wykonać osiem pełnych obrotów (90 × 32 = 2880°) i wrócić do pierwotnego ustawienia.
-- Należy ocenić odchylenie od znaku i wprowadzić poprawkę żetonem „Kalibracja” z liczbą. Jeśli robot zatrzymał się przed znakiem, należy dodać „+”, na przykład „Kalibracja” i „+5”. Jeśli przekroczył znak, należy dodać „−”, na przykład „Kalibracja” i „−5”. Potem należy nacisnąć **▶ Start**. Liczba mówi, o ile stopni robot pomylił się łącznie we wszystkich 32 obrotach. Robot przyjmuje liczby do 180. Jeśli liczba jest większa albo robot nie może zapisać poprawki, pole mignie na czerwono. Zwykła liczba bez „+” lub „−” przy „Kalibracji” nie działa: pole mignie na czerwono.
+- Należy ocenić odchylenie od znaku i wprowadzić poprawkę żetonem „Kalibracja” z liczbą. Jeśli robot zatrzymał się przed znakiem, należy dodać „+”, na przykład „Kalibracja” i „+5”. Jeśli przekroczył znak, należy dodać „−”, na przykład „Kalibracja” i „−5”. Potem należy nacisnąć **▶ Start**. Liczba mówi, o ile stopni robot pomylił się łącznie we wszystkich 32 obrotach. Robot przyjmuje liczby do 180. Jeśli liczba jest większa albo robot nie może zapisać poprawki, gniazdo mignie na czerwono. Zwykła liczba bez „+” lub „−” przy „Kalibracji” nie działa: gniazdo mignie na czerwono.
 - Powtarzać, aż robot wróci dokładnie do pierwotnego ustawienia.
 - Kalibracja zostaje po wyłączeniu zasilania.
 - Uwaga! Reset kalibracji: należy przytrzymać przycisk robota przez 10 sekund, światła mrugną na czerwono, zielono, niebiesko i biało. Reset kasuje wszystkie kalibracje, głośność i wyłączony dźwięk. Po resecie należy wyłączyć i włączyć robota, a potem powtórzyć kalibrację od początku.
 
 <Accordion title="Kalibracja pierwszej wersji urządzenia (MVP) z robotem o średnicy 10 cm" icon="rectangle-terminal">
-  Ten sposób dotyczy tylko pierwszej wersji (MVP). W nowym oprogramowaniu „Kalibracja” ze zwykłą liczbą nie działa, pole mignie na czerwono.
+  Ten sposób dotyczy tylko pierwszej wersji (MVP). W nowym oprogramowaniu „Kalibracja” ze zwykłą liczbą nie działa, gniazdo mignie na czerwono.
 
   1. Aby skalibrować żyroskop, należy postawić robota na poziomej powierzchni, włożyć żeton „Kalibracja” do pilota i nacisnąć **▶ Start**.
   2. Aby skalibrować odległość, należy zmierzyć, ile robot naprawdę przejechał po poleceniu „Naprzód”. Potem należy włożyć „Kalibracja” oraz żeton z potrzebną wartością i nacisnąć **▶ Start**. Wartość można zapisać na dowolnym żetonie NFC telefonem z NFC: tekstem w postaci nXXX (na przykład n095 dla 95 mm). Potem robot będzie przejeżdżał dokładną odległość.

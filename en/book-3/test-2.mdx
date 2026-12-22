@@ -26,22 +26,22 @@ Program: `F50 F+20 F*2 L F F+10`. Fill in the table: what Forward remembers afte
 
 ### Task 2. Double or add
 
-Two numbers start at 10. After each step, you multiply the first number by 2: “\*2”. After each step, you add 50 to the second number: “+50”. At which step does “\*2” overtake “+50”?
+Two lines start at 10 mm. The first one is doubled at each step: “\*2”. At each step, 50 mm is added to the second one: “+50”. After the first step, the first line is 20 mm, the second one is 60 mm. At which step will “\*2” get ahead of “+50”?
 
 ![Lines for the answer](../../images/book-2/tests/lines-2.svg)
 
 ### Task 3. Half the size
 
-The letter V from 5.1: `L30 F100 L120 F100`. Make it half the size. Which numbers do you change? Write the new program.
+Check mark: `L45 F100 L90 F100`. The start is at the top-left end, the robot faces down. Make the check mark half the size. Which numbers do you change? Write the new program.
 
-Board: top row Left 30, Forward 100, Left 120, Forward 100.
+Board: top row Left 45, Forward 100, Left 90, Forward 100.
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Board: top row Left 30, Forward 100, Left 120, Forward 100.
 
 ### Task 4. Translate into Logo
 
-Translate the program `FN ×5 [F100 R72]` into Logo.
+Turn the program `FN ×6 [F50 L60]` into Logo. You can look at the “Board, shorthand, Logo, Python” table.
+
+![Lines for the answer](../../images/book-2/tests/lines-2.svg)
+
+### Task 5. What happens more often
+
+The robot made 6 random steps. The first group ran it 20 times and wrote down where it finished.
+
+| Cells from the start | 0 | 2 | 4 | 6 | off the map |
+|---|---|---|---|---|---|
+| Runs | 2 | 10 | 4 | 0 | 4 |
+
+The second group ran the robot one time. It finished 4 cells from the start. The group says: “4 comes up most often”. Is the group right? Why?
 
 ![Lines for the answer](../../images/book-2/tests/lines-2.svg)

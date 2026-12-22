@@ -150,23 +150,23 @@ Ha tre punti di appoggio: due ruote e un supporto nella parte posteriore. Con qu
 | Destra  | ![](../../images/book-1/right-tile.svg)    | Il robot ruota di 90° a destra                                                              |
 | Indietro| ![](../../images/book-1/back-tile.svg)     | Il robot retrocede di una cella, cioè di un passo logico predefinito                         |
 | Funzione| ![](../../images/book-1/function-tile.svg) | Il robot esegue i comandi della riga della funzione                     |
-| Ripeti N| ![](../../images/book-1/repeatN-tile.svg)  | Il robot ripete N volte il comando della stessa cella doppia     |
+| Ripeti N| ![](../../images/book-1/repeatN-tile.svg)  | Il robot ripete N volte il comando della stessa coppia di celle     |
 
 ### Pulsantiera
 
 Sulla pulsantiera Lei controlla il robot: mette le tessere-comando nelle celle libere (D).
 
-La riga superiore (A) ha 6 celle doppie collegate dalla linea di esecuzione (E) ed è il programma principale. Il programma inizia dalla cella a sinistra (D) e termina sopra il pulsante **▶ Start** (B). Questo pulsante invia i comandi al robot e avvia il programma.
+La riga superiore (A) ha 6 coppie di celle collegate dalla linea di esecuzione (E) ed è il programma principale. Il programma inizia dalla cella a sinistra (D) e termina sopra il pulsante **▶ Start** (B). Questo pulsante invia i comandi al robot e avvia il programma.
 
 ![](../../images/book-1/control-labels.svg)
 
-La riga inferiore (C) ha 5 celle doppie e fissa i movimenti della tessera "Funzione" ("[ ]"). Ogni cella doppia ha un LED (F). Si accende quando Lei mette una tessera e lampeggia mentre il robot esegue quel comando.
+La riga inferiore (C) ha 5 coppie di celle e fissa i movimenti della tessera "Funzione" ("[ ]"). Ogni coppia di celle ha un LED (F). Si accende quando Lei mette una tessera e lampeggia mentre il robot esegue quel comando.
 
 #### Colori dei LED
 
 Se la tessera è nella cella nel modo giusto, il LED si accende di verde.
-Se nella cella doppia di un comando di movimento mette un comando di ripetizione, il LED si accende di blu.
-Se le tessere sono messe in modo errato, ad esempio due comandi di movimento in una cella doppia, si accende un LED rosso. Il robot ignora quel comando.
+Se nella coppia di celle di un comando di movimento mette un comando di ripetizione, il LED si accende di blu.
+Se le tessere sono messe in modo errato, ad esempio due comandi di movimento in una coppia di celle, si accende un LED rosso. Il robot ignora quel comando.
 
 ### Batteria e pulsante di accensione
 
@@ -181,19 +181,19 @@ Il robot e la pulsantiera si spengono da soli se per 15 minuti non succede nulla
 
 Il robot e la pulsantiera comunicano via Bluetooth, con un raggio d'azione di circa 5 m. Dopo il primo collegamento del robot alla pulsantiera, la connessione funziona da sola e non va configurata.
 
-> La pulsantiera si può associare a un altro robot (associazione dei dispositivi).
+> La pulsantiera si può accoppiare a un altro robot (accoppiamento dei dispositivi).
 >
-> 1. Accenda il robot non associato alla pulsantiera.
+> 1. Accenda il robot non ancora accoppiato alla pulsantiera.
 > 2. Accenda la pulsantiera.
 > 3. Tenga premuto **▶ Start** sulla pulsantiera per più di 10 secondi. Al 5° secondo si sente un breve segnale: non rilasci il pulsante. Al 10° secondo inizia l'accoppiamento.
 
 ### Come creare e avviare un programma
 
-Il programma ("sequenza di movimenti") inizia a sinistra sulla pulsantiera. Segue le frecce incise ">". È la linea di esecuzione, che collega orizzontalmente le celle doppie.
+Il programma ("sequenza di movimenti") inizia a sinistra sulla pulsantiera. Segue le frecce incise ">". È la linea di esecuzione, che collega orizzontalmente le coppie di celle.
 
 Se prima di una tessera c'è una cella vuota, il robot salta la cella vuota ed esegue il comando di quella tessera.
 
-Se una tessera è messa in modo errato, il LED si accende di rosso e il robot salta quella parte del programma. Succede, ad esempio, quando "Ripeti" è in una cella doppia senza comando o quando due tessere-comando sono nella stessa cella doppia.
+Se una tessera è messa in modo errato, il LED si accende di rosso e il robot salta quella parte del programma. Succede, ad esempio, quando "Ripeti" è in una coppia di celle senza comando o quando due tessere-comando sono nella stessa coppia di celle.
 
 ![](../../images/book-1/control-with-tokens-board.svg)
 
@@ -207,7 +207,7 @@ Mentre il robot esegue il programma, i LED sulla pulsantiera si spengono uno dop
 
 La tessera "Funzione" ("[ ]") sostituisce una sequenza di comandi.
 
-Con questa tessera può creare programmi più lunghi e risolvere compiti più difficili. Per creare una funzione, metta i movimenti nella riga inferiore della pulsantiera: sono 5 celle doppie. Il robot esegue questa riga da sinistra a destra ogni volta che trova una tessera "Funzione" nel programma principale (in alto).
+Con questa tessera può creare programmi più lunghi e risolvere compiti più difficili. Per creare una funzione, metta i movimenti nella riga inferiore della pulsantiera: sono 5 coppie di celle. Il robot esegue questa riga da sinistra a destra ogni volta che trova una tessera "Funzione" nel programma principale (in alto).
 
 ![](../../images/book-1/control-function-board.svg)
 
@@ -255,7 +255,7 @@ La pulsantiera e il robot hanno microcontrollori e batterie Li-Ion. Comunicano v
 
 La scheda elettronica del robot controlla tutto il suo comportamento. Controlla due motori in corrente continua a 5V e due LED multicolore, riproduce suoni, comunica con la pulsantiera, ecc.
 
-La scheda elettronica della pulsantiera riconosce le tessere nelle celle, riproduce suoni e gestisce gli 11 LED multicolore, uno per ogni cella doppia.
+La scheda elettronica della pulsantiera riconosce le tessere nelle celle, riproduce suoni e gestisce gli 11 LED multicolore, uno per ogni coppia di celle.
 
 Ogni tessera ha un adesivo con chip NFC e il codice del comando. La pulsantiera legge questo codice quando la tessera viene messa in una cella.
 
@@ -371,7 +371,7 @@ Mostri ogni oggetto sul tavolo e dica le parole che serviranno ai bambini.
 
 Per prima cosa la **mappa**. È come la griglia dell'attività 1, ma più grande.
 
-Poi il **robot coccinella**. Può rotolare.
+Poi il **robot coccinella**. Si muove sulle ruote.
 
 Il robot è controllato dalla **pulsantiera**. Fa quello che indicano le tessere nelle celle della pulsantiera.
 
@@ -397,7 +397,7 @@ Il robot avanzerà di una cella.
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![](../../images/book-1/left-tile.svg) | La tessera **"Sinistra"**, con una freccia ad arco, fa girare il robot a sinistra, in senso antiorario. La rotazione predefinita è di 90 gradi. |
 
-Tolga la tessera "Avanti" dalla pulsantiera e porga la tessera "Sinistra". Lasci che un bambino la metta nella prima cella del programma e prema il pulsante bianco **▶ Start**. Il robot resterà sul posto e farà un quarto di giro a sinistra.
+Tolga la tessera "Avanti" dalla pulsantiera e porga a un bambino la tessera "Sinistra". Lasci che un bambino la metta nella prima cella del programma e prema il pulsante bianco **▶ Start**. Il robot resterà sul posto e farà un quarto di giro a sinistra.
 
 | Immagine                                         | Descrizione                                                  |
 | ------------------------------------------------ | ------------------------------------------------------------ |
@@ -409,7 +409,7 @@ Poi i bambini lavorano a turno con la pulsantiera. Dia loro solo 3 tessere: **"A
 
 Quando il robot ha finito il movimento, i bambini possono premere ancora **▶ Start** e ripetere il loro programma.
 
-Lasci che i bambini verifichino che le tessere si possono mettere in qualsiasi cella della riga superiore. L'unica cosa da non fare è mettere due comandi nella stessa cella doppia. Il robot li esegue uno dopo l'altro, da sinistra a destra.
+Lasci che i bambini verifichino che le tessere si possono mettere in qualsiasi cella della riga superiore. L'unica cosa da non fare è mettere due comandi nella stessa coppia di celle. Il robot li esegue uno dopo l'altro, da sinistra a destra.
 
 > Per fermare il programma, prema di nuovo **▶ Start / Stop** mentre il robot si muove.
 

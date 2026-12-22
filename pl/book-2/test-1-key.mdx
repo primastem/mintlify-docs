@@ -1,47 +1,53 @@
 ---
 title: "Odpowiedzi do sprawdzianu 1"
-description: "Książka 2, odpowiedzi dla nauczyciela."
+description: "Książka 2, odpowiedzi dla dorosłego."
 icon: "book"
 mode: "default"
 ---
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-1-key.pdf)
 
-Dla nauczyciela. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+Dla dorosłego. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
 
 ### Zadanie 1
 
-Pilot: górny rząd Naprzód 100, Prawo, Naprzód 50, Prawo, Naprzód 100. Wyjdzie łuk 50 × 100 mm, jak połowa litery M: w górę 100, w prawo 50, w dół 100. Meta jest 50 mm na prawo od startu, robot patrzy w dół.
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 60, Prawo, Naprzód 40. Wyjdzie haczyk 60 × 100 mm: 10 kratek w górę, 6 w prawo, 4 w dół. Meta 6 kratek w prawo i 6 kratek wyżej od startu, robot patrzy w dół.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Nie udało się: powtórzcie ćwiczenie 1.1.
 
 ### Zadanie 2
 
-Pilot: górny rząd Naprzód 100, Lewo, Naprzód 50, Wstecz 100. Start w środku dołu, robot patrzy w górę.
+Pilot: górny rząd Naprzód 100, Lewo, Naprzód 30, Wstecz 60. Start na środku dołu ramki, robot patrzy w górę. T o wysokości 100 mm i szerokości 60 mm.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Też dobrze: Prawo zamiast Lewo, liczba 90 przy obrocie. W odpowiedzi Naprzód 50 i Wstecz 100? To T z ćwiczenia 1.3, jest szersze: poproście dziecko o policzenie kratek.
+
+Nie udało się: powtórzcie ćwiczenie 1.3.
+
 ### Zadanie 3
 
-Pierwsza błędna para to 4: leży Lewo, powinno być Prawo. Błąd dotyczy strony obrotu. Poprawiony program: górny rząd Naprzód 100, Prawo, Naprzód 100, Prawo, Naprzód 50. Meta jest na lewym boku litery, robot patrzy w górę.
+Pierwsza błędna para to 4: leży Lewo, powinno być Prawo. Rodzaj błędu: strona. Odpowiedź „piąta para, Wstecz 50 zamiast Naprzód 50” rysuje to samo J: naprawę zaliczcie i zapytajcie, dokąd robot obrócił się w czwartej parze i dokąd powinien był. Poprawiony program: górny rząd Naprzód 100, Prawo, Naprzód 100, Prawo, Naprzód 50. Meta na lewym boku litery, robot patrzy w górę.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ Pierwsza błędna para to 4: leży Lewo, powinno być Prawo. Błąd dotyczy stro
   </Frame>
 </Columns>
 
+Nie udało się: powtórzcie ćwiczenie 4.1.
+
 ### Zadanie 4
 
-Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 50, Prawo 60. W sumie 3 pary zamiast 12. Sześciokąt 87 × 100 mm, jak w ćwiczeniu 3.3.
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 40, Prawo 60. Powtórzyć 6 razy: 60 to szósta część obrotu, 6 szóstych to pełny obrót i robot wrócił na start. W programie są 3 pary zamiast 12. Robot przejedzie 6 × 40 = 240 mm, to obwód. Wyjdzie sześciokąt 69 × 80 mm.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="Co narysuje robot">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Też dobrze: Lewo 60 zamiast Prawo 60, sześciokąt wyjdzie na lewo od startu.
+
+Nie udało się: powtórzcie ćwiczenie 3.2.
+
+### Zadanie 5
+
+Błędna para to trzecia w dolnym rzędzie: leży Prawo 90, powinno być Prawo 45. Rodzaj błędu: kąt. Odpowiedź „liczba” zaliczcie, jeśli dziecko zmienia 90 na 45. 90 to ćwierć, w 8 obrotach robot zrobił dwa pełne obroty. 45 to ósma część, 8 ósmych części to jeden obrót i 8 różnych promieni.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Nie udało się: powtórzcie ćwiczenia 2.2 i 4.1.
 
 ### Jak oceniać
 
 Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-2/appendix):
 
-- **samodzielnie**: rozwiązało poprawnie bez podpowiedzi;
-- **z podpowiedzią**: rozwiązało poprawnie po jednym pytaniu nauczyciela;
-- **z pomocą**: rozwiązywaliśmy razem z nauczycielem.
+- **samodzielnie**: dobrze rozwiązane na arkuszu przed omówieniem;
+- **z podpowiedzią**: dziecko samo znalazło i poprawiło błąd w czasie omówienia;
+- **z pomocą**: poprawione tylko razem z dorosłym.
+
+W czasie omówienia dzieci nie ścierają swojej odpowiedzi: przekreślają i piszą obok. Dzięki temu widać, co rozwiązano przed omówieniem.
 
 Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.

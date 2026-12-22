@@ -7,11 +7,13 @@ mode: "default"
 
 Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/test-2-key.pdf)
 
-Voor de leraar. De afbeeldingen komen uit de simulator: het programma op de bediening en wat de robot tekent. De link start hetzelfde programma.
+Voor de volwassene. De afbeeldingen komen uit de simulator: het programma op de bediening en wat de robot tekent. De link start hetzelfde programma.
 
 ### Opdracht 1
 
-Vooruit onthoudt 50, 70, 140, 140, 140, 150.
+Vooruit onthoudt 50, 70, 140, 140, 140, 150. Regel 4 controleert dat Links het geheugen van Vooruit niet verandert. Maakte het kind in één regel een fout, maar rekende het daarna goed verder met zijn eigen getal? Reken de volgende regels goed.
+
+Notatie: `F50 F+20 F*2 L F F+10`.
 
 Bediening: bovenste rij Vooruit 50, Vooruit +20, Vooruit *2, Links, Vooruit, Vooruit +10.
 
@@ -26,50 +28,76 @@ Bediening: bovenste rij Vooruit 50, Vooruit +20, Vooruit *2, Links, Vooruit, Voo
   </Frame>
 </Columns>
 
+Niet gelukt: herhaal activiteiten 4.1 en 4.2. Verdubbelen `*2` komt in 4.2.
+
 ### Opdracht 2
 
 Na elke stap geeft "\*2" 20, 40, 80, 160, 320, en "+50" geeft 60, 110, 160, 210, 260. Bij stap 4 ligt "\*2" nog achter (160 tegen 210), bij stap 5 ligt hij voor (320 tegen 260). "\*2" haalt de "+50" in bij stap 5.
 
+Niet gelukt: herhaal activiteit 4.2.
+
 ### Opdracht 3
 
-De lengtes worden de helft, de hoeken blijven hetzelfde: `L30 F50 L120 F`. De laatste Vooruit zonder getal herhaalt 50.
+De lengtes worden de helft, de hoeken blijven hetzelfde. De laatste Vooruit zonder getal herhaalt 50.
 
-Bediening: bovenste rij Links 30, Vooruit 50, Links 120, Vooruit.
+Notatie: `L45 F50 L90 F`.
 
-[Start in de simulator](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+Bediening: bovenste rij Links 45, Vooruit 50, Links 90, Vooruit.
+
+[Start in de simulator](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
 
 <Columns cols={2}>
   <Frame caption="Programma op de bediening">
-    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-board.svg" alt="" />
   </Frame>
   <Frame caption="Wat de robot tekent">
-    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Het vinkje was 141 × 71 mm, het wordt 71 × 35 mm. Ook goed: `L45 F50 L90 F50`. Op de bediening kun je geen tweede 50 leggen: er is maar één kaartje 50 in de set, daarom gaat de tweede Vooruit zonder getal. Veelgemaakte fouten:
+- de hoeken ook gehalveerd: de draai onderaan is 45 in plaats van 90, de hoek tussen de benen is 135° in plaats van 90°;
+- `L45 F50 L F`: Links zonder getal herhaalt 45, niet 90.
+
+Niet gelukt: herhaal activiteit 5.1.
 
 ### Opdracht 4
 
-In Logo: `repeat 5 [fd 100 rt 72]`.
+In Logo: `repeat 6 [fd 50 lt 60]`.
 
-Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 100, Rechts 72.
+Notatie: `FN ×6 [F50 L60]`.
 
-[Start in de simulator](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+Bediening: bovenste rij Functie × 6. Onderste rij: Vooruit 50, Links 60.
+
+[Start in de simulator](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma op de bediening">
-    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-board.svg" alt="" />
   </Frame>
   <Frame caption="Wat de robot tekent">
-    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-field.svg" alt="" />
   </Frame>
 </Columns>
+
+De robot tekent een zeshoek links van de start: 6 × 60 = 360. Reken ook de omzetting in Python goed: `for i in range(6):`, daarin `forward(50)` en `left(60)`. Reken een commando zonder getal niet goed, bijvoorbeeld `lt` zonder 60: in de tekst zet je altijd een getal. Veelgemaakte fout: `rt` in plaats van `lt`, dan komt de zeshoek rechts van de start.
+
+Niet gelukt: herhaal activiteit 7.3.
+
+### Opgave 5
+
+De groep heeft geen gelijk. Eén rit laat niet zien wat vaker gebeurt, er zijn veel ritten nodig. In de 20 ritten van de eerste groep kwam 2 vakjes het vaakst voor: 10 keer. Beoordeel het antwoord "geen gelijk" zonder reden als "met een hint".
+
+Niet gelukt: herhaal activiteit 6.1.
 
 ### Beoordeling
 
 Beoordeel elke opdracht op drie niveaus, zoals in de tabel "Het kind kan" in [Bijlage. Overzicht van de cursus en materiaal](/nl/book-3/appendix):
 
-- **zelf**: goed opgelost zonder hint;
-- **met een hint**: goed opgelost na één vraag van de leraar;
-- **met hulp**: samen met de leraar opgelost.
+- **zelf**: goed opgelost op het blad vóór de bespreking;
+- **met een hint**: de fout zelf gevonden en verbeterd tijdens de bespreking;
+- **met hulp**: alleen samen met de volwassene verbeterd.
 
-Tel ook een ander programma mee als het goed is. Controleer het in de simulator.
+Tijdens de bespreking gummen de kinderen hun antwoord niet uit: ze strepen het door en schrijven het ernaast. Zo ziet u wat vóór de bespreking is opgelost. Start de programma's van de opdrachten 1, 3 en 4 in de simulator met de links uit de antwoorden.
+
+Reken een ander programma in de opdrachten 3 en 4 ook goed, als het klopt. Veelvoorkomende varianten staan bij de antwoorden.

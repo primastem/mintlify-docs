@@ -1,6 +1,6 @@
 ---
 title: "Kapittel 2. Mangekanter og stjerner"
-description: "Bok 3. Aktivitetene 2.1–2.4."
+description: "Bok 3. Aktivitetene 2.1–2.3."
 icon: "book"
 mode: "default"
 ---
@@ -16,19 +16,20 @@ For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs
 **Barnet kan.** Skriver programmet for en regulær mangekant med to par i funksjonen og regner ut svingen som 360 ÷ n.
 
 **Nytt.**
-- Roboten går rundt figuren og svinger nøyaktig én omdreining. Derfor er svingen = 360 ÷ antall sider.
-- Hvis 360 ikke kan deles likt på antall sider, lukker figuren seg ikke.
+- I en regulær mangekant er alle sider og alle vinkler like store.
+- Roboten går rundt figuren og svinger nøyaktig én omdreining. Alle svingene er like, derfor er svingen = 360 ÷ antall sider.
+- Kontrollpanelet kjenner ikke brøker eller desimaltall. Går ikke 360 opp i antall sider, finnes det ingen nøyaktig sving, og roboten lukker ikke figuren.
 
 ### Materialer
 
-Ett A3-ark per figur, tabellen «sider, side, sving, gjentakelser».
+Ett A3-ark per figur, linjal, tabell over mangekanter. Simulator på tavlen.
 
 Brikker:
 - Funksjon;
 - gjentakelser × 3, × 4, × 5, × 6, × 8, × 9, × 12;
 - Fremover, Høyre;
 - tallene 30, 40, 45, 50, 60, 72, 90, 100, 120, 150;
-- til «Finn feilen» og «For de som blir raskt ferdige»: × 7, × 10, × 18, tallene 20, 36.
+- til «For de som blir raskt ferdige»: × 10, × 18, tallene 20, 36.
 
 ### For utskrift
 
@@ -36,15 +37,109 @@ Brikker:
 
 ### Gjennomføring
 
-1. Start, 5 min. Vis en ferdig trekant, et kvadrat og en tolvkant: «I dag tegner vi hele familien». Læreren gir hver gruppe to figurer fra tabellen, slik at ingen av de sju blir borte. Hvis det er færre enn fire grupper, får noen tre.
+1. Start, 5 min. Vis en ferdig trekant, et kvadrat og en tolvkant: «I dag tegner vi hele familien». Den voksne deler ut figurene fra tabellen slik at ingen av de sju blir borte:
+    - sju grupper: én figur til hver. Flere grupper: to grupper tegner samme figur og sammenligner etterpå;
+    - fire til seks grupper: hver gruppe tar to figurer. Den samme figuren fra to grupper sammenlignes etterpå;
+    - tre grupper: én av dem får tre figurer;
+    - to grupper: tre figurer til hver, og nikanten viser den voksne i simulatoren;
+    - én gruppe: roboten tegner trekanten, sekskanten og tolvkanten, resten ser dere i simulatoren.
 2. Kropp, 3 min. Gå rundt en trekant på gulvet, så et kvadrat. Hvor mange ganger snudde dere? Hvor mange grader til sammen?
-3. Forutsi, 7 min. Siden står allerede i tabellen. Skriv inn svingen og antall gjentakelser for figurene deres, tegn figurene med blyant. Gjetning: hvor kommer roboten til å se på slutten?
-4. Robot, 20 min. Hver gruppe tegner sine to figurer. Måleren sjekker om roboten kom tilbake til korset.
-5. Vis, 7 min. Arkene på gulvet i en rekke, fra 3 sider til 12. I skriveboken: «Sving = 360 ÷ antall sider».
+3. Forutsi, 7 min. Siden står allerede i tabellen. Skriv inn svingen og antall gjentakelser for figurene deres, tegn figurene med blyant. Gjetning: kommer linjen til å gå nedenfor korset, og hvor mange centimeter?
+4. Robot, 20 min. Hver gruppe tegner sine figurer. Måleren sjekker om roboten kom tilbake til korset, og måler med linjal hvor mange centimeter linjen gikk nedenfor korset.
+5. Vis, 7 min.
+    - Legg arkene på gulvet i en rekke, fra 3 sider til 12. Skriv svingen for alle sju figurene i tabellen.
+    - Hvilken figur mangler mellom sekskanten og åttekanten? Sjukanten. Den voksne viser den i simulatoren: roboten treffer ikke korset, det blir en glipe på omtrent 20 mm. 360 ÷ 7 går ikke opp.
+    - Spørsmål til alle: omkretsen til en sekskant, altså lengden av hele linjen, er 600 mm. Hvor lang er siden?
+    - I skriveboken: «I en regulær mangekant er alle sider og alle vinkler like store. Svingen = 360 ÷ antall sider». Det er som for strålene i 1.1.
 
 ### Programmer
 
 Alle figurene har samme start: A3 med den lange siden mot deg, korset 10 cm fra venstre og 10 cm fra nederste kant, roboten ser oppover.
+
+#### Trekant
+
+Kortskrift: `FN ×3 [F150 R120]`.
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 150, Høyre 120.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Kvadrat
+
+Kortskrift: `FN ×4 [F100 R90]`.
+
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre 90.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Femkant
+
+Kortskrift: `FN ×5 [F120 R72]`.
+
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 120, Høyre 72.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Sekskant
+
+Kortskrift: `FN ×6 [F100 R60]`.
+
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Høyre 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+#### Åttekant
+
+Kortskrift: `FN ×8 [F60 R45]`.
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 #### Nikant
 
@@ -63,82 +158,9 @@ Kontrollpanel: øverste rad Funksjon × 9. Nederste rad: Fremover 50, Høyre 40.
   </Frame>
 </Columns>
 
-#### Trekant
-
-Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 150, Høyre 120.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n150,crig.n120&s=l1047402&r=235-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Kvadrat
-
-Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre 90.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,crig.n090&s=l1047402&r=250-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Femkant
-
-Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 120, Høyre 72.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-1-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-1-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Sekskant
-
-Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Høyre 60.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-1-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-1-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Åttekant
-
-Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-1-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-1-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Tolvkant
+
+Kortskrift: `FN ×12 [F50 R30]`.
 
 Kontrollpanel: øverste rad Funksjon × 12. Nederste rad: Fremover 50, Høyre 30.
 
@@ -153,13 +175,9 @@ Kontrollpanel: øverste rad Funksjon × 12. Nederste rad: Fremover 50, Høyre 30
   </Frame>
 </Columns>
 
-### Svar
+#### Sjukanten, bare i simulatoren
 
-Sving: trekant 120, kvadrat 90, femkant 72, sekskant 60, åttekant 45, nikant 40, tolvkant 30. Det er like mange gjentakelser som sider. På slutten står roboten på korset og ser oppover, som ved starten: den har svingt 360.
-
-### Finn feilen
-
-Noen bygde en sjukant slik: i øverste rad Funksjon × 7, i nederste Fremover 100, Høyre 50. (Figuren lukket seg ikke: 7 × 50 = 350, roboten svingte 10° for lite. Målet er 20 mm fra korset. Det finnes ingen sving med helt tall for sjukanten: 360 ÷ 7 = 51,4…)
+Kortskrift: `FN ×7 [F100 R50]`.
 
 Kontrollpanel: øverste rad Funksjon × 7. Nederste rad: Fremover 100, Høyre 50.
 
@@ -174,11 +192,42 @@ Kontrollpanel: øverste rad Funksjon × 7. Nederste rad: Fremover 100, Høyre 50
   </Frame>
 </Columns>
 
+### Svar
+
+Kropp: i hver figur snudde dere én omdreining, 360°: i trekanten tre ganger 120°, i kvadratet fire ganger 90°.
+
+Sving: trekant 120, kvadrat 90, femkant 72, sekskant 60, åttekant 45, nikant 40, tolvkant 30. Det er like mange gjentakelser som sider. På slutten står roboten på korset og ser oppover, som ved starten: den har svingt 360.
+
+Nedenfor korset: trekant 0, kvadrat 0, femkant 3,7 cm, sekskant 5, åttekant 4,2, nikant 4,7, tolvkant 6,8.
+
+Sjukanten: 7 × 50 = 350, roboten svingte 10° for lite, målet er 20 mm fra korset. Siden i en sekskant med omkretsen 600 mm: 600 ÷ 6 = 100, som i tabellen.
+
+### Finn feilen
+
+Sekskanten lukket seg ikke. Hvilken brikke er skyld i det? (Gjentakelsen × 5, det skal være × 6. 5 × 60 = 300: roboten stoppet i det nederste hjørnet, det mangler én side.)
+
+Kortskrift: `FN ×5 [F100 R60]`.
+
+Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 100, Høyre 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Hva roboten tegner">
+    <img src="../../images/book-3/lessons/b3r-2-1-hex5-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### For de som blir raskt ferdige
 
-En mangekant med 10 eller 18 sider. Bygg den først i simulatoren og sjekk om den får plass på A3 fra samme start.
+En mangekant med 10 sider på 60 mm eller med 18 sider på 40 mm. Hvilken sving trengs? Sett først sammen programmet i simulatoren og sjekk om figuren får plass på A3 fra samme start.
 
 (10 sider: i øverste rad Funksjon × 10, i nederste Fremover 60, Høyre 36, 185 × 194 mm, får plass.)
+
+Kortskrift: `FN ×10 [F60 R36]`.
 
 Kontrollpanel: øverste rad Funksjon × 10. Nederste rad: Fremover 60, Høyre 36.
 
@@ -193,7 +242,9 @@ Kontrollpanel: øverste rad Funksjon × 10. Nederste rad: Fremover 60, Høyre 36
   </Frame>
 </Columns>
 
-(18 sider: i øverste rad Funksjon × 18, i nederste Fremover 40, Høyre 20, 227 × 230 mm. Den går 95 mm under korset, og det blir 5 mm igjen til kanten av arket: fra denne starten får den ikke plass. Flytt korset opp til 13 cm fra nederste kant.)
+(18 sider: i øverste rad Funksjon × 18, i nederste Fremover 40, Høyre 20, 227 × 230 mm. Linjen går 95 mm nedenfor korset, og det blir 5 mm igjen til kanten av arket: den får akkurat plass. Det er tryggere å flytte korset opp til 13 cm fra nederste kant.)
+
+Kortskrift: `FN ×18 [F40 R20]`.
 
 Kontrollpanel: øverste rad Funksjon × 18. Nederste rad: Fremover 40, Høyre 20.
 
@@ -214,22 +265,22 @@ Kontrollpanel: øverste rad Funksjon × 18. Nederste rad: Fremover 40, Høyre 20
 
 ### Mål
 
-**Barnet kan.** Skiller robotens sving fra figurens vinkel og vet at de blir 180 til sammen.
+**Barnet kan.** Skille robotens sving fra figurens vinkel og vite at de blir 180° til sammen.
 
 **Nytt.**
-- Robotens sving og figurens vinkel blir 180 til sammen.
-- En figur legger seg tett inntil naboen hvis du setter starten i et hjørne av naboen.
+- Robotens sving og figurens vinkel blir 180° til sammen.
+- Tre bikakeceller møtes i ett punkt uten glipe: 3 × 120 = 360.
 
 ### Materialer
 
-To A3-ark per gruppe, gradskive, linjal, to snorer, tabellen «sving, figurens vinkel, sum».
+To A3-ark per gruppe, gradskive, linjal, to snorer, malertape eller kritt til trekanten på gulvet, tabellen over mangekanter fra 2.1.
 
 Brikker:
 - Funksjon;
 - gjentakelser × 3, × 6;
 - Fremover, Høyre;
 - tallene 50, 60, 100;
-- til «Finn feilen» og «For de som blir raskt ferdige»: × 8, tallene 45, 120.
+- til «Finn feilen»: tallet 120.
 
 ### For utskrift
 
@@ -238,16 +289,18 @@ Brikker:
 ### Gjennomføring
 
 1. Start, 5 min. Vis en ferdig bikake: «I dag tegner vi en bikake. Først ser vi på programmet til Tom».
-2. Kropp, 3 min. Et barn går langs en side av en trekant på gulvet og snur seg i hjørnet. Et annet barn legger to snorer på gulvet langs sidene i denne vinkelen. Er svingen og figurens vinkel det samme?
+2. Kropp, 3 min. En trekant med like sider på gulvet, av tape eller kritt. Et barn går langs en side av trekanten og svinger i hjørnet. Et annet barn legger to snorer på gulvet langs sidene i dette hjørnet. Er svingen og figurens vinkel det samme?
 3. Forutsi, 7 min. Tom ville ha en trekant med vinkler på 60° og la inn Høyre 60. Hva tegner roboten? Tegn med blyant, gjetning.
-4. Robot, 20 min. Programmet til Tom. Måleren måler vinkelen på tegningen med gradskive. Så bikaken på det andre arket: ett program, fem starter. Hvis det ikke er tid nok, tegner alle tre celler på rad, og de som blir raskt ferdige, tegner den andre raden.
-5. Vis, 7 min. Fyll ut tabellen for trekanten, kvadratet, sekskanten og åttekanten fra 2.1. I skriveboken: «Robotens sving og figurens vinkel blir 180 til sammen». Bikaken går til utstillingen.
+4. Robot, 20 min. Programmet til Tom. Måleren måler vinkelen på tegningen med gradskive. Så bikaken på det andre arket: ett program, fem starter. Rekker de det ikke, tegner alle tre celler: to på rad og en under dem. De to siste cellene tegner de som blir raskt ferdige.
+5. Vis, 7 min. Fyll ut tabellen for trekanten, kvadratet, sekskanten og åttekanten fra 2.1. Finn på bikaken punktet der tre celler møtes. Hvor mange grader er det rundt det? I skriveboken: «Robotens sving og figurens vinkel blir 180° til sammen». Bikaken går til utstillingen.
 
 ### Programmer
 
 #### Programmet til Tom
 
-Kortskrift: `FN ×3 [F100 R60]`. Start: A3 med den lange siden mot deg, 10 cm fra venstre og 10 cm fra nederste kant, roboten ser oppover.
+Start: A3 med den lange siden mot deg, 10 cm fra venstre og 10 cm fra nederste kant, roboten ser oppover.
+
+Kortskrift: `FN ×3 [F100 R60]`.
 
 Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Høyre 60.
 
@@ -264,7 +317,9 @@ Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Høyre 60
 
 #### Bikakecelle
 
-Kortskrift: `FN ×6 [F50 R60]`. Roboten tegner cellen til høyre for korset og kommer tilbake til korset. Cellen har to loddrette vegger, en venstre og en høyre. Første start: A3 med den lange siden mot deg, 8 cm fra venstre og 13 cm fra nederste kant, roboten ser oppover.
+Roboten tegner cellen til høyre for korset og kommer tilbake til korset. Cellen har to loddrette vegger, en venstre og en høyre. Første start: A3 med den lange siden mot deg, 8 cm fra venstre og 13 cm fra nederste kant, roboten ser oppover.
+
+Kortskrift: `FN ×6 [F50 R60]`.
 
 Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Høyre 60.
 
@@ -283,15 +338,25 @@ Startene for cellene, roboten ser alltid oppover:
 - første rad, tre celler: det neste korset er i den nederste enden av den høyre veggen til forrige celle;
 - andre rad, to celler: korset er 50 mm rett under de nederste hjørnene til den første og den andre cellen.
 
+Er det tre celler, står den andre til høyre for den første. Korset til den tredje er 50 mm rett under det nederste hjørnet på den første.
+
 Ikke sett roboten på en fersk strek: mens den tørker, måler Måleren vinkelen i cellen. Korset settes på øyemål, en glipe eller overlapping på 1–2 mm mellom cellene gjør ikke noe.
 
 ### Svar
 
-Tom fikk en halv sekskant: tre sider med vinkler på 120° mellom dem. Roboten svingte 60, figurens vinkel er 180 − 60 = 120. En trekant med vinkler på 60 trenger svingen 120. Tabellen: trekant 120 og 60, kvadrat 90 og 90, sekskant 60 og 120, åttekant 45 og 135. I hvert hjørne av bikaken møtes tre vinkler på 120°: 3 × 120 = 360, derfor ligger cellene uten glipe.
+Kropp: nei. Barnet svingte 120° i hjørnet, men vinkelen mellom snorene er 60°.
+
+Tom fikk en halv sekskant: tre sider med vinkler på 120° mellom dem. Roboten svingte 60, figurens vinkel er 180 − 60 = 120. En trekant med vinkler på 60 trenger svingen 120.
+
+Tabell: trekant 120 og 60, kvadrat 90 og 90, sekskant 60 og 120, åttekant 45 og 135.
+
+Der tre bikakeceller møtes, samles tre vinkler på 120°: 3 × 120 = 360, det er ingen glipe. På tegningen med fem celler er det tre slike punkter, på tegningen med tre celler ett.
 
 ### Finn feilen
 
-For en celle med vinkler på 120° la noen inn svingen 120: i øverste rad Funksjon × 6, i nederste Fremover 50, Høyre 120. (Det ble en liten trekant, roboten tegnet den to ganger. Svingen skal være 180 − 120 = 60.)
+Vi ville ha en bikakecelle med vinkler på 120°, men fikk en liten trekant. Hvilket tall er feil? (120 ved Høyre: det er cellens vinkel, ikke svingen. Svingen er 180 − 120 = 60. Roboten gikk rundt trekanten to ganger.)
+
+Kortskrift: `FN ×6 [F50 R120]`.
 
 Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Høyre 120.
 
@@ -308,20 +373,7 @@ Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Høyre 120
 
 ### For de som blir raskt ferdige
 
-Figurens vinkel er 135°. Hvilken sving trengs, og hvilken figur blir det? Sjekk med roboten. (Sving 45, åttekant. I øverste rad Funksjon × 8, i nederste Fremover 60, Høyre 45.)
-
-Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-2-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-2-3-field.svg" alt="" />
-  </Frame>
-</Columns>
+Uten robot. Kan kvadrater legges uten gliper? Trekanter? Femkanter? Legg sammen vinklene rundt ett punkt. (Kvadrater: 4 × 90 = 360, ja. Trekanter: 6 × 60 = 360, ja. Femkanter: vinkelen er 180 − 72 = 108. 3 × 108 = 324, 4 × 108 = 432, nei.)
 
 ## Aktivitet 2.3. Stjerner
 
@@ -332,12 +384,12 @@ Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
 **Barnet kan.** Finner stjernens sving ut fra antall omdreininger.
 
 **Nytt.**
-- En stjerne er en figur der roboten svinger flere hele omdreininger.
+- Når roboten tegner en stjerne, gjør den flere hele omdreininger.
 - Stjernens sving = 360 × omdreininger ÷ takker.
 
 ### Materialer
 
-To A3-ark per gruppe, gradskive, saks.
+To A3-ark per gruppe, gradskive, saks, fem lapper til gulvet. Simulator på tavlen.
 
 Brikker:
 - Funksjon;
@@ -348,15 +400,20 @@ Brikker:
 
 ### Gjennomføring
 
-1. Start, 5 min. Vis en stjerne med 5 takker på et ark og en med 8 takker i simulatoren: «I dag tegner vi stjerner».
-2. Kropp, 3 min. Tegn en femtakket stjerne i luften med fingeren uten å løfte hånden. Hvor mange ganger snudde dere rundt?
-3. Forutsi, 7 min. Roboten svingte 2 omdreininger på 5 hjørner. Hvor stor er svingen i hvert hjørne? Gjetning: hva tegner roboten hvis det står Funksjon × 8 i øverste rad på kontrollpanelet og Fremover 150, Høyre 135 i nederste?
-4. Robot, 20 min. Sjekk gjetningen om stjernen med 8 takker i simulatoren: barna så den allerede i 0.3, og en klasse som har gått gjennom Bok 2, har tegnet den. Med roboten tegner dere stjernen med 5 takker. Mens roboten kjører, teller Kontrolløren omdreiningene. Roboten starter med nesen mot høyre. Hver gang nesen passerer denne retningen i en sving, har det gått én omdreining. Den siste omdreiningen slutter i målet. Egen oppgave: en stjerne med 10 takker på 3 omdreininger eller med 12 takker på 5 omdreininger. Gruppen regner ut svingen selv.
-5. Vis, 7 min. Mål vinkelen på spissen av en takk på den femtakkede stjernen med gradskive. I skriveboken: «Stjernens sving = 360 × omdreininger ÷ takker». Klipp ut stjernene her eller hjemme.
+1. Start, 5 min. Vis en stjerne med 5 takker på et ark: «I dag tegner vi stjerner».
+2. Kropp, 3 min. Legg fem lapper i en ring på gulvet.
+    - Et barn stiller seg ved den første lappen med ansiktet mot den tredje og går stjernen: fra lapp til lapp, annenhver gang. I hjørnene snur barnet seg sakte. Ved den første lappen snur det seg igjen mot den tredje.
+    - Klassen teller hvor mange ganger barnet igjen så dit det så ved start. (To ganger, den andre gangen i mål.)
+3. Forutsi, 7 min. Roboten svingte 2 omdreininger på 5 hjørner. Hvor stor er svingen i hvert hjørne? Gjetning: roboten lager 8 hjørner på 135. Hvor mange omdreininger blir det?
+4. Robot, 20 min.
+    - Stjerne med 5 takker. Mens roboten kjører, legger Måleren til 144 etter hvert hjørne og skriver summen. Hvor mange hele omdreininger på 360 er det i den siste summen?
+    - Sjekk gjetningen på samme måte: kjør stjernen med 8 takker i simulatoren og legg sammen med 135.
+    - Egen oppgave: en stjerne med 10 takker på 3 omdreininger eller med 12 takker på 5 omdreininger. Gruppen regner ut svingen selv.
+5. Vis, 7 min. Mål med gradskive vinkelen på spissen av en takk på den femtakkede stjernen. I skriveboken: «Stjernens sving = 360 × omdreininger ÷ takker». Klipp ut stjernene her eller hjemme. Klipp langs ytterkanten, linjene inni blir værende.
 
 ### Programmer
 
-Hver stjerne på sitt eget A3 med den lange siden mot deg. Start: 8 cm fra venstre og 10 cm fra øverste kant, roboten ser til høyre.
+Hver stjerne på sitt eget A3 med den lange siden mot deg. Start: 8 cm fra venstre og 10 cm fra øverste kant, roboten ser til høyre. Stjernene med 5 og 12 takker får også plass på et A4 på høykant: korset 3 cm fra venstre og 10 cm fra øverste kant.
 
 #### 5 takker
 
@@ -428,11 +485,17 @@ Kontrollpanel: øverste rad Funksjon × 12. Nederste rad: Fremover 100, Høyre 1
 
 ### Svar
 
-5 takker: 720 ÷ 5 = 144, to omdreininger, stjernen er 150 × 143 mm. 8 takker: 8 × 135 = 1080, tre omdreininger, 150 × 150 mm. 10 takker: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 takker: 360 × 5 ÷ 12 = 150, 100 × 100 mm. Vinkelen på spissen av en takk på den femtakkede stjernen er 180 − 144 = 36°.
+5 takker: summene er 144, 288, 432, 576, 720. Den siste summen er 720 = 2 × 360, det er to omdreininger. Svingen er 720 ÷ 5 = 144. Stjernen er 150 × 143 mm.
+
+8 takker: 8 × 135 = 1080, tre omdreininger, 150 × 150 mm. 10 takker: 360 × 3 ÷ 10 = 108, 185 × 176 mm. 12 takker: 360 × 5 ÷ 12 = 150, 100 × 100 mm.
+
+Vinkelen på spissen av en takk på den femtakkede stjernen er 180 − 144 = 36°.
 
 ### Finn feilen
 
-For den femtakkede stjernen la noen inn Funksjon × 5 i øverste rad og Fremover 150, Høyre 72 i nederste. (Det ble en femkant: 5 × 72 = 360, én omdreining, men stjernen trenger to. Den er 243 × 231 mm og går ut over den nederste kanten av arket fra denne starten, derfor ser vi den i simulatoren.)
+Vi ville ha en femtakket stjerne, men fikk en femkant. Hvilket tall er feil? (72 ved Høyre, det skal være 144. 5 × 72 = 360, det er én omdreining, men stjernen trenger to.) Femkanten er 243 × 231 mm og går ut over den nederste kanten av arket fra denne starten, derfor ser vi den i simulatoren.
+
+Kortskrift: `FN ×5 [F150 R72]`.
 
 Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 150, Høyre 72.
 
@@ -449,156 +512,19 @@ Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 150, Høyre 72
 
 ### For de som blir raskt ferdige
 
-Regn ut vinkelen på spissen av en takk for stjernene med 8, 10 og 12 takker, og mål den på din egen stjerne med gradskive. (180 − 135 = 45°, 180 − 108 = 72°, 180 − 150 = 30°.)
+En stjerne med 10 takker på 2 omdreininger. Hvilken sving, og hva blir det? Sjekk i simulatoren. (360 × 2 ÷ 10 = 72. Det blir en femkant, og roboten går rundt den to ganger. 10 takker på 2 omdreininger er 5 takker på 1 omdreining, to ganger etter hverandre. Slik ble også trekanten til i «Finn feilen» i 2.2.)
 
-## Aktivitet 2.4. Uro med samme omkrets
+Kortskrift: `FN ×10 [F150 R72]`.
 
-**Vi tegner.** Fem figurer med omkrets 600 mm. To grupper tegner dem sammen, klipper dem ut og setter sammen én uro.
+Kontrollpanel: øverste rad Funksjon × 10. Nederste rad: Fremover 150, Høyre 72.
 
-### Mål
-
-**Barnet kan.** Finner siden i en regulær mangekant ut fra omkretsen.
-
-**Nytt.**
-- Side = omkrets ÷ antall sider.
-- Med samme omkrets har figuren med flere sider mer plass inni.
-
-### Materialer
-
-Ett A3-ark per figur, tabellen for uroen fra vedlegget, en tråd på 70 cm per gruppe med to merker 600 mm fra hverandre, saks, tråd og en pinne til uroen.
-
-Brikker:
-- Funksjon;
-- gjentakelser × 4, × 5, × 6, × 10, × 12;
-- Fremover, Høyre;
-- tallene 30, 36, 50, 60, 72, 90, 100, 120, 150;
-- til «For de som blir raskt ferdige»: tallet 144.
-
-### For utskrift
-
-- [Tabell for uroen](/no/book-3/table-mobile).
-
-### Gjennomføring
-
-1. Start, 5 min. Vis tråden på 600 mm og en ferdig uro eller et bilde av den: «Alle figurene i dag har samme lengde rundt, 600 mm».
-2. Kropp, 3 min. Ett barn holder tråden slik at de to merkene møtes. De andre strekker den ut med fingrene: først et kvadrat, så en sekskant.
-3. Forutsi, 7 min. Finn siden i kvadratet, femkanten, sekskanten, tikanten og tolvkanten med omkrets 600. Regn ut svingen som i 2.1. Gjetning: hvilken figur har mest plass inni?
-4. Robot, 20 min. Én uro per to grupper. Den første gruppen tegner kvadrat 150, femkant 120 og sekskant 100, den andre tikant 60 og tolvkant 50. Hver figur på sitt eget ark. Kvadratet tegnes på nytt: i 2.1 hadde det siden 100. De andre figurene som gruppen allerede tegnet i 2.1, tas fra det arket: programmet og starten er de samme. Hvis antall grupper er et oddetall, tegner én gruppe de tre figurene til den første gruppen og setter sammen en uro av tre. Måleren legger tråden fra merke til merke langs streken i hver figur: rekker den akkurat?
-5. Vis, 7 min. Arkene til de to gruppene på gulvet fra kvadrat til tolvkant, sammenlign med øynene. I skriveboken: «Side = omkrets ÷ antall sider». Klipp ut figurene og sett sammen uroen her eller hjemme.
-
-### Programmer
-
-Start: A3 med den lange siden mot deg, 10 cm fra venstre og 10 cm fra nederste kant, roboten ser oppover.
-
-#### Kvadrat
-
-Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 150, Høyre 90.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig.n090&s=l1047402&r=225-375-0&run)
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n150,crig.n072&s=l1047402&r=225-185-90&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-0-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Femkant
-
-Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 120, Høyre 72.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n072&s=l1047402&r=208-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Sekskant
-
-Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Høyre 60.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n100,crig.n060&s=l1047402&r=213-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Tikant
-
-Kontrollpanel: øverste rad Funksjon × 10. Nederste rad: Fremover 60, Høyre 36.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r010&fn=cfor.n060,crig.n036&s=l1047402&r=208-330-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-3-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-3-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Tolvkant
-
-Kontrollpanel: øverste rad Funksjon × 12. Nederste rad: Fremover 50, Høyre 30.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r012&fn=cfor.n050,crig.n030&s=l1047402&r=207-325-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-4-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Svar
-
-Sidene er 150, 120, 100, 60, 50. Tråden på 600 mm går akkurat rundt hver figur. Tolvkanten har mest plass, kvadratet minst. En sirkel med samme lengde ville hatt enda mer plass.
-
-### Finn feilen
-
-Til sekskanten tok noen siden fra femkanten: i øverste rad Funksjon × 6, i nederste Fremover 120, Høyre 60. (Figuren lukket seg, men lengden rundt er 6 × 120 = 720 mm: tråden på 600 mm er 120 mm for kort.)
-
-Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 120, Høyre 60.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n120,crig.n060&s=l1047402&r=196-360-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-5-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-5-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### For de som blir raskt ferdige
-
-Den sjette figuren i uroen: en femtakket stjerne der hele streken er 600 mm. Hvor lang er siden? Start som i 2.3. (600 ÷ 5 = 120. I øverste rad Funksjon × 5, i nederste Fremover 120, Høyre 144. Stjernen er 120 × 114 mm.)
-
-Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 120, Høyre 144.
-
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n120,crig.n144&s=l1047402&r=240-287-90&run)
-
-<Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-2-4-6-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-2-4-6-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-2-3-ten2-field.svg" alt="" />
   </Frame>
 </Columns>

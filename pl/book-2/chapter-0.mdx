@@ -9,7 +9,9 @@ Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-doc
 
 Zadanie rozdziału dla dzieci: nauczyć robota rysować ramkę o potrzebnym rozmiarze.
 
-## Ćwiczenie 0.0. Dla klasy bez Książki 1 (do wyboru, 20 minut)
+## Ćwiczenie 0.0. Dla klasy bez Książki 1 (20 minut)
+
+Prosimy przeprowadzić je jako osobne krótkie zajęcia przed 0.1. Klasa po Książce 1 je pomija.
 
 **Rysujemy.** Na razie nic: robot jeździ po mapie bez pisaka.
 
@@ -19,39 +21,46 @@ Zadanie rozdziału dla dzieci: nauczyć robota rysować ramkę o potrzebnym rozm
 
 ### Materiały
 
-Mapa z polami 15 cm z Książki 1; jeśli nie ma mapy, należy nakleić pola 15 cm taśmą malarską na podłodze (Książka 1, „Jakie mapy się nadają”).
+Mapa na grupę z polami 15 cm, co najmniej 3 pola na szerokość i 2 na głębokość. Mapa jest jedna na klasę: grupy pracują po kolei. Nie ma mapy: należy wykleić pola taśmą papierową na stole albo na podłodze. Jakie jeszcze mapy się nadają, opisuje Książka 1, sekcja „Jakie mapy się nadają”. Karta ról na grupę.
 
 Żetony:
 - Naprzód (2), Prawo, Lewo.
 
+### Do wydruku
+
+- [Karta ról](/pl/book-2/card-roles), jedna na grupę.
+
 ### Przebieg zajęć
 
-1. 5 min. Nauczyciel pokazuje pilot: górny rząd z 6 par, żeton kładzie się w parę, pilot wypowiada jego nazwę. ▶ uruchamia program, drugie naciśnięcie ▶ zatrzymuje robota.
-2. 10 min. Robot stoi w rogu mapy. Program Naprzód, Prawo, Naprzód. Dzieci po kolei zmieniają jeden żeton i przewidują, gdzie robot stanie.
-3. 5 min. Role w grupie: Programista, Kontroler, Operator, Mierzący. Jedno próbne uruchomienie ze zmianą ról.
+1. 5 min. Dorosły pokazuje pilot: górny rząd z 6 par, żeton kładzie się w parę, pilot wypowiada jego nazwę. Naprzód prowadzi robota o jedno pole. Prawo i Lewo obracają go w miejscu o ćwierć obrotu. ▶ uruchamia program, drugie naciśnięcie ▶ zatrzymuje robota.
+2. 10 min. Mapa leży dłuższym bokiem do dzieci. Robot stoi w bliższym rzędzie, na drugim polu od lewej, i patrzy od dzieci. Program: Naprzód, Prawo, Naprzód. Dzieci pokazują palcem, na którym polu robot stanie i dokąd będzie patrzył, potem uruchamiają. Dalej po kolei kładą Lewo zamiast jednego z trzech żetonów i znów przewidują.
+3. 5 min. Role według karty: Programista, Kontroler, Operator, Mierzący. Grupa powtarza dwie z trzech zamian z punktu 2, po każdym uruchomieniu role przechodzą dalej. Kontroler wodzi palcem po polach, Mierzący nazywa pole mety.
 
 ### Program
 
-Start: róg mapy, robot patrzy wzdłuż krawędzi.
+Start: bliższy rząd mapy, drugie pole od lewej, robot patrzy od dzieci. Na obrazku to pole B4, robot patrzy w górę.
 
 Pilot: górny rząd Naprzód, Prawo, Naprzód.
 
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-375-0&run)
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-525-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
-    <img src="../../images/book-2/lessons/b2-0-0-0-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-board.svg" alt="" />
   </Frame>
   <Frame caption="Trasa robota">
-    <img src="../../images/book-2/lessons/b2-0-0-0-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Odpowiedź
 
-Robot przejeżdża jedno pole naprzód, skręca w prawo i przejeżdża jeszcze jedno pole.
+Naprzód, Prawo, Naprzód: robot przejeżdża jedno pole naprzód, skręca w prawo i przejeżdża jeszcze jedno pole. Stoi o pole dalej i o pole w prawo od startu i patrzy w prawo.
 
-Dla klasy po Książce 1 te 20 minut nadaje się na rozgrzewkę przed 0.1.
+Trzy zamiany:
+- Lewo, Prawo, Naprzód. Robot obrócił się w lewo i z powrotem, potem przejechał pole naprzód. Jest o pole dalej od startu i patrzy od dzieci.
+- Naprzód, Lewo, Naprzód. Robot jest o pole dalej i o pole w lewo od startu, patrzy w lewo.
+- Naprzód, Prawo, Lewo. Robot przejechał pole naprzód i obrócił się w prawo i z powrotem. Jest o pole dalej od startu i patrzy od dzieci.
 
 ## Ćwiczenie 0.1. Robot rysuje
 
@@ -63,34 +72,52 @@ Dla klasy po Książce 1 te 20 minut nadaje się na rozgrzewkę przed 0.1.
 
 **Nowe.**
 - Nad środkiem krzyżyka stoi pisak, a nie koło.
-- Naprzód bez liczby jedzie 150 mm.
+- Bez liczby robot bierze poprzednią liczbę tego polecenia. Po włączeniu to 150 mm i ćwierć obrotu.
+- Powtarzający się kawałek kładziemy w dolnym rzędzie jeden raz. Żeton × 4 powtarza go cztery razy.
 
 ### Materiały
 
-Arkusz A3 jeden na grupę, arkusz w kratkę 1 cm jeden na dziecko, pisak, ołówek, linijka, taśma klejąca.
+Arkusz A4 i karta ról na grupę, arkusz w kratkę 1 cm bez ramki na dziecko i zapasowe dla szybszych, pisak, ołówek, linijka, taśma klejąca. Dla dorosłego: pasek-harmonijka, 8 pól z poleceniami Naprzód, Prawo cztery razy z rzędu. Nie ma wydrukowanego paska: prosimy napisać go ręcznie na pasku papieru.
 
 Żetony:
-- kładzie nauczyciel: Funkcja, × 4;
-- kładą dzieci: Naprzód (2), Prawo;
+- kładzie dorosły: Funkcja, × 4;
+- kładą dzieci: Naprzód, Prawo;
+- do „Znajdź błąd”: × 3;
 - dla tych, którzy skończą szybciej: Lewo.
 
 ### Do wydruku
 
-- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), strona bez ramki, jeden na dziecko.
 - [Karta ról](/pl/book-2/card-roles), jedna na grupę.
+- [Pasek-harmonijka](/pl/book-2/sheet-strip), jeden na klasę albo po jednym na grupę.
 
 ### Przebieg zajęć
 
 1. Początek, 5 min. Pokazać gotowe okienko: „Robot narysuje okienko, a wy narysujecie w nim siebie”. Arkusze przykleić taśmą za rogi.
-2. Ciało, 3 min. Dziecko-robot chodzi po kwadracie: „Naprzód, Prawo” cztery razy. Klasa liczy obroty.
-3. Przewidywanie, 7 min. Na arkuszu postawić krzyżyk startu 3 cm od lewej krawędzi i 6 cm od dolnej, strzałkę w górę. Narysować ołówkiem kącik: 15 kratek w górę, 15 w prawo. Zakład: jakiej długości wyjdzie linia?
-4. Robot, 20 min. Nauczyciel pokazuje pierwsze uruchomienie na jednym zestawie. Grupa uruchamia linię, potem kącik na arkuszu A3 z jednego startu: kącik nakłada się na linię. Potem każdy uruchamia okienko na swoim arkuszu: kwadrat biegnie po narysowanym kąciku.
-5. Pokaz, 7 min. Zmierzyć linię. Zasada do zeszytu: „Naprzód bez liczby jedzie 150 mm”. W okienku narysować siebie, okienko zabrać do domu.
+2. Ciało, 3 min. Tutaj tego etapu nie pomijać: dzieci widzą w nim, po co jest Funkcja.
+    - Dziecko-robot chodzi po kwadracie, klasa daje polecenia: „Naprzód, Prawo” cztery razy.
+    - Dorosły pokazuje pasek-harmonijkę z tymi poleceniami: 8 pól, a w górnym rzędzie pilota jest 6 par. Kwadrat się nie mieści.
+    - Pasek składa się w harmonijkę po każdym Prawo. Na wierzchu został jeden kawałek, Naprzód i Prawo, warstwy są cztery.
+    - Ten kawałek kładziemy w dolnym rzędzie jeden raz. W górnym rzędzie zostanie jedna para: żetony Funkcja i × 4. Funkcja uruchamia dolny rząd, × 4 mówi, ile razy.
+3. Przewidywanie, 7 min. Arkusz leży krótszym bokiem do dziecka.
+    - Narysować ołówkiem krzyżyk startu: środek 3 cm od lewej krawędzi arkusza i 6 cm od dolnej. Licząc po kratkach, to 1 kratka w prawo i 4 w górę od lewego dolnego rogu kratownicy. W górę i w prawo od środka linie po 8 kratek, według nich ustawia się robota. W lewo i w dół wystarczą krótkie: pod robotem ich nie widać. Obok strzałka w górę.
+    - Zakład: na pilocie jest jeden żeton Naprzód, bez liczby. Ile kratek przejedzie robot? Każdy stawia na arkuszu kropkę nad krzyżykiem.
+4. Robot, 20 min. Role według karty.
+    - Start. Dorosły pokazuje na jednym zestawie, jak stawia się robota: pisak nad środkiem krzyżyka, nos zgodnie ze strzałką.
+    - Linia, arkusz A4. Grupa rysuje krzyżyk startu i strzałkę w górę: 10 cm od lewej i 6 cm od dolnej krawędzi. Kładzie w górnym rzędzie jeden żeton Naprzód, uruchamia i mierzy linię: 15 cm, to 15 kratek arkusza. Kto postawił kropkę nie dalej niż jedną kratkę od piętnastej, dostaje punkt.
+    - Okienko, własny arkusz. Każdy rysuje ołówkiem okienko, 15 kratek w górę i 15 w prawo od krzyżyka. Grupa usuwa Naprzód z górnego rzędu. Dorosły kładzie tam Funkcję i × 4, dzieci kładą w dolnym rzędzie Naprzód i Prawo. Każdy uruchamia okienko na swoim arkuszu.
+5. Pokaz, 7 min.
+    - Zasada do zeszytu: „Bez liczby robot bierze poprzednią liczbę tego polecenia. Po włączeniu to 150 mm i ćwierć obrotu”.
+    - Dziś na pilocie nie było liczb. Dlatego Naprzód za każdym razem jechał 150 mm, to 15 cm, a Prawo obracał o ćwierć obrotu. Liczby kładziemy na pilocie w ćwiczeniu 0.2.
+    - W okienku narysować siebie, można w domu.
+
+**Dla dorosłego.** 150 mm to domyślny krok. Jeśli krok zmieniono żetonem Domyślny krok (na przykład na 100 pod mapę z polem 10 cm), bez liczby robot przejedzie ten krok. Krok zostaje także po wyłączeniu. Aby wrócić do 150 mm: włożyć do pilota żeton Domyślny krok bez liczby i nacisnąć ▶. Poprzednie liczby poleceń pilot pamięta, dopóki jest włączony. Po wyłączeniu je zapomina. Dlatego po każdym programie pilot się wyłącza.
 
 ### Programy
 
-Arkusz A3 dłuższym bokiem do siebie. Start: środek arkusza, 6 cm od dolnej krawędzi, robot patrzy w górę.
-#### Linia
+#### Linia, na arkuszu A4
+
+Arkusz A4 krótszym bokiem do siebie. Start: 10 cm od lewej i 6 cm od dolnej krawędzi, robot patrzy w górę.
 
 Pilot: górny rząd Naprzód.
 
@@ -105,22 +132,9 @@ Pilot: górny rząd Naprzód.
   </Frame>
 </Columns>
 
-#### Kącik
-
-Pilot: górny rząd Naprzód, Prawo, Naprzód.
-
-[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na pilocie">
-    <img src="../../images/book-2/lessons/b2-0-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Co narysuje robot">
-    <img src="../../images/book-2/lessons/b2-0-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Okienko, na arkuszu w kratkę
+
+Start: krzyżyk 3 cm od lewej krawędzi arkusza w kratkę i 6 cm od dolnej, robot patrzy w górę.
 
 Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód, Prawo.
 
@@ -137,11 +151,11 @@ Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód, Prawo.
 
 ### Odpowiedź
 
-Linia 150 mm w górę. Kącik: 150 w górę i 150 w prawo. Okienko: kwadrat 150 × 150, robot wrócił na start i patrzy w górę.
+Linia 150 mm, to 15 cm. Odpowiedź do zakładu: 15 kratek arkusza. Okienko: kwadrat 150 × 150 mm, robot wrócił na start i patrzy w górę.
 
 ### Znajdź błąd
 
-Sąsiadom okienko wyszło bez dolnej ścianki. Co leży na powtórzeniu? (× 3: funkcja przeszła trzy razy, a nie cztery.)
+Sąsiadom okienko wyszło bez dolnej ścianki. Jaki żeton leży w parze z Funkcją? (× 3: funkcja przeszła trzy razy, a nie cztery. Robot stoi w prawym dolnym rogu i patrzy w lewo.)
 
 Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód, Prawo.
 
@@ -158,7 +172,7 @@ Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód, Prawo.
 
 ### Dla tych, którzy skończą szybciej
 
-W dolnym rzędzie Naprzód, Lewo zamiast Naprzód, Prawo. Gdzie wyjdzie okienko? (Na lewo od startu. Krzyżyk stawia się 3 cm od prawej krawędzi arkusza.)
+W dolnym rzędzie Naprzód, Lewo zamiast Naprzód, Prawo. Gdzie wyjdzie okienko? (Na lewo od startu. Potrzebny jest drugi arkusz, krzyżyk 3 cm od prawej krawędzi i 6 cm od dolnej: od prawego dolnego rogu kratownicy 1 kratka w lewo i 4 w górę.)
 
 Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód, Lewo.
 
@@ -175,39 +189,52 @@ Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód, Lewo.
 
 ## Ćwiczenie 0.2. Liczba na pilocie
 
-**Rysujemy.** Drzwi albo telefon; klamkę albo ekran dziecko dorysowuje ręcznie.
+**Rysujemy.** Drzwi 10 × 15 cm albo telefon 6 × 15 cm; klamkę albo ekran dziecko dorysowuje ręcznie.
 
 ### Cele
 
 **Dziecko potrafi.** Kładzie liczbę w jednej parze z Naprzód i mierzy boki ramki w mm i cm.
 
 **Nowe.**
-- Liczba w parze z poleceniem to milimetry: 100 mm = 10 cm.
+- Liczba w parze z Naprzód to milimetry: 100 mm = 10 cm.
 
 ### Materiały
 
-Arkusz w kratkę 1 cm jeden na dziecko, pisak, ołówek, linijka, taśma klejąca.
+Arkusz w kratkę 1 cm bez ramki jeden na dziecko i zapasowe dla szybszych, pisak, ołówek, linijka, taśma klejąca.
 
 Żetony:
-- kładzie nauczyciel: Funkcja, × 2;
+- kładzie dorosły: Funkcja, × 2;
 - kładą dzieci: Naprzód (2), Prawo (2);
-- liczby: 150, 100 (dwie), 60, 50, 15.
+- liczby: 150, 100, 60;
+- do „Znajdź błąd”: liczba 15.
 
 ### Do wydruku
 
-- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), jeden na dziecko.
+- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm), strona bez ramki, jeden na dziecko.
 
 ### Przebieg zajęć
 
-1. Początek, 5 min. Pokazać gotowe drzwi 10 × 15 cm i telefon. „Robot rysuje ramkę, klamkę albo ekran rysujecie wy”.
-2. Ciało, 3 min. Każdy pokazuje palcami 10 cm, sąsiad sprawdza linijką.
-3. Przewidywanie, 7 min. Każdy wybiera wysokość (150 albo 100) i szerokość (100, 60 albo 50) i rysuje ramkę ołówkiem na arkuszu, 10 mm na kratkę. Zakład: który bok jest dłuższy i o ile centymetrów?
-4. Robot, 20 min. Każdy kładzie swoje liczby w dolnym rzędzie i uruchamia swoją ramkę na swoim arkuszu. Liczbę kładzie się w tę samą parę co Naprzód: samą liczbę w pustej parze pilot pokazuje czerwoną diodą.
-5. Pokaz, 7 min. Zmierzyć boki. Zasada: „Liczba przy Naprzód to milimetry. 100 mm to 10 cm”. Dorysować klamkę albo ekran.
+1. Początek, 5 min. Pokazać gotowe drzwi 10 × 15 cm i telefon 6 × 15 cm. „Robot rysuje ramkę, klamkę albo ekran rysujecie wy”. Arkusze przykleić taśmą za rogi.
+2. Ciało, 3 min, do wyboru. Każdy pokazuje palcami 10 cm, sąsiad sprawdza linijką.
+3. Przewidywanie, 7 min.
+    - Każdy wybiera: drzwi (Naprzód 150 i Naprzód 100) albo telefon (Naprzód 150 i Naprzód 60).
+    - Zakład: w 0.1 Naprzód bez liczby przejechał 150 mm, to 15 kratek. Ile kratek przejedzie Naprzód 100 albo Naprzód 60?
+    - Każdy rysuje na arkuszu krzyżyk startu, jak w 0.1, i swoją ramkę ołówkiem: w górę 15 kratek, w prawo tyle, ile postawił, potem w dół i w lewo do startu.
+4. Robot, 20 min. Uruchamia się po kolei: pilot i żeton 150 są w grupie po jednym.
+    - Dorosły kładzie w górnym rzędzie Funkcję i × 2. Grupa kładzie w dolnym rzędzie Naprzód, Prawo, Naprzód, Prawo.
+    - Przed swoim uruchomieniem każdy kładzie przy pierwszym Naprzód liczbę 150, przy drugim 100 albo 60. Liczbę kładzie się w tej samej parze co Naprzód: liczbę w pustej parze pilot pokazuje czerwonym światełkiem.
+    - Każdy uruchamia ramkę na swoim arkuszu. Robot przejechał po ołówku: punkt.
+5. Pokaz, 7 min.
+    - Zmierzyć boki linijką. Zasada do zeszytu: „Liczba przy Naprzód to milimetry. 100 mm to 10 cm”.
+    - Pytanie do klasy: po drzwiach nie wyłączono pilota, zdjęto żetony i położono w górnym rzędzie jeden Naprzód bez liczby. Ile przejedzie robot? (100 mm, a nie 150: to poprzednia liczba Naprzód, zasada z 0.1. Po wyłączeniu znów 150.)
+    - Jest czas: sprawdźcie na jednym zestawie. Wyjmijcie pisak i uruchomcie drzwi na stole. Pilota nie wyłączajcie: zdejmijcie żetony, połóżcie jeden Naprzód. Włóżcie pisak i narysujcie linię na zapasowym arkuszu. Wyjdzie 10 kratek.
+    - Dorysować klamkę albo ekran, można w domu.
 
-### Program
+### Programy
 
-Drzwi. Start: krzyżyk 3 cm od lewej krawędzi arkusza i 6 cm od dolnej, robot patrzy w górę.
+Start dla obu programów: krzyżyk 3 cm od lewej krawędzi arkusza w kratkę i 6 cm od dolnej, robot patrzy w górę. Arkusz leży krótszym bokiem do dziecka.
+
+#### Drzwi
 
 Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 150, Prawo, Naprzód 100, Prawo.
 
@@ -222,13 +249,28 @@ Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 150, Prawo, Naprzód 100
   </Frame>
 </Columns>
 
+#### Telefon
+
+Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 150, Prawo, Naprzód 60, Prawo.
+
+[Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n150,crig,cfor.n060,crig&s=l1047402&r=270-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Co narysuje robot">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Odpowiedź
 
-Drzwi 100 × 150 mm (szerokość × wysokość): funkcja rysuje dwa boki i przechodzi dwa razy. Robot wrócił na start i patrzy w górę.
+Naprzód 100 jedzie 10 kratek, Naprzód 60 jedzie 6 kratek. Drzwi 100 × 150 mm (szerokość × wysokość), telefon 60 × 150 mm. Funkcja rysuje dwa boki i przechodzi dwa razy. Robot wrócił na start i patrzy w górę.
 
 ### Znajdź błąd
 
-Misza chciał drzwi o wysokości 15 cm i położył Naprzód 15. Co wyszło? (Pasek 1,5 cm na 10 cm: 15 to milimetry.)
+Misza chciał drzwi o wysokości 15 cm i położył Naprzód 15. Co wyszło? (Pasek o wysokości 15 mm, to półtora centymetra, i szerokości 10 cm: 15 to milimetry. Trzeba było położyć 150.)
 
 Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 15, Prawo, Naprzód 100, Prawo.
 
@@ -245,7 +287,7 @@ Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 15, Prawo, Naprzód 100,
 
 ### Dla tych, którzy skończą szybciej
 
-Zamień 150 i 100 miejscami. Co wyjdzie? (Te same drzwi na leżąco: 150 mm wszerz, 100 w górę.)
+Zamień miejscami swoje dwie liczby. Co wyjdzie? (Ta sama ramka na leżąco. Dla drzwi: 150 mm wszerz, 100 w górę.) Potrzebny jest drugi arkusz, start ten sam.
 
 Pilot: górny rząd Funkcja × 2. Dolny rząd: Naprzód 100, Prawo, Naprzód 150, Prawo.
 

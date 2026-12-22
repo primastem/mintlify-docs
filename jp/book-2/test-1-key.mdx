@@ -1,47 +1,53 @@
 ---
 title: "テスト1の解答"
-description: "ブック2、先生用の答え。"
+description: "ブック2、大人向けの答え。"
 icon: "book"
 mode: "default"
 ---
 
 印刷用：[PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/jp/book-2/files/test-1-key.pdf)
 
-先生用。画像はシミュレーターで撮ったものです。コントローラー上のプログラムと、ロボットが描く図形です。リンクを開くと、同じプログラムが動きます。
+大人向け。絵はシミュレーターで撮ったものです：コントローラー上のプログラムと、ロボットが描く図形です。リンクを開くと、同じプログラムが動きます。
 
 ### 問題1
 
-コントローラー:上段 前進100、右、前進50、右、前進100。50 × 100 mmのアーチ、Mの半分の形になります。上に100、右に50、下に100。ゴールはスタートの50 mm右で、ロボットは下を向きます。
+コントローラー:上段 前進100、右、前進60、右、前進40。60 × 100 mmのかぎの形になります：上に10マス、右に6マス、下に4マス。ゴールはスタートより6マス右で6マス上、ロボットは下を向きます。
 
-[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-350-0&run)
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="コントローラー上のプログラム">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="ロボットが描く図形">
-    <img src="../../images/book-2/tests/test1-arch-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
+
+できなかった場合：活動1.1をもう一度行います。
 
 ### 問題2
 
-コントローラー:上段 前進100、左、前進50、後退100。スタートは下の中央、ロボットは上を向く。
+コントローラー:上段 前進100、左、前進30、後退60。スタートは枠の下の辺の真ん中、ロボットは上を向きます。高さ100 mm、幅60 mmのTです。
 
-[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n050,cbac.n100&s=l1047402&r=300-350-0&run)
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="コントローラー上のプログラム">
-    <img src="../../images/book-2/tests/test1-t-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
   <Frame caption="ロボットが描く図形">
-    <img src="../../images/book-2/tests/test1-t-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
+次も正解です：「左」の代わりに「右」、回転に数値90。答えが「前進50」と「後退100」の場合は？ これは活動1.3のTで、もっと幅が広いです：子どもにマスを数えてもらいます。
+
+できなかった場合：活動1.3をもう一度行います。
+
 ### 問題3
 
-最初のまちがったペアはペア4：左が置かれていますが、右が必要です。向きのまちがいです。修正したプログラム：上段 前進100、右、前進100、右、前進50。ゴールは文字の左側で、ロボットは上を向きます。
+最初のまちがったペアは4です：「左」がありますが、「右」が必要です。エラーの種類：向き。「5つ目のペア、前進50の代わりに後退50」という答えでも同じJが描けます：直したと認め、ロボットが4つ目のペアでどちらに回ったか、どちらに回るべきだったかを聞きます。直したプログラム：上段 前進100、右、前進100、右、前進50。ゴールは文字の左の辺で、ロボットは上を向きます。
 
 [シミュレーターで実行](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -54,27 +60,52 @@ mode: "default"
   </Frame>
 </Columns>
 
+できなかった場合：活動4.1をもう一度行います。
+
 ### 問題4
 
-コントローラー:上段 関数 × 6。下段:前進50、右60。全部で3ペアです。12ペアではありません。六角形は87 × 100 mmで、3.3と同じです。
+コントローラー:上段 関数 × 6。下段:前進40、右60。6回繰り返します：60は6分の1回転で、6分の1回転が6つで1回転になり、ロボットはスタートに戻ります。プログラムは12ペアではなく3ペアです。ロボットは6 × 40 = 240 mm進み、これが周りの長さです。69 × 80 mmの六角形になります。
 
-[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,crig.n060&s=l1047402&r=257-325-0&run)
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
 <Columns cols={2}>
   <Frame caption="コントローラー上のプログラム">
-    <img src="../../images/book-2/tests/test1-hex-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
   <Frame caption="ロボットが描く図形">
-    <img src="../../images/book-2/tests/test1-hex-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
+
+次も正解です：「右60」の代わりに「左60」。六角形はスタートの左側になります。
+
+できなかった場合：活動3.2をもう一度行います。
+
+### 問題5
+
+まちがったペアは下段の3つ目です：「右90」がありますが、「右45」が必要です。エラーの種類：角度。子どもが90を45に替えていれば、「数」という答えも正解にします。90は4分の1回転で、8回の回転でロボットは2回転しました。45は8分の1回転で、8分の1回転が8つで1回転になり、ちがう光が8本できます。
+
+[シミュレーターで実行](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
+
+<Columns cols={2}>
+  <Frame caption="コントローラー上のプログラム">
+    <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
+  </Frame>
+  <Frame caption="ロボットが描く図形">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+できなかった場合：活動2.2と4.1をもう一度行います。
 
 ### 評価のしかた
 
 各問題を3段階で評価します。[付録. コースマップと教材](/jp/book-2/appendix)の「子どもができること」の表と同じです。
 
-- **自分で**：ヒントなしで正しく解けた。
-- **ヒントありで**：先生の質問を1つしたあとで正しく解けた。
-- **手伝ってもらって**：先生と一緒に解いた。
+- **自分で**：答え合わせの前に、紙の上で正しく解いた。
+- **ヒントありで**：答え合わせの間に、自分でエラーを見つけて直した。
+- **手伝ってもらって**：大人と一緒にはじめて直せた。
+
+答え合わせの間、子どもは自分の答えを消しません：線を引いて、横に書きます。こうすると、答え合わせの前に何を解いたかが分かります。
 
 別のプログラムでも、正しければ正解にしてください。シミュレーターで確認してください。

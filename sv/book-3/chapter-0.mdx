@@ -17,34 +17,37 @@ För en klass utan Bok 2.
 
 ### Mål
 
-**Barnet kan.** Bygger ett program av dubbelceller och en funktion och förutser hur många gånger roboten upprepar nedre raden.
+**Barnet kan.** Bygger ett program av dubbelceller och en funktion och förutser var roboten stannar och åt vilket håll den tittar.
 
 **Nytt.**
 - Dubbelcell: ett kommando och ett värde. Funktion × 8 kör nedre raden 8 gånger.
+- Utan tal tar roboten det senaste talet för det kommandot. Efter att den slagits på är det 150 mm och ett kvarts varv.
 - 45 är hälften av ett kvarts varv.
 
 ### Material
 
-Ett A4-ark och ett A3-ark per grupp, tejp.
+Ett A4-blad och ett A3-blad per grupp, tejp. En färdig kvadrat att visa: den vuxna ritar den med roboten i förväg.
 
 Brickor:
 - Funktion; upprepningar × 4, × 6, × 8;
 - Framåt, Bakåt, Höger;
-- tal: 45, 100 (två), 150.
+- tal: 45, 100 (två).
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. Bladen på bordet, tejp i hörnen. Visa en färdig kvadrat och igelkott.
+1. Start, 5 min. Bladen på bordet, tejp i hörnen. Visa den färdiga kvadraten.
 2. Kropp, 3 min. Ett barn går en kvadrat på golvet: steg, sväng åt höger. Klassen räknar hur många gånger barnet gjorde det.
-3. Förutse, 7 min. Läraren visar kvadratens kontrollpanel: övre raden anropar nedre raden. Gissning: hur många strålar har igelkotten och åt vilket håll pekar den första strålen?
-4. Roboten, 20 min. Kvadraten på A4, sedan igelkotten på A3. Egen uppgift: en kvadrat med sidan 150 på baksidan av A4-arket, byt en bricka.
-5. Visa, 7 min. I skrivboken: ”Funktion × 8 kör nedre raden 8 gånger”. Igelkottarna på golvet.
+3. Förutse, 7 min. Den vuxna visar kvadratens kontrollpanel: övre raden anropar nedre raden. Sedan igelkottens kontrollpanel. Gissning: var stannar roboten efter den åttonde strålen och åt vilket håll tittar den?
+4. Roboten, 20 min. Kvadraten på A4, sedan igelkotten på A3. Egen uppgift: en kvadrat med sidan 150 mm på baksidan av A4-arket. Stäng av och slå på kontrollpanelen före den. Vilken bricka ska bort? (Talet 100: efter påslagning kör Framåt utan tal 150 mm.)
+5. Visa, 7 min. I skrivboken: ”8 svängar på 45 är ett helt varv: roboten tittar som i början”. Igelkottarna på golvet.
+
+**Till den vuxna.** 150 mm är standardsteget. Har steget ändrats med brickan Standardsteg kör roboten det steget utan tal. Steget finns kvar även efter avstängning. Gå tillbaka till 150 mm: lägg brickan Standardsteg utan tal i kontrollpanelen och tryck på ▶. De gamla talen för kommandona minns kontrollpanelen så länge den är på. Stänger du av den har den glömt dem. Därför stänger man av kontrollpanelen efter varje program.
 
 ### Program
 
 #### Kvadrat
 
-Start: kvadratens nedre vänstra hörn, roboten tittar uppåt.
+Start för båda kvadraterna: A4-bladet står upp, korset 3 cm från vänsterkanten och 5 cm från nederkanten. Det är kvadratens nedre vänstra hörn, roboten tittar uppåt.
 
 Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Höger.
 
@@ -61,7 +64,7 @@ Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Höger.
 
 #### Igelkott
 
-Start: mitt på bladet, roboten tittar uppåt.
+Start: mitten av A3-arket, roboten tittar uppåt.
 
 Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
 
@@ -78,26 +81,28 @@ Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, 
 
 #### Egen uppgift, kvadrat 150
 
-Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 150, Höger.
+Stäng av och slå på kontrollpanelen efter igelkotten.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Svar
 
-Kvadraten är 100 × 100 mm, roboten har kommit tillbaka till start och tittar uppåt. Igelkotten: 8 strålar på 100 mm, ritningen är 200 × 200, den första strålen pekar uppåt. 4 kvarts varv och 8 åttondels varv blir ett helt varv. Kvadrat 150: byt 100 mot 150.
+Kvadrat 100 × 100 mm, roboten är tillbaka vid start och tittar uppåt. Igelkott: 8 strålar på 100 mm, teckningen 200 × 200 mm, första strålen uppåt. Efter den åttonde strålen är roboten i mitten och tittar uppåt, som vid start. 4 kvartsvarv blir ett helt varv, 8 svängar på 45 också. Kvadrat 150: ta bort talet 100, Framåt utan tal kör 150 mm. Har kontrollpanelen inte stängts av efter igelkotten tar Framåt det senaste talet 100 och Höger det senaste 45, och det blir ingen kvadrat.
 
 ### Hitta felet
 
-I igelkotten lade någon Funktion × 6 i övre raden. Vad blev det? (En igelkott utan två strålar: strålen åt vänster och strålen snett uppåt vänster saknas. Till sist tittar roboten åt vänster.)
+Vi ville ha en igelkott med 8 strålar, men två saknas. Vilken bricka är fel? (Upprepningen × 6, det ska vara × 8. Strålen åt vänster och strålen snett upp åt vänster saknas. Roboten slutade med nosen åt vänster.)
 
 Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
 
@@ -114,7 +119,7 @@ Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 100, Bakåt 100, 
 
 ### För dem som blir klara snabbt
 
-En igelkott med fyra strålar. Vilka två brickor ska bytas? (× 8 mot × 4, ta bort 45 vid Höger.)
+I igelkotten byttes × 8 mot × 4, och 45 togs bort från Höger. Vad blir det? (Stängdes kontrollpanelen av efter igelkotten: ett kors av fyra strålar. Stängdes den inte av: Höger utan tal tar det senaste talet 45, och det blir fyra strålar som en solfjäder: uppåt, snett upp åt höger, åt höger, snett ner åt höger.)
 
 Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Bakåt 100, Höger.
 
@@ -140,12 +145,13 @@ För en klass utan Bok 2.
 **Barnet kan.** Fyller i funktionsavtalet: var roboten står och åt vilket håll den tittar före anropet och efter.
 
 **Nytt.**
-- Funktionsavtal: var roboten är före anropet och efter.
+- Funktionsanrop: roboten kör nedre raden en gång.
+- Funktionsavtal: var roboten står och åt vilket håll den tittar före anropet och efter.
 - Funktionen kan anropas på två ställen i programmet.
 
 ### Material
 
-Två A4-ark per grupp, en ram 100 × 100 mm ritad med blyertspenna, kortet för funktionsavtal ”före: … efter: …”.
+Två A4-blad per grupp, på varje en ram 100 × 100 mm med blyertspenna. Färdiga F och H att visa: den vuxna ritar dem med roboten i förväg. Kammen ritas på baksidan av F-bladet utan ram: den är 100 × 150 mm. Ett avtalskort per grupp.
 
 Brickor:
 - Funktion (två); upprepningar × 2, × 3;
@@ -159,16 +165,16 @@ Brickor:
 ### Så går aktiviteten till
 
 1. Start, 5 min. Bladen på bordet, ramar och startkors med blyertspenna. Visa färdiga F och H.
-2. Kropp, 3 min. ”Tanden”: armen åt höger, tillbaka, ett steg nedåt. Två gånger. Var står barnet och åt vilket håll tittar det efter varje tand?
-3. Förutse, 7 min. Avtalet för F-tanden på kortet. Gissning: var står roboten när H är klar, och åt vilket håll tittar den?
-4. Roboten, 20 min. F, sedan H. Medan roboten kör räknar Programmeraren anropen högt. Egen uppgift: gör en kam av F, byt en bricka.
-5. Visa, 7 min. I skrivboken: ”Avtal: var roboten är före funktionen och var den är efter”. Bokstäverna på golvet.
+2. Kropp, 3 min. En tand som roboten: ett steg fram, ett steg bak, sväng åt höger, ett steg, sväng åt vänster. Två gånger. Var står barnet och åt vilket håll tittar det efter varje tand? (Ett steg åt höger, tittar åt samma håll som i början.) Sedan samma sak utan den sista svängen.
+3. Förutse, 7 min. Den vuxna visar kontrollpanelen för F. Gruppen fyller i avtalskortet för tanden i F: vad funktionen ritar, vad som ligger i nedre raden, hur långt roboten flyttades och åt vilket håll den tittar före anropet och efter. Sedan visar den vuxna kontrollpanelen för H. Gissning: var slutar roboten H och åt vilket håll tittar den?
+4. Roboten, 20 min. F, sedan H. Egen uppgift: gör en kam av F, byt en bricka.
+5. Visa, 7 min. I skrivboken: ”Avtal: var roboten står och åt vilket håll den tittar före funktionen och efter”. Bokstäverna på golvet.
 
 ### Program
 
 #### F
 
-Start: överst på stapeln, roboten tittar åt höger.
+Start: ramens övre vänstra hörn, roboten tittar åt höger.
 
 Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50, Vänster.
 
@@ -185,7 +191,7 @@ Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, 
 
 #### H
 
-Start: den vänstra stapeln, 60 mm från nederkanten, roboten tittar uppåt.
+Start: på ramens vänstra sida, 60 mm från nederkanten, roboten tittar uppåt.
 
 Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
 
@@ -202,7 +208,7 @@ Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Vänster, Funktion. Ne
 
 #### Egen uppgift, kam
 
-Nedre raden som i F.
+Start: baksidan av F-bladet, bladet står upp, korset 5 cm från vänsterkanten och 7 cm från överkanten, roboten tittar åt höger. Nedre raden som för F.
 
 Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50, Vänster.
 
@@ -219,11 +225,11 @@ Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, 
 
 ### Svar
 
-Tandens avtal: före anropet står roboten på stapeln och tittar åt höger, efter anropet är den 50 mm längre ner och tittar åt höger igen. Därför kan tanden upprepas. F: 100 × 100 mm. H: funktionen ritar en stapel och för roboten tillbaka dit där den var, och roboten tittar uppåt. Höger, Framåt 100, Vänster ritar tvärstrecket och ställer roboten i början av den andra stapeln. Mål på den högra stapeln, 60 mm från nederkanten, roboten tittar uppåt. Kam: 100 × 150, tre tänder.
+Tandens avtal: före anropet står roboten på stapeln och tittar åt höger, efter anropet är den 50 mm längre ner och tittar åt höger igen. Därför kan tanden upprepas. F: 100 × 100 mm. H: funktionen ritar en stapel och för roboten tillbaka dit där den var, med nosen uppåt. Höger, Framåt 100, Vänster ritar tvärstrecket och ställer roboten på den andra stapeln. Målet är på den högra stapeln, 60 mm från nederkanten, roboten tittar uppåt. Kam: 100 × 150 mm, tre tänder.
 
 ### Hitta felet
 
-I funktionen F saknas den sista dubbelcellen Vänster. Vad blev det? (Avtalet bryts: efter den första tanden tittar roboten nedåt. Stapeln blev 150 mm lång, den andra tanden sticker ut åt vänster.)
+Grannarna ville ha F, men det blev så här. Vilken dubbelcell saknas i funktionen? (Den sista: Vänster. Avtalet bröts: efter den första tanden tittar roboten nedåt. Stapeln blev 150 mm lång, den andra tanden sticker ut åt vänster.)
 
 Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 50.
 
@@ -240,37 +246,39 @@ Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Bakåt 100, 
 
 ### För dem som blir klara snabbt
 
-Hur många dubbelceller skulle H ta utan funktion? (9 dubbelceller, men övre raden har 6 platser.)
+Byt ut varje Funktion i H mot dess nedre rad. Hur många dubbelceller blir det? (9 dubbelceller, men övre raden har 6 platser.)
 
 ## Aktivitet 0.3. Kortskrift
 
-**Vi ritar.** En stjärna eller en bokstav efter kortskriften som en annan grupp har skickat.
+**Vi ritar.** En stjärna eller bokstaven U efter kortskriften på kortet, sedan grannagruppens program efter deras kortskrift.
 
 ### Mål
 
 **Barnet kan.** Översätter ett program från kontrollpanelen till kortskrift och tillbaka.
 
 **Nytt.**
-- Kortskrift: F, B, L, R och FN ×N, nedre raden inom hakparentes.
+- Kortskrift: F, B, L, R, FN och FN ×N. Nedre raden skrivs inom hakparentes en gång, sist.
 
 | Kontrollpanel | Kortskrift | Exempel |
 |---|---|---|
 | Framåt, Bakåt, Vänster, Höger | F, B, L, R | `F100`, `R45` |
-| kommando utan tal | en bokstav utan tal | `R` = ett kvarts varv |
+| kommando utan tal | en bokstav utan tal | `R`: det senaste talet, efter påslagning ett kvarts varv |
+| Funktion utan upprepning | FN | `FN` |
 | Funktion med upprepning | FN ×N | `FN ×4` |
-| nedre raden | inom hakparentes | `FN ×4 [F100 R]` |
+| nedre raden | inom hakparentes, sist | `FN ×4 [F100 R]` |
+| Funktion på två ställen | nedre raden ändå bara en gång, sist | `FN R F100 L FN [F40 B100 F60]` |
 
 Bokstäverna valde vi med flit: Logo (`fd`, `bk`, `lt`, `rt`) och Python (`forward`, `back`, `left`, `right`) har samma kommandon.
 
 ### Material
 
-Skrivbok, A4-ark, kort med kortskriften för stjärnan och U, simulatorn på tavlan.
+En skrivbok, ett A4-blad per grupp, simulatorn på tavlan. Ett kort för kortskrift per grupp. Varje grupp får ett kort med kortskrift: en stjärna eller U.
 
 Brickor:
 - Funktion; upprepningar × 3, × 8;
 - Framåt, Vänster, Höger;
 - tal: 100, 135, 150;
-- för ”Hitta felet” och för dem som blir klara snabbt dessutom: en andra Funktion, två Framåt, Bakåt, en andra Höger, talen 40, 45, 60 och en andra 100.
+- till egen uppgift, ”Hitta felet” och dem som blir klara snabbt dessutom: en andra Funktion, upprepningen × 2, två Framåt, Bakåt, en andra Höger, talen 40, 50, 60 och en andra 100.
 
 ### För utskrift
 
@@ -278,17 +286,20 @@ Brickor:
 
 ### Så går aktiviteten till
 
-1. Start, 5 min. På tavlan en stjärna och dess kortskrift `FN ×8 [F150 R135]`.
-2. Kropp, 3 min. Läraren läser `FN ×4 [F R]`, klassen går en kvadrat.
-3. Förutse, 7 min. Skriv kvadraten, igelkotten, F och H från 0.1 och 0.2 med kortskrift. En klass som har gått Bok 2 tar samma teckningar från Bok 2.
-4. Roboten, 20 min. Gruppen får ett kort med kortskrift, det finns ingen bild av kontrollpanelen på det. Bygg, gissa, kör. Egen uppgift: skriv gruppens eget program med kortskrift till granngruppen och bygg granngruppens kortskrift.
-5. Visa, 7 min. I skrivboken: ”Kortskriften är kortare än bilden av kontrollpanelen, hakparentesen visar nedre raden”.
+1. Start, 5 min. Fråga: hur ger man programmet till grannarna utan en bild av kontrollpanelen? På en rad. På tavlan teckentabellen och kvadraten: bilden av kontrollpanelen och kortskriften `FN ×4 [F100 R]`.
+2. Kropp, 3 min. Den vuxna läser `FN ×4 [F R]`, klassen går en kvadrat.
+3. Förutse, 7 min. Den vuxna visar igelkottens kontrollpanel och kontrollpanelen för F på tavlan. Barnen skriver dem med kortskrift på kortet. Kortskriften för H står i teckentabellen, på raden ”Funktion på två ställen”: den vuxna går igenom den med klassen, två FN, en enda hakparentes, sist. En klass efter Bok 2 tar igelkotten från aktivitet 2.2, F från 5.1 och H från 5.2 i Bok 2: programmen är desamma. Raden ”Kvadrat” skriver man av från tavlan.
+4. Roboten, 20 min.
+    - Gruppen får det andra kortet: på det finns kortskriften för en stjärna eller U, men ingen bild av kontrollpanelen. Bygg programmet efter kortskriften. Gissning: vad blir det? Var och en ritar på fri hand. Kör.
+    - Egen uppgift: hitta på en bokstav eller figur av brickorna på bordet och skriv den med kortskrift på raden ”Eget program”. Skriv starten bredvid: var korset är och åt vilket håll roboten tittar. Visa inte teckningen.
+    - Grannagruppen bygger programmet efter kortskriften och kör det på baksidan av sitt blad. Jämför sedan teckningarna.
+5. Visa, 7 min. I skrivboken: ”Nedre raden skrivs inom hakparentes en gång, sist”.
 
 ### Program
 
 #### Stjärna
 
-Start: roboten tittar åt höger.
+Start: A4-bladet står upp, korset 3 cm från vänsterkanten och 10 cm från överkanten, roboten tittar åt höger.
 
 Kortskrift: `FN ×8 [F150 R135]`.
 
@@ -307,7 +318,7 @@ Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 150, Höger 135.
 
 #### U
 
-Start: överst på den vänstra stapeln, roboten tittar nedåt.
+Start: A4-bladet står upp, korset 6 cm från vänsterkanten och 10 cm från överkanten. Det är toppen av den vänstra stapeln, roboten tittar nedåt.
 
 Kortskrift: `FN ×3 [F100 L]`.
 
@@ -326,11 +337,13 @@ Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Vänster.
 
 ### Svar
 
-Kvadrat `FN ×4 [F100 R]`. Igelkott `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Stjärnan är åttauddig, 150 × 150 mm. U 100 × 100.
+Kvadrat: `FN ×4 [F100 R]`. Igelkott: `FN ×8 [F100 B100 R45]`. Bokstaven F: `FN ×2 [F100 B100 R F50 L]`. Bokstaven H: `FN R F100 L FN [F40 B100 F60]`. Stjärnan är åttauddig, 150 × 150 mm. U är 100 × 100 mm, roboten slutade i toppen av den högra stapeln med nosen åt vänster.
 
 ### Hitta felet
 
-Grannarna skickade kortskriften för H: `FN R F100 R FN [F40 B100 F60]`. Var är felet? (Den andra R ska vara L. Den högra stapeln hamnade 20 mm högre än den vänstra, till sist tittar roboten nedåt.) Nedre raden som i H.
+Grannarna skickade kortskriften för H med ett fel. Var är felet? (Den andra R ska vara L. Den högra stapeln hamnade 20 mm högre än den vänstra, roboten slutade med nosen nedåt.) Nedre raden som i H.
+
+Kortskrift: `FN R F100 R FN [F40 B100 F60]`.
 
 Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Höger, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
 
@@ -347,17 +360,21 @@ Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Höger, Funktion. Nedr
 
 ### För dem som blir klara snabbt
 
-Läraren ger bara en teckning av en åttahörning. Mät sidan, räkna vinklarna och skriv kortskriften. (`FN ×8 [F60 R45]`: sidan 60 mm, 8 vinklar.)
+Grannarna skickade en lång kortskrift: `F100 R F50 R F100 R F50 R`. Den har 8 dubbelceller, men kontrollpanelens övre rad har 6 platser. Skriv den kortare med FN, bygg och kör. (`FN ×2 [F100 R F50 R]`: en rektangel 50 × 100 mm, roboten kom tillbaka till start.)
 
-Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 60, Höger 45.
+Start: på baksidan av gruppens blad, rektangelns nedre vänstra hörn, roboten tittar uppåt.
 
-[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+Kortskrift: `FN ×2 [F100 R F50 R]`.
+
+Kontrollpanel: övre raden Funktion × 2. Nedre raden: Framåt 100, Höger, Framåt 50, Höger.
+
+[Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n050,crig&s=l1047402&r=275-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-field.svg" alt="" />
   </Frame>
 </Columns>

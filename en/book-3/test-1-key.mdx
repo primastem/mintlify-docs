@@ -1,62 +1,74 @@
 ---
 title: "Answer key to test 1"
-description: "Book 3, answers for the teacher."
+description: "Book 3, answers for the adult."
 icon: "book"
 mode: "default"
 ---
 
 For printing: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/test-1-key.pdf)
 
-For the teacher. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
+For the adult. The pictures come from the simulator: the program on the board and what the robot draws. The link runs the same program.
 
 ### Task 1
 
-Hexagon 60, octagon 45, star with 5 points 144.
+Hexagon 60: 360 ÷ 6. Octagon 45: 360 ÷ 8. Star with 9 points 80: in 2 turns, the robot turns 360 × 2 = 720 degrees, 720 ÷ 9 = 80. The answer 40 for the star means that the child forgot about the turns and worked out 360 ÷ 9, as for a polygon.
+
+Not solved: go over activities 2.1 and 2.3 again.
 
 ### Task 2
 
-The angle of the shape is 120. The robot's turn and the angle of the shape add up to 180: 180 − 60 = 120.
+Angle of the shape 108. The robot's turn and the angle of the shape add up to 180°: 180 − 72 = 108.
+
+Not solved: go over activity 2.2 again.
 
 ### Task 3
 
-Shorthand: `L90 FN ×7 [F150 B R30]`. The drawing is called a fan. The rays are 30° apart and there are 7 rays, so the angle between the first ray and the last ray is 180°.
+Shorthand: `L60 FN ×5 [F150 B R30]`.
 
-Board: top row Left 90, Function × 7. Bottom row: Forward 150, Backward, Right 30.
+Board: top row Left 60, Function × 5. Bottom row: Forward 150, Backward, Right 30.
 
-[Run in the simulator](https://simulator.primastem.com/#top=clef.n090,cfun.r007&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=clef.n060,cfun.r005&fn=cfor.n150,cbac,crig.n030&s=l1047402&r=300-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-3/tests/b3-t1-3-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-3/tests/b3-t1-3-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-fan-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Also correct: `B150` instead of `B`. There are 5 rays and 4 gaps between them: 4 × 30 = 120°. A common mistake: 5 × 30 = 150, the child counted the rays, not the gaps. Grade the shorthand and the angle separately. Count the angle as correct even if the shorthand has a mistake.
+
+Not solved: go over activity 1.2 again.
 
 ### Task 4
 
-The program `FN ×18 [F30 R10]` draws a half circle. The robot turns 18 × 10 = 180 degrees.
+Shorthand: `FN ×9 [F50 R20]`.
 
-Board: top row Function × 18. Bottom row: Forward 30, Right 10.
+Board: top row Function × 9. Bottom row: Forward 50, Right 20.
 
-[Run in the simulator](https://simulator.primastem.com/#top=cfun.r018&fn=cfor.n030,crig.n010&s=l1047402&r=129-393-0&run)
+[Run in the simulator](https://simulator.primastem.com/#top=cfun.r009&fn=cfor.n050,crig.n020&s=l1047402&r=158-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program on the board">
-    <img src="../../images/book-3/tests/b3-t1-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-board.svg" alt="" />
   </Frame>
   <Frame caption="What the robot draws">
-    <img src="../../images/book-3/tests/b3-t1-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t1-arc9-field.svg" alt="" />
   </Frame>
 </Columns>
 
+The robot will turn 9 × 20 = 180 degrees. The drawing is a half circle. In the picture it lies crooked, the right end is 50 mm higher than the left one: there is no turn at the start, as in “Find the error” in 3.2. This does not affect the answer. The circle from activity 3.1 repeats the same pair 18 times, here there are half as many repeats. Also accept “half of a circle” and “an arc of half a circle”. Accept the answer “arc” without the word “half” if 180 is named correctly.
+
+Not solved: go over activities 3.1 and 3.2 again.
+
 ### How to grade
 
-Grade each task on three levels, as in the “The child can” table in [Appendix. Course map and materials](/en/book-3/appendix):
+Grade each task on three levels (in task 3, the shorthand and the angle separately), as in the “The child can” table in the [appendix](/en/book-3/appendix):
 
-- **on their own**: solved it correctly without a hint;
-- **with a hint**: solved it correctly after one question from the teacher;
-- **with help**: solved it together with the teacher.
+- **on their own**: solved it correctly on the sheet before the answers were discussed;
+- **with a hint**: found and fixed the error on their own during the discussion;
+- **with help**: fixed it only together with an adult.
 
-Accept a different program too, if it is correct. Check it in the simulator.
+During the discussion, the children do not erase their answers: they cross them out and write next to them. This shows what was solved before the discussion. Run the programs of tasks 3 and 4 in the simulator with the links from the answer key.

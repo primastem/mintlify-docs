@@ -26,22 +26,22 @@ Program: `F50 F+20 F*2 L F F+10`. Fyll i tabellen: hur mycket Framåt minns efte
 
 ### Uppgift 2. Dubbla eller lägga till
 
-Två tal börjar på 10. Det första multiplicerar vi med 2 efter varje steg: ”\*2”. Det andra ökar vi med 50 efter varje steg: ”+50”. På vilket steg går ”\*2” om ”+50”?
+Två linjer börjar på 10 mm. Den första dubblas i varje steg: ”\*2”. Till den andra läggs 50 mm i varje steg: ”+50”. Efter det första steget är den första linjen 20 mm och den andra 60 mm. I vilket steg går ”\*2” om ”+50”?
 
 ![Rader för svaret](../../images/book-2/tests/lines-2.svg)
 
 ### Uppgift 3. Hälften så stor
 
-Bokstaven V från 5.1: `L30 F100 L120 F100`. Gör den hälften så stor. Vilka tal ska du ändra? Skriv det nya programmet.
+Bocken: `L45 F100 L90 F100`. Start i den övre vänstra änden, roboten tittar nedåt. Gör bocken hälften så stor. Vilka tal ska bytas? Skriv det nya programmet.
 
-Kontrollpanel: övre raden Vänster 30, Framåt 100, Vänster 120, Framåt 100.
+Kontrollpanel: övre raden Vänster 45, Framåt 100, Vänster 90, Framåt 100.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
-    <img src="../../images/book-3/tests/b3-t2-3v-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-board.svg" alt="" />
   </Frame>
   <Frame caption="Det roboten ritar">
-    <img src="../../images/book-3/tests/b3-t2-3v-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-check-field.svg" alt="" />
   </Frame>
 </Columns>
 
@@ -49,6 +49,18 @@ Kontrollpanel: övre raden Vänster 30, Framåt 100, Vänster 120, Framåt 100.
 
 ### Uppgift 4. Översätt till Logo
 
-Översätt programmet `FN ×5 [F100 R72]` till Logo.
+Översätt programmet `FN ×6 [F50 L60]` till Logo. Du får titta i tabellen ”kontrollpanel, kortskrift, Logo, Python”.
+
+![Rader för svaret](../../images/book-2/tests/lines-2.svg)
+
+### Uppgift 5. Vad händer oftare
+
+Roboten tog 6 slumpmässiga steg. Den första gruppen körde den 20 gånger och skrev ner var den slutade.
+
+| Rutor från start | 0 | 2 | 4 | 6 | utanför kartan |
+|---|---|---|---|---|---|
+| Körningar | 2 | 10 | 4 | 0 | 4 |
+
+Den andra gruppen körde roboten en gång. Den slutade 4 rutor från start. Gruppen säger: ”Det blir oftast 4”. Har gruppen rätt? Varför?
 
 ![Rader för svaret](../../images/book-2/tests/lines-2.svg)

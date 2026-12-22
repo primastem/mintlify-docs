@@ -17,34 +17,37 @@ Para una clase sin el Libro 2.
 
 ### Objetivos
 
-**El niño sabe.** Monta un programa con parejas y una función y predice cuántas veces el robot repetirá la fila inferior.
+**El niño sabe.** Monta un programa con parejas y una función y predice dónde se detendrá el robot y hacia dónde mirará.
 
 **Novedad.**
 - Pareja: un comando y un valor. Función × 8 ejecuta la fila inferior 8 veces.
+- Sin número, el robot toma el número anterior de ese comando. Después de encender son 150 mm y un cuarto de vuelta.
 - 45 es la mitad de un cuarto de vuelta.
 
 ### Materiales
 
-Una hoja A4 y una hoja A3 por grupo, cinta.
+Una hoja A4 y una hoja A3 por grupo, cinta. Un cuadrado terminado para mostrar: el adulto lo dibuja con el robot de antemano.
 
 Fichas:
 - Función; repeticiones × 4, × 6, × 8;
 - Adelante, Atrás, Derecha;
-- números: 45, 100 (dos), 150.
+- números: 45, 100 (dos).
 
 ### Desarrollo de la actividad
 
-1. Inicio, 5 min. Hojas en la mesa, cinta en las esquinas. Mostrar el cuadrado y el erizo terminados.
+1. Inicio, 5 min. Hojas en la mesa, cinta en las esquinas. Mostrar el cuadrado terminado.
 2. Cuerpo, 3 min. Un niño recorre un cuadrado por el suelo: paso, giro a la derecha. La clase cuenta cuántas veces lo ha hecho.
-3. Predice, 7 min. El profesor muestra el tablero del cuadrado: la fila superior llama a la inferior. Apuesta: ¿cuántos rayos tiene el erizo y hacia dónde mira el primer rayo?
-4. Robot, 20 min. El cuadrado en A4, después el erizo en A3. Tarea propia: un cuadrado de lado 150 en el reverso de la A4, cambiando una ficha.
-5. Muestra, 7 min. En el cuaderno: «Función × 8 ejecuta la fila inferior 8 veces». Los erizos al suelo.
+3. Predice, 7 min. El adulto muestra el tablero del cuadrado: la fila superior llama a la inferior. Después el tablero del erizo. Apuesta: ¿dónde se detendrá el robot después del octavo rayo y hacia dónde mirará?
+4. Robot, 20 min. El cuadrado en A4, después el erizo en A3. Tarea propia: un cuadrado de lado 150 en el reverso de la A4. Antes, apagar y encender el tablero. ¿Qué ficha hay que quitar? (El número 100: después de encender, Adelante sin número avanza 150 mm.)
+5. Muestra, 7 min. En el cuaderno: «8 giros de 45 son una vuelta completa: el robot mira como al principio». Los erizos al suelo.
+
+**Para el adulto.** 150 mm es el paso por defecto. Si se cambió el paso con la ficha Paso predeterminado, sin número el robot avanzará ese paso. El paso se guarda también después de apagar. Para volver a 150 mm: ponga en el tablero la ficha Paso predeterminado sin número y presione ▶. El tablero recuerda los números anteriores de los comandos mientras está encendido. Al apagarlo, los olvida. Por eso se apaga el tablero después de cada programa.
 
 ### Programas
 
 #### Cuadrado
 
-Salida: esquina inferior izquierda del cuadrado, el robot mira hacia arriba.
+La salida de los dos cuadrados: la hoja A4 en vertical, la cruz a 3 cm del borde izquierdo y a 5 cm del borde inferior. Es la esquina inferior izquierda del cuadrado, el robot mira hacia arriba.
 
 Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha.
 
@@ -61,7 +64,7 @@ Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha.
 
 #### Erizo
 
-Salida: centro de la hoja, el robot mira hacia arriba.
+Salida: centro de la hoja A3, el robot mira hacia arriba.
 
 Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
 
@@ -78,26 +81,28 @@ Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, D
 
 #### Tarea propia, cuadrado de 150
 
-Tablero: fila superior Función × 4. Fila inferior: Adelante 150, Derecha.
+Después del erizo, apagar y encender el tablero.
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+Tablero: fila superior Función × 4. Fila inferior: Adelante, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
-    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-board.svg" alt="" />
   </Frame>
   <Frame caption="Lo que dibujará el robot">
-    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Respuesta
 
-Cuadrado de 100 × 100 mm, el robot ha vuelto a la salida y mira hacia arriba. Erizo: 8 rayos de 100 mm, un dibujo de 200 × 200, el primer rayo hacia arriba. 4 cuartos y 8 octavos dan una vuelta completa. Cuadrado de 150: cambiar 100 por 150.
+Cuadrado de 100 × 100 mm, el robot volvió a la salida y mira hacia arriba. Erizo: 8 rayos de 100 mm, dibujo de 200 × 200 mm, el primer rayo hacia arriba. Después del octavo rayo el robot está en el centro y mira hacia arriba, como en la salida. 4 giros de un cuarto dan una vuelta completa, y 8 giros de 45 también. Cuadrado de 150: quitar el número 100, Adelante sin número avanzará 150 mm. Si no se apagó el tablero después del erizo, Adelante tomará el número anterior 100 y Derecha el anterior 45, y el cuadrado no saldrá.
 
 ### Encuentra el error
 
-En el erizo se puso Función × 6 en la fila superior. ¿Qué salió? (Un erizo sin dos rayos: falta el rayo hacia la izquierda y el rayo hacia arriba a la izquierda. El robot terminó mirando a la izquierda.)
+Queríamos un erizo de 8 rayos, pero faltan dos. ¿Qué ficha tiene la culpa? (La repetición × 6; hace falta × 8. No hay rayo a la izquierda ni rayo arriba a la izquierda. El robot terminó mirando a la izquierda.)
 
 Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Atrás 100, Derecha 45.
 
@@ -114,7 +119,7 @@ Tablero: fila superior Función × 6. Fila inferior: Adelante 100, Atrás 100, D
 
 ### Para los que terminan antes
 
-Un erizo de cuatro rayos. ¿Qué dos fichas hay que cambiar? (× 8 por × 4, y quitar el 45 de Derecha.)
+En el erizo cambiaron × 8 por × 4 y quitaron el 45 a Derecha. ¿Qué saldrá? (Si apagaron el tablero después del erizo: una cruz de cuatro rayos. Si no lo apagaron: Derecha sin número toma el número anterior 45, y saldrán cuatro rayos en abanico: arriba, arriba a la derecha, derecha, abajo a la derecha.)
 
 Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Atrás 100, Derecha.
 
@@ -140,12 +145,13 @@ Para una clase sin el Libro 2.
 **El niño sabe.** Rellena el acuerdo de la función: dónde está el robot y hacia dónde mira antes de la llamada y después.
 
 **Novedad.**
-- Acuerdo de la función: dónde está el robot antes de la llamada y después.
+- Llamada a la función: el robot ejecuta la fila inferior una vez.
+- Acuerdo de la función: dónde está el robot y hacia dónde mira antes de la llamada y después.
 - La función se puede llamar en dos lugares del programa.
 
 ### Materiales
 
-Dos hojas A4 por grupo, un marco de 100 × 100 mm a lápiz, la tarjeta del acuerdo «antes: … después: …».
+Dos hojas A4 por grupo, en cada una un marco de 100 × 100 mm a lápiz. Una F y una H terminadas para mostrar: el adulto las dibuja con el robot de antemano. El peine se dibuja en el reverso de la hoja de la F sin marco: mide 100 × 150 mm. Una tarjeta del acuerdo por grupo.
 
 Fichas:
 - Función (dos); repeticiones × 2, × 3;
@@ -159,16 +165,16 @@ Fichas:
 ### Desarrollo de la actividad
 
 1. Inicio, 5 min. Hojas en la mesa, marcos y cruces de salida a lápiz. Mostrar la F y la H terminadas.
-2. Cuerpo, 3 min. «Diente»: brazo a la derecha, volver, paso hacia abajo. Dos veces. ¿Dónde está el niño y hacia dónde mira después de cada diente?
-3. Predice, 7 min. El acuerdo del diente de la F en la tarjeta. Apuesta: ¿dónde terminará el robot la H y hacia dónde mirará?
-4. Robot, 20 min. F, después H. Mientras el robot avanza, el Programador cuenta las llamadas en voz alta. Tarea propia: hacer un peine a partir de la F, cambiando una ficha.
-5. Muestra, 7 min. En el cuaderno: «Acuerdo: dónde está el robot antes de la función y dónde después». Las letras al suelo.
+2. Cuerpo, 3 min. Un diente como el del robot: un paso adelante, un paso atrás, giro a la derecha, un paso, giro a la izquierda. Dos veces. ¿Dónde está el niño y hacia dónde mira después de cada diente? (Un paso más a la derecha, mira hacia donde miraba al principio.) Después lo mismo sin el último giro.
+3. Predice, 7 min. El adulto muestra el tablero de la F. El grupo rellena la tarjeta del acuerdo para el diente de la F: qué dibuja la función, qué hay en la fila inferior, cuánto se desplazó el robot y hacia dónde mira antes de la llamada y después. Después el adulto muestra el tablero de la H. Apuesta: ¿dónde terminará el robot la H y hacia dónde mirará?
+4. Robot, 20 min. La F, después la H. Tarea propia: hacer un peine a partir de la F, cambiando una ficha.
+5. Muestra, 7 min. En el cuaderno: «Acuerdo: dónde está el robot y hacia dónde mira antes de la función y después». Las letras al suelo.
 
 ### Programas
 
 #### F
 
-Salida: arriba del palo, el robot mira a la derecha.
+Salida: esquina superior izquierda del marco, el robot mira a la derecha.
 
 Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
 
@@ -185,7 +191,7 @@ Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, D
 
 #### H
 
-Salida: palo izquierdo, a 60 mm de abajo, el robot mira hacia arriba.
+Salida: en el lado izquierdo del marco, a 60 mm de abajo, el robot mira hacia arriba.
 
 Tablero: fila superior Función, Derecha, Adelante 100, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
 
@@ -202,7 +208,7 @@ Tablero: fila superior Función, Derecha, Adelante 100, Izquierda, Función. Fil
 
 #### Tarea propia, peine
 
-La fila inferior es como en la F.
+Salida: el reverso de la hoja de la F, la hoja en vertical, la cruz a 5 cm del borde izquierdo y a 7 cm del borde superior, el robot mira a la derecha. La fila inferior es como la de la F.
 
 Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50, Izquierda.
 
@@ -219,11 +225,11 @@ Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, D
 
 ### Respuesta
 
-Acuerdo del diente: antes de la llamada, el robot está en el palo y mira a la derecha; después de la llamada, está 50 mm más abajo y otra vez mira a la derecha. Por eso el diente se puede repetir. F: 100 × 100 mm. H: la función dibuja un palo y devuelve el robot adonde estaba, mirando hacia arriba. Derecha, Adelante 100, Izquierda dibuja el travesaño y lleva el robot al principio del segundo palo. Meta en el palo derecho, a 60 mm de abajo, mirando hacia arriba. Peine: 100 × 150, tres dientes.
+Acuerdo del diente: antes de la llamada, el robot está en el palo y mira a la derecha; después de la llamada, está 50 mm más abajo y otra vez mira a la derecha. Por eso el diente se puede repetir. F: 100 × 100 mm. H: la función dibuja un palo y devuelve el robot adonde estaba, mirando hacia arriba. Derecha, Adelante 100, Izquierda dibuja el travesaño y coloca el robot en el segundo palo. Meta en el palo derecho, a 60 mm de abajo, mirando hacia arriba. Peine: 100 × 150 mm, tres dientes.
 
 ### Encuentra el error
 
-En la función de la F falta la última pareja, Izquierda. ¿Qué salió? (El acuerdo no se cumple: después del primer diente el robot mira hacia abajo. El palo se alargó hasta 150 mm, y el segundo diente sobresale hacia la izquierda.)
+Los vecinos querían una F y salió esto. ¿Qué pareja falta en la función? (La última: Izquierda. El acuerdo no se cumple: después del primer diente el robot mira hacia abajo. El palo se alargó hasta 150 mm, y el segundo diente sobresale hacia la izquierda.)
 
 Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 50.
 
@@ -240,37 +246,39 @@ Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Atrás 100, D
 
 ### Para los que terminan antes
 
-¿Cuántas parejas ocuparía la H sin función? (9 parejas, y en la fila superior solo hay 6 lugares.)
+Cambie en la H cada Función por su fila inferior. ¿Cuántas parejas saldrán? (9 parejas, y en la fila superior hay 6 lugares.)
 
 ## Actividad 0.3. Notación abreviada
 
-**Dibujamos.** Una estrella o una letra según la notación que ha enviado otro grupo.
+**Dibujamos.** Una estrella o la letra U a partir de la notación de una tarjeta, después el programa del grupo vecino a partir de su notación.
 
 ### Objetivos
 
 **El niño sabe.** Pasa un programa del tablero a notación abreviada y al revés.
 
 **Novedad.**
-- Notación: F, B, L, R y FN ×N, la fila inferior entre corchetes.
+- Notación: F, B, L, R, FN y FN ×N. La fila inferior se escribe entre corchetes una sola vez, al final.
 
 | Tablero | Notación | Ejemplo |
 |---|---|---|
 | Adelante, Atrás, Izquierda, Derecha | F, B, L, R (de las palabras inglesas forward, back, left, right) | `F100`, `R45` |
-| comando sin número | letra sin número | `R` = giro de un cuarto |
+| comando sin número | letra sin número | `R`: el número anterior; después de encender, un cuarto de vuelta |
+| Función sin repetición | FN | `FN` |
 | Función con repetición | FN ×N | `FN ×4` |
-| fila inferior | entre corchetes | `FN ×4 [F100 R]` |
+| fila inferior | entre corchetes, al final | `FN ×4 [F100 R]` |
+| Función en dos sitios | la fila inferior se escribe igualmente una sola vez, al final | `FN R F100 L FN [F40 B100 F60]` |
 
 Elegimos estas letras a propósito: Logo (`fd`, `bk`, `lt`, `rt`) y Python (`forward`, `back`, `left`, `right`) tienen los mismos comandos.
 
 ### Materiales
 
-Cuaderno, hojas A4, tarjetas con la notación de la estrella y de la U, el simulador en la pizarra.
+Cuaderno, una hoja A4 por grupo, el simulador en la pizarra. Una tarjeta de notación abreviada por grupo.
 
 Fichas:
 - Función; repeticiones × 3, × 8;
 - Adelante, Izquierda, Derecha;
 - números: 100, 135, 150;
-- para «Encuentra el error» y para los que terminan antes, además: una segunda Función, dos Adelante, Atrás, una segunda Derecha, los números 40, 45, 60 y un segundo 100.
+- para la tarea propia, «Encuentra el error» y los que terminan antes, además: una segunda Función, la repetición × 2, dos Adelante, Atrás, una segunda Derecha, los números 40, 50, 60 y un segundo 100.
 
 ### Para imprimir
 
@@ -278,17 +286,20 @@ Fichas:
 
 ### Desarrollo de la actividad
 
-1. Inicio, 5 min. En la pizarra, la estrella y su notación `FN ×8 [F150 R135]`.
-2. Cuerpo, 3 min. El profesor lee `FN ×4 [F R]`, y la clase recorre un cuadrado a pasos.
-3. Predice, 7 min. Escribir en notación abreviada el cuadrado, el erizo, la F y la H de 0.1 y 0.2. Una clase que ha hecho el Libro 2 toma los mismos dibujos del Libro 2.
-4. Robot, 20 min. El grupo recibe una tarjeta con la notación, sin la imagen del tablero. Montar, apuesta, ejecución. Tarea propia: escribir en notación abreviada un programa propio para el grupo vecino y montar la notación que envían ellos.
-5. Muestra, 7 min. En el cuaderno: «La notación es más corta que la imagen del tablero, los corchetes muestran la fila inferior».
+1. Inicio, 5 min. Pregunta: ¿cómo pasar un programa a los vecinos sin un dibujo del tablero? En una sola línea. En la pizarra, la tabla de signos y el cuadrado: el dibujo del tablero y la notación `FN ×4 [F100 R]`.
+2. Cuerpo, 3 min. El adulto lee `FN ×4 [F R]`, y la clase recorre un cuadrado a pasos.
+3. Predice, 7 min. El adulto muestra en la pizarra el tablero del erizo y el tablero de la F. Los niños los escriben en notación abreviada en la tarjeta. La notación de la H está en la tabla de signos, en la fila «Función en dos sitios»: el adulto la analiza con la clase, dos FN, un solo par de corchetes, al final. Una clase que ha hecho el Libro 2 toma el erizo de la actividad 2.2, la F de la 5.1 y la H de la 5.2 del Libro 2: los programas son los mismos. La fila «Cuadrado» se copia de la pizarra.
+4. Robot, 20 min.
+    - El grupo recibe una segunda tarjeta: en ella está la notación de la estrella o de la U, sin dibujo del tablero. Montar el programa a partir de la notación. Apuesta: ¿qué saldrá? Cada uno dibuja a mano. Ejecución.
+    - Tarea propia: inventar una letra o una figura con las fichas de la mesa y escribirla en notación abreviada en la fila «Programa propio». Al lado, anotar la salida: dónde está la cruz y hacia dónde mira el robot. No mostrar el dibujo.
+    - El grupo vecino monta el programa a partir de la notación y lo ejecuta en el reverso de su hoja. Después, comparar los dibujos.
+5. Muestra, 7 min. En el cuaderno: «La fila inferior se escribe entre corchetes una sola vez, al final».
 
 ### Programas
 
 #### Estrella
 
-Salida: el robot mira a la derecha.
+Salida: la hoja A4 en vertical, la cruz a 3 cm del borde izquierdo y a 10 cm del borde superior, el robot mira a la derecha.
 
 Notación: `FN ×8 [F150 R135]`.
 
@@ -307,7 +318,7 @@ Tablero: fila superior Función × 8. Fila inferior: Adelante 150, Derecha 135.
 
 #### U
 
-Salida: arriba del palo izquierdo, el robot mira hacia abajo.
+Salida: la hoja A4 en vertical, la cruz a 6 cm del borde izquierdo y a 10 cm del borde superior. Es la parte de arriba del palo izquierdo, el robot mira hacia abajo.
 
 Notación: `FN ×3 [F100 L]`.
 
@@ -326,11 +337,13 @@ Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Izquierda.
 
 ### Respuesta
 
-Cuadrado `FN ×4 [F100 R]`. Erizo `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Estrella de ocho puntas, 150 × 150 mm. U 100 × 100.
+Cuadrado: `FN ×4 [F100 R]`. Erizo: `FN ×8 [F100 B100 R45]`. Letra F: `FN ×2 [F100 B100 R F50 L]`. Letra H: `FN R F100 L FN [F40 B100 F60]`. Estrella de ocho puntas, 150 × 150 mm. U de 100 × 100 mm, el robot terminó arriba del palo derecho mirando a la izquierda.
 
 ### Encuentra el error
 
-Los vecinos han enviado la notación de la H: `FN R F100 R FN [F40 B100 F60]`. ¿Dónde está el error? (La segunda R debe ser L. El palo derecho salió 20 mm más alto que el izquierdo, y el robot terminó mirando hacia abajo.) La fila inferior es como en la H.
+Los vecinos han enviado la notación de la H con un error. ¿Dónde está el error? (La segunda R debe ser L. El palo derecho salió 20 mm más alto que el izquierdo, y el robot terminó mirando hacia abajo.) La fila inferior es como la de la H.
+
+Notación: `FN R F100 R FN [F40 B100 F60]`.
 
 Tablero: fila superior Función, Derecha, Adelante 100, Derecha, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
 
@@ -347,17 +360,21 @@ Tablero: fila superior Función, Derecha, Adelante 100, Derecha, Función. Fila 
 
 ### Para los que terminan antes
 
-El profesor da solo el dibujo del octógono. Medir el lado, contar los ángulos y escribir la notación. (`FN ×8 [F60 R45]`: lado de 60 mm, 8 ángulos.)
+Los vecinos han enviado una notación larga: `F100 R F50 R F100 R F50 R`. Tiene 8 parejas, y en la fila superior del tablero hay 6 lugares. Escríbela más corta con FN, móntala y ejecútala. (`FN ×2 [F100 R F50 R]`: un rectángulo de 50 × 100 mm, el robot volvió a la salida.)
 
-Tablero: fila superior Función × 8. Fila inferior: Adelante 60, Derecha 45.
+Salida: en el reverso de tu hoja, esquina inferior izquierda del rectángulo, el robot mira hacia arriba.
 
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+Notación: `FN ×2 [F100 R F50 R]`.
+
+Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Derecha, Adelante 50, Derecha.
+
+[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n050,crig&s=l1047402&r=275-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
-    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-board.svg" alt="" />
   </Frame>
   <Frame caption="Lo que dibujará el robot">
-    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-field.svg" alt="" />
   </Frame>
 </Columns>

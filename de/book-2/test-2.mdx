@@ -13,7 +13,7 @@ Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppe \_\_\_\_\_\_ Klasse \_\_\_\
 
 ### Aufgabe 1. Sag die Zeichnung voraus
 
-Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts. Start: grüner Punkt, der Roboter schaut nach oben. Schreib über jeden Token ohne Zahl, welche Zahl er nimmt. Zeichne auf dem Blatt, was herauskommt, und markiere das Ziel mit einem Pfeil.
+Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts. Start: grüner Punkt, der Roboter schaut nach oben. Schreib unter jeden Token ohne Zahl in die leere Zelle, welche Zahl er nimmt. Zeichne auf dem Blatt, was herauskommt, und markiere das Ziel mit einem Pfeil.
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
@@ -26,25 +26,28 @@ Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: 
 
 ### Aufgabe 2. Funktionsvereinbarung
 
-Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 40, Links. Start: obere linke Ecke des Rahmens, der Roboter schaut nach rechts. Fülle die Vereinbarung aus: Wo steht der Roboter und wohin schaut er vor dem Funktionsaufruf und danach? Wo steht der Roboter nach dem dritten Aufruf?
+Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 40, Links. Am Start schaut der Roboter nach rechts. Fülle die Funktionsvereinbarung aus.
 
 ![Programm auf dem Steuerboard](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Wo der Roboter steht | Wohin er schaut |
+| | Um wie viele mm und wohin er sich vom Start bewegt hat | Wohin er schaut |
 |---|---|---|
-| Vor dem Aufruf | | |
-| Nach dem Aufruf | | |
+| Nach dem ersten Aufruf | | |
 | Nach dem dritten Aufruf | | |
+
+Das Programm ist dasselbe, aber am Start schaut der Roboter nach unten. Wohin zeigen die Zähne des Kamms? Wohin geht der Stamm vom Start aus und um wie viele Millimeter?
+
+![Zeilen für die Antwort](../../images/book-2/tests/lines-2.svg)
 
 ### Aufgabe 3. Spiegel
 
-Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Rechts, Vorwärts 50. Der Roboter hat ein J gezeichnet. Start: obere rechte Ecke, der Roboter schaut nach unten. Schreib das Programm für ein gespiegeltes J: Trag die Tokens in das leere Steuerboard ein, in jedem Paar steht der Befehl oben, die Zahl darunter. Zeichne in den leeren Rahmen den Start des gespiegelten J und einen Pfeil.
+Steuerboard: obere Reihe Vorwärts 100, Rückwärts 60, Rechts, Vorwärts 100, Rechts, Vorwärts 40. Der Roboter hat einen Stuhl gezeichnet. Start: untere linke Ecke des Rahmens, der Roboter schaut nach oben. Schreib das Programm für den gespiegelten Stuhl, von links nach rechts gespiegelt, wie in einem Spiegel an der Seite: Trag die Tokens in das leere Steuerboard ein, in jedem Paar steht der Befehl oben, die Zahl darunter. Den Befehl schreibst du als Wort oder zeichnest das Zeichen des Tokens. Zeichne in den leeren Rahmen den Start des gespiegelten Stuhls und einen Pfeil.
 
 <Columns cols={2}>
   <Frame caption="Das hat der Roboter gezeichnet">
-    <img src="../../images/book-2/tests/test2-task3-J.svg" alt="Buchstabe J im Rahmen mit Start" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Stuhl im Rahmen mit Start" />
   </Frame>
-  <Frame caption="Zeichne den Start des gespiegelten J">
+  <Frame caption="Zeichne den Start des gespiegelten Stuhls">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Leerer Rahmen mit 10 × 10 Kästchen" />
   </Frame>
 </Columns>
@@ -53,18 +56,18 @@ Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Rechts, Vorwärts
 
 ### Aufgabe 4. Finde das erste falsche Paar
 
-Das wollten wir: den Buchstaben H. Steuerboard: obere Reihe Funktion, Links, Vorwärts 100, Links, Funktion. Untere Reihe: Vorwärts 40, Rückwärts 100, Vorwärts 60. Start: linke Seite des Rahmens, 60 mm von unten, der Roboter schaut nach oben. Der Roboter hat etwas anderes gezeichnet. Welches Paar ist das erste falsche? Was gehört stattdessen hin?
+Wir wollten den Buchstaben H im Rahmen 100 × 100 mm. Steuerboard: obere Reihe Funktion, Rechts, Vorwärts 50, Links, Funktion. Untere Reihe: Vorwärts 40, Rückwärts 100, Vorwärts 60. Start: linke Seite des Rahmens, 60 mm vom unteren Rand, der Roboter schaut nach oben. Der Roboter hat etwas anderes gezeichnet. Welches Paar ist das erste falsche? Was gehört stattdessen hin? Welche Fehlerart ist das: Zahl, Winkel oder Richtung?
 
 <Columns cols={3}>
   <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-2/tests/test2-hwrong-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
   <Frame caption="Das wollten wir">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Das hat der Roboter gezeichnet">
-    <img src="../../images/book-2/tests/test2-hwrong-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
 
-![Zeilen für die Antwort](../../images/book-2/tests/lines-2.svg)
+![Zeilen für die Antwort](../../images/book-2/tests/b2r-lines-3.svg)

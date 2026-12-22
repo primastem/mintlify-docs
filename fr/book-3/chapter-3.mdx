@@ -1,13 +1,13 @@
 ---
 title: "Chapitre 3. Les cercles et les arcs"
-description: "Livre 3. Activités 3.1–3.3."
+description: "Livre 3. Activités 3.1–3.2."
 icon: "book"
 mode: "default"
 ---
 
 À imprimer: [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
 
-Tâche du chapitre : deux cercles, un arc-en-ciel de trois arcs, une feuille d'arbre et un moulinet.
+Tâche du chapitre : deux cercles, un demi-cercle et une feuille d'arbre faite de deux arcs.
 
 ## Activité 3.1. Un cercle en petits pas
 
@@ -15,7 +15,7 @@ Tâche du chapitre : deux cercles, un arc-en-ciel de trois arcs, une feuille d'a
 
 ### Objectifs
 
-**L'enfant sait.** Dessiner un cercle comme un polygone aux côtés très courts et comparer la longueur du cercle avec son diamètre.
+**L'enfant sait.** Dessiner un cercle comme un polygone aux petits côtés et comparer la longueur du cercle avec le diamètre.
 
 **Nouveau.**
 - Le robot roule seulement tout droit, et le cercle est fait de beaucoup de côtés courts.
@@ -23,7 +23,7 @@ Tâche du chapitre : deux cercles, un arc-en-ciel de trois arcs, une feuille d'a
 
 ### Matériel
 
-Une feuille A2 par groupe, une règle.
+Une feuille A2 par groupe, deux règles de 30 cm.
 
 Jetons :
 - Fonction, répétitions × 18, × 36 ;
@@ -34,10 +34,10 @@ Jetons :
 ### Déroulement
 
 1. Début, 5 min. Montrez un cercle terminé : « Le robot roule seulement tout droit. Aujourd'hui, il va dessiner un cercle. »
-2. Corps, 3 min. Faire le tour d'un cercle à petits pas, en tournant un peu après chaque pas. Combien de pas jusqu'au départ ?
-3. Prévois, 7 min. Un polygone à 36 côtés : quel virage ? Le côté fait 30, donc la longueur du cercle est 36 × 30 = 1080 mm. Pari : quel sera le diamètre ?
-4. Robot, 20 min. Le grand cercle, le Mesureur mesure le diamètre. Puis un cercle plus petit depuis la même croix. Sa propre tâche : calculer la longueur du cercle plus petit avant le lancement.
-5. Présentation, 7 min. Diviser la longueur de chaque cercle par son diamètre. Dans le cahier : « La longueur du cercle fait un peu plus de trois diamètres. » Pour l'enseignant : les enfants retrouveront ce nombre au collège sous le nom de π, ici nous n'introduisons pas le mot π.
+2. Corps, 3 min. Faire le tour d'un cercle à petits pas, en tournant un peu après chaque pas. Combien de fois avez-vous tourné sur vous-mêmes avant de revenir au départ ? (Une fois, un tour complet.)
+3. Prévois, 7 min. Un polygone à 36 côtés : quel virage ? La ligne du cercle s'appelle la circonférence. Le diamètre est la largeur du cercle : un segment qui passe par le centre, d'un bord à l'autre. Le côté fait 30, donc la longueur du cercle est 36 × 30 = 1080 mm. Pari : le diamètre fait-il plus de 30 cm ou moins ? Une seule règle suffira-t-elle ?
+4. Robot, 20 min. Le grand cercle. Le Mesureur mesure le diamètre : de la croix vers la droite, à travers le cercle jusqu'à la ligne, avec deux règles bout à bout. Quand la ligne est sèche, un cercle plus petit depuis la même croix. Sa propre tâche : le programme du cercle plus petit est au tableau, calculer la longueur de ce cercle avant le lancement.
+5. Présentation, 7 min. Multiplier le diamètre de chaque cercle par 3 et par 4 et comparer avec la longueur du cercle. Dans le cahier : « La longueur du cercle fait un peu plus de trois diamètres ». Pour l'adulte : les enfants retrouveront ce nombre au collège sous le nom de π, ici nous n'introduisons pas le mot π.
 
 ### Programmes
 
@@ -83,11 +83,19 @@ Tableau de contrôle : rangée supérieure Fonction × 18. Rangée inférieure :
 
 ### Réponse
 
-Virage 360 ÷ 36 = 10. Le grand cercle a 343 mm de diamètre, longueur 1080 : 1080 ÷ 343 ≈ 3,1. Le cercle plus petit fait 284–288 mm, selon la façon de poser la règle, longueur 18 × 50 = 900 : 900 ÷ 286 ≈ 3,1.
+Virage 360 ÷ 36 = 10. Le diamètre fait plus de 30 cm, une seule règle ne suffit pas.
+
+Grand cercle : diamètre 343 mm, longueur du cercle 1080 mm. 3 × 343 = 1029, 4 × 343 = 1372. La longueur 1080 fait un peu plus de trois diamètres.
+
+Cercle plus petit : diamètre 284 mm, longueur du cercle 18 × 50 = 900 mm. 3 × 284 = 852, 4 × 284 = 1136. La longueur 900 fait aussi un peu plus de trois diamètres.
+
+Plus précisément : 1080 ÷ 343 ≈ 3,1 et 900 ÷ 284 ≈ 3,2.
 
 ### Trouve l'erreur
 
-Pour le grand cercle, on a posé Fonction × 36 dans la rangée supérieure, et Avancer 30, Droite 20 dans la rangée inférieure. Qu'est-ce qui est sorti ? (36 × 20 = 720 : le robot a fait deux fois le tour d'un cercle plus petit, 170 × 173 mm.)
+On voulait un grand cercle, mais le robot a fait deux fois le tour d'un petit. Quel nombre est faux ? (20 sur Droite, il faut 10. 36 × 20 = 720, ce sont deux tours. On a obtenu un cercle de 18 côtés, 170 × 173 mm.)
+
+En abrégé : `FN ×36 [F30 R20]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 36. Rangée inférieure : Avancer 30, Droite 20.
 
@@ -104,7 +112,9 @@ Tableau de contrôle : rangée supérieure Fonction × 36. Rangée inférieure :
 
 ### Pour ceux qui finissent vite
 
-Un cercle de 72 pas : dans la rangée supérieure Fonction × 72, dans la rangée inférieure Avancer 15, Droite 5. Est-il plus grand que le grand cercle, plus petit ou pareil ? Vérifier dans le simulateur ou au dos de la feuille. (Pareil : 72 × 15 = 1080, diamètre 344 mm. Les pas sont plus petits, donc le cercle est plus régulier.)
+Un cercle de 72 pas : dans la rangée supérieure Fonction × 72, dans la rangée inférieure Avancer 15, Droite 5. Est-il plus grand que le grand cercle, plus petit ou pareil ? Vérifier dans le simulateur ou au dos de la feuille, le départ est le même. (Pareil : 72 × 15 = 1080, le même diamètre, environ 343 mm. Les pas sont plus petits, donc le cercle est plus régulier.)
+
+En abrégé : `FN ×72 [F15 R5]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 72. Rangée inférieure : Avancer 15, Droite 5.
 
@@ -119,42 +129,45 @@ Tableau de contrôle : rangée supérieure Fonction × 72. Rangée inférieure :
   </Frame>
 </Columns>
 
-## Activité 3.2. Les arcs et l'arc-en-ciel
+## Activité 3.2. Un arc et une feuille d'arbre en arcs
 
-**Nous dessinons.** Un arc-en-ciel de trois arcs avec un centre commun sur une feuille A2.
+**Nous dessinons.** Un demi-cercle sur une feuille A2 et une feuille d'arbre faite de deux arcs en 2 appuis sur ▶.
 
 ### Objectifs
 
-**L'enfant sait.** Obtenir un arc de la part de cercle voulue avec le nombre de répétitions.
+**L'enfant sait.** Obtenir un arc de la part de cercle voulue avec le nombre de répétitions et répéter tout le programme avec un appui sur ▶.
 
 **Nouveau.**
 - Un arc est une partie des répétitions du cercle : la moitié des répétitions donne un demi-cercle.
+- Pour que le demi-cercle soit bien droit, le robot tourne d'abord de la moitié du virage d'un pas : Droite 5, car dans le cercle le virage est 10.
+- ▶ encore une fois, c'est une répétition que fait l'Opérateur : le robot dessine le même programme à partir de l'endroit où il se trouve.
+- Entre les appuis d'un même programme, on n'éteint pas le tableau de contrôle et on ne touche pas au robot.
 
 ### Matériel
 
-Une feuille A2 par groupe, une règle, des crayons de couleur.
+Une feuille A2 et une feuille A4 par groupe, une règle. Une feuille A4 de plus pour ceux qui finissent vite.
 
 Jetons :
-- Fonction, répétition × 18 ;
+- Fonction, répétitions × 9, × 18 ;
 - Avancer, Droite (deux) ;
-- nombres 5, 10, 20, 30, 40 ;
-- pour ceux qui finissent vite : nombre 15.
+- nombres 5, 10, 20, 30, 90 ;
+- pour ceux qui finissent vite : nombres 40, 135.
 
 ### Déroulement
 
-1. Début, 5 min. Montrez un arc-en-ciel terminé : « Aujourd'hui, nous dessinons un arc-en-ciel de trois arcs. »
-2. Corps, 3 min. Parcourir un demi-cercle à petits pas. Où regardez-vous à la fin ?
-3. Prévois, 7 min. Un cercle entier, c'est 36 répétitions. Combien de répétitions pour la moitié ? Pour un quart ? De combien de degrés le robot va-t-il tourner ? Pari : quelle sera la largeur de l'arc moyen ? Indice : le diamètre du grand cercle de 3.1.
-4. Robot, 20 min. L'arc moyen, puis le petit arc et le grand arc. Avant chaque arc, le Mesureur trace la croix d'après les repères.
-5. Présentation, 7 min. Dans le cahier : « Un demi-cercle, c'est la moitié des répétitions et un virage de 180°. » Colorier l'arc-en-ciel, il va à l'exposition.
+1. Début, 5 min. Montrez l'image du demi-cercle : « Aujourd'hui, nous dessinons un demi-cercle, puis une feuille d'arbre en arcs ».
+2. Corps, 3 min. Parcourir un demi-cercle à petits pas. Où regardez-vous à la fin ? (Dans le sens opposé.)
+3. Prévois, 7 min. Le grand cercle de 3.1, ce sont 36 répétitions avec un virage de 10. Combien de répétitions pour la moitié d'un tel cercle ? Pour un quart ? Pari : quelle sera la largeur du demi-cercle ? Le dessiner au crayon dans le cahier.
+4. Robot, 20 min. Le Mesureur fait les repères sur la feuille A2 et trace la croix, comme indiqué dans la section « Programmes ». Le robot dessine un demi-cercle. Ensuite le groupe traite « Trouve l'erreur » : pourquoi Droite 5 au début. Puis la feuille d'arbre sur la feuille A4. Avec un appui sur ▶, le robot dessine un quart de cercle et tourne Droite 90. De combien tourne-t-il en un appui ? Pari : en combien d'appuis la feuille d'arbre se fermera-t-elle ? Le groupe appuie sur ▶ chacun son tour, jusqu'à ce que la feuille d'arbre se ferme. Appuyer quand le robot a fini et que le tableau de contrôle a joué la mélodie.
+5. Présentation, 7 min. Dans le cahier : « Un demi-cercle, c'est la moitié des répétitions du cercle. ▶ encore une fois répète le programme à partir de l'endroit où se trouve le robot ». Les demi-cercles et les feuilles d'arbre vont à l'exposition.
 
 ### Programmes
 
-Repères : la feuille A2 avec le grand côté vers soi, une ligne au crayon à 8 cm du bord inférieur, et sur cette ligne une marque du centre au milieu de la feuille. Les croix de tous les arcs sont sur cette ligne, à gauche du centre. Entre deux arcs voisins, il y a 57 mm.
+Avant la feuille d'arbre, on éteint et on rallume le tableau de contrôle, comme avant tout nouveau programme. Le lien lance le programme une seule fois. Faites les appuis suivants avec le bouton ▶ du simulateur. L'image du champ montre tous les appuis.
 
-#### Arc moyen
+#### Demi-cercle
 
-Départ : la croix à 172 mm à gauche du centre, le robot regarde vers le haut.
+Repères : la feuille A2 avec le grand côté vers soi, une ligne au crayon à 8 cm du bord inférieur. Départ : la croix sur cette ligne à 12,5 cm du bord gauche, le robot regarde vers le haut.
 
 En abrégé : `R5 FN ×18 [F30 R10]`.
 
@@ -171,47 +184,38 @@ Tableau de contrôle : rangée supérieure Droite 5, Fonction × 18. Rangée inf
   </Frame>
 </Columns>
 
-#### Petit arc
+#### Feuille d'arbre
 
-Rangée supérieure comme pour l'arc moyen. Départ : la croix à 115 mm à gauche du centre, le robot regarde vers le haut.
+Départ : la feuille A4 avec le petit côté vers soi, à 5 cm du bord gauche et à 8 cm du bord inférieur, le robot regarde vers le haut. ▶ deux fois.
 
-Tableau de contrôle : rangée supérieure Droite 5, Fonction × 18. Rangée inférieure : Avancer 20, Droite 10.
+En abrégé : `FN ×9 R90 [F20 R10]`.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
+Tableau de contrôle : rangée supérieure Fonction × 9, Droite 90. Rangée inférieure : Avancer 20, Droite 10.
 
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-#### Grand arc
-
-Rangée supérieure comme pour l'arc moyen. Départ : la croix à 230 mm à gauche du centre, le robot regarde vers le haut.
-
-Tableau de contrôle : rangée supérieure Droite 5, Fonction × 18. Rangée inférieure : Avancer 40, Droite 10.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-leaf-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-leaf-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Réponse
 
-Un demi-cercle, c'est 18 répétitions, virage 18 × 10 = 180. Un quart, 9 répétitions, 90. Les arcs font 229, 344 et 459 mm de large, 115, 172 et 229 mm de haut. Le grand arc ne tiendrait pas sur une feuille A3 (420 mm), c'est pourquoi l'arc-en-ciel est sur A2. Droite 5 au début pose les deux bouts de l'arc sur la même ligne. Après l'arc, le robot regarde presque vers le bas.
+La moitié d'un cercle : 18 répétitions, virage 18 × 10 = 180. Un quart : 9 répétitions, virage 90.
+
+Un demi-cercle large d'environ 343 mm, comme le diamètre du grand cercle, et haut de 172 mm. Droite 5 est la moitié du virage 10. Le premier côté est penché à droite autant que le dernier à gauche, c'est pourquoi les deux bouts sont sur une même ligne. En tout, le robot a tourné de 5 + 180 = 185 et regarde presque vers le bas à la fin.
+
+Feuille d'arbre : en un appui, le robot tourne de 90 + 90 = 180, en deux de 360. La feuille d'arbre s'est fermée au deuxième appui, 104 × 124 mm.
 
 ### Trouve l'erreur
 
-L'arc moyen a été construit sans Droite 5 : dans la rangée supérieure Fonction × 18, dans la rangée inférieure Avancer 30, Droite 10. Qu'est-ce qui est sorti ? (Le bout droit de l'arc est 30 mm plus haut que le bout gauche, l'arc est de travers.)
+Le demi-cercle est de travers : le bout droit est 30 mm plus haut que le gauche. Quelle paire manque dans la rangée supérieure ? (La première : Droite 5.)
+
+En abrégé : `FN ×18 [F30 R10]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 18. Rangée inférieure : Avancer 30, Droite 10.
 
@@ -228,114 +232,57 @@ Tableau de contrôle : rangée supérieure Fonction × 18. Rangée inférieure :
 
 ### Pour ceux qui finissent vite
 
-Un quatrième arc à l'intérieur de l'arc-en-ciel, avec un côté de 15. Où placer la croix ? Dans la rangée supérieure Droite 5, Fonction × 18, dans la rangée inférieure Avancer 15, Droite 10. (Un arc de 172 mm de large, la croix à 86 mm à gauche du centre.)
+**L'arc-en-ciel.** Quand la ligne du demi-cercle est sèche, compléter l'arc-en-ciel sur la même feuille A2 : un petit arc avec un côté de 20 à l'intérieur et un grand avec un côté de 40 à l'extérieur. La rangée supérieure est la même. Pari : quelle sera la largeur des arcs ? Tous les arcs ont un centre commun au milieu de la feuille, les croix sont sur la même ligne. Où placer les croix ? (La largeur grandit avec le côté : les côtés 20, 30, 40 donnent des arcs de 229, 343 et 459 mm. La croix est à gauche du centre de la moitié de la largeur : pour le petit arc de 115 mm, pour le grand de 229 mm. Depuis le bord gauche, cela fait 18,2 cm et 6,8 cm.)
 
-Tableau de contrôle : rangée supérieure Droite 5, Fonction × 18. Rangée inférieure : Avancer 15, Droite 10.
+#### Petit arc
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n015,crig.n010&s=l1047402&r=214-343-0&run)
+En abrégé : `R5 FN ×18 [F20 R10]`.
 
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-3-2-4-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-3-2-4-field.svg" alt="" />
-  </Frame>
-</Columns>
+Tableau de contrôle : rangée supérieure Droite 5, Fonction × 18. Rangée inférieure : Avancer 20, Droite 10.
 
-## Activité 3.3. Une feuille d'arbre et un moulinet en arcs
-
-**Nous dessinons.** Une feuille d'arbre en 2 appuis sur ▶ et un moulinet de 8 arcs en 8 appuis.
-
-### Objectifs
-
-**L'enfant sait.** Utiliser un nouvel appui sur ▶ comme une répétition de tout le programme.
-
-**Nouveau.**
-- ▶ encore une fois, c'est une répétition que fait l'Opérateur : le robot dessine le même programme à partir de l'endroit où il se trouve.
-- Entre les appuis d'un même programme, on n'éteint pas le tableau de contrôle et on ne touche pas au robot.
-
-### Matériel
-
-Une feuille A3 par groupe, une de plus pour ceux qui finissent vite.
-
-Jetons :
-- Fonction, répétition × 9 ;
-- Avancer, Droite (deux) ;
-- nombres 10, 20, 90, 135 ;
-- pour ceux qui finissent vite : nombre 180.
-
-### Déroulement
-
-1. Début, 5 min. Montrez un moulinet terminé : « Aujourd'hui, un seul dessin en huit appuis. »
-2. Corps, 3 min. Parcourir un arc d'un quart de cercle, se retourner à la pointe, revenir le long d'un arc.
-3. Prévois, 7 min. Un appui : un arc de 90° et un virage de 90. De combien le robot a-t-il tourné en un appui ? En deux ? Dessiner la feuille d'arbre au crayon. Pari : en combien d'appuis le moulinet va-t-il se fermer, avec Droite 135 à la fin ?
-4. Robot, 20 min. La feuille d'arbre : ▶ deux fois. Puis le moulinet : ▶ huit fois. Le groupe appuie sur ▶ chacun son tour ; dans un groupe de quatre, chacun appuie deux fois. Appuyer quand le robot a fini et que le tableau de contrôle a joué sa mélodie. Si les groupes n'ont pas le temps, seuls ceux qui finissent vite dessinent le moulinet, les autres dessinent la feuille d'arbre.
-5. Présentation, 7 min. Dans le cahier : « ▶ encore une fois, c'est une répétition que je fais moi-même. » Les moulinets vont à l'exposition.
-
-### Programmes
-
-Les deux dessins sur la même feuille A3, le grand côté vers soi. Avant le moulinet, on éteint et on rallume le tableau de contrôle, comme avant tout nouveau programme. Dans le simulateur, appuyez sur ▶ le même nombre de fois.
-
-#### Feuille d'arbre
-
-Départ : à 6 cm du bord gauche et à 5 cm du bord inférieur, le robot regarde vers le haut. ▶ deux fois.
-
-En abrégé : `FN ×9 R90 [F20 R10]`.
-
-Tableau de contrôle : rangée supérieure Fonction × 9, Droite 90. Rangée inférieure : Avancer 20, Droite 10.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r009,crig.n090&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n020,crig.n010&s=l1047402&r=185-357-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-3-3-0-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3-3-2-1-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-3-3-0-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3-3-2-1-field.svg" alt="" />
   </Frame>
 </Columns>
+
+#### Grand arc
+
+En abrégé : `R5 FN ×18 [F40 R10]`.
+
+Tableau de contrôle : rangée supérieure Droite 5, Fonction × 18. Rangée inférieure : Avancer 40, Droite 10.
+
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=crig.n005,cfun.r018&fn=cfor.n040,crig.n010&s=l1047402&r=71-415-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programme sur le tableau de contrôle">
+    <img src="../../images/book-3/lessons/b3-3-2-2-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Ce que le robot va dessiner">
+    <img src="../../images/book-3/lessons/b3-3-2-2-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+**Le moulinet.** Une nouvelle feuille A4 avec le petit côté vers soi, départ à 8 cm du bord gauche et à 5 cm du bord inférieur, le robot regarde vers le haut. La rangée inférieure est comme pour la feuille d'arbre, à la fin de la rangée supérieure Droite 135 au lieu de Droite 90. Avant le moulinet, on éteint et on rallume le tableau de contrôle. Pari : en combien d'appuis sur ▶ le moulinet se fermera-t-il ? (En huit. En un appui, le robot tourne de 90 + 135 = 225. 8 × 225 = 1800, ce sont cinq tours. Moulinet de 168 × 168 mm.) Pour l'adulte : on vérifie le pari en comptant. Ajouter 225 jusqu'à ce que la somme soit 360, 720, 1080, 1440 ou 1800, c'est-à-dire un nombre entier de tours.
 
 #### Moulinet
-
-Rangée inférieure comme pour la feuille d'arbre. Départ : à 26 cm du bord gauche et à 5 cm du bord inférieur, le robot regarde vers le haut. ▶ huit fois.
 
 En abrégé : `FN ×9 R135 [F20 R10]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 9, Droite 135. Rangée inférieure : Avancer 20, Droite 10.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r009,crig.n135&fn=cfor.n020,crig.n010&s=l1047402&r=274-384-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-3-3-1-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-spin-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-3-3-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-### Réponse
-
-En un appui, le robot tourne de 90 + 90 = 180, en deux appuis de 360 : la feuille d'arbre s'est fermée, 104 × 124 mm. Dans le moulinet, un appui fait 90 + 135 = 225. 8 × 225 = 1800, c'est cinq tours : le moulinet s'est fermé au huitième appui, 168 × 168 mm.
-
-### Trouve l'erreur
-
-On a lancé le moulinet huit fois, mais à la fin de la rangée supérieure, il est resté Droite 90. (C'est le programme de la feuille d'arbre : les huit appuis dessinent la même feuille par-dessus la première.)
-
-### Pour ceux qui finissent vite
-
-Quel virage mettre à la fin à la place de 135 pour que la figure se ferme en 4 appuis ? Indice : 4 × (90 + virage) se divise par 360. Départ au milieu d'une nouvelle feuille A3, à 3 cm du bord inférieur. (Droite 180 : 4 × 270 = 1080, trois tours. On obtient une étoile de quatre arcs, 229 × 229 mm, elle monte 229 mm au-dessus de la croix. Dans la rangée supérieure Fonction × 9, Droite 180, dans la rangée inférieure Avancer 20, Droite 10. Avec Droite 90, la somme se divise aussi, mais c'est la feuille d'arbre, elle s'est fermée dès le deuxième appui. Droite 360 donne un cercle de 229 × 229 mm, il part plus bas et plus à droite que la croix et, depuis ce départ, il ne tient pas sur la feuille : regardons dans le simulateur.)
-
-Tableau de contrôle : rangée supérieure Fonction × 9, Droite 180. Rangée inférieure : Avancer 20, Droite 10.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r009,crig.n180&fn=cfor.n020,crig.n010&s=l1047402&r=248-362-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-3/lessons/b3-3-3-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-3/lessons/b3-3-3-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-3-2-spin-field.svg" alt="" />
   </Frame>
 </Columns>

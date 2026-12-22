@@ -17,34 +17,37 @@ Za razred bez Knjige 2.
 
 ### Ciljevi
 
-**Dijete zna.** Slaže program od parova i funkcije i predviđa koliko će puta robot ponoviti donji red.
+**Dijete zna.** Slaže program od parova i funkcije i predviđa gdje će se robot zaustaviti i kamo će gledati.
 
 **Novo.**
 - Par: naredba i jedna vrijednost. Funkcija × 8 izvršava donji red 8 puta.
+- Bez broja robot uzima prošli broj te naredbe. Nakon uključivanja to je 150 mm i četvrtina okreta.
 - 45 je pola četvrtine okreta.
 
 ### Materijali
 
-List A4 i list A3 po skupini, ljepljiva traka.
+List A4 i list A3 po skupini, ljepljiva traka. Gotov kvadrat za pokazivanje: odrasla osoba nacrta ga robotom unaprijed.
 
 Žetoni:
 - Funkcija; ponavljanja × 4, × 6, × 8;
 - Naprijed, Natrag, Desno;
-- brojevi: 45, 100 (dva), 150.
+- brojevi: 45, 100 (dva).
 
 ### Tijek aktivnosti
 
-1. Početak, 5 min. Listovi na stol, traka na kutove. Pokažite gotov kvadrat i jež.
+1. Početak, 5 min. Listovi na stol, traka na kutove. Pokažite gotov kvadrat.
 2. Tijelo, 3 min. Dijete prolazi kvadrat po podu: korak, okret udesno. Razred broji koliko je puta to napravilo.
-3. Predvidi, 7 min. Učitelj pokazuje ploču kvadrata: gornji red poziva donji. Oklada: koliko zraka ima jež i kamo gleda prva zraka?
-4. Robot, 20 min. Kvadrat na A4, zatim jež na A3. Vlastiti zadatak: kvadrat sa stranicom 150 na poleđini lista A4, promijenite jedan žeton.
-5. Pokaži, 7 min. U bilježnicu: „Funkcija × 8 izvršava donji red 8 puta”. Ježevi na pod.
+3. Predvidi, 7 min. Odrasla osoba pokazuje ploču kvadrata: gornji red poziva donji. Zatim ploču ježića. Oklada: gdje će se robot zaustaviti nakon osme zrake i kamo će gledati?
+4. Robot, 20 min. Kvadrat na A4, zatim ježić na A3. Vlastiti zadatak: kvadrat sa stranicom 150 mm na poleđini lista A4. Prije njega isključite i uključite ploču. Koji žeton treba maknuti? (Broj 100: nakon uključivanja Naprijed bez broja vozi 150 mm.)
+5. Pokaži, 7 min. U bilježnicu: „8 okreta po 45 je puni okret: robot gleda kao na početku”. Ježići na pod.
+
+**Za odraslu osobu.** 150 mm je zadani korak. Ako je korak promijenjen žetonom Zadani korak, robot će bez broja prijeći taj korak. Korak se čuva i nakon isključivanja. Za povratak na 150 mm: stavite na ploču žeton Zadani korak bez broja i pritisnite ▶. Prošle brojeve naredbi ploča pamti dok je uključena. Isključili ste je i ploča ih je zaboravila. Zato se ploča isključuje nakon svakog programa.
 
 ### Programi
 
 #### Kvadrat
 
-Start: donji lijevi kut kvadrata, robot gleda prema gore.
+Start za oba kvadrata: list A4 stoji uspravno, križ 3 cm od lijevog i 5 cm od donjeg ruba. To je donji lijevi kut kvadrata, robot gleda prema gore.
 
 Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Desno.
 
@@ -59,9 +62,9 @@ Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Desno.
   </Frame>
 </Columns>
 
-#### Jež
+#### Ježić
 
-Start: sredina lista, robot gleda prema gore.
+Start: središte lista A3, robot gleda prema gore.
 
 Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 45.
 
@@ -78,26 +81,28 @@ Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 45.
 
 #### Vlastiti zadatak, kvadrat 150
 
-Ploča: gornji red Funkcija × 4. Donji red: Naprijed 150, Desno.
+Nakon ježića isključite i uključite ploču.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+Ploča: gornji red Funkcija × 4. Donji red: Naprijed, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Odgovor
 
-Kvadrat 100 × 100 mm, robot se vratio na start i gleda prema gore. Jež: 8 zraka po 100 mm, crtež 200 × 200, prva zraka prema gore. 4 četvrtine i 8 osmina daju puni okret. Kvadrat 150: 100 zamijenite sa 150.
+Kvadrat 100 × 100 mm, robot se vratio na start i gleda prema gore. Ježić: 8 zraka po 100 mm, crtež 200 × 200 mm, prva zraka prema gore. Nakon osme zrake robot je u središtu i gleda prema gore, kao na startu. 4 okreta po četvrtinu daju puni okret, a tako i 8 okreta po 45. Kvadrat 150: maknuti broj 100, Naprijed bez broja prijeći će 150 mm. Ako ploča nakon ježića nije isključena, Naprijed će uzeti prošli broj 100, a Desno prošli 45, pa kvadrat neće ispasti.
 
 ### Pronađi pogrešku
 
-U ježu su u gornji red stavili Funkcija × 6. Što je ispalo? (Jež bez dvije zrake: nema zrake ulijevo ni zrake gore-lijevo. Robot je završio gledajući ulijevo.)
+Htjeli smo ježića s 8 zraka, a dvije nedostaju. Koji je žeton kriv? (Ponavljanje × 6, treba × 8. Nema zrake ulijevo ni zrake gore-lijevo. Robot je završio okrenut ulijevo.)
 
 Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Natrag 100, Desno 45.
 
@@ -114,7 +119,7 @@ Ploča: gornji red Funkcija × 6. Donji red: Naprijed 100, Natrag 100, Desno 45.
 
 ### Za one koji brže završe
 
-Jež od četiri zrake. Koja dva žetona treba promijeniti? (× 8 u × 4, a s Desno skinite 45.)
+U ježiću su × 8 zamijenili s × 4, a uz Desno maknuli 45. Što će ispasti? (Ako je ploča nakon ježića isključena: križ od četiri zrake. Ako nije isključena: Desno bez broja uzima prošli broj 45 i ispadaju četiri zrake u lepezi: gore, gore-desno, udesno, dolje-desno.)
 
 Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Natrag 100, Desno.
 
@@ -140,12 +145,13 @@ Za razred bez Knjige 2.
 **Dijete zna.** Ispunjava dogovor funkcije: gdje robot stoji i kamo gleda prije poziva i poslije.
 
 **Novo.**
-- Dogovor funkcije: gdje je robot prije poziva i poslije njega.
+- Poziv funkcije: robot jednom izvrši donji red.
+- Dogovor funkcije: gdje robot stoji i kamo gleda prije poziva i poslije njega.
 - Funkcija se može pozvati na dva mjesta u programu.
 
 ### Materijali
 
-Dva lista A4 po skupini, okvir 100 × 100 mm olovkom, kartica dogovora „prije: … poslije: …”.
+Dva lista A4 po skupini, na svakom olovkom okvir 100 × 100 mm. Gotova F i H za pokazivanje: odrasla osoba nacrta ih robotom unaprijed. Češalj se crta na poleđini lista s F bez okvira: velik je 100 × 150 mm. Kartica dogovora po skupini.
 
 Žetoni:
 - Funkcija (dva); ponavljanja × 2, × 3;
@@ -159,16 +165,16 @@ Dva lista A4 po skupini, okvir 100 × 100 mm olovkom, kartica dogovora „prije:
 ### Tijek aktivnosti
 
 1. Početak, 5 min. Listovi na stol, okviri i križevi starta olovkom. Pokažite gotova slova F i H.
-2. Tijelo, 3 min. „Zubac”: ruka udesno, vrati, korak dolje. Dva puta. Gdje dijete stoji i kamo gleda nakon svakog zupca?
-3. Predvidi, 7 min. Dogovor zupca slova F na kartici. Oklada: gdje će robot završiti H i kamo će gledati?
-4. Robot, 20 min. F, zatim H. Dok robot vozi, Programer naglas broji pozive. Vlastiti zadatak: od F napravite češalj, promijenite jedan žeton.
-5. Pokaži, 7 min. U bilježnicu: „Dogovor: gdje je robot prije funkcije i gdje poslije”. Slova na pod.
+2. Tijelo, 3 min. Zubac kao kod robota: korak naprijed, korak natrag, okret udesno, korak, okret ulijevo. Dva puta. Gdje dijete stoji i kamo gleda nakon svakog zupca? (Korak udesno, gleda onamo kamo i na početku.) Zatim isto bez zadnjeg okreta.
+3. Predvidi, 7 min. Odrasla osoba pokazuje ploču za F. Skupina ispunjava karticu dogovora za zubac slova F: što crta funkcija, što je u donjem redu, za koliko se robot pomaknuo i kamo gleda prije poziva i poslije. Zatim odrasla osoba pokazuje ploču za H. Oklada: gdje će robot završiti H i kamo će gledati?
+4. Robot, 20 min. F, zatim H. Vlastiti zadatak: od F napravite češalj, promijenite jedan žeton.
+5. Pokaži, 7 min. U bilježnicu: „Dogovor: gdje robot stoji i kamo gleda prije funkcije i poslije”. Slova na pod.
 
 ### Programi
 
 #### F
 
-Start: gornji kraj stupa, robot gleda udesno.
+Start: gornji lijevi kut okvira, robot gleda udesno.
 
 Ploča: gornji red Funkcija × 2. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 50, Lijevo.
 
@@ -185,7 +191,7 @@ Ploča: gornji red Funkcija × 2. Donji red: Naprijed 100, Natrag 100, Desno, Na
 
 #### H
 
-Start: lijevi stup, 60 mm od dna, robot gleda prema gore.
+Start: na lijevoj strani okvira, 60 mm od dna, robot gleda prema gore.
 
 Ploča: gornji red Funkcija, Desno, Naprijed 100, Lijevo, Funkcija. Donji red: Naprijed 40, Natrag 100, Naprijed 60.
 
@@ -202,7 +208,7 @@ Ploča: gornji red Funkcija, Desno, Naprijed 100, Lijevo, Funkcija. Donji red: N
 
 #### Vlastiti zadatak, češalj
 
-Donji red je kao kod F.
+Start: poleđina lista s F, list stoji uspravno, križ 5 cm od lijevog i 7 cm od gornjeg ruba, robot gleda udesno. Donji red kao kod F.
 
 Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 50, Lijevo.
 
@@ -219,11 +225,11 @@ Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Natrag 100, Desno, Na
 
 ### Odgovor
 
-Dogovor zupca: prije poziva robot je na stupu i gleda udesno, nakon poziva je 50 mm niže i opet gleda udesno. Zato se zubac može ponoviti. F: 100 × 100 mm. H: funkcija crta stup i vraća robota tamo gdje je bio, a robot gleda prema gore. Desno, Naprijed 100, Lijevo crta poprečnu crtu i stavlja robota na početak drugog stupa. Cilj je na desnom stupu, 60 mm od dna, robot gleda prema gore. Češalj: 100 × 150, tri zupca.
+Dogovor zupca: prije poziva robot je na stupu i gleda udesno, nakon poziva je 50 mm niže i opet gleda udesno. Zato se zubac može ponoviti. F: 100 × 100 mm. H: funkcija crta stup i vraća robota tamo gdje je bio, a robot gleda prema gore. Desno, Naprijed 100, Lijevo crta poprečnu crtu i stavlja robota na drugi stup. Cilj je na desnom stupu, 60 mm od dna, robot gleda prema gore. Češalj: 100 × 150 mm, tri zupca.
 
 ### Pronađi pogrešku
 
-U funkciji F nema zadnjeg para Lijevo. Što je ispalo? (Dogovor je prekršen: nakon prvog zupca robot gleda prema dolje. Stup se produljio do 150 mm, a drugi zubac strši ulijevo.)
+Susjedi su htjeli F, a ispalo je ovo. Koji par nedostaje u funkciji? (Zadnji: Lijevo. Dogovor je prekršen: nakon prvog zupca robot gleda prema dolje. Stup se produljio do 150 mm, a drugi zubac strši ulijevo.)
 
 Ploča: gornji red Funkcija × 2. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 50.
 
@@ -240,37 +246,39 @@ Ploča: gornji red Funkcija × 2. Donji red: Naprijed 100, Natrag 100, Desno, Na
 
 ### Za one koji brže završe
 
-Koliko bi parova zauzelo H bez funkcije? (9 parova, a u gornjem redu ima 6 mjesta.)
+Zamijenite u H svaku Funkciju njezinim donjim redom. Koliko parova ispada? (9 parova, a u gornjem redu ima 6 mjesta.)
 
 ## Aktivnost 0.3. Skraćeni zapis
 
-**Crtamo.** Zvijezdu ili slovo prema zapisu koji je poslala druga skupina.
+**Crtamo.** Zvijezdu ili slovo U prema zapisu s kartice, zatim program susjedne skupine prema njezinu zapisu.
 
 ### Ciljevi
 
 **Dijete zna.** Prenosi program s ploče u skraćeni zapis i natrag.
 
 **Novo.**
-- Zapis: F, B, L, R i FN ×N, donji red u uglatim zagradama.
+- Zapis: F, B, L, R, FN i FN ×N. Donji red piše se u uglatim zagradama jednom, na kraju.
 
 | Ploča | Zapis | Primjer |
 |---|---|---|
 | Naprijed, Natrag, Lijevo, Desno (kao engleski forward, back, left, right) | F, B, L, R | `F100`, `R45` |
-| naredba bez broja | slovo bez broja | `R` = okret za četvrtinu |
+| naredba bez broja | slovo bez broja | `R`: prošli broj, nakon uključivanja četvrtina okreta |
+| Funkcija bez ponavljanja | FN | `FN` |
 | Funkcija s ponavljanjem | FN ×N | `FN ×4` |
-| donji red | u uglatim zagradama | `FN ×4 [F100 R]` |
+| donji red | u uglatim zagradama, na kraju | `FN ×4 [F100 R]` |
+| Funkcija na dva mjesta | donji red se i tada piše jednom, na kraju | `FN R F100 L FN [F40 B100 F60]` |
 
 Latinična slova uzeli smo namjerno: iste naredbe postoje u Logu (`fd`, `bk`, `lt`, `rt`) i u Pythonu (`forward`, `back`, `left`, `right`).
 
 ### Materijali
 
-Bilježnica, listovi A4, kartice sa zapisom zvijezde i slova U, simulator na školskoj ploči.
+Bilježnica, list A4 po skupini, simulator na školskoj ploči. Kartica skraćenog zapisa po skupini. Svaka skupina dobiva jednu karticu sa zapisom: zvijezdu ili U.
 
 Žetoni:
 - Funkcija; ponavljanja × 3, × 8;
 - Naprijed, Lijevo, Desno;
 - brojevi: 100, 135, 150;
-- za „Pronađi pogrešku” i za one koji brže završe dodatno: još jedna Funkcija, dva Naprijed, Natrag, još jedan Desno, brojevi 40, 45, 60 i još jedan 100.
+- za vlastiti zadatak, „Pronađi pogrešku” i za one koji brže završe dodatno: još jedna Funkcija, ponavljanje × 2, dva Naprijed, Natrag, još jedan Desno, brojevi 40, 50, 60 i još jedan 100.
 
 ### Za ispis
 
@@ -278,17 +286,20 @@ Bilježnica, listovi A4, kartice sa zapisom zvijezde i slova U, simulator na šk
 
 ### Tijek aktivnosti
 
-1. Početak, 5 min. Na školskoj ploči su zvijezda i njezin zapis `FN ×8 [F150 R135]`.
-2. Tijelo, 3 min. Učitelj čita `FN ×4 [F R]`, a razred hoda po kvadratu.
-3. Predvidi, 7 min. Zapišite skraćeno kvadrat, jež, F i H iz 0.1 i 0.2. Razred nakon Knjige 2 uzima iste crteže iz Knjige 2.
-4. Robot, 20 min. Skupina dobiva karticu sa zapisom, a slike ploče na njoj nema. Složite program, oklada, pokretanje. Vlastiti zadatak: skraćeno zapišite svoj program za susjednu skupinu i složite njezin zapis.
-5. Pokaži, 7 min. U bilježnicu: „Zapis je kraći od slike ploče, a zagrade pokazuju donji red”.
+1. Početak, 5 min. Pitanje: kako susjedima predati program bez crteža ploče? Jednim retkom. Na školskoj ploči tablica znakova i kvadrat: crtež ploče i zapis `FN ×4 [F100 R]`.
+2. Tijelo, 3 min. Odrasla osoba čita `FN ×4 [F R]`, a razred hoda po kvadratu.
+3. Predvidi, 7 min. Odrasla osoba pokazuje na školskoj ploči ploču za ježića i ploču za F. Djeca ih skraćeno zapisuju na kartici. Zapis za H nalazi se u tablici znakova, u retku „Funkcija na dva mjesta”: odrasla osoba ga rastavlja s razredom, dva FN, jedne zagrade, na kraju. Razred nakon Knjige 2 uzima ježića iz aktivnosti 2.2, F iz 5.1 i H iz 5.2 Knjige 2: programi su isti. Redak „Kvadrat” prepisuje se sa školske ploče.
+4. Robot, 20 min.
+    - Skupina dobiva drugu karticu: na njoj je zapis zvijezde ili slova U, a crteža ploče nema. Složiti program prema zapisu. Oklada: što će ispasti? Svatko crta rukom. Pokretanje.
+    - Vlastiti zadatak: smisliti slovo ili lik od žetona na stolu i zapisati ga skraćeno u retku „Vlastiti program”. Pokraj zapisati start: gdje je križ i kamo gleda robot. Crtež ne pokazivati.
+    - Susjedna skupina slaže program prema zapisu i pokreće ga na poleđini svojeg lista. Zatim usporediti crteže.
+5. Pokaži, 7 min. U bilježnicu: „Donji red piše se u zagradama jednom, na kraju”.
 
 ### Programi
 
 #### Zvijezda
 
-Start: robot gleda udesno.
+Start: list A4 stoji uspravno, križ 3 cm od lijevog i 10 cm od gornjeg ruba, robot gleda udesno.
 
 Zapis: `FN ×8 [F150 R135]`.
 
@@ -307,7 +318,7 @@ Ploča: gornji red Funkcija × 8. Donji red: Naprijed 150, Desno 135.
 
 #### U
 
-Start: gornji kraj lijevog stupa, robot gleda prema dolje.
+Start: list A4 stoji uspravno, križ 6 cm od lijevog i 10 cm od gornjeg ruba. To je vrh lijevog stupa, robot gleda prema dolje.
 
 Zapis: `FN ×3 [F100 L]`.
 
@@ -326,11 +337,13 @@ Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Lijevo.
 
 ### Odgovor
 
-Kvadrat `FN ×4 [F100 R]`. Jež `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Osmerokraka zvijezda, 150 × 150 mm. U 100 × 100.
+Kvadrat: `FN ×4 [F100 R]`. Ježić: `FN ×8 [F100 B100 R45]`. Slovo F: `FN ×2 [F100 B100 R F50 L]`. Slovo H: `FN R F100 L FN [F40 B100 F60]`. Osmerokraka zvijezda, 150 × 150 mm. U 100 × 100 mm, robot je završio na vrhu desnog stupa okrenut ulijevo.
 
 ### Pronađi pogrešku
 
-Susjedi su poslali zapis slova H: `FN R F100 R FN [F40 B100 F60]`. Gdje je pogreška? (Drugi R treba biti L. Desni stup ispao je 20 mm viši od lijevog, a robot je završio gledajući prema dolje.) Donji red je kao kod H.
+Susjedi su poslali zapis slova H s pogreškom. Gdje je pogreška? (Drugi R treba biti L. Desni stup ispao je 20 mm viši od lijevog, a robot je završio okrenut prema dolje.) Donji red je kao kod H.
+
+Zapis: `FN R F100 R FN [F40 B100 F60]`.
 
 Ploča: gornji red Funkcija, Desno, Naprijed 100, Desno, Funkcija. Donji red: Naprijed 40, Natrag 100, Naprijed 60.
 
@@ -347,17 +360,21 @@ Ploča: gornji red Funkcija, Desno, Naprijed 100, Desno, Funkcija. Donji red: Na
 
 ### Za one koji brže završe
 
-Učitelj daje samo crtež osmerokuta. Izmjerite stranicu, izbrojite kutove i napišite zapis. (`FN ×8 [F60 R45]`: stranica 60 mm, 8 kutova.)
+Susjedi su poslali dugačak zapis: `F100 R F50 R F100 R F50 R`. U njemu je 8 parova, a u gornjem redu ploče ima 6 mjesta. Zapišite ga kraće s FN, složite i pokrenite. (`FN ×2 [F100 R F50 R]`: pravokutnik 50 × 100 mm, robot se vratio na start.)
 
-Ploča: gornji red Funkcija × 8. Donji red: Naprijed 60, Desno 45.
+Start: na poleđini svojeg lista, donji lijevi kut pravokutnika, robot gleda prema gore.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+Zapis: `FN ×2 [F100 R F50 R]`.
+
+Ploča: gornji red Funkcija × 2. Donji red: Naprijed 100, Desno, Naprijed 50, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n050,crig&s=l1047402&r=275-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-board.svg" alt="" />
   </Frame>
   <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-field.svg" alt="" />
   </Frame>
 </Columns>

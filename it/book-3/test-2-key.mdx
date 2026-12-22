@@ -1,17 +1,19 @@
 ---
 title: "Soluzioni della verifica 2"
-description: "Libro 3, risposte per l'insegnante."
+description: "Libro 3, risposte per l'adulto."
 icon: "book"
 mode: "default"
 ---
 
 Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/test-2-key.pdf)
 
-Per l'insegnante. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
+Per l'adulto. Le immagini sono prese dal simulatore: il programma sulla pulsantiera e cosa disegna il robot. Il link avvia lo stesso programma.
 
 ### Esercizio 1
 
-Avanti ricorda 50, 70, 140, 140, 140, 150.
+Avanti ricorda 50, 70, 140, 140, 140, 150. La riga 4 verifica che Sinistra non cambia la memoria di Avanti. Il bambino ha sbagliato in una riga e poi ha calcolato bene dal suo numero? Consideri giuste le righe successive.
+
+Scrittura breve: `F50 F+20 F*2 L F F+10`.
 
 Pulsantiera: riga in alto Avanti 50, Avanti +20, Avanti *2, Sinistra, Avanti, Avanti +10.
 
@@ -26,50 +28,76 @@ Pulsantiera: riga in alto Avanti 50, Avanti +20, Avanti *2, Sinistra, Avanti, Av
   </Frame>
 </Columns>
 
+Se non ci è riuscito: ripeta le attività 4.1 e 4.2. Il raddoppio `*2` si introduce nella 4.2.
+
 ### Esercizio 2
 
 Dopo ogni passo "\*2" dà 20, 40, 80, 160, 320, e "+50" dà 60, 110, 160, 210, 260. Al 4° passo "\*2" è ancora indietro (160 contro 210), al 5° è avanti (320 contro 260). "\*2" supera "+50" al 5° passo.
 
+Se non ci è riuscito: ripeta l'attività 4.2.
+
 ### Esercizio 3
 
-Lunghezze a metà, angoli uguali: `L30 F50 L120 F`. L'ultimo Avanti senza numero ripete il 50.
+Le lunghezze a metà, gli angoli uguali. L'ultimo Avanti senza numero ripete il 50.
 
-Pulsantiera: riga in alto Sinistra 30, Avanti 50, Sinistra 120, Avanti.
+Scrittura breve: `L45 F50 L90 F`.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+Pulsantiera: riga in alto Sinistra 45, Avanti 50, Sinistra 90, Avanti.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Il segno di spunta era 141 × 71 mm, è diventato 71 × 35 mm. Va bene anche `L45 F50 L90 F50`. Sulla pulsantiera non si può mettere il secondo 50: nel kit c'è una sola tessera 50, per questo il secondo Avanti è senza numero. Errori frequenti:
+- dimezzati anche gli angoli: la rotazione sul fondo 45 invece di 90, l'angolo tra le gambe 135° invece di 90°;
+- `L45 F50 L F`: Sinistra senza numero ripete il 45 e non il 90.
+
+Se non ci è riuscito: ripeta l'attività 5.1.
 
 ### Esercizio 4
 
-In Logo: `repeat 5 [fd 100 rt 72]`.
+In Logo: `repeat 6 [fd 50 lt 60]`.
 
-Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 100, Destra 72.
+Scrittura breve: `FN ×6 [F50 L60]`.
 
-[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+Pulsantiera: riga in alto Funzione × 6. Riga in basso: Avanti 50, Sinistra 60.
+
+[Avvia nel simulatore](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
-    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-board.svg" alt="" />
   </Frame>
   <Frame caption="Cosa disegna il robot">
-    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Il robot disegna un esagono a sinistra della partenza: 6 × 60 = 360. Accetti anche la traduzione in Python: `for i in range(6):`, dentro `forward(50)` e `left(60)`. Non accetti un comando senza numero, per esempio `lt` senza 60: nel testo il numero si mette sempre. Errore frequente: `rt` invece di `lt`, allora l'esagono viene a destra della partenza.
+
+Se non ci è riuscito: ripeta l'attività 7.3.
+
+### Esercizio 5
+
+Non ha ragione. Un avvio non mostra cosa succede più spesso, servono molti avvii. Nei 20 avvii del primo gruppo il risultato più frequente è stato 2 celle: 10 volte. La risposta "non ha ragione" senza il motivo si valuta "con un suggerimento".
+
+Se non ci è riuscito: ripeta l'attività 6.1.
 
 ### Come valutare
 
 Valuti ogni esercizio su tre livelli, come nella tabella "Il bambino sa" nell'[Appendice. Mappa del corso e materiali](/it/book-3/appendix):
 
-- **da solo**: ha risolto bene senza suggerimenti;
-- **con un suggerimento**: ha risolto bene dopo una domanda dell'insegnante;
-- **con aiuto**: hanno risolto insieme all'insegnante.
+- **da solo**: ha risolto giusto sul foglio prima della correzione;
+- **con un suggerimento**: ha trovato e corretto l'errore da solo durante la correzione;
+- **con aiuto**: ha corretto solo insieme all'adulto.
 
-Consideri valido anche un altro programma, se è giusto. Lo controlli nel simulatore.
+Durante la correzione i bambini non cancellano la loro risposta: la barrano e scrivono accanto. Così si vede cosa è stato risolto prima della correzione. Avvii i programmi degli esercizi 1, 3 e 4 nel simulatore con i link delle soluzioni.
+
+Accetti anche un altro programma negli esercizi 3 e 4, se è corretto. Le varianti frequenti sono indicate nelle risposte.

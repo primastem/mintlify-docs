@@ -1,13 +1,13 @@
 ---
 title: "Corrigé du contrôle 2"
-description: "Livre 2, réponses pour l'enseignant."
+description: "Livre 2, réponses pour l'adulte."
 icon: "book"
 mode: "default"
 ---
 
 À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-2-key.pdf)
 
-Pour l'enseignant. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+Pour l'adulte. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
 
 ### Exercice 1
 
@@ -24,9 +24,22 @@ Tableau de contrôle : rangée supérieure Avancer 60, Droite 120, Fonction × 2
   </Frame>
 </Columns>
 
+Acceptez si 60 et 120 sont notés sous les jetons, si le premier côté monte de 6 carreaux, si le troisième sommet est 3 carreaux plus haut que le départ et environ 5 carreaux à droite, si le triangle est fermé et si la flèche d'arrivée au départ pointe vers le haut. Une erreur d'un demi-carreau au plus sur le sommet ne compte pas.
+
+Pas réussi : refaites l'activité 6.1.
+
 ### Exercice 2
 
-Avant l'appel : au début de la dent, il regarde vers la droite. Après l'appel : 40 mm plus bas qu'avant l'appel, il regarde vers la droite. Après le troisième appel, le robot est 120 mm sous le départ, il regarde vers la droite. On obtient un peigne de trois dents, 100 × 120 mm.
+Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 100, Reculer 100, Droite, Avancer 40, Gauche.
+
+| | De combien de mm et vers où il s'est éloigné du départ | Vers où il regarde |
+|---|---|---|
+| Après le premier appel | 40 mm plus bas | vers la droite |
+| Après le troisième appel | 120 mm plus bas | vers la droite |
+
+Après l'appel, le robot regarde du même côté qu'avant l'appel, c'est pourquoi on peut répéter la fonction. Un peigne à trois dents, 100 × 120 mm.
+
+Le robot au départ regarde vers le bas : les dents pointent vers le bas, le montant va vers la gauche sur 120 mm. La flèche de départ a tourné, toute la figure a tourné.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
 
@@ -39,24 +52,28 @@ Avant l'appel : au début de la dent, il regarde vers la droite. Après l'appel 
   </Frame>
 </Columns>
 
+Pas réussi : refaites les activités 5.1 et 5.3.
+
 ### Exercice 3
 
-Tableau de contrôle : rangée supérieure Avancer 100, Gauche, Avancer 100, Gauche, Avancer 50. Départ : le coin supérieur gauche du cadre, le robot regarde vers le bas. Tous les Droite sont devenus Gauche, le départ est passé dans l'autre coin.
+Tableau de contrôle : rangée supérieure Avancer 100, Reculer 60, Gauche, Avancer 100, Gauche, Avancer 40. Départ : le coin inférieur droit du cadre, le robot regarde vers le haut. Les deux Droite sont devenus Gauche, le départ est passé dans l'autre coin inférieur.
 
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n100,clef,cfor.n050&s=l1047402&r=250-250-180&run)
+[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,cbac.n060,clef,cfor.n100,clef,cfor.n040&s=l1047402&r=350-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-2/tests/test2-jmirror-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-chairmirror-board.svg" alt="" />
   </Frame>
   <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-2/tests/test2-jmirror-field.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test2-chairmirror-field.svg" alt="" />
   </Frame>
 </Columns>
 
+Pas réussi : refaites l'activité 5.3.
+
 ### Exercice 4
 
-La première paire fausse est la paire 2 : il y a Gauche, il faut Droite. Le côté du virage est faux. La barre est partie vers la gauche, hors du cadre, de 100 mm, et le deuxième montant dépasse du cadre de 20 mm. Le H corrigé finit sur le montant droit, le robot regarde vers le haut.
+La première paire fausse est la 3 : il y a Avancer 50, il faut Avancer 100. Type d'erreur : nombre. Le H est sorti étroit, 50 × 100 mm : le deuxième montant est au milieu du cadre. Programme corrigé : rangée supérieure Fonction, Droite, Avancer 100, Gauche, Fonction. Rangée inférieure : Avancer 40, Reculer 100, Avancer 60. Le H corrigé finit sur le montant de droite, le robot regarde vers le haut.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
 
@@ -69,12 +86,16 @@ La première paire fausse est la paire 2 : il y a Gauche, il faut Droite. Le cô
   </Frame>
 </Columns>
 
+Pas réussi : refaites les activités 4.1 et 5.2.
+
 ### Comment noter
 
 Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-2/appendix) :
 
-- **seul** : réussi sans indice ;
-- **avec un indice** : réussi après une question de l'enseignant ;
-- **avec de l'aide** : fait avec l'enseignant.
+- **seul** : il a résolu juste sur la feuille avant la correction commune ;
+- **avec un indice** : il a trouvé et corrigé l'erreur lui-même pendant la correction commune ;
+- **avec de l'aide** : il a corrigé seulement avec l'adulte.
+
+Pendant la correction commune, les enfants n'effacent pas leur réponse : ils la barrent et écrivent à côté. On voit ainsi ce qui a été résolu avant la correction.
 
 Comptez aussi un autre programme, s'il est juste. Vérifiez-le dans le simulateur.

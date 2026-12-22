@@ -1,23 +1,23 @@
 ---
 title: "Toets 1"
-description: "Boek 2, na hoofdstuk 4. 20 minuten, zonder robot."
+description: "Boek 2, na hoofdstuk 4. 25 minuten, zonder robot."
 icon: "book"
 mode: "default"
 ---
 
 Om te printen: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-2/files/test-1.pdf)
 
-Na hoofdstuk 4. 20 minuten, zonder robot. Een vakje van het blad is 1 cm.
+Na hoofdstuk 4. 25 minuten, zonder robot. Een vakje van het blad is 1 cm.
 
 Naam \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Groep \_\_\_\_\_\_ Klas \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
 ### Opdracht 1. Voorspel de tekening
 
-Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 50, Rechts, Vooruit 100. Start: linkeronderhoek van het kader, de robot kijkt naar boven. Teken op het blad wat er komt en markeer de finish met een pijl.
+Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 60, Rechts, Vooruit 40. Start: de linkerbenedenhoek van het kader, de robot kijkt naar boven. Teken op het blad wat eruit komt en markeer de finish met een pijl.
 
 <Columns cols={2}>
   <Frame caption="Programma op de bediening">
-    <img src="../../images/book-2/tests/test1-arch-board.svg" alt="" />
+    <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Teken hier">
     <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Blad van 12 × 12 vakjes met kader en start" />
@@ -26,20 +26,20 @@ Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 50, Rechts, Vooruit 100. St
 
 ### Opdracht 2. Schrijf het programma bij de tekening
 
-De robot heeft de letter T in het kader getekend. Start: groene stip in het midden van de onderkant, de robot kijkt naar boven. Schrijf het programma op de lege bediening: in elk dubbel vakje staat het commando boven en het getal eronder.
+De robot heeft een smalle letter T getekend. Het kader op de afbeelding is 100 × 100 mm, één vakje is 10 mm: tel de vakjes, meet niet met een liniaal. Start: de groene stip in het midden van de onderkant van het kader, de robot kijkt naar boven. Schrijf het programma op de lege bediening: in elk paar het commando boven, het getal eronder. Schrijf het commando als woord of teken het teken van het kaartje.
 
 <Columns cols={2}>
   <Frame caption="Wat de robot heeft getekend">
-    <img src="../../images/book-2/tests/test1-task2-T.svg" alt="Letter T in het kader" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Smalle letter T in een kader" />
   </Frame>
   <Frame caption="Schrijf het programma">
-    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Lege bediening: bovenste rij 6 dubbele vakjes, onderste rij 5 dubbele vakjes" />
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Lege bediening: bovenste rij 6 paren, onderste rij 5 paren" />
   </Frame>
 </Columns>
 
-### Opdracht 3. Zoek het eerste foute dubbele vakje
+### Opdracht 3. Zoek het eerste foute paar
 
-We wilden de letter J. Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 100, Links, Vooruit 50. Start: rechterbovenhoek van de letter, de robot kijkt naar beneden. De robot tekende iets anders. Welk dubbel vakje is het eerste foute? Wat leg je in plaats daarvan?
+We wilden de letter J. Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 100, Links, Vooruit 50. Start: de rechterbovenhoek van de letter, de robot kijkt naar beneden. De robot tekende iets anders. Welk paar is het eerste foute? Wat moet daar liggen? Welk soort fout is het: getal, hoek of kant?
 
 <Columns cols={3}>
   <Frame caption="Programma op de bediening">
@@ -53,10 +53,30 @@ We wilden de letter J. Bediening: bovenste rij Vooruit 100, Rechts, Vooruit 100,
   </Frame>
 </Columns>
 
-![Regels voor het antwoord](../../images/book-2/tests/lines-2.svg)
+![Regels voor het antwoord](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Opdracht 4. Maak er een functie van
+### Opgave 4. Schrijf het korter
 
-De zeshoek is lang opgeschreven: Vooruit 50, Rechts 60, zes keer, dat zijn 12 dubbele vakjes. De bovenste rij van de bediening heeft maar 6 dubbele vakjes, het programma past niet. Schrijf het korter op: schrijf de kaartjes op de lege bediening. In elk dubbel vakje staat het commando boven en het getal eronder. De onderste rij van de bediening is de functie.
+De robot tekent een figuur: Vooruit 40, Rechts 60, Vooruit 40, Rechts 60 en zo verder, tot hij terug op de start is. Zo'n programma past niet in de bovenste rij van de bediening. Schrijf het met de Functie: schrijf de kaartjes op de lege bediening. Schrijf het commando boven als woord of teken, het getal eronder, de herhaling onder de Functie met het teken ×. Hoe vaak moet je herhalen? Waarom? Hoeveel millimeter rijdt de robot?
 
-![Lege bediening: bovenste rij 6 dubbele vakjes, onderste rij 5 dubbele vakjes](../../images/book-1/attachment4-empty-board.svg)
+![Lege bediening: bovenste rij 6 paren, onderste rij 5 paren](../../images/book-1/attachment4-empty-board.svg)
+
+![Regels voor het antwoord](../../images/book-2/tests/b2r-lines-3.svg)
+
+### Opgave 5. Zoek de fout in het egeltje
+
+We wilden een egeltje met 8 stralen. Bediening: bovenste rij Functie × 8. Onderste rij: Vooruit 100, Achteruit 100, Rechts 90. Er kwamen maar 4 stralen: de robot trok elke straal twee keer over. Welk paar is fout? Wat moet daar liggen? Welk soort fout is het: getal, hoek of kant?
+
+<Columns cols={3}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Dit wilden we">
+    <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot heeft getekend">
+    <img src="../../images/book-2/tests/b2r-test1-hedge90-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+![Regels voor het antwoord](../../images/book-2/tests/b2r-lines-3.svg)

@@ -7,11 +7,13 @@ mode: "default"
 
 For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/test-2-key.pdf)
 
-Til læreren. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+Til den voksne. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
 
 ### Oppgave 1
 
-Fremover husker 50, 70, 140, 140, 140, 150.
+Fremover husker 50, 70, 140, 140, 140, 150. Linje 4 sjekker at Venstre ikke endrer hukommelsen til Fremover. Gjorde barnet feil på én linje, men regnet så riktig ut fra sitt eget tall? Godta de neste linjene.
+
+Kortskrift: `F50 F+20 F*2 L F F+10`.
 
 Kontrollpanel: øverste rad Fremover 50, Fremover +20, Fremover *2, Venstre, Fremover, Fremover +10.
 
@@ -26,50 +28,76 @@ Kontrollpanel: øverste rad Fremover 50, Fremover +20, Fremover *2, Venstre, Fre
   </Frame>
 </Columns>
 
+Fikk barnet det ikke til: gjenta aktivitetene 4.1 og 4.2. Doblingen `*2` innføres i 4.2.
+
 ### Oppgave 2
 
 Etter hvert steg gir «\*2» 20, 40, 80, 160, 320, og «+50» gir 60, 110, 160, 210, 260. På steg 4 ligger «\*2» fortsatt bak (160 mot 210), på steg 5 ligger det foran (320 mot 260). «\*2» går forbi «+50» på steg 5.
 
+Fikk barnet det ikke til: gjenta aktivitet 4.2.
+
 ### Oppgave 3
 
-Lengdene halveres, vinklene er de samme: `L30 F50 L120 F`. Den siste Fremover uten tall gjentar 50.
+Lengdene halveres, vinklene er de samme. Den siste Fremover uten tall gjentar 50.
 
-Kontrollpanel: øverste rad Venstre 30, Fremover 50, Venstre 120, Fremover.
+Kortskrift: `L45 F50 L90 F`.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n030,cfor.n050,clef.n120,cfor&s=l1047402&r=275-278-180&run)
+Kontrollpanel: øverste rad Venstre 45, Fremover 50, Venstre 90, Fremover.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/tests/b3-t2-3h-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/tests/b3-t2-3h-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-checkhalf-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Haken var 141 × 71 mm og ble 71 × 35 mm. Også riktig: `L45 F50 L90 F50`. På kontrollpanelet kan du ikke legge en 50 til: det er bare én brikke 50 i settet, derfor er den andre Fremover uten tall. Vanlige feil:
+- vinklene er også halvert: svingen i bunnen er 45 i stedet for 90, vinkelen mellom beina 135° i stedet for 90°;
+- `L45 F50 L F`: Venstre uten tall gjentar 45, ikke 90.
+
+Fikk barnet det ikke til: gjenta aktivitet 5.1.
 
 ### Oppgave 4
 
-I Logo: `repeat 5 [fd 100 rt 72]`.
+I Logo: `repeat 6 [fd 50 lt 60]`.
 
-Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 100, Høyre 72.
+Kortskrift: `FN ×6 [F50 L60]`.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r005&fn=cfor.n100,crig.n072&s=l1047402&r=223-350-0&run)
+Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 50, Venstre 60.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/tests/b3-t2-4-board.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/tests/b3-t2-4-field.svg" alt="" />
+    <img src="../../images/book-3/tests/b3r-t2-hexl-field.svg" alt="" />
   </Frame>
 </Columns>
+
+Roboten tegner en sekskant til venstre for start: 6 × 60 = 360. Godta også oversettelsen til Python: `for i in range(6):`, inni `forward(50)` og `left(60)`. Ikke godta en kommando uten tall, for eksempel `lt` uten 60: i tekst skriver man alltid tallet. En vanlig feil: `rt` i stedet for `lt`, da havner sekskanten til høyre for start.
+
+Fikk barnet det ikke til: gjenta aktivitet 7.3.
+
+### Oppgave 5
+
+Gruppen har ikke rett. Én kjøring viser ikke hva som skjer oftest, det trengs mange kjøringer. I de 20 kjøringene til den første gruppen kom 2 ruter oftest: 10 ganger. Svaret «gruppen har ikke rett» uten begrunnelse vurderer du som «med et hint».
+
+Fikk barnet det ikke til: gjenta aktivitet 6.1.
 
 ### Slik vurderer du
 
 Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-3/appendix):
 
-- **selv**: løste riktig uten hint;
-- **med et hint**: løste riktig etter ett spørsmål fra læreren;
-- **med hjelp**: løste sammen med læreren.
+- **selv**: løste riktig på arket før gjennomgangen;
+- **med et hint**: fant og rettet feilen selv under gjennomgangen;
+- **med hjelp**: rettet bare sammen med den voksne.
 
-Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.
+Under gjennomgangen visker barna ikke ut svaret sitt: de stryker over og skriver ved siden av. Slik ser man hva som ble løst før gjennomgangen. Kjør programmene til oppgave 1, 3 og 4 i simulatoren med lenkene i fasiten.
+
+Godta også et annet program i oppgave 3 og 4 hvis det er riktig. Vanlige varianter står i svarene.

@@ -17,34 +17,37 @@ For en klasse uten Bok 2.
 
 ### Mål
 
-**Barnet kan.** Setter sammen et program av par og en funksjon og forutsier hvor mange ganger roboten gjentar nederste rad.
+**Barnet kan.** Sette sammen et program av par og en funksjon og forutsi hvor roboten stopper og hvor den kommer til å se.
 
 **Nytt.**
 - Par: en kommando og én verdi. Funksjon × 8 kjører nederste rad 8 ganger.
+- Uten tall tar roboten det forrige tallet til denne kommandoen. Etter at kontrollpanelet er slått på, er det 150 mm og en kvart omdreining.
 - 45 er halvparten av en kvart omdreining.
 
 ### Materialer
 
-Et A4-ark og et A3-ark per gruppe, tape.
+Et A4-ark og et A3-ark per gruppe, tape. Et ferdig kvadrat til å vise: den voksne tegner det med roboten på forhånd.
 
 Brikker:
 - Funksjon; gjentakelser × 4, × 6, × 8;
 - Fremover, Bakover, Høyre;
-- tall: 45, 100 (to), 150.
+- tall: 45, 100 (to).
 
 ### Gjennomføring
 
-1. Start, 5 min. Arkene på bordet, tape i hjørnene. Vis det ferdige kvadratet og pinnsvinet.
+1. Start, 5 min. Arkene på bordet, tape i hjørnene. Vis det ferdige kvadratet.
 2. Kropp, 3 min. Et barn går kvadratet på gulvet: steg, sving til høyre. Klassen teller hvor mange ganger barnet gjorde det.
-3. Forutsi, 7 min. Læreren viser kontrollpanelet for kvadratet: øverste rad kaller nederste. Gjetning: hvor mange stråler har pinnsvinet, og hvor peker den første strålen?
-4. Robot, 20 min. Kvadratet på A4, så pinnsvinet på A3. Egen oppgave: et kvadrat med side 150 på baksiden av A4-arket, bytt én brikke.
-5. Vis, 7 min. I skriveboken: «Funksjon × 8 kjører nederste rad 8 ganger». Pinnsvinene på gulvet.
+3. Forutsi, 7 min. Den voksne viser kontrollpanelet for kvadratet: øverste rad kaller nederste. Så kontrollpanelet for pinnsvinet. Gjetning: hvor stopper roboten etter den åttende strålen, og hvor ser den?
+4. Robot, 20 min. Kvadratet på A4, så pinnsvinet på A3. Egen oppgave: et kvadrat med side 150 mm på baksiden av A4-arket. Slå kontrollpanelet av og på før den. Hvilken brikke skal bort? (Tallet 100: etter at kontrollpanelet er slått på, kjører Fremover uten tall 150 mm.)
+5. Vis, 7 min. I skriveboken: «8 svinger på 45 er en hel omdreining: roboten ser som i starten». Pinnsvinene på gulvet.
+
+**Til den voksne.** 150 mm er standardsteget. Er steget endret med brikken Standardsteg, kjører roboten det steget når det ikke er noe tall. Steget blir lagret også etter at kontrollpanelet er slått av. For å få tilbake 150 mm: legg brikken Standardsteg uten tall på kontrollpanelet og trykk ▶. De forrige tallene til kommandoene husker kontrollpanelet så lenge det er på. Når det er slått av, har det glemt dem. Derfor slår dere av kontrollpanelet etter hvert program.
 
 ### Programmer
 
 #### Kvadrat
 
-Start: nedre venstre hjørne av kvadratet, roboten ser oppover.
+Start for begge kvadratene: A4-arket står på høykant, korset 3 cm fra venstre kant og 5 cm fra nederste kant. Dette er nedre venstre hjørne av kvadratet, roboten ser oppover.
 
 Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
 
@@ -61,7 +64,7 @@ Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
 
 #### Pinnsvin
 
-Start: midt på arket, roboten ser oppover.
+Start: midt på A3-arket, roboten ser oppover.
 
 Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
 
@@ -78,26 +81,28 @@ Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 1
 
 #### Egen oppgave, kvadrat 150
 
-Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 150, Høyre.
+Slå kontrollpanelet av og på etter pinnsvinet.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n150,crig&s=l1047402&r=225-375-0&run)
+Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-0-1-2-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-0-1-2-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-1-sq150-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Svar
 
-Kvadratet er 100 × 100 mm, roboten er tilbake på start og ser oppover. Pinnsvinet: 8 stråler på 100 mm, tegningen er 200 × 200, den første strålen peker oppover. Både 4 kvarte og 8 åttedels omdreininger blir en hel omdreining. Kvadrat 150: bytt 100 med 150.
+Kvadratet er 100 × 100 mm, roboten er tilbake på start og ser oppover. Pinnsvinet: 8 stråler på 100 mm, tegningen 200 × 200 mm, den første strålen oppover. Etter den åttende strålen står roboten i midten og ser oppover, som ved start. 4 svinger på en kvart blir en hel omdreining, 8 svinger på 45 også. Kvadratet 150: ta bort tallet 100, Fremover uten tall kjører 150 mm. Hvis kontrollpanelet ikke ble slått av etter pinnsvinet, tar Fremover det forrige tallet 100 og Høyre det forrige 45, og det blir ikke noe kvadrat.
 
 ### Finn feilen
 
-I pinnsvinet la noen Funksjon × 6 i øverste rad. Hva ble det? (Et pinnsvin uten to stråler: strålen til venstre og strålen opp til venstre mangler. Roboten sluttet og så til venstre.)
+Vi ville ha et pinnsvin med 8 stråler, men to mangler. Hvilken brikke er skyld i det? (Gjentakelsen × 6, det skal være × 8. Strålen til venstre og strålen opp til venstre mangler. Roboten endte med ansiktet mot venstre.)
 
 Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Bakover 100, Høyre 45.
 
@@ -114,7 +119,7 @@ Kontrollpanel: øverste rad Funksjon × 6. Nederste rad: Fremover 100, Bakover 1
 
 ### For de som blir raskt ferdige
 
-Et pinnsvin med fire stråler. Hvilke to brikker må byttes? (× 8 med × 4, og ta bort 45 ved Høyre.)
+I pinnsvinet byttet de × 8 med × 4 og tok bort 45 fra Høyre. Hva blir det? (Ble kontrollpanelet slått av etter pinnsvinet: et kors av fire stråler. Ble det ikke slått av: Høyre uten tall tar det forrige tallet 45, og det blir fire stråler i en vifte: oppover, opp til høyre, til høyre, ned til høyre.)
 
 Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Bakover 100, Høyre.
 
@@ -140,12 +145,13 @@ For en klasse uten Bok 2.
 **Barnet kan.** Fyller ut funksjonsavtalen: hvor roboten står og hvor den ser før kallet og etter.
 
 **Nytt.**
-- Funksjonsavtale: hvor roboten er før kallet og etter.
+- Funksjonskall: roboten utfører nederste rad én gang.
+- Funksjonsavtalen: hvor roboten står og hvor den ser før kallet og etter.
 - Funksjonen kan kalles på to steder i programmet.
 
 ### Materialer
 
-To A4-ark per gruppe, en ramme 100 × 100 mm med blyant, avtalekort «før: … etter: …».
+To A4-ark per gruppe, med en ramme på 100 × 100 mm tegnet med blyant på hvert. Ferdige F og H til å vise: den voksne tegner dem med roboten på forhånd. Kammen tegnes på baksiden av F-arket uten ramme: den er 100 × 150 mm. Ett kort for funksjonsavtale per gruppe.
 
 Brikker:
 - Funksjon (to); gjentakelser × 2, × 3;
@@ -159,16 +165,16 @@ Brikker:
 ### Gjennomføring
 
 1. Start, 5 min. Arkene på bordet, rammer og startkors med blyant. Vis de ferdige F og H.
-2. Kropp, 3 min. «Tann»: armen til høyre, tilbake, ett steg ned. To ganger. Hvor står barnet, og hvor ser det etter hver tann?
-3. Forutsi, 7 min. Avtalen for tannen i F på kortet. Gjetning: hvor slutter roboten H, og hvor kommer den til å se?
-4. Robot, 20 min. F, så H. Mens roboten kjører, teller Programmereren kallene høyt. Egen oppgave: gjør F om til en kam, bytt én brikke.
-5. Vis, 7 min. I skriveboken: «Avtale: hvor roboten er før funksjonen og hvor den er etter». Bokstavene på gulvet.
+2. Kropp, 3 min. En tann slik roboten lager den: et steg frem, et steg tilbake, en sving til høyre, et steg, en sving til venstre. To ganger. Hvor står barnet, og hvor ser det etter hver tann? (Et steg lenger til høyre, og ser samme vei som i starten.) Så det samme uten den siste svingen.
+3. Forutsi, 7 min. Den voksne viser kontrollpanelet for F. Gruppen fyller ut kortet for funksjonsavtale for tannen i F: hva funksjonen tegner, hva som ligger i nederste rad, hvor langt roboten flyttet seg og hvor den ser før kallet og etter. Så viser den voksne kontrollpanelet for H. Gjetning: hvor ender roboten H, og hvor ser den?
+4. Robot, 20 min. F, så H. Egen oppgave: gjør F om til en kam, bytt én brikke.
+5. Vis, 7 min. I skriveboken: «Avtale: hvor roboten står og hvor den ser før funksjonen og etter». Bokstavene på gulvet.
 
 ### Programmer
 
 #### F
 
-Start: øverst på stolpen, roboten ser til høyre.
+Start: øvre venstre hjørne av rammen, roboten ser til høyre.
 
 Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
 
@@ -185,7 +191,7 @@ Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 1
 
 #### H
 
-Start: venstre stolpe, 60 mm fra bunnen, roboten ser oppover.
+Start: på venstre side av rammen, 60 mm fra bunnen, roboten ser oppover.
 
 Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
 
@@ -202,7 +208,7 @@ Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. N
 
 #### Egen oppgave, kam
 
-Nederste rad som i F.
+Start: baksiden av F-arket, arket står på høykant, korset 5 cm fra venstre kant og 7 cm fra øverste kant, roboten ser til høyre. Nederste rad som i F.
 
 Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50, Venstre.
 
@@ -219,11 +225,11 @@ Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 1
 
 ### Svar
 
-Avtalen for tannen: før kallet står roboten på stolpen og ser til høyre, etter kallet er den 50 mm lenger ned og ser til høyre igjen. Derfor kan tannen gjentas. F: 100 × 100 mm. H: funksjonen tegner en stolpe og fører roboten tilbake dit den var, og den ser oppover. Høyre, Fremover 100, Venstre tegner tverrstreken og setter roboten på begynnelsen av den andre stolpen. Mål på den høyre stolpen, 60 mm fra bunnen, roboten ser oppover. Kammen: 100 × 150, tre tenner.
+Avtalen for tannen: før kallet står roboten på stolpen og ser til høyre, etter kallet er den 50 mm lenger ned og ser til høyre igjen. Derfor kan tannen gjentas. F: 100 × 100 mm. H: funksjonen tegner en stolpe og fører roboten tilbake dit den var, og den ser oppover. Høyre, Fremover 100, Venstre tegner tverrstreken og setter roboten på den andre stolpen. Målet er på den høyre stolpen, 60 mm fra bunnen, roboten ser oppover. Kammen: 100 × 150 mm, tre tenner.
 
 ### Finn feilen
 
-I funksjonen for F mangler det siste paret Venstre. Hva ble det? (Avtalen er brutt: etter den første tannen ser roboten nedover. Stolpen ble forlenget til 150 mm, og den andre tannen stikker ut til venstre.)
+Naboene ville ha F, men dette kom ut. Hvilket par mangler i funksjonen? (Det siste: Venstre. Avtalen er brutt: etter den første tannen ser roboten nedover. Stolpen ble forlenget til 150 mm, og den andre tannen stikker ut til venstre.)
 
 Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 50.
 
@@ -240,37 +246,39 @@ Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Bakover 1
 
 ### For de som blir raskt ferdige
 
-Hvor mange par ville H ta uten funksjon? (9 par, men øverste rad har 6 plasser.)
+Bytt ut hver Funksjon i H med nederste rad. Hvor mange par blir det? (9 par, men øverste rad har 6 plasser.)
 
 ## Aktivitet 0.3. Kortskrift
 
-**Vi tegner.** En stjerne eller en bokstav etter kortskriften som en annen gruppe har sendt.
+**Vi tegner.** En stjerne eller bokstaven U etter kortskriften på et kort, og så programmet til nabogruppen etter deres kortskrift.
 
 ### Mål
 
 **Barnet kan.** Oversetter et program fra kontrollpanelet til kortskrift og tilbake.
 
 **Nytt.**
-- Kortskrift: F, B, L, R og FN ×N, nederste rad i hakeparentes.
+- Kortskrift: F, B, L, R, FN og FN ×N. Nederste rad skrives i hakeparentes én gang, til slutt.
 
 | Kontrollpanel | Kortskrift | Eksempel |
 |---|---|---|
 | Fremover, Bakover, Venstre, Høyre | F, B, L, R | `F100`, `R45` |
-| kommando uten tall | bokstav uten tall | `R` = en kvart omdreining |
+| kommando uten tall | bokstav uten tall | `R`: det forrige tallet, etter at kontrollpanelet er slått på en kvart omdreining |
+| Funksjon uten gjentakelse | FN | `FN` |
 | Funksjon med gjentakelse | FN ×N | `FN ×4` |
-| nederste rad | i hakeparentes | `FN ×4 [F100 R]` |
+| nederste rad | i hakeparentes, til slutt | `FN ×4 [F100 R]` |
+| Funksjon to steder | nederste rad likevel bare én gang, til slutt | `FN R F100 L FN [F40 B100 F60]` |
 
 Vi valgte bokstavene fra de engelske kommandoene med vilje: Logo (`fd`, `bk`, `lt`, `rt`) og Python (`forward`, `back`, `left`, `right`) har de samme kommandoene.
 
 ### Materialer
 
-Skrivebok, A4-ark, kort med kortskriften for stjernen og U, simulatoren på tavla.
+Skrivebok, et A4-ark per gruppe, simulator på tavlen. Ett kortskriftkort per gruppe. Hver gruppe får ett kort med kortskrift: en stjerne eller U.
 
 Brikker:
 - Funksjon; gjentakelser × 3, × 8;
 - Fremover, Venstre, Høyre;
 - tall: 100, 135, 150;
-- til «Finn feilen» og til de som blir raskt ferdige i tillegg: en Funksjon til, to Fremover, Bakover, en Høyre til, tallene 40, 45, 60 og en 100 til.
+- til egen oppgave, «Finn feilen» og de som blir raskt ferdige i tillegg: en Funksjon til, gjentakelsen × 2, to Fremover, Bakover, en Høyre til, tallene 40, 50, 60 og en 100 til.
 
 ### For utskrift
 
@@ -278,17 +286,20 @@ Brikker:
 
 ### Gjennomføring
 
-1. Start, 5 min. På tavla stjernen og kortskriften for den: `FN ×8 [F150 R135]`.
-2. Kropp, 3 min. Læreren leser `FN ×4 [F R]`, klassen går et kvadrat.
-3. Forutsi, 7 min. Skriv kvadratet, pinnsvinet, F og H fra 0.1 og 0.2 i kortskrift. En klasse som har gjennomført Bok 2, tar de samme tegningene fra Bok 2.
-4. Robot, 20 min. Gruppen får et kort med kortskrift, uten bilde av kontrollpanelet. Sett sammen, gjetning, kjøring. Egen oppgave: skriv ditt eget program i kortskrift for nabogruppen og sett sammen programmet fra deres kortskrift.
-5. Vis, 7 min. I skriveboken: «Kortskrift er kortere enn bildet av kontrollpanelet, parentesene viser nederste rad».
+1. Start, 5 min. Spørsmål: hvordan kan dere gi et program til naboene uten en tegning av kontrollpanelet? På én linje. På tavlen står tabellen over tegnene og kvadratet: bildet av kontrollpanelet og kortskriften `FN ×4 [F100 R]`.
+2. Kropp, 3 min. Den voksne leser `FN ×4 [F R]`, klassen går et kvadrat.
+3. Forutsi, 7 min. Den voksne viser kontrollpanelet for pinnsvinet og kontrollpanelet for F på tavlen. Barna skriver dem i kortskrift på kortet. Kortskriften for H står i tabellen over tegnene, på linjen «Funksjon to steder»: den voksne går gjennom den med klassen, to FN, bare én hakeparentes, til slutt. En klasse som har gått gjennom Bok 2, tar pinnsvinet fra aktivitet 2.2, F fra 5.1 og H fra 5.2 i Bok 2: programmene er de samme. Linjen «Kvadrat» skriver de av fra tavlen.
+4. Robot, 20 min.
+    - Gruppen får det andre kortet: på det står kortskriften for en stjerne eller U, uten bilde av kontrollpanelet. Sett sammen programmet etter kortskriften. Gjetning: hva blir det? Alle tegner på frihånd. Kjøring.
+    - Egen oppgave: finn på en bokstav eller figur av brikkene på bordet, og skriv den i kortskrift på linjen «Ditt program». Skriv starten ved siden av: hvor korset er og hvor roboten ser. Ikke vis tegningen.
+    - Nabogruppen setter sammen programmet etter kortskriften og kjører det på baksiden av sitt eget ark. Sammenlign tegningene etterpå.
+5. Vis, 7 min. I skriveboken: «Nederste rad skrives i hakeparentes én gang, til slutt».
 
 ### Programmer
 
 #### Stjerne
 
-Start: roboten ser til høyre.
+Start: A4-arket står på høykant, korset 3 cm fra venstre kant og 10 cm fra øverste kant, roboten ser til høyre.
 
 Kortskrift: `FN ×8 [F150 R135]`.
 
@@ -307,7 +318,7 @@ Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 150, Høyre 13
 
 #### U
 
-Start: øverst på venstre stolpe, roboten ser nedover.
+Start: A4-arket står på høykant, korset 6 cm fra venstre kant og 10 cm fra øverste kant. Dette er toppen av venstre stolpe, roboten ser nedover.
 
 Kortskrift: `FN ×3 [F100 L]`.
 
@@ -326,11 +337,13 @@ Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Venstre.
 
 ### Svar
 
-Kvadrat `FN ×4 [F100 R]`. Pinnsvin `FN ×8 [F100 B100 R45]`. F `FN ×2 [F100 B100 R F50 L]`. H `FN R F100 L FN [F40 B100 F60]`. Stjernen er åttetakket, 150 × 150 mm. U 100 × 100.
+Kvadrat: `FN ×4 [F100 R]`. Pinnsvin: `FN ×8 [F100 B100 R45]`. Bokstaven F: `FN ×2 [F100 B100 R F50 L]`. Bokstaven H: `FN R F100 L FN [F40 B100 F60]`. Stjernen er åttetakket, 150 × 150 mm. U er 100 × 100 mm, roboten endte øverst på den høyre stolpen med ansiktet mot venstre.
 
 ### Finn feilen
 
-Naboene sendte kortskriften for H: `FN R F100 R FN [F40 B100 F60]`. Hvor er feilen? (Den andre R skal være L. Den høyre stolpen ble 20 mm høyere enn den venstre, og roboten sluttet og så nedover.) Nederste rad som i H.
+Naboene sendte kortskriften for H med en feil. Hvor er feilen? (Den andre R skal være L. Den høyre stolpen ble 20 mm høyere enn den venstre, og roboten endte med ansiktet nedover.) Nederste rad som i H.
+
+Kortskrift: `FN R F100 R FN [F40 B100 F60]`.
 
 Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Høyre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
 
@@ -347,17 +360,21 @@ Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Høyre, Funksjon. Ne
 
 ### For de som blir raskt ferdige
 
-Læreren gir bare tegningen av en åttekant. Mål siden, tell vinklene og skriv kortskriften. (`FN ×8 [F60 R45]`: siden er 60 mm, 8 vinkler.)
+Naboene sendte en lang kortskrift: `F100 R F50 R F100 R F50 R`. Den har 8 par, men øverste rad på kontrollpanelet har 6 plasser. Skriv den kortere med FN, sett den sammen og kjør. (`FN ×2 [F100 R F50 R]`: et rektangel på 50 × 100 mm, roboten er tilbake på start.)
 
-Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 60, Høyre 45.
+Start: på baksiden av eget ark, nedre venstre hjørne av rektangelet, roboten ser oppover.
 
-[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n060,crig.n045&s=l1047402&r=228-330-0&run)
+Kortskrift: `FN ×2 [F100 R F50 R]`.
+
+Kontrollpanel: øverste rad Funksjon × 2. Nederste rad: Fremover 100, Høyre, Fremover 50, Høyre.
+
+[Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n100,crig,cfor.n050,crig&s=l1047402&r=275-350-0&run)
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
-    <img src="../../images/book-3/lessons/b3-0-3-3-board.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-board.svg" alt="" />
   </Frame>
   <Frame caption="Hva roboten tegner">
-    <img src="../../images/book-3/lessons/b3-0-3-3-field.svg" alt="" />
+    <img src="../../images/book-3/lessons/b3r-0-3-fold-field.svg" alt="" />
   </Frame>
 </Columns>

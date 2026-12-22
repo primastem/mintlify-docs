@@ -9,7 +9,9 @@ Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw
 
 Zadatak poglavlja za djecu: naučiti robota da crta okvir zadane veličine.
 
-## Aktivnost 0.0. Za razred bez Knjige 1 (po želji, 20 minuta)
+## Aktivnost 0.0. Za razred bez Knjige 1 (20 minuta)
+
+Provedite je kao zasebnu kratku aktivnost prije 0.1. Razred nakon Knjige 1 preskače je.
 
 **Crtamo.** Zasad ništa: robot vozi po karti bez flomastera.
 
@@ -19,39 +21,46 @@ Zadatak poglavlja za djecu: naučiti robota da crta okvir zadane veličine.
 
 ### Materijali
 
-Karta s poljima od 15 cm iz Knjige 1; ako nemate kartu, papirnatom trakom za maskiranje zalijepite polja od 15 cm na pod (Knjiga 1, „Koje karte odgovaraju”).
+Karta za skupinu s poljima od 15 cm, najmanje 3 polja u širinu i 2 u dubinu. Jedna karta za cijeli razred: skupine rade redom. Nemate kartu: zalijepite polja papirnatom ljepljivom trakom na stol ili pod. Koje još karte odgovaraju, piše u Knjizi 1, odjeljak „Koje karte odgovaraju”. Kartica uloga za skupinu.
 
 Žetoni:
 - Naprijed (2), Desno, Lijevo.
 
+### Za ispis
+
+- [Kartica uloga](/en-hr/book-2/card-roles), jedan po skupini.
+
 ### Tijek aktivnosti
 
-1. 5 min. Učitelj pokazuje ploču: gornji red ima 6 parova, žeton se stavlja u par, ploča ga izgovori. ▶ pokreće program, drugi pritisak na ▶ zaustavlja robota.
-2. 10 min. Robot stoji u kutu karte. Program Naprijed, Desno, Naprijed. Djeca redom mijenjaju jedan žeton i predviđaju gdje će robot stati.
-3. 5 min. Uloge u skupini: Programer, Kontrolor, Operater, Mjeritelj. Jedno probno pokretanje uz zamjenu uloga.
+1. 5 min. Odrasla osoba pokazuje ploču: gornji red ima 6 parova, žeton se stavlja u par, ploča ga izgovori. Naprijed vodi robota jedno polje. Desno i Lijevo okreću ga na mjestu za četvrtinu okreta. ▶ pokreće program, drugi pritisak na ▶ zaustavlja robota.
+2. 10 min. Karta leži duljom stranom prema djeci. Robot stoji u najbližem redu, u drugom polju slijeva, i gleda od djece. Program: Naprijed, Desno, Naprijed. Djeca prstom pokazuju u kojem će polju robot stati i kamo će gledati, zatim pokreću. Dalje redom stavljaju Lijevo umjesto jednog od triju žetona i ponovno predviđaju.
+3. 5 min. Uloge po kartici: Programer, Kontrolor, Operater, Mjeritelj. Skupina ponavlja dvije od triju zamjena iz koraka 2, a nakon svakog pokretanja uloge se pomiču. Kontrolor prati polja prstom, a Mjeritelj imenuje polje cilja.
 
 ### Program
 
-Start: kut karte, robot gleda duž ruba.
+Start: najbliži red karte, drugo polje slijeva, robot gleda od djece. Na slici je to polje B4, robot gleda prema gore.
 
 Ploča: gornji red Naprijed, Desno, Naprijed.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-375-0&run)
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1147402&r=225-525-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
-    <img src="../../images/book-2/lessons/b2-0-0-0-board.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-board.svg" alt="" />
   </Frame>
   <Frame caption="Put robota">
-    <img src="../../images/book-2/lessons/b2-0-0-0-field.svg" alt="" />
+    <img src="../../images/book-2/lessons/b2r-0-0-start-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Odgovor
 
-Robot prijeđe jedno polje naprijed, okrene se udesno i prijeđe još jedno polje.
+Naprijed, Desno, Naprijed: robot prijeđe jedno polje naprijed, skrene udesno i prijeđe još jedno polje. Stoji jedno polje dalje i jedno polje desnije od starta i gleda udesno.
 
-Razredu nakon Knjige 1 ovih 20 minuta služi kao zagrijavanje prije 0.1.
+Tri zamjene:
+- Lijevo, Desno, Naprijed. Robot se okrenuo ulijevo i natrag, zatim prešao jedno polje naprijed. Jedno je polje dalje od starta i gleda od djece.
+- Naprijed, Lijevo, Naprijed. Robot je jedno polje dalje i jedno polje lijevije od starta, gleda ulijevo.
+- Naprijed, Desno, Lijevo. Robot je prešao jedno polje naprijed, okrenuo se udesno i natrag. Jedno je polje dalje od starta i gleda od djece.
 
 ## Aktivnost 0.1. Robot crta
 
@@ -63,34 +72,52 @@ Razredu nakon Knjige 1 ovih 20 minuta služi kao zagrijavanje prije 0.1.
 
 **Novo.**
 - Iznad središta križa stoji flomaster, a ne kotač.
-- Naprijed bez broja vozi 150 mm.
+- Bez broja robot uzima prošli broj te naredbe. Nakon uključivanja to je 150 mm i četvrtina okreta.
+- Dio koji se ponavlja stavljamo jednom u donji red. Žeton × 4 ponavlja ga četiri puta.
 
 ### Materijali
 
-List A3 (jedan po skupini), list s mrežom 1 cm (jedan po djetetu), flomaster, olovka, ravnalo, ljepljiva traka.
+List A4 i kartica uloga za skupinu, list s mrežom 1 cm bez okvira za svako dijete i rezervni za one koji brže završe, flomaster, olovka, ravnalo, ljepljiva traka. Za odraslu osobu: harmonika traka, 8 polja s naredbama Naprijed, Desno četiri puta zaredom. Nemate ispisanu traku: napišite je rukom na traci papira.
 
 Žetoni:
-- stavlja učitelj: Funkcija, × 4;
-- stavljaju djeca: Naprijed (2), Desno;
+- stavlja odrasla osoba: Funkcija, × 4;
+- stavljaju djeca: Naprijed, Desno;
+- za „Pronađi pogrešku”: × 3;
 - za one koji brže završe: Lijevo.
 
 ### Za ispis
 
-- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), stranica bez okvira, jedan po djetetu.
 - [Kartica uloga](/en-hr/book-2/card-roles), jedan po skupini.
+- [Harmonika traka](/en-hr/book-2/sheet-strip), jedna za razred ili po jedna za skupinu.
 
 ### Tijek aktivnosti
 
 1. Početak, 5 min. Pokažite gotov prozorčić: „Robot će nacrtati prozorčić, a vi ćete u njemu nacrtati sebe”. Listove zalijepite trakom za kutove.
-2. Tijelo, 3 min. Dijete-robot hoda kvadrat: „Naprijed, Desno” četiri puta. Razred broji okrete.
-3. Predvidi, 7 min. Na listu s mrežom nacrtajte križ starta 3 cm od lijevog ruba i 6 cm od donjeg, strelicu prema gore. Olovkom nacrtajte kutić: 15 kvadratića gore, 15 desno. Oklada: koliko će duga biti linija?
-4. Robot, 20 min. Učitelj pokazuje prvo pokretanje na jednom kompletu. Skupina pokreće liniju, zatim kutić na listu A3 s istog starta: kutić legne na liniju. Zatim svatko pokreće prozorčić na svom listu s mrežom: kvadrat prolazi po nacrtanom kutiću.
-5. Pokaži, 7 min. Izmjerite liniju. Pravilo u bilježnicu: „Naprijed bez broja vozi 150 mm”. U prozorčiću nacrtajte sebe, prozorčić nosite kući.
+2. Tijelo, 3 min. Ovdje ovaj korak nemojte preskakati: u njemu djeca vide zašto treba Funkcija.
+    - Dijete-robot hoda kvadrat, a razred zapovijeda: „Naprijed, Desno” četiri puta.
+    - Odrasla osoba pokazuje harmonika traku s tim naredbama: 8 polja, a u gornjem redu ploče ima 6 parova. Kvadrat ne stane.
+    - Traku presavijte kao harmoniku nakon svakog Desno. Na vrhu je ostao jedan dio, Naprijed i Desno, u četiri sloja.
+    - Taj dio stavljamo jednom u donji red. U gornjem redu ostat će jedan par: žetoni Funkcija i × 4. Funkcija pokreće donji red, a × 4 kaže koliko puta.
+3. Predvidi, 7 min. List leži kraćom stranom prema djetetu.
+    - Olovkom nacrtajte križ starta: središte 3 cm od lijevog ruba lista i 6 cm od donjeg. Ako brojite po mreži, to je 1 kvadratić udesno i 4 prema gore od njezina donjeg lijevog kuta. Od središta prema gore i udesno povucite linije od 8 kvadratića, po njima poravnavate robota. Ulijevo i prema dolje dovoljne su kratke: pod robotom se ne vide. Uz križ strelica prema gore.
+    - Oklada: na ploči je jedan žeton Naprijed, broja nema. Koliko će kvadratića robot prijeći? Svatko na listu s mrežom stavi točku iznad križa.
+4. Robot, 20 min. Uloge po kartici.
+    - Start. Odrasla osoba na jednom kompletu pokazuje kako se stavlja robot: flomaster iznad središta križa, nos prema strelici.
+    - Linija, list A4. Skupina crta križ starta i strelicu prema gore: 10 cm od lijevog i 6 cm od donjeg ruba. U gornji red stavlja jedan žeton Naprijed, pokreće i mjeri liniju: 15 cm, to je 15 kvadratića na listu s mrežom. Tko je stavio točku najdalje jedan kvadratić od petnaestog, dobiva bod.
+    - Prozorčić, vlastiti list s mrežom. Svatko olovkom crta prozorčić, 15 kvadratića prema gore i 15 udesno od križa. Skupina uklanja Naprijed iz gornjeg reda. Odrasla osoba ondje stavlja Funkciju i × 4, a djeca u donji red stavljaju Naprijed i Desno. Svatko pokreće prozorčić na svojem listu.
+5. Pokaži, 7 min.
+    - Pravilo u bilježnicu: „Bez broja robot uzima prošli broj te naredbe. Nakon uključivanja to je 150 mm i četvrtina okreta”.
+    - Danas na ploči nije bilo brojeva. Zato je Naprijed svaki put vozio 150 mm, to je 15 cm, a Desno je okretao za četvrtinu okreta. Brojeve stavljamo na ploču na aktivnosti 0.2.
+    - U prozorčiću nacrtati sebe, može i kod kuće.
+
+**Za odraslu osobu.** 150 mm je zadani korak. Ako je korak promijenjen žetonom Zadani korak (na primjer na 100 za polje od 10 cm), robot će bez broja prijeći taj korak. Korak se čuva i nakon isključivanja. Za povratak na 150 mm: stavite na ploču žeton Zadani korak bez broja i pritisnite ▶. Prošle brojeve naredbi ploča pamti dok je uključena. Isključili ste je i ploča ih je zaboravila. Zato se ploča isključuje nakon svakog programa.
 
 ### Programi
 
-List A3 dužom stranom prema sebi. Start: sredina lista, 6 cm od donjeg ruba, robot gleda prema gore.
-#### Linija
+#### Linija, na listu A4
+
+List A4 kraćom stranom prema sebi. Start: 10 cm od lijevog i 6 cm od donjeg ruba, robot gleda prema gore.
 
 Ploča: gornji red Naprijed.
 
@@ -105,22 +132,9 @@ Ploča: gornji red Naprijed.
   </Frame>
 </Columns>
 
-#### Kutić
-
-Ploča: gornji red Naprijed, Desno, Naprijed.
-
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor,crig,cfor&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Program na ploči">
-    <img src="../../images/book-2/lessons/b2-0-1-1-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Što će robot nacrtati">
-    <img src="../../images/book-2/lessons/b2-0-1-1-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 #### Prozorčić, na listu s mrežom
+
+Start: križ 3 cm od lijevog ruba lista s mrežom i 6 cm od donjeg, robot gleda prema gore.
 
 Ploča: gornji red Funkcija × 4. Donji red: Naprijed, Desno.
 
@@ -137,11 +151,11 @@ Ploča: gornji red Funkcija × 4. Donji red: Naprijed, Desno.
 
 ### Odgovor
 
-Linija od 150 mm prema gore. Kutić: 150 gore i 150 desno. Prozorčić: kvadrat 150 × 150, robot se vratio na start i gleda prema gore.
+Linija od 150 mm, to je 15 cm. Odgovor na okladu: 15 kvadratića na listu s mrežom. Prozorčić: kvadrat 150 × 150 mm, robot se vratio na start i gleda prema gore.
 
 ### Pronađi pogrešku
 
-Susjedima je prozorčić ispao bez donje stranice. Što piše na žetonu ponavljanja? (× 3: funkcija se izvršila tri puta, a ne četiri.)
+Susjedima je prozorčić ispao bez donje stranice. Koji žeton leži u paru s Funkcijom? (× 3: funkcija se izvršila tri puta, a ne četiri. Robot stoji u donjem desnom kutu i gleda ulijevo.)
 
 Ploča: gornji red Funkcija × 3. Donji red: Naprijed, Desno.
 
@@ -158,7 +172,7 @@ Ploča: gornji red Funkcija × 3. Donji red: Naprijed, Desno.
 
 ### Za one koji brže završe
 
-U donjem redu Naprijed, Lijevo umjesto Naprijed, Desno. Gdje će ispasti prozorčić? (Lijevo od starta. Križ se crta 3 cm od desnog ruba lista.)
+U donjem redu Naprijed, Lijevo umjesto Naprijed, Desno. Gdje će ispasti prozorčić? (Lijevo od starta. Treba drugi list s mrežom, križ 3 cm od desnog ruba i 6 cm od donjeg: od donjeg desnog kuta mreže 1 kvadratić ulijevo i 4 prema gore.)
 
 Ploča: gornji red Funkcija × 4. Donji red: Naprijed, Lijevo.
 
@@ -175,39 +189,52 @@ Ploča: gornji red Funkcija × 4. Donji red: Naprijed, Lijevo.
 
 ## Aktivnost 0.2. Broj na ploči
 
-**Crtamo.** Vrata ili mobitel; kvaku ili zaslon dijete docrta rukom.
+**Crtamo.** Vrata 10 × 15 cm ili telefon 6 × 15 cm; kvaku ili zaslon dijete docrta rukom.
 
 ### Ciljevi
 
 **Dijete zna.** Stavlja broj u isti par s Naprijed i mjeri stranice okvira u mm i cm.
 
 **Novo.**
-- Broj u paru s naredbom znači milimetre: 100 mm = 10 cm.
+- Broj u paru s Naprijed znači milimetre: 100 mm = 10 cm.
 
 ### Materijali
 
-List s mrežom 1 cm (jedan po djetetu), flomaster, olovka, ravnalo, ljepljiva traka.
+List s mrežom 1 cm bez okvira za svako dijete i rezervni za one koji brže završe, flomaster, olovka, ravnalo, ljepljiva traka.
 
 Žetoni:
-- stavlja učitelj: Funkcija, × 2;
+- stavlja odrasla osoba: Funkcija, × 2;
 - stavljaju djeca: Naprijed (2), Desno (2);
-- brojevi: 150, 100 (dva), 60, 50, 15.
+- brojevi: 150, 100, 60;
+- za „Pronađi pogrešku”: broj 15.
 
 ### Za ispis
 
-- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), jedan po djetetu.
+- [List s mrežom 1 cm](/en-hr/book-2/sheet-blank-1cm), stranica bez okvira, jedan po djetetu.
 
 ### Tijek aktivnosti
 
-1. Početak, 5 min. Pokažite gotova vrata 10 × 15 cm i mobitel. „Robot crta okvir, a kvaku ili zaslon crtate vi”.
-2. Tijelo, 3 min. Svatko prstima pokaže 10 cm, susjed provjeri ravnalom.
-3. Predvidi, 7 min. Svatko bira visinu (150 ili 100) i širinu (100, 60 ili 50) i olovkom crta okvir na listu s mrežom, 10 mm po kvadratiću. Oklada: koja je stranica dulja i za koliko centimetara?
-4. Robot, 20 min. Svatko stavlja svoje brojeve u donji red i pokreće svoj okvir na svom listu. Broj se stavlja u isti par kao Naprijed: sam broj u praznom paru ploča pokazuje crvenom lampicom.
-5. Pokaži, 7 min. Izmjerite stranice. Pravilo: „Broj uz Naprijed znači milimetre. 100 mm je 10 cm”. Docrtajte kvaku ili zaslon.
+1. Početak, 5 min. Pokažite gotova vrata 10 × 15 cm i telefon 6 × 15 cm. „Robot crta okvir, a kvaku ili zaslon crtate vi”. Listove zalijepite trakom na kutovima.
+2. Tijelo, 3 min, po želji. Svatko prstima pokaže 10 cm, susjed provjeri ravnalom.
+3. Predvidi, 7 min.
+    - Svatko bira: vrata (Naprijed 150 i Naprijed 100) ili telefon (Naprijed 150 i Naprijed 60).
+    - Oklada: u 0.1 je Naprijed bez broja prešao 150 mm, to je 15 kvadratića. Koliko će kvadratića prijeći Naprijed 100 ili Naprijed 60?
+    - Svatko na listu s mrežom crta križ starta, kao u 0.1, i olovkom svoj okvir: 15 kvadratića prema gore, udesno onoliko koliko je stavio, zatim prema dolje i ulijevo do starta.
+4. Robot, 20 min. Pokreću redom: u skupini su jedna ploča i jedan žeton 150.
+    - Odrasla osoba u gornji red stavlja Funkciju i × 2. Skupina u donji red stavlja Naprijed, Desno, Naprijed, Desno.
+    - Prije svojeg pokretanja svatko prvom Naprijed dodaje broj 150, a drugom 100 ili 60. Broj se stavlja u isti par u kojem je Naprijed: broj u praznom paru ploča pokazuje crvenim svjetlom.
+    - Svatko pokreće okvir na svojem listu s mrežom. Robot je prošao po olovci: bod.
+5. Pokaži, 7 min.
+    - Izmjeriti stranice ravnalom. Pravilo u bilježnicu: „Broj uz Naprijed su milimetri. 100 mm je 10 cm”.
+    - Pitanje razredu: nakon vrata ploču niste isključili, uklonili ste žetone i u gornji red stavili jedan Naprijed bez broja. Koliko će robot prijeći? (100 mm, a ne 150: to je prošli broj naredbe Naprijed, pravilo iz 0.1. Nakon isključivanja opet 150.)
+    - Ima li vremena: provjerite na jednom kompletu. Izvadite flomaster i pokrenite vrata na stolu. Ploču ne isključujte: uklonite žetone, stavite jedan Naprijed. Umetnite flomaster i nacrtajte liniju na rezervnom listu s mrežom. Ispast će 10 kvadratića.
+    - Docrtati kvaku ili zaslon, može i kod kuće.
 
-### Program
+### Programi
 
-Vrata. Start: križ 3 cm od lijevog ruba lista i 6 cm od donjeg, robot gleda prema gore.
+Start za oba programa: križ 3 cm od lijevog ruba lista s mrežom i 6 cm od donjeg, robot gleda prema gore. List s mrežom leži kraćom stranom prema djetetu.
+
+#### Vrata
 
 Ploča: gornji red Funkcija × 2. Donji red: Naprijed 150, Desno, Naprijed 100, Desno.
 
@@ -222,13 +249,28 @@ Ploča: gornji red Funkcija × 2. Donji red: Naprijed 150, Desno, Naprijed 100, 
   </Frame>
 </Columns>
 
+#### Telefon
+
+Ploča: gornji red Funkcija × 2. Donji red: Naprijed 150, Desno, Naprijed 60, Desno.
+
+[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n150,crig,cfor.n060,crig&s=l1047402&r=270-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Što će robot nacrtati">
+    <img src="../../images/book-2/lessons/b2r-0-2-phone-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Odgovor
 
-Vrata 100 × 150 mm (širina × visina): funkcija crta dvije stranice i izvršava se dvaput. Robot se vratio na start i gleda prema gore.
+Naprijed 100 vozi 10 kvadratića, Naprijed 60 vozi 6 kvadratića. Vrata 100 × 150 mm (širina × visina), telefon 60 × 150 mm. Funkcija crta dvije stranice i izvršava se dvaput. Robot se vratio na start i gleda prema gore.
 
 ### Pronađi pogrešku
 
-Miša je htio vrata visoka 15 cm i stavio je Naprijed 15. Što je ispalo? (Trakica 1,5 cm na 10 cm: 15 znači milimetre.)
+Miša je htio vrata visoka 15 cm i stavio je Naprijed 15. Što je ispalo? (Trakica visoka 15 mm, to je centimetar i pol, a široka 10 cm: 15 znači milimetre. Trebalo je staviti 150.)
 
 Ploča: gornji red Funkcija × 2. Donji red: Naprijed 15, Desno, Naprijed 100, Desno.
 
@@ -245,7 +287,7 @@ Ploča: gornji red Funkcija × 2. Donji red: Naprijed 15, Desno, Naprijed 100, D
 
 ### Za one koji brže završe
 
-Zamijeni mjesta brojevima 150 i 100. Što će ispasti? (Ista vrata, položena: 150 mm u širinu, 100 u visinu.)
+Zamijeni mjesta svojim dvama brojevima. Što će ispasti? (Isti okvir, položen. Za vrata: 150 mm u širinu, 100 u visinu.) Treba drugi list s mrežom, start je isti.
 
 Ploča: gornji red Funkcija × 2. Donji red: Naprijed 100, Desno, Naprijed 150, Desno.
 

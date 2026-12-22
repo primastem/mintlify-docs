@@ -20,16 +20,16 @@ Het woord "kans" voeren we niet in. We zeggen "experiment", "vaker", "minder vaa
 **Het kind kan.** Doet een experiment, turft de uitkomsten en trekt een conclusie uit de telling.
 
 **Nieuw.**
-- Experiment: één rit zegt niets, veel ritten laten zien wat vaker gebeurt.
+- Experiment: één rit laat niet zien wat vaker gebeurt. Veel ritten wel.
 - Een staafdiagram van de telling.
 
 ### Materiaal
 
-De kaart van 6 × 6 uit Boek 1 met vakjes van 15 cm op de vloer (of hetzelfde raster van afplaktape), een gewone dobbelsteen per groep, een turfblad met de staven 0, 1, 2, 3, 4, 5, 6 en "buiten de kaart", een groot vel voor het diagram van de klas. Haal de stift uit de robot: op de kaart tekenen we niet.
+De kaart van 6 × 6 uit Boek 1 met vakjes van 15 cm op de vloer, een per groep. Geen kaarten: plak vóór de les hetzelfde raster van afplaktape op de vloer. Verder nodig: een turfblad per groep, een dobbelsteen voor de stap "Lichaam" en een groot blad voor het diagram van de klas. Haal de stift uit de robot: op de kaart tekent de robot niet.
 
 Kaartjes:
 - Willekeurige beweging;
-- herhaling × 6.
+- herhalingen × 6, × 5.
 
 ### Om te printen
 
@@ -37,37 +37,49 @@ Kaartjes:
 
 ### Verloop
 
-1. Begin, 5 min. Kaarten en sets. De leraar laat een leeg turfblad zien: "De robot zet 6 willekeurige stappen. Waar komt hij uit? Vandaag geeft de klas het antwoord".
-2. Lichaam, 3 min. Een kind is de robot en staat op een vakje van de kaart, de buurman gooit de dobbelsteen: 1 een stap vooruit, 2 een stap achteruit, 3 draai naar links en een stap, 4 draai naar rechts en een stap, 5 en 6 nog een keer gooien. Waar staat het kind na 6 zetten?
-3. Voorspel, 7 min. We tellen de finish in vakjes vanaf de start langs het raster, zonder diagonalen: hoeveel opzij en hoeveel omhoog of omlaag. Gok: welke staaf op het blad wordt de hoogste?
-4. Robot, 20 min. 10 ritten per groep. Na elke rit telt de Meter de vakjes, de Controleur zet een turfstreepje, de Programmeur zet de robot terug op de start. Zet de bediening tussen de ritten niet uit: het geheugen speelt in dit programma geen rol. Eigen opdracht: nog 10 ritten met de start in een hoek van de kaart. Hoe vaak reed de robot buiten de kaart?
-5. Laat zien, 7 min. De groepen schrijven hun turfstreepjes op het bord, de klas telt ze op en tekent het diagram op het grote vel. In het schrift: "Eén rit zegt niets. Veel ritten laten zien wat vaker gebeurt". Het diagram gaat aan de muur.
+1. Begin, 5 min. Kaarten en sets. De volwassene laat een leeg turfblad zien: "De robot zet 6 willekeurige stappen. Waar komt hij uit? Vandaag geeft de klas het antwoord".
+2. Lichaam, 3 min. Een kind is de robot en staat op een vakje van de kaart, de buurman gooit de dobbelsteen: 1 een stap vooruit, 2 een stap achteruit, 3 draai naar links en een stap, 4 draai naar rechts en een stap, 5 en 6 nog een keer gooien. Waar staat het na 6 zetten? Het kaartje Willekeurige beweging doet hetzelfde als de dobbelsteen: het kiest zelf een van vier zetten.
+3. Voorspel, 7 min. We tellen de finish in vakjes vanaf de start langs het raster, zonder diagonalen: vakjes opzij plus vakjes omhoog of omlaag. Voorbeeld op het bord: 1 opzij en 3 omlaag, dat is staaf 4. De robot eindigt buiten de kaart: alleen een turfstreepje in de staaf "buiten de kaart", de vakjes tellen we niet. Gok: welke staaf op het blad wordt de hoogste?
+4. Robot, 20 min. 10 ritten per groep. Na elke rit telt de Meter de vakjes, de Controleur zet een turfstreepje, de Programmeur zet de robot terug op de start. Zet de bediening tussen de ritten niet uit. Eigen opdracht: leg × 5 in plaats van × 6 en doe nog 10 ritten vanaf dezelfde start. Zet de turfstreepjes in de rij "× 5". Welke staven zijn nu leeg?
+5. Laat zien, 7 min. Elke groep kleurt het diagram op haar blad volgens haar turfstreepjes met × 6. De groepen schrijven de getallen uit de rij "Totaal met × 6" op het bord. De volwassene telt ze per staaf op en tekent het diagram op het grote blad. Welke staaf is de hoogste? Welke staven zijn leeg en waarom? In het schrift: "Eén rit laat niet zien wat vaker gebeurt. Veel ritten wel". Het diagram gaat aan de muur.
 
 ### Programma
 
-Start: een vakje bij het midden van de kaart, de robot kijkt naar boven.
+Start: vakje C3, het derde van links en het derde van boven. De robot kijkt naar boven, naar rij 1.
 
 Notatie: `? ×6`, het teken `?` betekent Willekeurige beweging.
 
 Bediening: bovenste rij Willekeurige beweging × 6.
 
-Elke rit gaat anders.
+Elke rit loopt anders. Op de afbeelding een rit: de robot eindigde in vakje B2, dat is 1 vakje naar links en 1 omhoog, staaf 2.
 
-[Start in de simulator](https://simulator.primastem.com/#top=crnd.r006&s=l1047602&run)
+[Start in de simulator](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
+
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Weg van de robot in één rit">
+    <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
+  </Frame>
+</Columns>
+
+Willekeurige beweging rijdt de standaardstap. Dat is 150 mm, precies een vakje van de kaart, als de stap niet is veranderd met het kaartje Standaardstap. Hoe u dat controleert, staat in de inleiding, in het deel "Voor de eerste les".
 
 ### Antwoord
 
-Er is geen kant-en-klaar antwoord, dit is een experiment. Meestal zie je twee dingen.
-- De staven 1, 3 en 5 blijven leeg als Willekeurige beweging elke keer naar een buurvakje rijdt en niet op zijn plaats draait. Elke stap gaat naar een buurvakje, op een schaakbordkaart is dat een vakje van een andere kleur. Er zijn 6 stappen, dat is een even getal, daarom eindigt de robot op een vakje met dezelfde kleur als de start.
-- Het vaakst ligt de finish 2 vakjes van de start, minder vaak 4, het minst vaak op de start zelf en op 6 vakjes: ongeveer 1 rit op 10 of minder. Dit is een berekening voor het geval dat alle vier de zetten even vaak voorkomen.
+Er is geen kant-en-klaar antwoord, dit is een experiment. Het kaartje Willekeurige beweging kiest elke keer een van vier zetten: een vakje vooruit, draai naar links en een vakje, draai naar rechts en een vakje, een vakje achteruit. Alle vier de zetten komen even vaak voor. De robot rijdt altijd naar een buurvakje. Meestal ziet de klas dit.
+- De staven 1, 3 en 5 zijn leeg. Op een schaakbordkaart wisselen witte en gekleurde vakjes elkaar af. Elke stap gaat naar een buurvakje, en dat heeft een andere kleur: van wit naar gekleurd, van gekleurd naar wit. Er zijn 6 stappen, dat is een even getal. Daarom eindigt de robot op een vakje met dezelfde kleur als de start. Op een raster van tape kleurt u de vakjes in gedachten.
+- Meestal is de finish 2 vakjes van de start: ongeveer 5 van de 10 ritten. 4 vakjes en buiten de kaart elk ongeveer 2 van de 10, op de start 1 van de 10, 6 vakjes bijna nooit. Dit is een berekening. Bij één groep kan de volgorde van de staven anders zijn, kijk naar de klas.
+- Eigen opdracht: met × 5 is het aantal stappen oneven. Dan zijn de staven 0, 2, 4 en 6 leeg. 1 en 3 vakjes elk ongeveer 4 van de 10 ritten, buiten de kaart ongeveer 1 van de 10.
 
 ### Zoek de fout
 
-Een groep zette de robot niet terug op de start en startte hem waar hij stilstond. (Er kwam één wandeling van 60 stappen uit, niet 10 wandelingen van 6. De turfstreepjes tellen dan iets anders.)
+De robot rijdt elke keer recht omhoog en gaat bij de derde stap van de kaart. Alle turfstreepjes staan in de staaf "buiten de kaart". Op de bediening ligt Vooruit × 6. Welk kaartje is fout? (Vooruit, nodig is Willekeurige beweging: zonder dat kaartje is er geen experiment.)
 
 ### Voor snelle kinderen
 
-Gooi de dobbelsteen 30 keer en zet turfstreepjes bij de getallen 1–6. Kwam elk getal even vaak? (Gemiddeld valt elk getal 5 keer, maar precies 5 keer elk gebeurt bijna nooit. In een klein experiment komt het niet even vaak uit, dat is normaal.)
+Met × 5 eindigde de robot geen enkele keer op de start. Waarom? Met welk aantal stappen kan hij terugkomen op de start? (Met een even aantal: 2, 4, 6. Met een oneven aantal stappen eindigt de robot altijd op een vakje met een andere kleur dan de start.)
 
 ## Activiteit 6.2. De oneindige spiraal
 
@@ -83,29 +95,35 @@ Gooi de dobbelsteen 30 keer en zet turfstreepjes bij de getallen 1–6. Kwam elk
 
 ### Materiaal
 
-Een A2-vel per groep (de tweede rit op de achterkant), liniaal, het blad "beslisboom" voor snelle kinderen.
+Een A2-blad per groep (de tweede rit op de achterkant), liniaal.
 
 Kaartjes:
 - Functie (twee);
 - Vooruit (twee), Rechts, Pauze;
 - getal 10;
-- rekenen +10.
-
-### Om te printen
-
-- [Beslisboom](/nl/book-3/sheet-decision-tree), voor snelle kinderen.
+- rekenen +10;
+- voor "Zoek de fout": rekenen +100.
 
 ### Verloop
 
-1. Begin, 5 min. Vellen en sets. De leraar start de spiraal in de simulator en stopt hem met de knop: "Vandaag tekenen we dit. Het programma stopt zelf niet".
-2. Lichaam, 3 min. "Zet een stap en zeg dit nog een keer tegen jezelf". Wanneer stop je? Wie beslist dat?
-3. Voorspel, 7 min. Het programma staat op het bord. Waar is de tweede Functie? In de onderste rij: de functie roept zichzelf aan. Stopregel: de Controleur staat bij de verste rand van het vel en zegt "rand", de Operator drukt tijdens de pauze op ▶. Gok: hoeveel aanroepen haalt de robot voor de rand van het vel?
-4. Robot, 20 min. Rit 1 tot de rand van het vel, de Controleur telt de aanroepen hardop. Rit 2 op de achterkant, met een andere Operator en de regel "precies 10 aanroepen". De Meter meet de laatste zijde. Eigen opdracht: de groep bedenkt een eigen stopregel en probeert die uit op een vrije plek op de achterkant.
-5. Laat zien, 7 min. Wie had meer aanroepen tot de rand, en waarom? De leraar tekent een beslisboom op het bord: een ruit "Staat de robot aan de rand van het blad?", een pijl "ja" naar "stop", een pijl "nee" naar "nog een aanroep". Zo zou de regel eruitzien als de robot kon controleren. In het schrift: "Een functie kan zichzelf aanroepen. Dan is er een stop nodig, en een mens beslist over de stop". Leg de vellen op de vloer.
+1. Begin, 5 min. Bladen en sets. De volwassene start de spiraal in de simulator en stopt haar met de knop ▶: "Vandaag tekenen we dit. Het programma stopt zelf niet".
+2. Lichaam, 3 min. Een kind zet een stap, draait naar rechts en zegt tegen zichzelf: "Nog een keer, een stap langer". Het loopt tot de volwassene "stop" zegt. Wie stopte? (Iemand van buiten. Volgens deze regel stopt het kind zelf niet.)
+3. Voorspel, 7 min. Het programma staat op het bord.
+    - Waar is de tweede Functie? (In de onderste rij: de functie roept zichzelf aan.) Eén keer de onderste rij doorlopen is één aanroep. Elke aanroep eindigt met een pauze: de robot staat 1 s stil.
+    - Stopregel: de Controleur let op alle randen van het blad. Komt de lijn dichter dan 3 cm bij een rand, dan zegt hij "rand", de Operator drukt in de eerstvolgende pauze op ▶, en de robot stopt.
+    - Gok: hoeveel aanroepen haalt de robot? Wie het dichtst bij zit, krijgt een punt.
+4. Robot, 20 min.
+    - Rit 1, tot de rand van het blad. De Controleur telt de pauzes hardop.
+    - Rit 2 op de achterkant, een andere Operator, de regel "precies 10 aanroepen". Vóór de start rekent de groep de laatste zijde uit: 10 + 10 × 10 = 110 mm. De Meter meet haar: 110 betekent op tijd gestopt, 120 betekent een aanroep te laat.
+    - Eigen opdracht: de groep kiest een eigen stopregel en probeert die vanaf een nieuw kruis op de achterkant: 15 cm van de linkerrand en 15 cm van de bovenrand, de robot kijkt naar rechts, langs de lange kant. Voorbeelden: "na 6 aanroepen", "als de lijn bij een streep komt die je vooraf hebt getekend".
+5. Laat zien, 7 min.
+    - Was het aantal aanroepen bij de groepen gelijk? Waarom is het bijna hetzelfde? (Het programma, het blad en de start zijn hetzelfde. Het verschil van een of twee aanroepen: de Controleur zei eerder of later "rand".)
+    - De volwassene tekent een beslisboom op het bord: een ruit "Is de lijn bij de rand van het blad?", een pijl "ja" naar "stop", een pijl "nee" naar "nog een aanroep". Zo zou de regel eruitzien als de robot kon controleren.
+    - In het schrift: "Een functie kan zichzelf aanroepen. Op de bediening stopt zo'n programma niet vanzelf: de robot kan niets controleren. Een mens controleert de stopregel". De bladen op de vloer.
 
 ### Programma
 
-Start: een kruis in het midden van het vel, de robot kijkt naar rechts.
+Start: het kruis in het midden van het blad, de robot kijkt naar rechts, langs de lange kant van het blad. Is het blad van twee A3-bladen geplakt: verschuif het kruis 3 cm naar rechts van de naad.
 
 Notatie: `F10 FN [F+10 R W FN]`, `W` is Pauze.
 
@@ -113,14 +131,27 @@ Bediening: bovenste rij Vooruit 10, Functie. Onderste rij: Vooruit +10, Rechts, 
 
 [Start in de simulator](https://simulator.primastem.com/#top=cfor.n010,cfun&fn=cfor.a010,crig,cwat,cfun&s=l1047602&r=450-450-90&run)
 
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Wat de robot tekent in 10 aanroepen">
+    <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
+  </Frame>
+</Columns>
+
 ### Antwoord
 
-Dit is de slak uit 4.1 zonder herhaling: de functie roept zichzelf aan, en elke zijde is 10 mm langer dan de vorige. Na 10 aanroepen is de laatste zijde 110 mm, de tekening is 100 × 110 mm. Op A2 met de start in het midden komen de lijnen na ongeveer 40 aanroepen bij de rand. Pauze zonder getal wacht 1 s: dat is de tijd voor de Operator.
+Dit is de vierkante slak uit 4.1, maar zonder herhaling: de functie roept zichzelf aan. De eerste 10 en 20 mm gaan dezelfde kant op en vallen samen tot een lijn van 30 mm, zoals in 4.1. Daarna zijn de zijden 30, 40, 50 mm, elk 10 mm langer dan de vorige. Na 10 aanroepen is de laatste zijde 110 mm, de tekening 100 × 110 mm.
+
+Rit 1: gok 34 aanroepen. Bij de 34e aanroep komt de lijn dichter dan 3 cm bij de rand, de Operator drukt in de pauze van die aanroep op ▶. Is hij een pauze te laat, dan worden het er 35. De rand van het blad zou de lijn pas bij de 38e aanroep raken, dus er is marge.
+
+Pauze zonder getal wacht 1 s: denk eraan, na het aanzetten van de bediening is dat haar getal. Dat is de tijd voor de Operator.
 
 ### Zoek de fout
 
-De Pauze is uit de functie gehaald. (De robot tekent zonder te stoppen, de Operator kan niet precies bij de 10e aanroep drukken, en de spiraal wordt groter. De pauze geeft de mens tijd om de regel te controleren.)
+De spiraal kwam bijna meteen bij de rand van het blad. In de onderste rij liggen Vooruit +100, Rechts, Pauze, Functie. Welk kaartje is fout? (+100, nodig is +10. Vooruit onthoudt 110, 210, 310. De tweede zijde van 210 mm komt bij de rand van het blad: van het midden tot de lange rand is het precies 210 mm. De derde zijde loopt precies over de rand.) Start u met de robot: stop dan meteen.
 
 ### Voor snelle kinderen
 
-Teken op het blad een beslisboom voor je eigen stopregel, zoals op het bord: een vraagruit, pijlen "ja" en "nee".
+Hoe lang is de zijde na 15 aanroepen? Bij welke aanroep is de zijde 200 mm? (10 + 15 × 10 = 160 mm. Bij de 19e: 10 + 19 × 10 = 200.)
