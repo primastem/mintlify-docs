@@ -7,11 +7,13 @@ mode: "default"
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-2-key.pdf)
 
-Dla dorosłego. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+Ta strona jest dla dorosłego. Każdy link otwiera program w symulatorze: wygodnie jest tam omawiać zadanie z dziećmi.
 
 ### Zadanie 1
 
-Pilot: górny rząd Naprzód 60, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód, Prawo. Naprzód bez liczby jedzie 60, Prawo bez liczby obraca o 120. Trójkąt o boku 60 mm, rysunek 52 × 60 mm. Robot jest na starcie, patrzy w górę.
+Pilot: górny rząd Naprzód 60, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód, Prawo.
+
+Pod „Naprzód” w dolnym rzędzie trzeba napisać 60, a pod „Prawo” 120. Wychodzi trójkąt o boku 6 kratek. Robot wraca na start i patrzy w górę.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
 
@@ -24,22 +26,22 @@ Pilot: górny rząd Naprzód 60, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód,
   </Frame>
 </Columns>
 
-Zaliczcie, jeśli pod żetonami wpisano 60 i 120, pierwszy bok idzie 6 kratek w górę, trzeci wierzchołek stoi 3 kratki wyżej od startu i około 5 kratek w prawo, trójkąt jest zamknięty, strzałka mety na starcie patrzy w górę. Błąd wierzchołka do pół kratki się nie liczy.
+Sprawdzić rysunek: pierwszy bok idzie 6 kratek w górę, a prawy wierzchołek jest 3 kratki powyżej startu i około 5 kratek na prawo od niego. Różnica do pół kratki nie ma znaczenia.
 
-Nie udało się: powtórzcie ćwiczenie 6.1.
+Jeśli się nie uda, powtórzyć zajęcia 6.1.
 
 ### Zadanie 2
 
 Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 40, Lewo.
 
-| | O ile mm i dokąd przesunął się od startu | Dokąd patrzy |
+| Funkcja wykonana | O ile mm i w którą stronę robot przesunął się od startu | W którą stronę patrzy |
 |---|---|---|
-| Po pierwszym wywołaniu | 40 mm w dół | w prawo |
-| Po trzecim wywołaniu | 120 mm w dół | w prawo |
+| 1 raz | 40 mm w dół | w prawo |
+| 3 razy | 120 mm w dół | w prawo |
 
-Robot po wywołaniu patrzy w tę samą stronę co przed nim, dlatego funkcję można powtarzać. Grzebień z trzech ząbków, 100 × 120 mm.
+Po każdym zębie robot patrzy w tę samą stronę co na początku, dlatego funkcję można powtarzać.
 
-Robot na starcie patrzy w dół: ząbki patrzą w dół, pionowa kreska idzie w lewo na 120 mm. Obróciła się strzałka startu, obróciła się cała figura.
+Jeśli na starcie robot patrzy w dół, obraca się cała figura: zęby idą w dół, a długa kreska grzebienia w lewo.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
 
@@ -52,11 +54,13 @@ Robot na starcie patrzy w dół: ząbki patrzą w dół, pionowa kreska idzie w 
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenia 5.1 i 5.3.
+Jeśli się nie uda, powtórzyć zajęcia 5.1 i 5.3.
 
 ### Zadanie 3
 
-Pilot: górny rząd Naprzód 100, Wstecz 60, Lewo, Naprzód 100, Lewo, Naprzód 40. Start: prawy dolny róg ramki, robot patrzy w górę. Oba Prawo stały się Lewo, start przeszedł do drugiego dolnego rogu.
+Pilot: górny rząd Naprzód 100, Wstecz 60, Lewo, Naprzód 100, Lewo, Naprzód 40.
+
+Start przechodzi do prawego dolnego rogu ramki, robot patrzy w górę. Oba polecenia „Prawo” zmieniają się w „Lewo”.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,cbac.n060,clef,cfor.n100,clef,cfor.n040&s=l1047402&r=350-350-0&run)
 
@@ -69,11 +73,15 @@ Pilot: górny rząd Naprzód 100, Wstecz 60, Lewo, Naprzód 100, Lewo, Naprzód 
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenie 5.3.
+Jeśli się nie uda, powtórzyć zajęcia 5.3.
 
 ### Zadanie 4
 
-Pierwsza błędna para to 3: leży Naprzód 50, powinno być Naprzód 100. Rodzaj błędu: liczba. H wyszło wąskie, 50 × 100 mm: druga kreska stoi na środku ramki. Poprawiony program: górny rząd Funkcja, Prawo, Naprzód 100, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60. Poprawione H kończy się na prawej kresce, robot patrzy w górę.
+Błędne jest trzecie polecenie: leży Naprzód 50, a powinno być Naprzód 100. Błędna jest długość. Poprzeczka wychodzi dwa razy krótsza, dlatego litera jest wąska.
+
+Poprawiony program:
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 100, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
 
@@ -86,16 +94,14 @@ Pierwsza błędna para to 3: leży Naprzód 50, powinno być Naprzód 100. Rodza
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenia 4.1 i 5.2.
+Jeśli się nie uda, powtórzyć zajęcia 4.1 i 5.2.
 
-### Jak oceniać
+### Jak ocenić
 
-Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-2/appendix):
+- **Samodzielnie**: dobre rozwiązanie jeszcze przed wspólnym omówieniem.
+- **Z podpowiedzią**: dziecko samo znajduje i poprawia błąd w czasie omówienia.
+- **Z pomocą**: poprawia błąd razem z dorosłym.
 
-- **samodzielnie**: dobrze rozwiązane na arkuszu przed omówieniem;
-- **z podpowiedzią**: dziecko samo znalazło i poprawiło błąd w czasie omówienia;
-- **z pomocą**: poprawione tylko razem z dorosłym.
+W czasie omówienia dzieci nie ścierają odpowiedzi. Przekreślają ją i piszą obok. Dzięki temu widać, co umieją rozwiązać samodzielnie.
 
-W czasie omówienia dzieci nie ścierają swojej odpowiedzi: przekreślają i piszą obok. Dzięki temu widać, co rozwiązano przed omówieniem.
-
-Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.
+Jeśli program dziecka różni się od tego, ale rysuje to samo, jest poprawny. Sprawdzić go w symulatorze.

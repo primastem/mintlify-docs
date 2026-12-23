@@ -1,90 +1,87 @@
 ---
-title: "Rozdział 4. Szukanie błędu krok po kroku"
-description: "Książka 2. Ćwiczenie 4.1."
+title: "Rozdział 4. Szukamy i poprawiamy błędy"
+description: "Książka 2. Zajęcia 4.1."
 icon: "book"
 mode: "default"
 ---
 
 Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/book-2.pdf)
 
-Zadanie rozdziału: warsztat naprawczy. Rysunek wyszedł wadliwy. Warsztat znajduje parę, która go zepsuła, i zmienia jeden żeton.
+Robot narysował nie to, co miał narysować. Dzieci zwykle zdejmują wtedy wszystkie żetony i zaczynają od nowa. W tym rozdziale uczą się znajdować jeden zły żeton i zmieniać tylko ten jeden.
 
-W Książce 1 dzieci szukały błędnego, pominiętego albo zbędnego polecenia. Teraz polecenie ma liczbę i można pomylić się także w niej: nie ta liczba, nie ten kąt. Zła strona obrotu (Lewo zamiast Prawo) to znane błędne polecenie.
+Kolejność jest zawsze taka sama. Opisuje ją karta [„Jak znaleźć błąd”](/pl/book-2/card-protocol). Od tych zajęć karta leży na stole do końca książki.
 
-[Karta szukania błędu](/pl/book-2/card-protocol) leży na stole każdej grupy do końca kursu:
-1. Przewiduj: narysuj ołówkiem, co powinno wyjść.
-2. Uruchom.
-3. Porównaj rysunek robota z przewidywaniem.
-4. Znajdź pierwszą parę, po której robot pojechał źle.
-5. Zmień jeden żeton i uruchom ponownie.
+1. Narysuj ołówkiem to, co powinno wyjść.
+2. Uruchom program.
+3. Porównaj linię robota z rysunkiem ołówkiem.
+4. Znajdź pierwsze polecenie, po którym robot pojechał źle.
+5. Zmień jeden żeton i uruchom program jeszcze raz.
 
-## Ćwiczenie 4.1. Warsztat
+## Zajęcia 4.1. Warsztat naprawczy
 
-**Rysujemy.** Jedynkę z daszkiem i chorągiewkę: najpierw z błędem, potem naprawione.
+- **45 min**
+- **w grupach po 3–4 dzieci**
+- **ćwiczenia praktyczne**
+
+Grupa zmienia się w warsztat naprawczy. „Klient” chciał cyfrę 1 i chorągiewkę, ale w programach są błędy. Dzieci znajdują błędy i naprawiają programy.
 
 ### Cele
 
-**Dziecko potrafi.** Przechodzi kroki szukania błędu: nazywa pierwszą błędną parę i rodzaj błędu (liczba, kąt, strona) i naprawia go jednym żetonem.
+- Nauczyć się szukać pierwszego błędnego polecenia, a nie ostatniego.
+- Przekonać się, że błąd w obrocie widać dopiero na następnej linii.
+- Nauczyć się nazywać błąd: zła liczba, zły obrót, zła strona.
 
-**Nowe.**
-- Pięć kroków szukania błędu.
-- Pierwsza błędna para: leży w niej nie ten żeton. Obrót niczego nie rysuje, dlatego jego błąd widać dopiero na następnej linii.
-- Trzy rodzaje błędów. Liczba: ile milimetrów przejechać albo ile razy powtórzyć. Kąt: o ile się obrócić. Strona: Lewo czy Prawo.
+### Co będzie potrzebne
 
-### Materiały
+Dla każdej grupy:
 
-Karta szukania błędu na grupę. Arkusz w kratkę 1 cm z ramką: jeden na dziecko i jeden zapasowy na grupę na wadliwy program. Arkusz w kratkę 1 cm bez ramki: dwa na grupę na chorągiewkę, trzy, jeśli grupa naprawia oba zamówienia. Kartki z programami zamówień 2 i 3: przepiszcie wiersze „Pilot” zamówień 2 i 3 z sekcji „Programy”, po kartce na grupę. Pisak, ołówek, linijka, taśma klejąca.
+- robot, pilot i pisak;
+- żetony: 3 „Naprzód”, 1 „Wstecz”, 2 „Lewo”, 1 „Prawo”, „Funkcja”, powtórzenie × 3;
+- liczby: 15, 40, 50, 90, 100 (dwa żetony), 120, 135 i 150;
+- karta „Jak znaleźć błąd”;
+- ołówek, linijka, taśma malarska i karta ról.
 
-Żetony: Naprzód (3), Wstecz (2, drugi do „Znajdź błąd”), Lewo (2), Prawo, Funkcja, × 3; liczby 100 (2), 15, 40, 50, 90, 120, 135, 150.
+Wydrukować stronę [Kartka w kratkę 1 cm](/pl/book-2/sheet-blank-1cm):
 
-### Do wydruku
+- z ramką: po jednej dla każdego dziecka i dwie zapasowe dla grupy;
+- bez ramki: dwie dla grupy.
 
-- [Karta szukania błędu](/pl/book-2/card-protocol), jedna na grupę.
-- [Arkusz w kratkę 1 cm](/pl/book-2/sheet-blank-1cm): z ramką jeden na dziecko i jeden zapasowy na grupę, bez ramki dwa na grupę (trzy, jeśli grupa naprawia oba zamówienia).
+Przepisać na dwie kartki programy drugiego i trzeciego zamówienia. Połowa grup dostaje drugie zamówienie, a druga połowa trzecie. Jeśli jest tylko jedna grupa, naprawia oba po kolei. Wtedy trzeba przygotować jeszcze dwie kartki bez ramki.
 
-### Przebieg zajęć
+### Etap 1: gdzie widać błąd w obrocie, 5 minut
 
-1. Początek, 5 min. Arkusze i zestawy, karta szukania błędu na stole. Pokażcie jedynkę z daszkiem i chorągiewkę, obok wadliwe zamówienie 1: „Warsztat jest otwarty. Klient zamówił jedynkę, a robot narysował to. Naprawiamy według karty”. Przeczytajcie z dziećmi pięć kroków karty.
-2. Ciało, 3 min, do wyboru. Wszyscy stoją twarzą do tablicy. Ćwierć obrotu w lewo i krok naprzód. Wrócili. Ćwierć obrotu w prawo i krok naprzód. Co narysowałby sam obrót? (Nic: robot stoi w miejscu.) A krok po nim? (Linię w inną stronę.)
-3. Przewidywanie, 7 min. Krok 1 karty.
-    - Jedynkę rysuje każdy na arkuszu z ramką. Krzyżyk startu w lewym dolnym rogu ramki, strzałka w prawo. Podstawka idzie po dole ramki, nóżka od środka podstawki do góry ramki, daszek od czubka w dół i w lewo, prawie trzy kratki po przekątnej.
-    - Chorągiewkę rysuje jedna osoba z grupy na arkuszu bez ramki. Krzyżyk startu 10 cm od lewej i 2 cm od dolnej krawędzi, strzałka w górę. To dolna linia kratownicy, 8 kratek w prawo od jej rogu. Kij 15 cm w górę od startu, na nim mały trójkąt z 3.2 wierzchołkiem w prawo, bok 5 kratek. Cała chorągiewka ma 20 cm wysokości.
-    - Wadliwy program zamówienia 1 jest napisany na tablicy. Zakład: w której parze leży nie ten żeton?
-4. Robot, 20 min. Kroki 2–5 karty.
-    - Zamówienie 1, wszystkie grupy. Wadliwy program uruchamia się na zapasowym arkuszu. Kontroler wodzi palcem po przewidywaniu i mówi „stop”, Programista nazywa parę, która miga. Stop będzie przy szóstej parze: daszek pojechał w prawo.
-    - Zapytajcie: co robot robił tuż przed tą linią? Obrócił się w złą stronę. Grupa zmienia jeden żeton w piątej parze i uruchamia jedynkę na arkuszu z przewidywaniem. Jest czas: pozostali uruchamiają ją na swoich arkuszach.
-    - Zamówienia 2 i 3, chorągiewka. Połowa grup dostaje kartkę z zamówieniem 2, połowa z zamówieniem 3. Wadliwy program na czystym arkuszu z takim samym krzyżykiem, naprawiona chorągiewka na arkuszu z przewidywaniem. Mierzący pisze na odwrocie, który żeton na który zamieniono.
-    - Grupa utknęła? Podpowiedzcie: „Linia poszła nie tam: spójrz na obrót przed nią. Linia ma złą długość: spójrz na jej liczbę”.
-    - Grupa, która naprawia oba zamówienia, robi je po kolei na swoim zestawie.
-5. Pokaz, 7 min.
-    - Wadliwe rysunki zamówień 2 i 3 kładzie się obok siebie: zamówiono jedną chorągiewkę, a błędy są różne. Każda grupa nazywa swoją parę.
-    - Nazwijcie trzy rodzaje błędów: w zamówieniu 1 zła strona, w zamówieniu 2 zła liczba, w zamówieniu 3 zły kąt.
-    - Zasada do zeszytu: „Szukam pierwszej błędnej pary. Zmieniam jeden żeton. Błąd bywa w liczbie, w kącie, w stronie”. Rysunki do domu.
+Przeczytać z dziećmi pięć kroków z karty.
 
-### Programy
+Poprosić dziecko, żeby obróciło się w lewo i zrobiło krok. Potem wraca, obraca się w prawo i znów robi krok. Zapytać: „Co narysowałby robot w czasie obrotu?” Nic: kręci się w miejscu. Obrót widać dopiero na następnej linii.
 
-Jedynka. Start: lewy dolny róg ramki, robot patrzy w prawo.
+### Etap 2: pierwsze zamówienie, cyfra 1, 18 minut
 
-Chorągiewka. Arkusz bez ramki krótszym bokiem do siebie. Start: 10 cm od lewej i 2 cm od dolnej krawędzi, robot patrzy w górę.
+Klient chciał jedynkę z podstawką i daszkiem. Każde dziecko rysuje ją ołówkiem na kartce z ramką:
 
-Każde polecenie ma tu swoją liczbę, Lewo 90 to ćwierć. Dzięki temu poprzednie liczby pilota nie przeszkadzają, gdy program uruchamia się kilka razy z rzędu.
+1. Podstawka biegnie po dolnym boku ramki, 10 kratek.
+2. Pionowa kreska idzie od środka podstawki do góry ramki.
+3. Od górnego końca kreski odliczyć 3 kratki w lewo i 3 w dół, postawić kropkę i narysować do niej daszek.
 
-#### Zamówienie 1, jedynka z błędem
+Start jest w lewym dolnym rogu ramki, robot patrzy w prawo.
+
+Grupa układa program klienta i uruchamia go na zapasowej kartce. Jedno dziecko prowadzi palcem po rysunku ołówkiem i mówi „stop”, kiedy robot jedzie w złą stronę.
 
 Pilot: górny rząd Naprzód 100, Wstecz 50, Lewo 90, Naprzód 100, Prawo 135, Naprzód 40.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cfor.n040&s=l1047402&r=250-350-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Program na pilocie">
+  <Frame caption="Program z błędem">
     <img src="../../images/book-2/lessons/b2r-4-1-onebad-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co narysuje robot">
+  <Frame caption="Co narysował robot">
     <img src="../../images/book-2/lessons/b2r-4-1-onebad-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Jedynka po naprawie
+Dzieci powiedzą „stop” przy ostatniej linii: daszek poszedł w prawo. Zapytać: „Linia jest zła. A co robot robił tuż przed nią?” Obrócił się w prawo, a miał w lewo. Pierwsze błędne polecenie to więc piąte, a nie szóste.
+
+Poprosić o zmianę jednego żetonu: „Prawo” na „Lewo”. Liczba 135 jest dobra, więc zostaje. Uruchomić program na kartce z rysunkiem ołówkiem. Teraz linie się pokrywają.
 
 Pilot: górny rząd Naprzód 100, Wstecz 50, Lewo 90, Naprzód 100, Lewo 135, Naprzód 40.
 
@@ -99,35 +96,47 @@ Pilot: górny rząd Naprzód 100, Wstecz 50, Lewo 90, Naprzód 100, Lewo 135, Na
   </Frame>
 </Columns>
 
-#### Zamówienie 2, chorągiewka z błędem
+### Etap 3: drugie i trzecie zamówienie, chorągiewka, 15 minut
+
+Klient chciał chorągiewkę: maszt 15 cm, a nad nim mały trójkąt. Lewy bok trójkąta, 5 cm, przedłuża maszt do góry, a wierzchołek patrzy w prawo. Cała chorągiewka ma 20 cm wysokości. Jedno dziecko rysuje taką chorągiewkę ołówkiem na kartce bez ramki.
+
+Start na obu kartkach bez ramki: na najniższej linii siatki, 8 kratek w prawo od jej lewego rogu. Robot patrzy w górę. Od kropki narysować linię w górę, 15 kratek, i w prawo, 8 kratek. Na końcu górnej linii narysować strzałkę.
+
+Grupa układa program ze swojej kartki i uruchamia go na czystej kartce. Potem porównuje wynik z chorągiewką narysowaną ołówkiem, zmienia jeden żeton i uruchamia poprawiony program na kartce z rysunkiem ołówkiem.
+
+#### Drugie zamówienie
 
 Pilot: górny rząd Naprzód 15, Funkcja × 3. Dolny rząd: Naprzód 50, Prawo 120.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n015,cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-333-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Program na pilocie">
+  <Frame caption="Program z błędem">
     <img src="../../images/book-2/lessons/b2r-4-1-flag15-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co narysuje robot">
+  <Frame caption="Co narysował robot">
     <img src="../../images/book-2/lessons/b2r-4-1-flag15-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Zamówienie 3, chorągiewka z błędem
+**Błąd.** Pierwsze polecenie: liczba 15 zamiast 150. Maszt wyszedł 10 razy za krótki. Trójkąt jest dobry.
+
+#### Trzecie zamówienie
 
 Pilot: górny rząd Naprzód 150, Funkcja × 3. Dolny rząd: Naprzód 50, Prawo 90.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n150,cfun.r003&fn=cfor.n050,crig.n090&s=l1047402&r=275-400-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Program na pilocie">
+  <Frame caption="Program z błędem">
     <img src="../../images/book-2/lessons/b2r-4-1-flag90-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co narysuje robot">
+  <Frame caption="Co narysował robot">
     <img src="../../images/book-2/lessons/b2r-4-1-flag90-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Błąd.** Drugie polecenie dolnego rzędu: obrót o 90 zamiast 120. Zamiast trójkąta robot narysował trzy boki kwadratu.
 
 #### Chorągiewka po naprawie
 
@@ -144,39 +153,39 @@ Pilot: górny rząd Naprzód 150, Funkcja × 3. Dolny rząd: Naprzód 50, Prawo 
   </Frame>
 </Columns>
 
-### Odpowiedź
+Jeśli grupa nie może znaleźć błędu, podpowiedzieć: „Linia poszła w złą stronę? Sprawdźcie obrót przed nią. Linia ma złą długość? Sprawdźcie jej liczbę”.
 
-Zakład: piąta para.
+### Podsumowanie, 7 minut
 
-Zamówienie 1. Pierwsza błędna para to piąta: leży tam Prawo, a potrzebne jest Lewo. Liczba 135 jest dobra, błąd jest w stronie. Sama para niczego nie rysuje, robot obraca się w miejscu. Widać to po nosie robota, a na papierze dopiero od szóstej pary: daszek jedynki poszedł w prawo. Po naprawie jedynka ma 100 × 100 mm. Robot stoi na końcu daszka i patrzy w dół i w lewo.
+Położyć obok siebie chorągiewki z drugiego i trzeciego zamówienia. Cel był ten sam, a błędy są różne. Poprosić dzieci, żeby nazwały wszystkie trzy:
 
-Zamówienie 2. Błędna para to pierwsza w górnym rzędzie: 15 zamiast 150, błąd w liczbie. Kij wyszedł 15 mm zamiast 150 i robot od razu zaczął trójkąt. Wyszła chorągiewka prawie bez kija, 43 × 65 mm zamiast 43 × 200. Trójkąt jest dobry, krótki jest tylko kij: patrzymy na liczbę w parze, która go rysuje.
+- w jedynce zła strona: w prawo zamiast w lewo;
+- w drugim zamówieniu zła liczba: 15 zamiast 150;
+- w trzecim zamówieniu zły kąt obrotu: 90 zamiast 120.
 
-Zamówienie 3. Błędna para to druga w dolnym rzędzie: 90 zamiast 120, błąd w kącie. Zamiast trójkąta wyszły trzy boki kwadratu, chorągiewka się nie zamknęła. Rysunek 50 × 200 mm, robot stoi 5 cm na prawo od kija i patrzy na niego. Obrót znowu niczego nie rysuje: błąd widać na następnej linii.
-
-Po naprawie chorągiewka ma 43 × 200 mm. Robot stoi na kiju 15 cm od startu i patrzy w górę.
+Dzieci zapisują w zeszycie: „Szukam pierwszego błędnego polecenia. Zmieniam jeden żeton”.
 
 ### Znajdź błąd
 
-Kirył naprawiał zamówienie 1. Zobaczył, że daszek pojechał nie tam przy szóstej parze, i zmienił w niej Naprzód 40 na Wstecz 40. Co wyszło? (Daszek leży po lewej od nóżki, ale sterczy w górę i wyszedł 28 mm za ramkę. Rysunek 100 × 128 mm. Robot nadal patrzy nie tam: obrót został błędny. Naprawiać trzeba pierwszą błędną parę, piątą.)
+Powiedzieć dzieciom: „Kacper naprawiał jedynkę. Zobaczył, że daszek poszedł w złą stronę, i zmienił ostatnie polecenie: zamiast Naprzód 40 położył Wstecz 40. Czy mu się udało?”
 
-Start jak przy jedynce.
+**Odpowiedź.** Nie. Daszek znalazł się po lewej, ale sterczy w górę, poza ramkę. Kacper zmienił polecenie, przy którym było widać błąd. A złe było polecenie przed nim, czyli obrót.
 
 Pilot: górny rząd Naprzód 100, Wstecz 50, Lewo 90, Naprzód 100, Prawo 135, Wstecz 40.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cbac.n040&s=l1047402&r=250-364-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Program na pilocie">
+  <Frame caption="Program z błędem">
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co narysuje robot">
+  <Frame caption="Co narysował robot">
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Dla tych, którzy skończą szybciej
+### Dla tych, którzy skończą wcześniej
 
-Zamówienie dla sąsiadów. Weźcie program swojej litery z rozdziału 1 albo trójkąta z 3.2 i zmieńcie jeden żeton: Lewo na Prawo, liczbę długości, kąt albo powtórzenie. Narysujcie poprawny rysunek. Program z błędem napiszcie na kartce i oddajcie sąsiadom razem z rysunkiem. Sąsiedzi układają go na swoim pilocie, naprawiają według karty i nazywają parę oraz rodzaj błędu.
+Dziecko przygotowuje zamówienie dla sąsiedniej grupy. Bierze program litery z rozdziału 1 i zmienia w nim jeden żeton. Potem rysuje to, co robot powinien narysować, a program z błędem zapisuje na kartce. Sąsiedzi układają go i szukają błędu.
 
-Następne ćwiczenie: [Sprawdzian 1](/pl/book-2/test-1).
+Następne zajęcia: [Sprawdzian 1](/pl/book-2/test-1).

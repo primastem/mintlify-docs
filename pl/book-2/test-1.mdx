@@ -7,26 +7,31 @@ mode: "default"
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-1.pdf)
 
-Po rozdziale 4. 25 minut, bez robota. Kratka arkusza 1 cm.
+Robot nie jest potrzebny. Na sprawdzian jest 25 minut. Jedna kratka na kartce to 1 cm.
 
 Imię \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupa \_\_\_\_\_\_ Klasa \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
 
 ### Zadanie 1. Przewidź rysunek
 
-Pilot: górny rząd Naprzód 100, Prawo, Naprzód 60, Prawo, Naprzód 40. Start: lewy dolny róg ramki, robot patrzy w górę. Narysuj na arkuszu, co wyjdzie, i zaznacz metę strzałką.
+Robot stoi w lewym dolnym rogu ramki i patrzy w górę. Co narysuje według tego programu? Narysuj to w ramce. Tam, gdzie robot się zatrzyma, narysuj strzałkę: w którą stronę będzie patrzeć.
+
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 60, Prawo, Naprzód 40.
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Narysuj tutaj">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Arkusz 12 × 12 kratek z ramką i startem" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Kartka 12 × 12 kratek z ramką i startem" />
   </Frame>
 </Columns>
 
 ### Zadanie 2. Napisz program do rysunku
 
-Robot narysował wąską literę T. Ramka na obrazku ma 100 × 100 mm, jedna kratka to 10 mm: licz kratki, nie mierz linijką. Start: zielona kropka na środku dołu ramki, robot patrzy w górę. Wpisz program do pustego pilota: w każdej parze polecenie jest na górze, liczba pod nim. Polecenie napisz słowem albo narysuj znaczek żetonu.
+Robot narysował wąską literę T. Zaczął w zielonej kropce i patrzył w górę. Napisz jego program na pustym pilocie.
+
+- Długość linii policz po kratkach. Jedna kratka to 10 mm.
+- Polecenie wpisz w górne gniazdo, a liczbę pod nim. Polecenie możesz napisać słowem albo narysować.
 
 <Columns cols={2}>
   <Frame caption="Co narysował robot">
@@ -37,15 +42,21 @@ Robot narysował wąską literę T. Ramka na obrazku ma 100 × 100 mm, jedna kra
   </Frame>
 </Columns>
 
-### Zadanie 3. Znajdź pierwszą błędną parę
+### Zadanie 3. Znajdź błąd w literze J
 
-Chcieliśmy literę J. Pilot: górny rząd Naprzód 100, Prawo, Naprzód 100, Lewo, Naprzód 50. Start: prawy górny róg litery, robot patrzy w dół. Robot narysował coś innego. Która para jest pierwsza błędna? Co położyć zamiast niej? Jaki to rodzaj błędu: liczba, kąt czy strona?
+Chcieliśmy narysować J, ale w programie jest błąd. Robot zaczął w prawym górnym rogu i patrzył w dół. Odpowiedz:
+
+1. Które polecenie jest błędne? Napisz jego numer po kolei.
+2. Co trzeba położyć zamiast niego?
+3. Co jest w nim źle: długość, kąt obrotu czy strona obrotu (lewo, prawo)?
+
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 100, Lewo, Naprzód 50.
 
 <Columns cols={3}>
   <Frame caption="Program na pilocie">
     <img src="../../images/book-2/tests/test1-jwrong-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co chcieliśmy">
+  <Frame caption="To chcieliśmy narysować">
     <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Co narysował robot">
@@ -57,21 +68,26 @@ Chcieliśmy literę J. Pilot: górny rząd Naprzód 100, Prawo, Naprzód 100, Le
 
 ### Zadanie 4. Zapisz krócej
 
-Robot rysuje figurę: Naprzód 40, Prawo 60, Naprzód 40, Prawo 60 i tak dalej, aż wróci na start. W górnym rzędzie pilota taki program się nie mieści. Zapisz go z Funkcją: wpisz żetony do pustego pilota. Polecenie napisz na górze słowem albo znaczkiem, liczbę pod nim, powtórzenie napisz pod Funkcją ze znakiem ×. Ile razy powtórzyć? Dlaczego? Ile milimetrów przejedzie robot?
+Robot jedzie tak: Naprzód 40, Prawo 60, Naprzód 40, Prawo 60 i tak dalej, aż wróci na start. Zapisz krótszy program z żetonem „Funkcja”, a powtórzenie napisz pod nim. Potem odpowiedz: ile razy trzeba powtórzyć i dlaczego? Ile milimetrów przejedzie robot?
 
 ![Pusty pilot: górny rząd 6 par, dolny rząd 5 par](../../images/book-1/attachment4-empty-board.svg)
 
 ![Linie na odpowiedź](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Zadanie 5. Znajdź błąd w jeżyku
+### Zadanie 5. Znajdź błąd w słoneczku
 
-Chcieliśmy jeżyka z 8 promieniami. Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 90. Wyszły tylko 4 promienie: robot obrysował każdy dwa razy. Która para jest błędna? Co położyć zamiast niej? Jaki to rodzaj błędu: liczba, kąt czy strona?
+Chcieliśmy słoneczko z 8 promieniami. Wyszły tylko 4 promienie: robot przejechał po każdym dwa razy. Odpowiedz:
+
+1. Które polecenie jest błędne?
+2. Co trzeba położyć zamiast niego?
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 90.
 
 <Columns cols={3}>
   <Frame caption="Program na pilocie">
     <img src="../../images/book-2/tests/b2r-test1-hedge90-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co chcieliśmy">
+  <Frame caption="To chcieliśmy narysować">
     <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
   </Frame>
   <Frame caption="Co narysował robot">

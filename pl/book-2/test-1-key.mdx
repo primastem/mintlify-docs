@@ -7,11 +7,13 @@ mode: "default"
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-1-key.pdf)
 
-Dla dorosłego. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+Ta strona jest dla dorosłego. Każdy link otwiera program w symulatorze: wygodnie jest tam omawiać zadanie z dziećmi.
 
 ### Zadanie 1
 
-Pilot: górny rząd Naprzód 100, Prawo, Naprzód 60, Prawo, Naprzód 40. Wyjdzie haczyk 60 × 100 mm: 10 kratek w górę, 6 w prawo, 4 w dół. Meta 6 kratek w prawo i 6 kratek wyżej od startu, robot patrzy w dół.
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 60, Prawo, Naprzód 40.
+
+Wychodzi haczyk: 10 kratek w górę, 6 w prawo, 4 w dół. Robot zatrzyma się 6 kratek na prawo od startu i 6 kratek nad nim i będzie patrzeć w dół.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
@@ -24,11 +26,13 @@ Pilot: górny rząd Naprzód 100, Prawo, Naprzód 60, Prawo, Naprzód 40. Wyjdzi
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenie 1.1.
+Jeśli się nie uda, powtórzyć zajęcia 1.1.
 
 ### Zadanie 2
 
-Pilot: górny rząd Naprzód 100, Lewo, Naprzód 30, Wstecz 60. Start na środku dołu ramki, robot patrzy w górę. T o wysokości 100 mm i szerokości 60 mm.
+Pilot: górny rząd Naprzód 100, Lewo, Naprzód 30, Wstecz 60.
+
+Litera T wysoka na 10 kratek i szeroka na 6.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
@@ -41,13 +45,19 @@ Pilot: górny rząd Naprzód 100, Lewo, Naprzód 30, Wstecz 60. Start na środku
   </Frame>
 </Columns>
 
-Też dobrze: Prawo zamiast Lewo, liczba 90 przy obrocie. W odpowiedzi Naprzód 50 i Wstecz 100? To T z ćwiczenia 1.3, jest szersze: poproście dziecko o policzenie kratek.
+„Prawo” zamiast „Lewo” też jest dobrze, tak samo liczba 90 pod żetonem obrotu. Jeśli dziecko pisze Naprzód 50 i Wstecz 100, to pamięta szeroką literę T z zajęć 1.3. Poprosić, żeby policzyło kratki.
 
-Nie udało się: powtórzcie ćwiczenie 1.3.
+Jeśli się nie uda, powtórzyć zajęcia 1.3.
 
 ### Zadanie 3
 
-Pierwsza błędna para to 4: leży Lewo, powinno być Prawo. Rodzaj błędu: strona. Odpowiedź „piąta para, Wstecz 50 zamiast Naprzód 50” rysuje to samo J: naprawę zaliczcie i zapytajcie, dokąd robot obrócił się w czwartej parze i dokąd powinien był. Poprawiony program: górny rząd Naprzód 100, Prawo, Naprzód 100, Prawo, Naprzód 50. Meta na lewym boku litery, robot patrzy w górę.
+Błędne jest czwarte polecenie: leży „Lewo”, a powinno być „Prawo”. Błędna jest strona obrotu.
+
+Dziecko może odpowiedzieć inaczej: w piątym poleceniu zmienić Naprzód 50 na Wstecz 50. Rysunek też wyjdzie dobry, więc zaliczyć odpowiedź. Potem zapytać, w którą stronę robot obraca się przy czwartym poleceniu i w którą powinien.
+
+Poprawiony program:
+
+Pilot: górny rząd Naprzód 100, Prawo, Naprzód 100, Prawo, Naprzód 50.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -60,11 +70,16 @@ Pierwsza błędna para to 4: leży Lewo, powinno być Prawo. Rodzaj błędu: str
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenie 4.1.
+Jeśli się nie uda, powtórzyć zajęcia 4.1.
 
 ### Zadanie 4
 
-Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 40, Prawo 60. Powtórzyć 6 razy: 60 to szósta część obrotu, 6 szóstych to pełny obrót i robot wrócił na start. W programie są 3 pary zamiast 12. Robot przejedzie 6 × 40 = 240 mm, to obwód. Wyjdzie sześciokąt 69 × 80 mm.
+Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 40, Prawo 60.
+
+1. Trzeba powtórzyć 6 razy. Obrót 60 to jedna szósta obrotu, a sześć takich obrotów daje pełny obrót.
+2. Robot przejedzie 6 × 40 = 240 mm.
+
+Wychodzi sześciokąt.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
@@ -77,13 +92,15 @@ Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 40, Prawo 60. Powtórzy�
   </Frame>
 </Columns>
 
-Też dobrze: Lewo 60 zamiast Prawo 60, sześciokąt wyjdzie na lewo od startu.
+Jeśli dziecko pisze Lewo 60, sześciokąt będzie odbity jak w lustrze, na lewo od startu. Zapytać, w którą stronę robot obraca się w zadaniu.
 
-Nie udało się: powtórzcie ćwiczenie 3.2.
+Jeśli się nie uda, powtórzyć zajęcia 3.2.
 
 ### Zadanie 5
 
-Błędna para to trzecia w dolnym rzędzie: leży Prawo 90, powinno być Prawo 45. Rodzaj błędu: kąt. Odpowiedź „liczba” zaliczcie, jeśli dziecko zmienia 90 na 45. 90 to ćwierć, w 8 obrotach robot zrobił dwa pełne obroty. 45 to ósma część, 8 ósmych części to jeden obrót i 8 różnych promieni.
+Błędne jest trzecie polecenie w dolnym rzędzie: leży Prawo 90, a powinno być Prawo 45. Obrót 90 to ćwierć obrotu, więc w 8 powtórzeniach robot robi dwa pełne obroty i przejeżdża po każdym promieniu dwa razy. Obrót 45 to jedna ósma obrotu: osiem takich obrotów daje jeden pełny obrót i 8 różnych promieni.
+
+Pilot: górny rząd Funkcja × 8. Dolny rząd: Naprzód 100, Wstecz 100, Prawo 45.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
 
@@ -96,16 +113,14 @@ Błędna para to trzecia w dolnym rzędzie: leży Prawo 90, powinno być Prawo 4
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenia 2.2 i 4.1.
+Jeśli się nie uda, powtórzyć zajęcia 2.2 i 4.1.
 
-### Jak oceniać
+### Jak ocenić
 
-Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-2/appendix):
+- **Samodzielnie**: dobre rozwiązanie jeszcze przed wspólnym omówieniem.
+- **Z podpowiedzią**: dziecko samo znajduje i poprawia błąd w czasie omówienia.
+- **Z pomocą**: poprawia błąd razem z dorosłym.
 
-- **samodzielnie**: dobrze rozwiązane na arkuszu przed omówieniem;
-- **z podpowiedzią**: dziecko samo znalazło i poprawiło błąd w czasie omówienia;
-- **z pomocą**: poprawione tylko razem z dorosłym.
+W czasie omówienia dzieci nie ścierają odpowiedzi. Przekreślają ją i piszą obok. Dzięki temu widać, co umieją rozwiązać samodzielnie.
 
-W czasie omówienia dzieci nie ścierają swojej odpowiedzi: przekreślają i piszą obok. Dzięki temu widać, co rozwiązano przed omówieniem.
-
-Inny program też zaliczamy, jeśli jest poprawny. Prosimy sprawdzić go w symulatorze.
+Jeśli program dziecka różni się od tego, ale rysuje to samo, jest poprawny. Sprawdzić go w symulatorze.

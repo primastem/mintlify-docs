@@ -7,11 +7,11 @@ mode: "default"
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/test-2-key.pdf)
 
-Dla dorosłego. Obrazki pochodzą z symulatora: program na pilocie i co narysuje robot. Link uruchamia ten sam program.
+Ta strona jest dla dorosłego. Linki „Uruchom w symulatorze” otwierają programy z zadań: ułatwiają omówienie pracy z dziećmi.
 
 ### Zadanie 1
 
-Naprzód pamięta 50, 70, 140, 140, 140, 150. Wiersz 4 sprawdza, że Lewo nie zmienia pamięci Naprzód. Dziecko pomyliło się w jednym wierszu, a dalej liczyło dobrze od swojej liczby? Prosimy zaliczyć następne wiersze.
+„Naprzód” pamięta kolejno 50, 70, 140, 140, 140, 150. Obrót w lewo nie zmienia pamięci „Naprzód”. Jeśli dziecko pomyli się w jednym wierszu, a dalej dobrze liczy od swojej liczby, zaliczyć pozostałe wiersze.
 
 Zapis: `F50 F+20 F*2 L F F+10`.
 
@@ -28,17 +28,22 @@ Pilot: górny rząd Naprzód 50, Naprzód +20, Naprzód *2, Lewo, Naprzód, Napr
   </Frame>
 </Columns>
 
-Nie udało się: powtórzcie ćwiczenia 4.1 i 4.2. Podwajanie `*2` wprowadza się w 4.2.
+Jeśli się nie udało, powtórzyć zajęcia 4.1 i 4.2.
 
 ### Zadanie 2
 
-Po kolejnych krokach „\*2” daje 20, 40, 80, 160, 320, a „+50” daje 60, 110, 160, 210, 260. Na 4. kroku „\*2” jest jeszcze z tyłu (160 wobec 210), na 5. z przodu (320 wobec 260). „\*2” wyprzedzi „+50” na 5. kroku.
+W 5. kroku.
 
-Nie udało się: powtórzcie ćwiczenie 4.2.
+| Krok | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| podwajanie | 20 | 40 | 80 | 160 | 320 |
+| dodajemy 50 | 60 | 110 | 160 | 210 | 260 |
+
+Jeśli się nie udało, powtórzyć zajęcia 4.2.
 
 ### Zadanie 3
 
-Długości o połowę, kąty te same. Ostatnie Naprzód bez liczby powtórzy 50.
+Długości są o połowę mniejsze, kąty zostają takie same. Ostatnie polecenie bez liczby weźmie te same 50.
 
 Zapis: `L45 F50 L90 F`.
 
@@ -55,11 +60,11 @@ Pilot: górny rząd Lewo 45, Naprzód 50, Lewo 90, Naprzód.
   </Frame>
 </Columns>
 
-Ptaszek miał 141 × 71 mm, teraz ma 71 × 35 mm. Też dobrze: `L45 F50 L90 F50`. Na pilocie drugiej 50 nie da się położyć: żeton 50 w zestawie jest jeden, dlatego drugi Naprzód idzie bez liczby. Częste błędy:
-- kąty też o połowę: obrót na dole 45 zamiast 90, kąt między kreskami 135° zamiast 90°;
-- `L45 F50 L F`: Lewo bez liczby powtórzy 45, a nie 90.
+Zapis `L45 F50 L90 F50` też jest dobry. Na pilocie nie da się go tak ułożyć, bo w zestawie jest tylko jeden żeton 50. Częste błędy:
+- zmniejszone są także kąty i wychodzi inna figura;
+- `L45 F50 L F`: „Lewo” bez liczby powtórzy 45, a nie 90.
 
-Nie udało się: powtórzcie ćwiczenie 5.1.
+Jeśli się nie udało, powtórzyć zajęcia 5.1.
 
 ### Zadanie 4
 
@@ -80,24 +85,22 @@ Pilot: górny rząd Funkcja × 6. Dolny rząd: Naprzód 50, Lewo 60.
   </Frame>
 </Columns>
 
-Robot rysuje sześciokąt po lewej od startu: 6 × 60 = 360. Prosimy zaliczyć także tłumaczenie na Pythona: `for i in range(6):`, w środku `forward(50)` i `left(60)`. Nie zaliczać polecenia bez liczby, na przykład `lt` bez 60: w tekście liczbę pisze się zawsze. Częsty błąd: `rt` zamiast `lt`, wtedy sześciokąt wyjdzie po prawej od startu.
+Robot rysuje sześciokąt. Obraca się w lewo, dlatego rysunek leży na lewo od startu. Polecenie bez liczby, na przykład `lt` bez 60, to błąd: w tekście liczbę pisze się zawsze. Częsty błąd to `rt` zamiast `lt`, wtedy sześciokąt wychodzi na prawo od startu.
 
-Nie udało się: powtórzcie ćwiczenie 7.3.
+Jeśli się nie udało, powtórzyć zajęcia 7.3.
 
 ### Zadanie 5
 
-Nie ma racji. Jedno uruchomienie nie pokazuje, co zdarza się częściej, potrzeba wielu uruchomień. W 20 uruchomieniach pierwszej grupy najczęściej wychodziły 2 pola: 10 razy. Odpowiedź „nie ma racji” bez powodu prosimy ocenić jako „z podpowiedzią”.
+Grupa nie ma racji. Jedno uruchomienie nie pokazuje, co zdarza się częściej, potrzeba wielu uruchomień. U pierwszej grupy w 20 uruchomieniach najczęściej wychodziły 2 pola: 10 razy. Jeśli dziecko pisze, że grupa nie ma racji, ale nie podaje powodu, zapytać dlaczego.
 
-Nie udało się: powtórzcie ćwiczenie 6.1.
+Jeśli się nie uda, powtórzyć zajęcia 6.1.
 
-### Jak oceniać
+### Jak ocenić
 
-Prosimy ocenić każde zadanie na trzech poziomach, jak w tabeli „Dziecko potrafi” w [Załącznik. Mapa kursu i materiały](/pl/book-3/appendix):
+- **Samodzielnie**: dobre rozwiązanie jeszcze przed wspólnym omówieniem.
+- **Z podpowiedzią**: dziecko samo znajduje i poprawia błąd w czasie omówienia.
+- **Z pomocą**: poprawia błąd razem z dorosłym.
 
-- **samodzielnie**: dobrze rozwiązane na arkuszu przed omówieniem;
-- **z podpowiedzią**: dziecko samo znalazło i poprawiło błąd w czasie omówienia;
-- **z pomocą**: poprawione tylko razem z dorosłym.
+W czasie omówienia dzieci nie ścierają odpowiedzi. Przekreślają ją i piszą obok. Dzięki temu widać, co umieją rozwiązać samodzielnie.
 
-W czasie omówienia dzieci nie ścierają swojej odpowiedzi: przekreślają i piszą obok. Dzięki temu widać, co rozwiązano przed omówieniem. Programy zadań 1, 3 i 4 prosimy uruchomić w symulatorze po linkach z odpowiedzi.
-
-Inny program w zadaniach 3 i 4 też prosimy zaliczyć, jeśli jest poprawny. Częste warianty podano w odpowiedziach.
+Jeśli program dziecka różni się od tego, ale rysuje to samo, jest poprawny. Sprawdzić go w symulatorze.

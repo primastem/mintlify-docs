@@ -1,58 +1,48 @@
 ---
-title: "Rozdział 4. Pamięć i arytmetyka"
-description: "Książka 3. Ćwiczenia 4.1–4.3."
+title: "Rozdział 4. Pilot liczy"
+description: "Książka 3. Zajęcia 4.1–4.3."
 icon: "book"
 mode: "default"
 ---
 
 Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
 
-Zadanie rozdziału: ślimak kwadratowy, dwie spirale i cztery kwadraty ze wspólnym rogiem.
+Pilot pamięta liczbę każdego polecenia. W tym rozdziale dzieci zmieniają tę liczbę żetonami z działaniami: +10, +50, *2. Robot rysuje spirale, w których każda linia jest dłuższa od poprzedniej.
 
-Zasadę pamięci dzieci już znają z ćwiczenia 0.1 tej książki albo Książki 2: polecenie bez liczby bierze swoją poprzednią liczbę. W tym rozdziale arytmetyka zmienia tę liczbę i rysunek rośnie.
+## Zajęcia 4.1. Ślimak
 
-## Ćwiczenie 4.1. Ślimak i tabela pamięci
+- **45 min**
+- **w grupach po 3–4 dzieci**
+- **ćwiczenia praktyczne**
 
-**Rysujemy.** Kwadratowego ślimaka 18 × 19 cm.
+Robot rysuje kwadratowego ślimaka. Program ma tylko jedną zasadę: każda linia jest o 10 mm dłuższa od poprzedniej.
 
 ### Cele
 
-**Dziecko potrafi.** Zapisuje w tabeli pamięci, co pamięta każde polecenie po każdej parze.
+- Dowiedzieć się, jak żeton +10 zmienia liczbę w pamięci pilota.
+- Wypełniać tabelę pamięci i na jej podstawie mówić, co narysuje robot.
 
-**Nowe.**
-- Arytmetyka zmienia liczbę w pamięci: Naprzód +10 dodaje 10 do tego, co pamięta Naprzód, i jedzie o nową liczbę.
-- Polecenie razem z liczbą, którą pamięta, nazywa się zmienną: zmienna Naprzód ma teraz na przykład wartość 150.
+### Co będzie potrzebne
 
-### Materiały
+Dla każdej grupy:
 
-Dwa arkusze A3 na grupę: drugi do własnego zadania. Ołówek, linijka. Tabela pamięci: arkusz śledzenia programu, kolumny „para”, „co robi”, „Naprzód pamięta”, „Prawo pamięta”, „co narysowano”. Karta „co pamięta robot”.
+- robot, pilot i pisak;
+- żetony: „Funkcja”, 2 „Naprzód”, „Prawo”;
+- żeton powtórzenia × 18 i żeton +10;
+- liczba 10, do własnego ślimaka 5 i 20, do zadania dodatkowego 120;
+- dwie kartki A3;
+- [Tabela pamięci](/pl/book-3/sheet-trace) i karta [Co pamięta pilot](/pl/book-3/card-memory);
+- ołówek, linijka, taśma malarska i karta ról.
 
-Żetony:
-- Funkcja, powtórzenie × 18;
-- Naprzód (dwa), Prawo;
-- liczba 10, arytmetyka +10;
-- do własnego zadania jeszcze liczby 5 i 20;
-- dla tych, którzy skończą szybciej, jeszcze liczba 120.
+Wcześniej narysować robotem ślimaka, ale jeszcze nie pokazywać go dzieciom.
 
-### Do wydruku
+### Etap 1: ślimak z kroków, 5 minut
 
-- [Arkusz śledzenia programu](/pl/book-3/sheet-trace).
-- [Karta „co pamięta robot”](/pl/book-3/card-memory).
+Dziecko idzie: 1 krok, obrót w prawo, 2 kroki, obrót w prawo, 3 kroki. Zapytać: „Ile kroków będzie potem?” 4, później 5.
 
-### Przebieg zajęć
+### Etap 2: tabela pamięci, 11 minut
 
-1. Początek, 5 min. Arkusze i zestawy. Pokazać gotowego ślimaka: „Dziś rysujemy to”.
-2. Ciało, 3 min, opcjonalnie. Przejść początek ślimaka po podłodze: 1 krok, obrót w prawo, 2 kroki, obrót w prawo, 3 kroki. Ile kroków ma piąty odcinek? (5.)
-3. Przewidywanie, 7 min. Wypełnić 5 wierszy tabeli pamięci. Pierwszy wiersz: Naprzód 10 z górnego rzędu. Dalej po wierszu na każdą parę funkcji, dwa wywołania. Kto zdążył, wypełnia jeszcze dwa wywołania. Zakład: jak długi będzie ostatni bok ślimaka po wszystkich 18 wywołaniach?
-4. Robot, 20 min.
-    - Ślimak. Uruchomić, zmierzyć pierwszy i ostatni bok, porównać z tabelą i zakładem. Pierwsze 10 i 20 mm jadą w tę samą stronę i łączą się w jedną linię 30 mm.
-    - Doświadczenie z pamięcią: pilota nie wyłączać, robota nie dotykać. Zdjąć wszystkie żetony i położyć jeden Naprzód bez liczby. Zakład: ile przejedzie robot? Uruchomić i zmierzyć. Wyłączyć pilot i znaleźć na karcie „co pamięta robot”, co teraz pamięta Naprzód.
-    - Własne zadanie na drugim arkuszu: zmienić liczbę w pierwszej parze (5 albo 20) i znów przewidzieć ostatni bok.
-5. Pokaz, 7 min. Do zeszytu: „Polecenie pamięta liczbę. To zmienna: nazwa Naprzód, liczba teraz 190. Arytmetyka zmienia liczbę, nazwa zostaje”. Arkusze na podłogę.
-
-### Program
-
-Start: krzyżyk na środku arkusza, robot patrzy w prawo.
+Ułożyć program na pilocie, nie pokazywać obrazka z rysunkiem.
 
 Zapis: `F10 FN ×18 [F+10 R]`.
 
@@ -69,36 +59,66 @@ Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód +10, Prawo
   </Frame>
 </Columns>
 
-### Odpowiedź
+Wyjaśnić: „Najpierw robot jedzie 10 mm, a pilot zapamiętuje 10. Żeton +10 pod «Naprzód» znaczy: dodaj 10 do tego, co pamiętasz, i jedź tyle, ile teraz wyszło”.
 
-Tabela: po Naprzód 10 Naprzód pamięta 10. Dalej każde wywołanie dodaje 10: 20, 30, 40, 50 po czwartym wywołaniu i tak do 190. Prawo cały czas pamięta 90: arytmetyka jest tylko przy Naprzód. Ostatni bok ma 190 mm, ślimak 180 × 190 mm. Pierwszy bok na arkuszu ma 30 mm: Naprzód 10 i pierwszy Naprzód +10 jadą w tę samą stronę, 10 i 20 się połączyły.
+Wypełnić razem pierwsze wiersze tabeli:
 
-Doświadczenie: linia ma 190 mm, a nie 150. Naprzód pamięta ostatnią liczbę ślimaka. Robot po ślimaku stoi w prawym dolnym rogu i patrzy w lewo, dlatego nowa linia idzie pod ślimakiem, 2 cm poniżej jego dolnego boku. Po wyłączeniu Naprzód znów pamięta 150, tak jest napisane na karcie. Dlatego przed nowym programem pilot się wyłącza.
+| Polecenie | „Naprzód” pamięta | Co narysował robot |
+|---|---|---|
+| Naprzód 10 | 10 | linia 10 mm |
+| Naprzód +10 | 20 | linia 20 mm |
+| Prawo | 20 | obrót |
+| Naprzód +10 | 30 | linia 30 mm |
+| Prawo | 30 | obrót |
 
-Własne zadanie: od 5 ostatni bok to 5 + 180 = 185 mm, ślimak 175 × 185 mm. Od 20 ostatni bok ma 200 mm, ślimak 190 × 200 mm. Oba mieszczą się na A3 z krzyżyka na środku.
+Zapytać: „Funkcja wykona się 18 razy. Jak długa będzie ostatnia linia?” 10 + 18 × 10 = 190 mm.
+
+### Etap 3: rysujemy i sprawdzamy pamięć, 12 minut
+
+Start jest na środku kartki A3, robot patrzy w prawo. Uruchomić program i zmierzyć ostatnią linię. Dwie pierwsze linie, 10 i 20 mm, biegną w tę samą stronę, więc na kartce tworzą jedną linię 30 mm.
+
+Teraz doświadczenie. Nie wyłączać pilota i nie dotykać robota. Zdjąć wszystkie żetony i położyć jeden żeton „Naprzód” bez liczby. Zapytać: „Jak daleko pojedzie robot?” Nacisnąć **▶ Start** i zmierzyć. Wyszło 190 mm: pilot pamięta ostatnią liczbę.
+
+Wyłączyć pilota. Sprawdzić na karcie „Co pamięta pilot”, jaką liczbę będzie miało „Naprzód” po włączeniu. 150.
+
+### Etap 4: własny ślimak, 10 minut
+
+Grupa zmienia pierwszą liczbę na 5 albo 20 i przed uruchomieniem oblicza ostatnią linię. Rysuje na drugiej kartce, start jest taki sam.
+
+**Odpowiedź.** Z liczbą 5 ostatnia linia ma 185 mm, z liczbą 20 ma 200 mm.
+
+### Podsumowanie, 7 minut
+
+Powiedzieć dzieciom: „W programowaniu coś, co przechowuje liczbę i może ją zmieniać, nazywa się **zmienną**. Nasz pilot ma zmienną «Naprzód», teraz jest w niej 190”.
+
+Dzieci zapisują w zeszycie: „Naprzód +10: pilot dodaje 10 do liczby, którą pamięta, i jedzie tyle, ile wyszło”.
 
 ### Znajdź błąd
 
-Ślimak nie rośnie. Która para zawiniła? (Pierwsza w dolnym rzędzie: Naprzód bez liczby, a potrzeba Naprzód +10. Naprzód bez liczby bierze 10 z górnego rzędu, robot raz po raz obrysowuje kwadracik 10 mm. Rysunek 20 × 10 mm.)
+Powiedzieć dzieciom: „Ślimak nie rośnie: robot kręci się w jednym miejscu. Które polecenie jest winne?”
 
 Zapis: `F10 FN ×18 [F R]`.
+
+**Odpowiedź.** „Naprzód” w dolnym rzędzie. Bez liczby robot za każdym razem jedzie te same 10 mm. Potrzebny jest żeton +10.
 
 Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód, Prawo.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Program na pilocie">
+  <Frame caption="Program z błędem">
     <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co narysuje robot">
+  <Frame caption="Co narysował robot">
     <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Dla tych, którzy skończą szybciej
+### Dla tych, którzy skończą wcześniej
 
-Trójkątny ślimak na odwrocie pierwszego arkusza, start ten sam. Jaką liczbę położyć przy Prawo w dolnym rzędzie? (120: obrót robota i kąt trójkąta 60 razem dają 180, jak w 2.2. Ślimak 185 × 165 mm, ostatni bok 190 mm, pierwsza linia na arkuszu też ma 30 mm.)
+Narysować trójkątnego ślimaka na odwrocie pierwszej kartki, start jest taki sam. Zapytać: „Jaką liczbę położyć pod «Prawo»?”
+
+**Odpowiedź.** 120, jak w trójkącie.
 
 Zapis: `F10 FN ×18 [F+10 R120]`.
 
@@ -115,47 +135,55 @@ Pilot: górny rząd Naprzód 10, Funkcja × 18. Dolny rząd: Naprzód +10, Prawo
   </Frame>
 </Columns>
 
-## Ćwiczenie 4.2. Dodawać czy podwajać
+## Zajęcia 4.2. Dodawać czy podwajać
 
-**Rysujemy.** Dwie spirale, „+50” i „*2”, oraz tabelę wzrostu.
+- **45 min**
+- **w grupach po 3–4 dzieci**
+- **ćwiczenia praktyczne**
+
+Dwie spirale zaczynają się tak samo. W jednej każda linia jest o 50 mm dłuższa od poprzedniej, w drugiej każda jest dwa razy dłuższa. Dzieci sprawdzają, która wyprzedzi drugą.
 
 ### Cele
 
-**Dziecko potrafi.** Porównuje wzrost według dwóch zasad.
+- Porównać dwie zasady: dodawanie i podwajanie.
+- Wypełnić tabelę i znaleźć krok, na którym podwajanie wychodzi na prowadzenie.
 
-**Nowe.**
-- Dodawanie rośnie równo, podwajanie najpierw wolno, a potem wyprzedza.
-- Pilot liczy do 5000. Jeśli wynik jest większy, pole miga na czerwono, a liczba się nie zmienia.
+### Co będzie potrzebne
 
-### Materiały
+Dla każdej grupy:
 
-Dwa arkusze A3 na grupę, arkusz „Tabela dwóch zasad” na 10 kroków, dwie linijki 30 cm: ostatnie linie są dłuższe niż 30 cm.
+- robot, pilot i pisak;
+- żetony: „Funkcja”, 2 „Naprzód”, „Prawo”;
+- żeton powtórzenia × 6, liczba 5, żetony +50 i *2, do zadania „Znajdź błąd” jeszcze +2;
+- dwie kartki A3;
+- [Tabela dwóch zasad](/pl/book-3/table-two-rules);
+- dwie linijki 30 cm;
+- ołówek, taśma malarska i karta ról.
 
-Żetony:
-- Funkcja, powtórzenie × 6;
-- Naprzód (dwa), Prawo;
-- liczba 5; arytmetyka +50, *2;
-- do „Znajdź błąd” jeszcze +2.
+Jeśli dzieci jest mniej niż dziesięcioro, do zabawy w pierwszym etapie użyć klocków albo monet.
 
-### Do wydruku
+### Etap 1: dwa rzędy, 6 minut
 
-- [Tabela dwóch zasad](/pl/book-3/table-two-rules).
+Ustawić dzieci w dwóch rzędach po pięć osób. W pierwszym rzędzie każde następne dziecko robi o 3 kroki więcej: 1, 4, 7, 10, 13. W drugim dwa razy więcej niż poprzednie: 1, 2, 4, 8, 16.
 
-### Przebieg zajęć
+Porównać trzecie dziecko w obu rzędach: dalej zaszedł pierwszy rząd, 7 wobec 4. Porównać piąte dziecko: teraz z przodu jest drugi, 16 wobec 13.
 
-1. Początek, 5 min. Arkusze i zestawy. Pokazać obie spirale: „Dziś rysujemy to”.
-2. Ciało, 3 min, opcjonalnie. Dwa rzędy po pięcioro dzieci.
-    - W pierwszym rzędzie pierwsze dziecko robi 1 krok, każde następne o 3 kroki więcej: 1, 4, 7, 10, 13. W drugim rzędzie każde następne dwa razy więcej: 1, 2, 4, 8, 16.
-    - Porównajcie trzecie dzieci w rzędach: kto zaszedł dalej? A piąte? (Z trzecich pierwszy rząd, 7 wobec 4. Z piątych drugi rząd, 16 wobec 13.)
-3. Przewidywanie, 7 min. Zakład przed tabelą: na którym kroku „*2” wyprzedzi „+50”? Potem wypełnić tabelę na 10 kroków, oba wiersze zaczynają się od 5. Zakreślić krok, na którym „*2” po raz pierwszy jest większe niż „+50”.
-4. Robot, 20 min. Każdy program na własnym arkuszu A3, start zaznacza się przed uruchomieniem. Robot robi 6 kroków. Zmierzyć ostatnią linię na obu arkuszach: która jest dłuższa i o ile? Własne zadanie: pilot liczy tylko do 5000. Na którym kroku „*2” mignie na czerwono i jaką liczbę zapamięta?
-5. Pokaz, 7 min. Do zeszytu: „Dodawanie rośnie równo, podwajanie potem wyprzedza każde dodawanie”. Arkusze na podłogę.
+### Etap 2: tabela, 12 minut
 
-### Programy
+Powiedzieć: „Robot zaczyna od 5 mm. Według pierwszej zasady za każdym razem dodaje 50, według drugiej podwaja. Na którym kroku druga zasada wyprzedzi pierwszą?” Każde dziecko podaje swój krok, potem grupa wypełnia tabelę.
 
-Start na obu arkuszach jest ten sam: arkusz krótszym bokiem do siebie, krzyżyk 12 cm od lewej i 12 cm od górnej krawędzi, robot patrzy w prawo.
+| Krok | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
 
-#### Podwajanie
+Wyprzedzi na 6. kroku: 320 to więcej niż 305.
+
+### Etap 3: dwie spirale, 20 minut
+
+Każdą spiralę rysować na osobnej kartce A3. Kartkę położyć krótkim bokiem do siebie. Start: 12 cm od lewego brzegu i 12 cm od górnego, robot patrzy w prawo.
+
+#### Podwajamy
 
 Zapis: `F5 FN ×6 [F*2 R]`.
 
@@ -172,7 +200,7 @@ Pilot: górny rząd Naprzód 5, Funkcja × 6. Dolny rząd: Naprzód *2, Prawo.
   </Frame>
 </Columns>
 
-#### Dodawanie
+#### Dodajemy
 
 Zapis: `F5 FN ×6 [F+50 R]`.
 
@@ -189,78 +217,76 @@ Pilot: górny rząd Naprzód 5, Funkcja × 6. Dolny rząd: Naprzód +50, Prawo.
   </Frame>
 </Columns>
 
-### Odpowiedź
+Zmierzyć ostatnią linię na obu kartkach: 32 cm i 30 cm 5 mm.
 
-| Krok | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
-| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+### Podsumowanie, 7 minut
 
-„*2” po raz pierwszy jest większe niż „+50” na 6. kroku: 320 wobec 305, o 15 mm. Na robocie jest 6 kroków: podwajanie 160 × 320 mm, dodawanie 255 × 305 mm. Oba rysunki mieszczą się na A3 z krzyżyka 12 cm od krawędzi. Na 10. kroku wychodzi 5120, to więcej niż 5000: pilot mignie na czerwono i zostawi 2560.
+Zapytać: „Pilot liczy tylko do 5000. Którego kroku przy podwajaniu już nie zrobi?” Dziesiątego: wyszłoby 5120. Gniazdo mignie na czerwono, a w pamięci zostanie 2560.
+
+Dzieci zapisują w zeszycie: „Jeśli dodajemy, liczba rośnie równo. Jeśli podwajamy, najpierw rośnie powoli, a potem bardzo szybko”.
 
 ### Znajdź błąd
 
-Chcieliśmy podwajanie, a wyszedł malutki ślimak. Który żeton zawinił? (+2, potrzeba *2: +2 dodaje 2, a *2 podwaja. Rysunek 16 × 17 mm.)
+Powiedzieć dzieciom: „Chcieliśmy podwajać, a spirala wyszła malutka. Który żeton jest winny?”
 
 Zapis: `F5 FN ×6 [F+2 R]`.
+
+**Odpowiedź.** Leży +2, a potrzeba *2. Żeton +2 dodaje dwa, a *2 mnoży przez dwa.
 
 Pilot: górny rząd Naprzód 5, Funkcja × 6. Dolny rząd: Naprzód +2, Prawo.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Program na pilocie">
+  <Frame caption="Program z błędem">
     <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co narysuje robot">
+  <Frame caption="Co narysował robot">
     <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Dla tych, którzy skończą szybciej
+### Dla tych, którzy skończą wcześniej
 
-Na którym kroku „*2” będzie większe niż 1000? A „+50”? Wiersz „+50” od 11. do 20. kroku jest na dole arkusza. („*2” na 8. kroku, 1280. „+50” na 20.: 5 + 20 × 50 = 1005.)
+Zapytać: „Na którym kroku każda zasada przekroczy 1000?” Dopisać dalsze liczby w wierszu „+50” na dole kartki.
 
-## Ćwiczenie 4.3. Zagnieżdżone kwadraty
+**Odpowiedź.** Podwajanie na 8. kroku: 1280. Dodawanie na 20. kroku: 5 + 20 × 50 = 1005.
 
-**Rysujemy.** Cztery kwadraty ze wspólnym rogiem, 17, 19, 21 i 23 cm.
+## Zajęcia 4.3. Kwadraty z jednego rogu
+
+- **45 min**
+- **w grupach po 3–4 dzieci**
+- **ćwiczenia praktyczne**
+
+Dzieci uruchamiają jeden program cztery razy z rzędu i za każdym razem kwadrat wychodzi o 2 cm większy.
 
 ### Cele
 
-**Dziecko potrafi.** Przewiduje bok każdego następnego kwadratu, gdy ▶ naciska się z rzędu, a pilot pamięta liczbę.
+- Zobaczyć, że pilot pamięta liczbę także między uruchomieniami.
+- Znajdować rozmiar kwadratu po numerze uruchomienia.
 
-**Nowe.**
-- Naciśnięcia ▶ z rzędu działają jak licznik. Naprzód +20 w górnym rzędzie dodaje 20 przy każdym naciśnięciu i każdy kwadrat jest o 2 cm większy od poprzedniego.
+### Co będzie potrzebne
 
-### Materiały
+Dla każdej grupy:
 
-Arkusz A3 na grupę, linijka, karta „co pamięta robot”.
+- robot, pilot i pisak;
+- żetony: „Funkcja”, 2 „Naprzód”, 2 „Prawo”;
+- żeton powtórzenia × 3 i żeton +20, do zadania dodatkowego −20;
+- kartka A3, do zadania dodatkowego jeszcze jedna;
+- karta „Co pamięta pilot”;
+- ołówek, linijka, taśma malarska i karta ról.
 
-Żetony:
-- Funkcja, powtórzenie × 3;
-- Naprzód (dwa), Prawo (dwa);
-- arytmetyka +20;
-- dla tych, którzy skończą szybciej, jeszcze −20.
+Wcześniej narysować robotem cztery kwadraty.
 
-### Do wydruku
+### Etap 1: liczymy klaśnięcia, 5 minut
 
-- [Karta „co pamięta robot”](/pl/book-3/card-memory).
+Dziecko zaczyna od liczby 150. Przy każdym klaśnięciu dorosłego dodaje 20 i mówi nową liczbę: 170, 190, 210, 230.
 
-### Przebieg zajęć
+### Etap 2: analizujemy program, 11 minut
 
-1. Początek, 5 min. Arkusze i zestawy. Pokazać cztery kwadraty ze wspólnym rogiem: „Dziś rysujemy to”.
-2. Ciało, 3 min, opcjonalnie. „Licznik”: dziecko zaczyna od 150. Na każde klaśnięcie dodaje 20 i mówi liczbę.
-3. Przewidywanie, 7 min. Według karty „co pamięta robot”: po włączeniu Naprzód pamięta 150. Jaki bok ma pierwszy kwadrat? A drugi i czwarty? Gdzie stoi robot po pierwszym kwadracie i dokąd patrzy? Zakład.
-4. Robot, 20 min. Wyłączyć i włączyć pilot: dziś robi się to raz, na początku. Nacisnąć ▶, poczekać na melodię, nacisnąć znowu. Razem cztery razy. Między naciśnięciami pilota nie wyłączać, robota nie dotykać. Zmierzyć boki. Własne zadanie: bok dziesiątego kwadratu na papierze.
-5. Pokaz, 7 min. Do zeszytu: „Pilot pamięta liczbę między naciśnięciami ▶: każde naciśnięcie zaczyna od poprzedniej liczby. Bok n-tego kwadratu = 150 + 20 × n”. Arkusze na podłogę.
-
-### Program
-
-Start: krzyżyk przy lewym dolnym rogu arkusza, 4 cm od krawędzi, robot patrzy w górę. Nacisnąć ▶ cztery razy.
+Ułożyć program na pilocie.
 
 Zapis: `F+20 R FN ×3 [F R]`.
-
-Obrazki pokazują pierwsze naciśnięcie. Następne naciśnięcia wykonać przyciskiem ▶ w symulatorze.
 
 Pilot: górny rząd Naprzód +20, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
 
@@ -275,21 +301,41 @@ Pilot: górny rząd Naprzód +20, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Pr
   </Frame>
 </Columns>
 
-### Odpowiedź
+Przejść przez program razem z dziećmi:
 
-170, 190, 210, 230 mm, rysunek 230 × 230 mm. Po każdym kwadracie robot stoi na starcie i patrzy w górę, więc następny kwadrat zaczyna się od tego samego rogu. Dziesiąty kwadrat: 150 + 20 × 10 = 350 mm.
+1. Po włączeniu „Naprzód” pamięta 150. Pierwsze polecenie dodaje 20, robot jedzie 170 mm.
+2. W dolnym rzędzie „Naprzód” nie ma liczby: robot jedzie te same 170. Funkcja wykonuje się trzy razy i kwadrat jest gotowy.
+3. Robot stoi na starcie i patrzy w górę, pilot pamięta 170.
+
+Zapytać: „Co się stanie, jeśli naciśniemy Start jeszcze raz?” Program doda 20 do 170 i z tego samego rogu wyjdzie kwadrat 190 mm.
+
+### Etap 3: cztery uruchomienia, 22 minuty
+
+Kartkę A3 położyć krótkim bokiem do siebie. Start: 4 cm od lewego brzegu i 4 cm od dolnego, robot patrzy w górę. Wyłączyć pilota i włączyć go znowu. Potem już go nie wyłączać.
+
+Nacisnąć **▶ Start** cztery razy. Za każdym razem poczekać, aż robot skończy. Nie dotykać robota. Przed każdym naciśnięciem pytać: „Jak długi będzie bok?”
+
+Zmierzyć boki: 17, 19, 21 i 23 cm. Obrazek pokazuje pierwsze uruchomienie. W symulatorze pozostałe trzy razy nacisnąć **▶** samodzielnie.
+
+Potem zapytać: „Jak długi bok miałby dziesiąty kwadrat?” 150 + 20 × 10 = 350 mm.
+
+### Podsumowanie, 7 minut
+
+Dzieci zapisują w zeszycie: „Pilot pamięta liczbę także między uruchomieniami. Każde uruchomienie zaczyna od ostatniej liczby”.
 
 ### Znajdź błąd
 
-Wszystkie cztery kwadraty leżą jeden na drugim, boki po 170. Żetony leżą dobrze. Co Operator zrobił źle? (Wyłączał i włączał pilot przed każdym naciśnięciem ▶: po włączeniu Naprzód znów pamięta 150.)
+Powiedzieć dzieciom: „Wszystkie cztery kwadraty wyszły jeden na drugim, z bokami po 17 cm. Żetony leżały dobrze. Co grupa zrobiła źle?”
 
-### Dla tych, którzy skończą szybciej
+**Odpowiedź.** Grupa wyłączała pilota przed każdym uruchomieniem. Pilot za każdym razem zapominał liczbę i zaczynał od 150.
 
-Nowy program, nowy arkusz: najpierw wyłączyć i włączyć pilot. W górnym rzędzie pilota Naprzód −20 zamiast Naprzód +20, ▶ cztery razy. Jakie będą kwadraty? (130, 110, 90, 70: każdy następny kwadrat jest mniejszy. Nie wyłączono pilota? Wtedy Naprzód pamięta 230, a kwadraty wyjdą 210, 190, 170, 150.)
+### Dla tych, którzy skończą wcześniej
+
+Wyłączyć pilota, włączyć go znowu i wziąć nową kartkę. Zamienić +20 na −20. Zapytać: „Jakie kwadraty wyjdą w czterech uruchomieniach?”
+
+**Odpowiedź.** 130, 110, 90 i 70 mm: każdy następny jest mniejszy.
 
 Zapis: `F−20 R FN ×3 [F R]`.
-
-Obrazki pokazują pierwsze naciśnięcie.
 
 Pilot: górny rząd Naprzód −20, Prawo, Funkcja × 3. Dolny rząd: Naprzód, Prawo.
 

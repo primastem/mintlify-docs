@@ -7,62 +7,83 @@ mode: "default"
 
 Do wydruku: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-2/files/test-2.pdf)
 
-Na końcu kursu. 20 minut, bez robota. Kratka arkusza 1 cm.
+Robot nie jest potrzebny. Na sprawdzian jest 20 minut. Jedna kratka na kartce to 1 cm.
 
 Imię \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupa \_\_\_\_\_\_ Klasa \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
 
 ### Zadanie 1. Przewidź rysunek
 
-Pilot: górny rząd Naprzód 60, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód, Prawo. Start: zielona kropka, robot patrzy w górę. Pod każdym żetonem bez liczby, w pustym gnieździe, napisz, jaką liczbę on weźmie. Narysuj na arkuszu, co wyjdzie, i zaznacz metę strzałką.
+Robot stoi w zielonej kropce i patrzy w górę. Przedtem pilot został wyłączony i włączony na nowo.
+
+1. Na obrazku pilota znajdź w dolnym rzędzie polecenia bez liczby. Pod każdym napisz, jaką liczbę weźmie.
+2. Narysuj na kartce, co wyjdzie. Tam, gdzie robot się zatrzyma, narysuj strzałkę: w którą stronę będzie patrzeć.
+
+Pilot: górny rząd Naprzód 60, Prawo 120, Funkcja × 2. Dolny rząd: Naprzód, Prawo.
 
 <Columns cols={2}>
   <Frame caption="Program na pilocie">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
   <Frame caption="Narysuj tutaj">
-    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Arkusz 10 × 10 kratek ze startem na dole" />
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Kartka 10 × 10 kratek ze startem na dole" />
   </Frame>
 </Columns>
 
-### Zadanie 2. Umowa funkcji
+### Zadanie 2. Gdzie jest robot po funkcji
 
-Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 40, Lewo. Na starcie robot patrzy w prawo. Wypełnij umowę funkcji.
+Ten program rysuje grzebień. Na starcie robot patrzy w prawo. Uzupełnij tabelę.
+
+Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 100, Wstecz 100, Prawo, Naprzód 40, Lewo.
 
 ![Program na pilocie](../../images/book-2/tests/test2-comb-board.svg)
 
-| | O ile mm i dokąd przesunął się od startu | Dokąd patrzy |
+| Funkcja wykonana | O ile mm i w którą stronę robot przesunął się od startu | W którą stronę patrzy |
 |---|---|---|
-| Po pierwszym wywołaniu | | |
-| Po trzecim wywołaniu | | |
+| 1 raz | | |
+| 3 razy | | |
 
-Program ten sam, ale na starcie robot patrzy w dół. Dokąd będą patrzyły ząbki grzebienia? W którą stronę od startu pójdzie pionowa kreska i na ile milimetrów?
+Teraz wyobraź sobie, że na starcie robot patrzy w dół. Program jest ten sam. Odpowiedz:
+
+1. W którą stronę będą skierowane zęby?
+2. W którą stronę od startu pójdzie długa kreska grzebienia, z której wychodzą zęby?
 
 ![Linie na odpowiedź](../../images/book-2/tests/lines-2.svg)
 
 ### Zadanie 3. Lustro
 
-Pilot: górny rząd Naprzód 100, Wstecz 60, Prawo, Naprzód 100, Prawo, Naprzód 40. Robot narysował krzesło. Start: lewy dolny róg ramki, robot patrzy w górę. Napisz program lustrzanego krzesła, odbitego z lewej na prawą, jak w lustrze z boku: wpisz żetony do pustego pilota, w każdej parze polecenie na górze, liczba pod nim. Polecenie napisz słowem albo narysuj znaczek żetonu. W pustej ramce postaw start lustrzanego krzesła i strzałkę.
+Robot narysował krzesło. Zaczął w lewym dolnym rogu ramki i patrzył w górę. Potrzebne jest takie samo krzesło, ale odwrócone w drugą stronę, jak w lustrze: z oparciem po prawej.
+
+1. W pustej ramce zaznacz kropkę startu i strzałkę dla nowego krzesła.
+2. Napisz nowy program na pustym pilocie.
+
+Pilot: górny rząd Naprzód 100, Wstecz 60, Prawo, Naprzód 100, Prawo, Naprzód 40.
 
 <Columns cols={2}>
   <Frame caption="Co narysował robot">
     <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Krzesło w ramce ze startem" />
   </Frame>
-  <Frame caption="Narysuj start lustrzanego krzesła">
+  <Frame caption="Narysuj start dla lustrzanego krzesła">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Pusta ramka 10 × 10 kratek" />
   </Frame>
 </Columns>
 
 ![Pusty pilot: górny rząd 6 par, dolny rząd 5 par](../../images/book-1/attachment4-empty-board.svg)
 
-### Zadanie 4. Znajdź pierwszą błędną parę
+### Zadanie 4. Znajdź błąd w literze H
 
-Chcieliśmy literę H w ramce 100 × 100 mm. Pilot: górny rząd Funkcja, Prawo, Naprzód 50, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60. Start: lewy bok ramki, 60 mm od dołu, robot patrzy w górę. Robot narysował coś innego. Która para jest pierwsza błędna? Co położyć zamiast niej? Jaki to rodzaj błędu: liczba, kąt czy strona?
+Chcieliśmy szeroką literę H, 10 kratek na 10. Wyszła wąska. Odpowiedz:
+
+1. Które polecenie w górnym rzędzie jest błędne? Napisz jego numer po kolei.
+2. Co trzeba położyć zamiast niego?
+3. Co jest w nim źle: długość, kąt obrotu czy strona obrotu (lewo, prawo)?
+
+Pilot: górny rząd Funkcja, Prawo, Naprzód 50, Lewo, Funkcja. Dolny rząd: Naprzód 40, Wstecz 100, Naprzód 60.
 
 <Columns cols={3}>
   <Frame caption="Program na pilocie">
     <img src="../../images/book-2/tests/b2r-test2-hnarrow-board.svg" alt="" />
   </Frame>
-  <Frame caption="Co chcieliśmy">
+  <Frame caption="To chcieliśmy narysować">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
   <Frame caption="Co narysował robot">
