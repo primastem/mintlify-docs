@@ -7,39 +7,50 @@ mode: "default"
 
 Zum Ausdrucken: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/test-1.pdf)
 
-Nach Kapitel 4. 25 Minuten, ohne Roboter. Kästchen auf dem Blatt: 1 cm.
+Den Roboter brauchst du nicht. Du hast 25 Minuten Zeit. Ein Kästchen auf dem Blatt ist 1 cm groß.
 
 Name \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppe \_\_\_\_\_\_ Klasse \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
-### Aufgabe 1. Sag die Zeichnung voraus
+### Aufgabe 1. Sag die Zeichnung vorher
 
-Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 60, Rechts, Vorwärts 40. Start: untere linke Ecke des Rahmens, der Roboter schaut nach oben. Zeichne auf dem Blatt, was herauskommt, und markiere das Ziel mit einem Pfeil.
+Der Roboter steht in der unteren linken Ecke des Rahmens und schaut nach oben. Was zeichnet er mit diesem Programm? Zeichne es in den Rahmen. Wo der Roboter anhält, zeichne einen Pfeil: Er zeigt, wohin der Roboter dann schaut.
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 60, Rechts, Vorwärts 40.
 
 <Columns cols={2}>
   <Frame caption="Programm auf dem Steuerboard">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Zeichne hier">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Blatt mit 12 × 12 Kästchen, Rahmen und Start" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Blatt mit 12 × 12 Kästchen, einem Rahmen und dem Start" />
   </Frame>
 </Columns>
 
 ### Aufgabe 2. Schreib das Programm zur Zeichnung
 
-Der Roboter hat ein schmales T gezeichnet. Der Rahmen im Bild ist 100 × 100 mm, ein Kästchen ist 10 mm: Zähle die Kästchen, miss nicht mit dem Lineal. Start: grüner Punkt in der Mitte des unteren Rahmenrands, der Roboter schaut nach oben. Schreib das Programm in das leere Steuerboard: In jedem Paar steht der Befehl oben, die Zahl darunter. Den Befehl schreibst du als Wort oder zeichnest das Zeichen des Tokens.
+Der Roboter hat ein schmales T gezeichnet. Er hat am grünen Punkt angefangen und nach oben geschaut. Schreib sein Programm auf das leere Steuerboard.
+
+- Zähle die Kästchen, um die Länge der Linien zu finden. Ein Kästchen ist 10 mm lang.
+- Schreib den Befehl in die obere Zelle und die Zahl darunter. Du kannst den Befehl als Wort schreiben oder zeichnen.
 
 <Columns cols={2}>
   <Frame caption="Das hat der Roboter gezeichnet">
-    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Schmales T im Rahmen" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Ein schmales T in einem Rahmen" />
   </Frame>
   <Frame caption="Schreib das Programm">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Leeres Steuerboard: obere Reihe 6 Paare, untere Reihe 5 Paare" />
   </Frame>
 </Columns>
 
-### Aufgabe 3. Finde das erste falsche Paar
+### Aufgabe 3. Finde den Fehler im Buchstaben J
 
-Wir wollten den Buchstaben J. Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Links, Vorwärts 50. Start: obere rechte Ecke des Buchstabens, der Roboter schaut nach unten. Der Roboter hat etwas anderes gezeichnet. Welches Paar ist das erste falsche? Was gehört stattdessen hin? Welche Fehlerart ist das: Zahl, Winkel oder Richtung?
+Wir wollten ein J zeichnen, aber im Programm ist ein Fehler. Der Roboter hat in der oberen rechten Ecke angefangen und nach unten geschaut. Antworte:
+
+1. Welcher Befehl ist falsch? Schreib auf, der wievielte Befehl es ist.
+2. Was muss an seine Stelle?
+3. Was ist an ihm falsch: die Länge, der Winkel der Drehung oder die Richtung (links, rechts)?
+
+Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 100, Links, Vorwärts 50.
 
 <Columns cols={3}>
   <Frame caption="Programm auf dem Steuerboard">
@@ -57,15 +68,20 @@ Wir wollten den Buchstaben J. Steuerboard: obere Reihe Vorwärts 100, Rechts, Vo
 
 ### Aufgabe 4. Schreib es kürzer
 
-Der Roboter zeichnet eine Figur: Vorwärts 40, Rechts 60, Vorwärts 40, Rechts 60 und so weiter, bis er zum Start zurückkehrt. So ein Programm passt nicht in die obere Reihe des Steuerboards. Schreib es mit der Funktion: Trag die Tokens in das leere Steuerboard ein. Den Befehl schreibst du oben als Wort oder Zeichen, die Zahl darunter, die Wiederholung unter Funktion mit dem Zeichen ×. Wie oft muss man wiederholen? Warum? Wie viele Millimeter fährt der Roboter?
+Der Roboter fährt so: Vorwärts 40, Rechts 60, Vorwärts 40, Rechts 60 und so weiter, bis er wieder am Start ist. Schreib das Programm kürzer mit dem Token „Funktion“. Schreib darunter, wie oft wiederholt wird. Dann antworte: Wie oft muss wiederholt werden und warum? Wie viele Millimeter fährt der Roboter?
 
 ![Leeres Steuerboard: obere Reihe 6 Paare, untere Reihe 5 Paare](../../images/book-1/attachment4-empty-board.svg)
 
 ![Zeilen für die Antwort](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Aufgabe 5. Finde den Fehler beim Igel
+### Aufgabe 5. Finde den Fehler in der Sonne
 
-Wir wollten einen Igel mit 8 Strahlen. Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 90. Es sind nur 4 Strahlen geworden: Der Roboter hat jeden zweimal nachgefahren. Welches Paar ist falsch? Was gehört stattdessen hin? Welche Fehlerart ist das: Zahl, Winkel oder Richtung?
+Wir wollten eine Sonne mit 8 Strahlen. Es sind nur 4 Strahlen geworden: Der Roboter ist jeden zweimal entlanggefahren. Antworte:
+
+1. Welcher Befehl ist falsch?
+2. Was muss an seine Stelle?
+
+Steuerboard: obere Reihe Funktion × 8. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts 90.
 
 <Columns cols={3}>
   <Frame caption="Programm auf dem Steuerboard">

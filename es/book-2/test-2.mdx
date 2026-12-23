@@ -7,13 +7,18 @@ mode: "default"
 
 Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/test-2.pdf)
 
-Al final del curso. 20 minutos, sin robot. La casilla de la hoja es de 1 cm.
+No necesitas el robot. La prueba dura 20 minutos. Una casilla de la hoja mide 1 cm.
 
 Nombre \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupo \_\_\_\_\_\_ Curso \_\_\_\_\_\_ Fecha \_\_\_\_\_\_\_\_\_\_
 
 ### Tarea 1. Predice el dibujo
 
-Tablero: fila superior Adelante 60, Derecha 120, Función × 2. Fila inferior: Adelante, Derecha. Salida: el punto verde, el robot mira hacia arriba. Debajo de cada ficha sin número, en la celda vacía, escribe qué número tomará. Dibuja en la hoja cuadriculada lo que saldrá y marca la meta con una flecha.
+El robot está en el punto verde y mira hacia arriba. Antes de esto se ha apagado y vuelto a encender el tablero.
+
+1. En la imagen del tablero, busca los comandos sin número de la fila inferior. Escribe debajo de cada uno qué número usará.
+2. Dibuja en la hoja lo que saldrá. Donde se pare el robot, dibuja una flecha para mostrar hacia dónde mirará.
+
+Tablero: fila superior Adelante 60, Derecha 120, Función × 2. Fila inferior: Adelante, Derecha.
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
@@ -24,28 +29,38 @@ Tablero: fila superior Adelante 60, Derecha 120, Función × 2. Fila inferior: A
   </Frame>
 </Columns>
 
-### Tarea 2. Acuerdo de la función
+### Tarea 2. Dónde está el robot después de la función
 
-Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 40, Izquierda. En la salida el robot mira a la derecha. Rellena el acuerdo de la función.
+Este programa dibuja un peine. En la salida el robot mira a la derecha. Rellena la tabla.
+
+Tablero: fila superior Función × 3. Fila inferior: Adelante 100, Atrás 100, Derecha, Adelante 40, Izquierda.
 
 ![Programa en el tablero](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Cuántos mm y hacia dónde se ha movido desde la salida | Hacia dónde mira |
+| La función se ha ejecutado | Cuántos mm y hacia dónde se ha movido el robot desde la salida | Hacia dónde mira |
 |---|---|---|
-| Después de la primera llamada | | |
-| Después de la tercera llamada | | |
+| 1 vez | | |
+| 3 veces | | |
 
-El programa es el mismo, pero en la salida el robot mira hacia abajo. ¿Hacia dónde mirarán los dientes del peine? ¿Hacia dónde irá el palo desde la salida y cuántos milímetros?
+Ahora imagina que en la salida el robot mira hacia abajo. El programa es el mismo. Contesta:
+
+1. ¿Hacia dónde irán los dientes?
+2. ¿Hacia qué lado de la salida irá el palo del peine?
 
 ![Líneas para la respuesta](../../images/book-2/tests/lines-2.svg)
 
 ### Tarea 3. Espejo
 
-Tablero: fila superior Adelante 100, Atrás 60, Derecha, Adelante 100, Derecha, Adelante 40. El robot dibujó una silla. Salida: esquina inferior izquierda del marco, el robot mira hacia arriba. Escribe el programa de la silla en espejo, reflejada de izquierda a derecha, como en un espejo puesto de lado: escribe las fichas en el tablero vacío, en cada pareja el comando arriba y el número debajo. Escribe el comando con una palabra o dibuja el símbolo de la ficha. En el marco vacío marca la salida de la silla en espejo y una flecha.
+El robot dibujó una silla. Empezó en la esquina inferior izquierda del marco y miraba hacia arriba. Hace falta una silla igual, pero mirando hacia el otro lado, como en un espejo: con el respaldo a la derecha.
+
+1. En el marco vacío, dibuja el punto de salida y la flecha para la silla nueva.
+2. Escribe el programa nuevo en el tablero vacío.
+
+Tablero: fila superior Adelante 100, Atrás 60, Derecha, Adelante 100, Derecha, Adelante 40.
 
 <Columns cols={2}>
   <Frame caption="Lo que dibujó el robot">
-    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Silla en el marco con la salida" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Una silla en un marco con la salida" />
   </Frame>
   <Frame caption="Dibuja la salida de la silla en espejo">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Marco vacío de 10 × 10 casillas" />
@@ -54,9 +69,15 @@ Tablero: fila superior Adelante 100, Atrás 60, Derecha, Adelante 100, Derecha, 
 
 ![Tablero vacío: fila superior 6 parejas, fila inferior 5 parejas](../../images/book-1/attachment4-empty-board.svg)
 
-### Tarea 4. Encuentra la primera pareja incorrecta
+### Tarea 4. Encuentra el error en la letra H
 
-Queríamos la letra H en un marco de 100 × 100 mm. Tablero: fila superior Función, Derecha, Adelante 50, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60. Salida: lado izquierdo del marco, a 60 mm del borde inferior, el robot mira hacia arriba. El robot dibujó otra cosa. ¿Qué pareja es la primera incorrecta? ¿Qué hay que poner en su lugar? ¿Qué tipo de error es: número, ángulo o lado?
+Queríamos una letra H ancha, de 10 casillas por 10. Salió estrecha. Contesta:
+
+1. ¿Qué comando de la fila superior está mal? Escribe su número de orden.
+2. ¿Qué hay que poner en su lugar?
+3. ¿Qué está mal en él: la longitud, el ángulo del giro o el lado del giro (izquierda, derecha)?
+
+Tablero: fila superior Función, Derecha, Adelante 50, Izquierda, Función. Fila inferior: Adelante 40, Atrás 100, Adelante 60.
 
 <Columns cols={3}>
   <Frame caption="Programa en el tablero">

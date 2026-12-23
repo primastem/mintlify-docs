@@ -1,5 +1,5 @@
 ---
-title: "Capítulo 0. Puente: el robot coge un rotulador"
+title: "Capítulo 0. El robot toma un rotulador"
 description: "Libro 2. Actividades 0.0, 0.1 y 0.2."
 icon: "book"
 mode: "default"
@@ -7,38 +7,45 @@ mode: "default"
 
 Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/book-2.pdf)
 
-La tarea del capítulo para los niños: enseñar al robot a dibujar un marco del tamaño necesario.
+## Actividad 0.0. Conocemos el robot
 
-## Actividad 0.0. Para una clase sin el Libro 1 (20 minutos)
+- **20 min**
+- **en grupo**
+- **práctica**
 
-Hágala como una actividad corta aparte, antes de la 0.1. Una clase que ya ha hecho el Libro 1 se la salta.
-
-**Dibujamos.** Todavía nada: el robot se mueve por el mapa sin rotulador.
+Esta actividad es para los niños que no han trabajado con el Libro 1. Si los niños ya han llevado el robot por un mapa, empiece por la actividad 0.1.
 
 ### Objetivos
 
-**El niño sabe.** Coloca fichas en las parejas, pone en marcha el robot y dice dónde se parará.
+- Saber que el robot cumple los comandos del tablero por orden.
+- Aprender a decir de antemano dónde se parará el robot.
 
-### Materiales
+### Qué se necesita
 
-Un mapa por grupo con casillas de 15 cm, de al menos 3 casillas de ancho y 2 de fondo. Un solo mapa para la clase: los grupos trabajan por turnos. Si no hay mapa, marque las casillas con cinta de papel en la mesa o en el suelo. Qué otros mapas sirven se explica en el Libro 1, sección «Qué mapas sirven». Una tarjeta de roles por grupo.
+- el robot y el tablero de control;
+- fichas: 2 Adelante, 1 Derecha y 1 Izquierda;
+- un mapa con casillas de 15 × 15 cm. Se necesitan 3 casillas de ancho y 2 de largo. Si no tiene mapa, marque las casillas en la mesa o en el suelo con cinta de carrocero.
 
-Fichas:
-- Adelante (2), Derecha, Izquierda.
+Encienda el robot y después el tablero. [Al principio del libro](/es/book-2/book-2) se explica cómo hacerlo y qué comprobar.
 
-### Para imprimir
+### 1.ª etapa: qué hacen las fichas, 5 minutos
 
-- [Tarjeta de roles](/es/book-2/card-roles), una por grupo.
+Siente a los niños a un lado del mapa. Ponga el robot en la casilla del medio de la fila más cercana a los niños, mirando hacia el lado contrario a ellos. Muestre tres fichas, una tras otra. Cada vez, retire la ficha anterior, coloque la nueva en la primera celda de la fila superior del tablero, devuelva el robot a su sitio y pulse **▶ Inicio**:
 
-### Desarrollo de la actividad
+- Adelante hace que el robot avance una casilla;
+- Derecha hace que gire a la derecha sin moverse del sitio;
+- Izquierda hace que gire a la izquierda sin moverse del sitio.
 
-1. 5 min. El adulto muestra el tablero: la fila superior tiene 6 parejas, la ficha se coloca en una pareja y el tablero dice su nombre. Adelante lleva el robot una casilla. Derecha e Izquierda lo giran un cuarto de vuelta sin moverlo del sitio. ▶ pone en marcha el programa, y una segunda pulsación de ▶ detiene el robot.
-2. 10 min. El mapa tiene el lado largo hacia los niños. El robot está en la fila más cercana, en la segunda casilla por la izquierda, y mira en sentido contrario a los niños. Programa: Adelante, Derecha, Adelante. Los niños señalan con el dedo en qué casilla se parará el robot y hacia dónde mirará, y después lo ejecutan. Luego, por turnos, ponen Izquierda en lugar de una de las tres fichas y vuelven a predecir.
-3. 5 min. Roles según la tarjeta: Programador, Revisor, Operador, Medidor. El grupo repite dos de los tres cambios del paso 2, y los roles rotan después de cada ejecución. El Revisor sigue las casillas con el dedo, y el Medidor nombra la casilla de meta.
+Haga notar a los niños que, después de un giro, el robot sigue en la misma casilla.
 
-### Programa
+### 2.ª etapa: montamos el primer programa, 10 minutos
 
-Salida: la fila más cercana del mapa, segunda casilla por la izquierda, el robot mira en sentido contrario a los niños. En la imagen es la casilla B4 y el robot mira hacia arriba.
+1. Ponga el robot en el mismo sitio: fila cercana, casilla del medio, mirando hacia el lado contrario a los niños.
+2. Coloque en la fila superior del tablero Adelante, Derecha, Adelante.
+3. Pregunte: «¿En qué casilla se parará el robot? ¿Hacia dónde mirará?». Cada niño señala la casilla con el dedo.
+4. Pida a un niño que pulse **▶ Inicio**. Todos comparan su respuesta con lo que ha hecho el robot.
+
+El robot avanzará una casilla, girará a la derecha y avanzará una casilla más. Mirará a la derecha.
 
 Tablero: fila superior Adelante, Derecha, Adelante.
 
@@ -48,76 +55,77 @@ Tablero: fila superior Adelante, Derecha, Adelante.
   <Frame caption="Programa en el tablero">
     <img src="../../images/book-2/lessons/b2r-0-0-start-board.svg" alt="" />
   </Frame>
-  <Frame caption="Camino del robot">
+  <Frame caption="Recorrido del robot">
     <img src="../../images/book-2/lessons/b2r-0-0-start-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Respuesta
+### 3.ª etapa: cambiamos una ficha, 5 minutos
 
-Adelante, Derecha, Adelante: el robot avanza una casilla, gira a la derecha y avanza otra casilla. Está una casilla más allá y una casilla más a la derecha de la salida, y mira a la derecha.
-
-Tres cambios:
-- Izquierda, Derecha, Adelante. El robot gira a la izquierda y vuelve, y después avanza una casilla. Está una casilla más allá de la salida y mira en sentido contrario a los niños.
-- Adelante, Izquierda, Adelante. El robot está una casilla más allá y una casilla más a la izquierda de la salida, y mira a la izquierda.
-- Adelante, Derecha, Izquierda. El robot avanza una casilla y gira a la derecha y vuelve. Está una casilla más allá de la salida y mira en sentido contrario a los niños.
+Devuelva el robot a la salida. Pida a un niño que cambie Derecha por Izquierda. Pregunte otra vez dónde se parará el robot y ejecute el programa. Ahora el robot se parará a la izquierda, en la fila lejana, mirando a la izquierda.
 
 ## Actividad 0.1. El robot dibuja
 
-**Dibujamos.** Una ventanita: un cuadrado de 15 cm; dentro, el niño se dibuja a sí mismo.
+- **45 min**
+- **en grupos de 3–4 niños**
+- **práctica**
+
+Antes el robot iba por un mapa. Ahora le ponen un rotulador y dibuja su recorrido en papel. En esta actividad, el robot dibuja a cada niño una ventana cuadrada. El niño se dibuja a sí mismo en la ventana.
 
 ### Objetivos
 
-**El niño sabe.** Coloca el robot con el rotulador sobre el centro de la cruz y la nariz en la dirección de la flecha; mide la línea del robot: 150 mm = 15 cm.
+- Aprender a colocar el robot en la hoja para que la línea empiece en el lugar correcto.
+- Saber que la ficha Adelante sin número hace avanzar el robot 15 cm.
+- Entender para qué sirve Función: ejecuta los comandos de la fila inferior tantas veces como haga falta.
 
-**Novedad.**
-- Sobre el centro de la cruz va el rotulador, no una rueda.
-- Sin número, el robot toma el número anterior de ese comando. Después de encender son 150 mm y un cuarto de vuelta.
-- La parte que se repite se pone una sola vez en la fila inferior. La ficha × 4 la repite cuatro veces.
+### Qué se necesita
 
-### Materiales
+Para cada grupo:
 
-Una hoja A4 y una tarjeta de roles por grupo, una hoja cuadriculada de 1 cm sin marco por niño y algunas de repuesto para los que terminan antes, rotulador, lápiz, regla, cinta. Para el adulto: la tira plegable, 8 casillas con los comandos Adelante y Derecha cuatro veces seguidas. Si no tiene la tira impresa, escríbala a mano en una tira de papel.
+- el robot, el tablero y un rotulador;
+- fichas: 4 Adelante, 4 Derecha, Función y repetición × 4 (la ficha amarilla con cuatro puntos);
+- una ficha Izquierda para los que terminan antes;
+- un lápiz, una regla y cinta de carrocero;
+- [la tarjeta de roles](/es/book-2/card-roles).
 
-Fichas:
-- las coloca el adulto: Función, × 4;
-- las colocan los niños: Adelante, Derecha;
-- para «Encuentra el error»: × 3;
-- para los que terminan antes: Izquierda.
+Imprima la [hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), la página en la que la cuadrícula no tiene marco verde. Se necesita una hoja para cada niño, una común para el grupo y varias de reserva.
 
-### Para imprimir
+Haga que el robot dibuje antes una ventana para enseñársela a los niños. El programa está en la 3.ª etapa.
 
-- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), la página sin marco, una por niño.
-- [Tarjeta de roles](/es/book-2/card-roles), una por grupo.
-- [Tira plegable](/es/book-2/sheet-strip), una para la clase o una por grupo.
+Encienda el robot y después el tablero. [Al principio del libro](/es/book-2/book-2) se explica cómo hacerlo y qué comprobar.
 
-### Desarrollo de la actividad
+### Cómo marcar la salida
 
-1. Inicio, 5 min. Muestre una ventanita terminada: «El robot dibujará la ventanita y vosotros os dibujaréis dentro». Pegue las hojas por las esquinas con cinta adhesiva.
-2. Cuerpo, 3 min. Aquí no se salte este paso: en él los niños ven para qué sirve la Función.
-    - Un niño hace de robot y recorre un cuadrado; la clase le ordena «Adelante, Derecha» cuatro veces.
-    - El adulto muestra la tira plegable con estos comandos: 8 casillas, y en la fila superior del tablero hay 6 parejas. El cuadrado no cabe.
-    - La tira se pliega como un acordeón después de cada Derecha. Arriba queda una sola parte, Adelante y Derecha, con cuatro capas.
-    - Esta parte se pone una sola vez en la fila inferior. En la fila superior queda una pareja: las fichas Función y × 4. La Función pone en marcha la fila inferior, y × 4 dice cuántas veces.
-3. Predice, 7 min. La hoja cuadriculada tiene el lado corto hacia el niño.
-    - Dibujar a lápiz la cruz de salida: el centro a 3 cm del borde izquierdo de la hoja y a 6 cm del inferior. Si se cuenta por la cuadrícula, es 1 casilla a la derecha y 4 hacia arriba desde su esquina inferior izquierda. Hacia arriba y hacia la derecha del centro, líneas de 8 casillas: con ellas se alinea el robot. Hacia la izquierda y hacia abajo bastan líneas cortas: debajo del robot no se ven. Al lado, una flecha hacia arriba.
-    - Apuesta: en el tablero hay una sola ficha Adelante, sin número. ¿Cuántas casillas avanzará el robot? Cada uno marca un punto en la hoja, encima de la cruz.
-4. Robot, 20 min. Roles según la tarjeta.
-    - Salida. El adulto muestra con un kit cómo se coloca el robot: el rotulador sobre el centro de la cruz y el frente en la dirección de la flecha.
-    - Línea, hoja A4. El grupo dibuja la cruz de salida y una flecha hacia arriba: a 10 cm del borde izquierdo y a 6 cm del inferior. Pone en la fila superior una ficha Adelante, ejecuta y mide la línea: 15 cm, que son 15 casillas de la hoja cuadriculada. Quien puso el punto a no más de una casilla de la decimoquinta gana un punto.
-    - Ventanita, cada uno en su hoja cuadriculada. Cada uno dibuja a lápiz la ventanita, 15 casillas hacia arriba y 15 hacia la derecha desde la cruz. El grupo quita Adelante de la fila superior. El adulto pone allí Función y × 4, y los niños ponen en la fila inferior Adelante y Derecha. Cada uno ejecuta la ventanita en su hoja.
-5. Muestra, 7 min.
-    - La regla en el cuaderno: «Sin número, el robot toma el número anterior de ese comando. Después de encender son 150 mm y un cuarto de vuelta».
-    - Hoy no hubo números en el tablero. Por eso Adelante avanzó cada vez 150 mm, es decir, 15 cm, y Derecha giró un cuarto de vuelta. Los números se ponen en el tablero en la actividad 0.2.
-    - Dibujarse a uno mismo en la ventanita; se puede hacer en casa.
+El rotulador va en el centro del robot. Cuando el robot está sobre la hoja, tapa el sitio donde empezará la línea. Por eso primero se dibuja en la hoja una marca que permite colocar el robot bien recto.
 
-**Para el adulto.** 150 mm es el paso predeterminado. Si se cambió el paso con la ficha Paso predeterminado (por ejemplo, a 100 para un mapa con casillas de 10 cm), sin número el robot avanzará ese paso. El paso se guarda también después de apagar. Para volver a 150 mm, ponga en el tablero la ficha Paso predeterminado sin número y presione ▶. El tablero recuerda los números anteriores de los comandos mientras está encendido. Al apagarlo, los olvida. Por eso se apaga el tablero después de cada programa.
+<Columns cols={2}>
+  <Frame caption="Marca de salida en la hoja">
+    <img src="../../images/book-2/sheets/start-mark.svg" alt="" />
+  </Frame>
+  <Frame caption="El robot en la salida, visto desde arriba">
+    <img src="../../images/book-2/sheets/robot-on-start.svg" alt="" />
+  </Frame>
+</Columns>
 
-### Programas
+1. Ponga la hoja con el lado corto hacia usted.
+2. Busque la esquina inferior izquierda de la cuadrícula. Desde ella, cuente 1 casilla a la derecha y 4 casillas hacia arriba. Ponga aquí un punto. Es la salida.
+3. Trace con la regla dos líneas desde el punto: 8 casillas hacia arriba y 8 casillas a la derecha.
+4. Dibuje una flecha en el extremo de la línea de arriba. El robot mirará en esa dirección.
+5. Ponga el centro del robot sobre el punto, con los ojos hacia la flecha. El punto quedará tapado, pero se verán los extremos de las líneas. Mueva el robot hasta que la línea de arriba salga justo por en medio de los ojos y la de la derecha justo por el centro de un lado.
 
-#### Línea, en una hoja A4
+En esta actividad, la salida es la misma en todas las hojas.
 
-Hoja A4 con el lado corto hacia usted. Salida: a 10 cm del borde izquierdo y a 6 cm del inferior, el robot mira hacia arriba.
+### 1.ª etapa: trazamos la primera línea, 10 minutos
+
+Enseñe a los niños una ventana terminada y diga: «Hoy el robot os va a dibujar una ventana y vosotros os dibujaréis dentro. Pero antes vamos a ver hasta dónde llega».
+
+1. Pegue en la mesa la hoja común del grupo. Enseñe cómo se marca la salida y cómo se coloca el robot.
+2. Ponga en el tablero una ficha Adelante. No la ejecute todavía.
+3. Pregunte: «¿Dónde se parará el robot?». Cada niño pone a lápiz un punto donde cree que terminará la línea y escribe al lado la primera letra de su nombre.
+4. Ponga el robot en la salida. Quite el capuchón al rotulador, meta el rotulador en el centro del robot y pulse **▶ Inicio**.
+5. Cuando el robot se pare, quítelo de la hoja. Los niños cuentan las casillas a lo largo de la línea y comprueban la longitud con la regla.
+
+La línea ocupará 15 casillas, es decir, 15 cm. Gana el niño cuyo punto esté más cerca del final de la línea.
 
 Tablero: fila superior Adelante.
 
@@ -132,9 +140,31 @@ Tablero: fila superior Adelante.
   </Frame>
 </Columns>
 
-#### Ventanita, en la hoja cuadriculada
+### 2.ª etapa: preparamos el programa de la ventana, 8 minutos
 
-Salida: cruz a 3 cm del borde izquierdo de la hoja cuadriculada y a 6 cm del inferior, el robot mira hacia arriba.
+Pregunte a los niños: «¿Qué comandos necesita el robot para dibujar un cuadrado?». Un niño recorre un cuadrado por el suelo y los demás le dicen los comandos. Sale Adelante, Derecha cuatro veces, 8 comandos en total.
+
+Pida al grupo que coloque estos comandos en la fila superior del tablero. Los niños verán que la fila superior solo tiene 6 celdas: no hay sitio para las dos últimas fichas.
+
+Pregunte: «¿Qué comandos se repiten?». Se repiten Adelante y Derecha. Explique que no hace falta colocarlos cuatro veces:
+
+1. Quite todas las fichas del tablero.
+2. Ponga Adelante y Derecha en la fila inferior, una sola vez.
+3. Ponga la ficha Función en la fila superior y debajo la repetición × 4.
+
+Diga a los niños: «Función le dice al robot: haz lo que hay en la fila inferior. Los cuatro puntos dicen cuántas veces».
+
+### 3.ª etapa: dibujamos la ventana, 20 minutos
+
+Reparta los roles con la tarjeta: un niño revisa las fichas del tablero, el segundo observa el robot, el tercero lo coloca y lo pone en marcha, el cuarto mide las líneas. En un grupo de tres, un mismo niño pone en marcha el robot y mide. Después de cada ejecución, los niños cambian de rol.
+
+1. Cada niño marca la salida en su hoja. Después dibuja a lápiz la ventana que espera del robot: 15 casillas hacia arriba desde la salida, 15 a la derecha, 15 hacia abajo y 15 de vuelta.
+2. El niño que está listo pega su hoja en la mesa. El grupo pone el robot en la salida y pulsa **▶ Inicio**. Mientras tanto, los demás preparan sus hojas.
+3. El grupo compara la línea del rotulador con la de lápiz. El programa se queda en el tablero para la hoja siguiente.
+
+El robot dibujará un cuadrado de 15 cm de lado, volverá a la salida y mirará otra vez hacia arriba. El niño que ya tiene su ventana se dibuja dentro enseguida.
+
+Si los niños no tienen nada que hacer mientras esperan, deles «Encuentra el error», al final de la actividad. Basta con el dibujo, no hace falta el tablero.
 
 Tablero: fila superior Función × 4. Fila inferior: Adelante, Derecha.
 
@@ -149,30 +179,44 @@ Tablero: fila superior Función × 4. Fila inferior: Adelante, Derecha.
   </Frame>
 </Columns>
 
-### Respuesta
+### Cierre, 7 minutos
 
-Una línea de 150 mm, es decir, 15 cm. Respuesta a la apuesta: 15 casillas de la hoja cuadriculada. Ventanita: un cuadrado de 150 × 150 mm; el robot ha vuelto a la salida y mira hacia arriba.
+Ponga las ventanas en el suelo y pregunte a los niños:
+
+- «¿Cuánto ha avanzado el robot con la ficha Adelante?». 15 cm, que son 150 mm.
+- «¿Cuánto ha girado con la ficha Derecha?». Un cuarto de vuelta.
+- «¿Para qué nos ha servido Función?». Para no colocar cuatro veces los mismos comandos.
+
+Los niños escriben en el cuaderno: «Adelante sin número: 15 cm. Derecha sin número: un cuarto de vuelta».
+
+El niño al que no le haya dado tiempo a dibujarse puede terminar en casa.
+
+En la próxima actividad, los niños darán ellos mismos una longitud al robot: pondrán un número en el tablero.
 
 ### Encuentra el error
 
-A los vecinos les salió la ventanita sin el lado de abajo. ¿Qué ficha hay en la pareja con Función? (× 3: la función se ejecutó tres veces, no cuatro. El robot está en la esquina inferior derecha y mira a la izquierda.)
+Enseñe a los niños la imagen del programa y el dibujo. Cuénteles: «El grupo de al lado quería dibujar una ventana, pero le falta el lado de abajo. ¿Qué ficha está mal?».
+
+**Respuesta.** La repetición × 3. El robot ejecutó la fila inferior tres veces y dibujó tres lados. Hace falta la repetición × 4.
 
 Tablero: fila superior Función × 3. Fila inferior: Adelante, Derecha.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r003&fn=cfor,crig&s=l1047402&r=225-375-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Programa en el tablero">
+  <Frame caption="Programa con un error">
     <img src="../../images/book-2/lessons/b2-0-1-3-board.svg" alt="" />
   </Frame>
-  <Frame caption="Lo que dibujará el robot">
+  <Frame caption="Lo que dibujó el robot">
     <img src="../../images/book-2/lessons/b2-0-1-3-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Para los que terminan antes
 
-En la fila inferior, Adelante, Izquierda en lugar de Adelante, Derecha. ¿Dónde saldrá la ventanita? (A la izquierda de la salida. Hace falta otra hoja cuadriculada, con la cruz a 3 cm del borde derecho y a 6 cm del inferior: desde la esquina inferior derecha de la cuadrícula, 1 casilla a la izquierda y 4 hacia arriba.)
+Esta tarea es para el grupo en el que todos ya han dibujado una ventana. Cambie en la fila inferior Derecha por Izquierda. Pregunte: «¿Dónde estará ahora la ventana?».
+
+**Respuesta.** A la izquierda de la salida. Por eso, en una hoja nueva, marque la salida a la derecha: 1 casilla a la izquierda y 4 casillas hacia arriba desde la esquina inferior derecha de la cuadrícula.
 
 Tablero: fila superior Función × 4. Fila inferior: Adelante, Izquierda.
 
@@ -187,52 +231,71 @@ Tablero: fila superior Función × 4. Fila inferior: Adelante, Izquierda.
   </Frame>
 </Columns>
 
-## Actividad 0.2. Un número en el tablero
+## Actividad 0.2. Números en el tablero
 
-**Dibujamos.** Una puerta de 10 × 15 cm o un teléfono de 6 × 15 cm; el niño añade a mano el pomo o la pantalla.
+- **45 min**
+- **en grupos de 3–4 niños**
+- **práctica**
+
+En la actividad anterior, el robot siempre avanzaba 15 cm. Ahora los niños eligen cuánto avanza: ponen un número en el tablero. El robot dibuja a cada uno una puerta o un teléfono, y el niño añade el picaporte o la pantalla.
 
 ### Objetivos
 
-**El niño sabe.** Coloca un número en la misma pareja que Adelante y mide los lados del marco en mm y en cm.
+- Aprender a indicar una longitud con un número.
+- Saber que el robot cuenta en milímetros: 100 mm son 10 cm.
+- Ver que el tablero recuerda un número mientras está encendido.
 
-**Novedad.**
-- El número en la pareja con Adelante son milímetros: 100 mm = 10 cm.
+### Qué se necesita
 
-### Materiales
+Para cada grupo:
 
-Una hoja cuadriculada de 1 cm sin marco por niño y algunas de repuesto para los que terminan antes, rotulador, lápiz, regla, cinta.
+- el robot, el tablero y un rotulador;
+- fichas: 2 Adelante, 2 Derecha, Función y repetición × 2;
+- los números 150, 100 y 60;
+- un lápiz, una regla y cinta de carrocero;
+- [la tarjeta de roles](/es/book-2/card-roles).
 
-Fichas:
-- las coloca el adulto: Función, × 2;
-- las colocan los niños: Adelante (2), Derecha (2);
-- números: 150, 100, 60;
-- para «Encuentra el error»: el número 15.
+Imprima la [hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), la página en la que la cuadrícula no tiene marco verde. Se necesita una hoja para cada niño, una común para el grupo y varias de reserva.
 
-### Para imprimir
+Haga que el robot dibuje antes una puerta y un teléfono para enseñárselos a los niños. Los programas están en la 3.ª etapa. Después apague el tablero.
 
-- [Hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), la página sin marco, una por niño.
+Antes de la actividad, encienda el robot y después el tablero.
 
-### Desarrollo de la actividad
+### 1.ª etapa: elegimos un dibujo, 10 minutos
 
-1. Inicio, 5 min. Muestre una puerta de 10 × 15 cm y un teléfono de 6 × 15 cm terminados. «El robot dibuja el marco; el pomo o la pantalla los dibujáis vosotros». Sujete las hojas con cinta por las esquinas.
-2. Cuerpo, 3 min, opcional. Cada niño muestra 10 cm con los dedos y el compañero lo comprueba con la regla.
-3. Predice, 7 min.
-    - Cada niño elige: una puerta (Adelante 150 y Adelante 100) o un teléfono (Adelante 150 y Adelante 60).
-    - Apuesta: en la 0.1, Adelante sin número avanzó 150 mm, que son 15 casillas. ¿Cuántas casillas avanzará Adelante 100 o Adelante 60?
-    - Cada niño dibuja en la hoja cuadriculada la cruz de salida, como en la 0.1, y su marco a lápiz: 15 casillas hacia arriba, hacia la derecha las que ha apostado, después hacia abajo y a la izquierda hasta la salida.
-4. Robot, 20 min. Se ejecuta por turnos: en el grupo hay un solo tablero y una sola ficha 150.
-    - El adulto pone en la fila superior Función y × 2. El grupo pone en la fila inferior Adelante, Derecha, Adelante, Derecha.
-    - Antes de su ejecución, cada niño pone junto a la primera Adelante el número 150 y junto a la segunda 100 o 60. El número va en la misma pareja que Adelante: un número en una pareja vacía aparece en el tablero con una luz roja.
-    - Cada niño ejecuta el marco en su hoja cuadriculada. Si el robot siguió el lápiz, un punto.
-5. Muestra, 7 min.
-    - Medir los lados con la regla. La regla en el cuaderno: «El número junto a Adelante son milímetros. 100 mm son 10 cm».
-    - Pregunta para la clase: después de la puerta no apagaron el tablero, quitaron las fichas y pusieron en la fila superior una sola Adelante sin número. ¿Cuánto avanzará el robot? (100 mm, y no 150: es el número anterior de Adelante, la regla de la 0.1. Después de apagar, otra vez 150.)
-    - Si hay tiempo, compruébenlo con un kit. Saque el rotulador y ejecute la puerta en la mesa. No apague el tablero: quite las fichas y ponga una sola Adelante. Coloque el rotulador y dibuje una línea en una hoja de repuesto. Saldrán 10 casillas.
-    - Añadir el pomo o la pantalla; se puede hacer en casa.
+Enseñe a los niños la puerta y el teléfono terminados. Diga: «El robot dibujará un marco y vosotros añadiréis el picaporte o la pantalla».
 
-### Programas
+Enseñe las fichas de número y explique: «El número le dice al robot cuántos milímetros avanzar. Un centímetro tiene 10 milímetros. ¿Cuántos centímetros avanzará con el número 100?». Respuesta: 10 cm, que son 10 casillas en la hoja.
 
-Salida de los dos programas: cruz a 3 cm del borde izquierdo de la hoja cuadriculada y a 6 cm del inferior, el robot mira hacia arriba. La hoja cuadriculada tiene el lado corto hacia el niño.
+Cada niño elige un dibujo:
+
+| Dibujo | Alto | Ancho |
+|---|---|---|
+| Puerta | 150 mm, 15 casillas | 100 mm, 10 casillas |
+| Teléfono | 150 mm, 15 casillas | 60 mm, 6 casillas |
+
+Los niños marcan la salida en su hoja igual que en la actividad 0.1: 1 casilla a la derecha y 4 hacia arriba desde la esquina inferior izquierda de la cuadrícula. Después dibujan a lápiz el marco que esperan del robot: hacia arriba, a la derecha, hacia abajo y de vuelta a la salida.
+
+### 2.ª etapa: montamos el programa, 5 minutos
+
+Una puerta tiene dos mitades iguales: un lado largo y uno corto, y otra vez uno largo y uno corto. Por eso ponemos una mitad en la fila inferior y Función la ejecuta dos veces.
+
+1. Ponga la ficha Función en la fila superior y debajo la repetición × 2.
+2. Pida a los niños que pongan en la fila inferior Adelante, Derecha, Adelante, Derecha.
+3. Ponga el número 150 debajo de la primera ficha Adelante. Es la altura.
+4. Ponga la anchura debajo de la segunda ficha Adelante: 100 para la puerta o 60 para el teléfono.
+
+El número se pone justo debajo del comando al que corresponde. Si un número no tiene comando encima, el tablero muestra una luz roja.
+
+### 3.ª etapa: dibujamos, 15 minutos
+
+El número 150 se queda donde está. Por turnos, los niños ponen su anchura debajo de la segunda ficha Adelante, colocan el robot en la salida y ejecutan el programa. Después de cada ejecución, cambian de rol según la tarjeta.
+
+En esta etapa no apague el tablero: el programa es siempre el mismo y en la 4.ª etapa el tablero debe seguir encendido.
+
+El niño que espera su turno resuelve «Encuentra el error», al final de la actividad. Basta con el dibujo.
+
+Compruebe el dibujo con una regla: la puerta tiene lados de 15 y 10 cm, y el teléfono de 15 y 6 cm. El robot volverá a la salida y mirará hacia arriba.
 
 #### Puerta
 
@@ -264,30 +327,50 @@ Tablero: fila superior Función × 2. Fila inferior: Adelante 150, Derecha, Adel
   </Frame>
 </Columns>
 
-### Respuesta
+### 4.ª etapa: el tablero ha recordado un número, 8 minutos
 
-Adelante 100 avanza 10 casillas, Adelante 60 avanza 6 casillas. La puerta mide 100 × 150 mm (ancho × alto) y el teléfono 60 × 150 mm. La función dibuja dos lados y se ejecuta dos veces. El robot ha vuelto a la salida y mira hacia arriba.
+Haga este experimento justo después del último dibujo. No apague el tablero.
+
+1. Quite todas las fichas del tablero. Ponga en la fila superior una ficha Adelante, sin número.
+2. Pregunte: «¿Cuánto avanzará el robot?». Los niños se acuerdan de la actividad anterior y seguramente dirán: 15 cm.
+3. Marque la salida en la hoja común del grupo, coloque el robot y póngalo en marcha. Los niños miden la línea.
+
+Si el último dibujo fue una puerta, la línea medirá 10 cm, y si fue un teléfono, 6 cm. Explique: «El tablero ha recordado el último número del comando Adelante. Cuando no hay número, toma el que recordaba».
+
+Ahora apague el tablero y vuelva a encenderlo. Ejecute el mismo programa en un espacio libre de la hoja. La línea vuelve a medir 15 cm: al apagarlo, el tablero olvida los números.
+
+Esta regla vale para todas las actividades siguientes: **antes de montar otro programa, apague el tablero y vuelva a encenderlo.** Así los números anteriores no molestan.
+
+### Cierre, 7 minutos
+
+Los niños escriben en el cuaderno: «El número debajo de Adelante son milímetros. 100 mm son 10 cm. Apagamos el tablero antes de otro programa».
+
+Después añaden el picaporte o la pantalla. Pueden terminar en casa.
 
 ### Encuentra el error
 
-Misha quería una puerta de 15 cm de alto y puso Adelante 15. ¿Qué salió? (Una tira de 15 mm de alto, es decir, un centímetro y medio, y de 10 cm de ancho: 15 son milímetros. Había que poner 150.)
+Enseñe a los niños la imagen del programa. Cuénteles: «Hugo quería una puerta de 15 cm de alto y puso el número 15 debajo de la primera ficha Adelante. ¿Qué dibujó el robot?».
+
+**Respuesta.** Una tira baja, de 15 mm de alto, que es un centímetro y medio. Hugo confundió centímetros y milímetros. Necesita el número 150.
 
 Tablero: fila superior Función × 2. Fila inferior: Adelante 15, Derecha, Adelante 100, Derecha.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002&fn=cfor.n015,crig,cfor.n100,crig&s=l1047402&r=250-308-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Programa en el tablero">
+  <Frame caption="Programa con un error">
     <img src="../../images/book-2/lessons/b2-0-2-1-board.svg" alt="" />
   </Frame>
-  <Frame caption="Lo que dibujará el robot">
+  <Frame caption="Lo que dibujó el robot">
     <img src="../../images/book-2/lessons/b2-0-2-1-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Para los que terminan antes
 
-Intercambia tus dos números. ¿Qué saldrá? (El mismo marco tumbado. En la puerta: 150 mm de ancho y 100 de alto.) Hace falta otra hoja cuadriculada, con la misma salida.
+Esta tarea es para el grupo en el que todos ya han dibujado. Pida a un niño que intercambie los dos números del programa de la puerta. Pregunte: «¿Cómo cambiará el dibujo?».
+
+**Respuesta.** La puerta quedará tumbada: 10 cm de alto y 15 cm de ancho. La salida es la misma, en una hoja nueva.
 
 Tablero: fila superior Función × 2. Fila inferior: Adelante 100, Derecha, Adelante 150, Derecha.
 

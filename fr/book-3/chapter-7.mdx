@@ -1,62 +1,47 @@
 ---
-title: "Chapitre 7. Projets"
+title: "Chapitre 7. Les projets"
 description: "Livre 3. Activités 7.1–7.3."
 icon: "book"
 mode: "default"
 ---
 
-À imprimer: [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
+À imprimer : [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
 
-Tâche du chapitre : la maison et la rue de la classe, un cube assemblé et une page du cahier.
+Le dernier chapitre n'a pas de nouveaux jetons. Les enfants dessinent une rue de maisons, collent un cube et écrivent leurs programmes dans un vrai langage de programmation.
 
-Le feutre ne se lève pas : entre les lancements, on déplace le robot à la main, en le tenant par le corps. Chaque projet commence par un plan sur papier : chaque pièce a son départ, sa flèche et le numéro du lancement. En 7.2, le plan s'écrit sur la [Feuille de plan du projet](/fr/book-3/sheet-plan).
+## Activité 7.1. Une rue de maisons
 
-## Activité 7.1. Une ville de maisons
+- **45 min**
+- **en groupes de 3–4 enfants**
+- **projet**
 
-**Nous dessinons.** Une maison sur une feuille A3. Les feuilles de la classe en rang au sol, c'est la rue.
+Chaque groupe dessine deux maisons de tailles différentes avec un seul programme : on change seulement le premier nombre.
 
 ### Objectifs
 
-**L'enfant sait.** Changer la taille de tout le dessin avec un seul nombre dans la première paire.
-
-**Nouveau.**
-- Aucune règle nouvelle. Nous rappelons la règle de la mémoire de 5.1 : un jeton sans nombre prend le dernier nombre de sa commande. Ici, le nombre de la première paire fixe la taille de toute la maison.
-- Nouveau dans la mise en place : la croix se mesure depuis la ligne du sol commune, c'est pourquoi les maisons de la rue sont alignées.
+- Changer la taille de tout un dessin avec un seul nombre.
+- Placer des dessins sur une même ligne.
 
 ### Matériel
 
-Une feuille A3 par maison, un gabarit de départ 30° (un coin avec une flèche), une feuille quadrillée 1 cm, une règle.
+Pour chaque groupe :
 
-Jetons :
-- Fonction, répétition × 3 ;
-- Avancer (quatre), Gauche (un), Droite (deux) ;
-- nombres 100, 120 ;
-- pour la deuxième maison 150, 90, 60 ou 50.
+- un robot, un tableau de contrôle et un feutre ;
+- jetons : « Fonction », 4 « Avancer », « Gauche », 2 « Droite » ;
+- le jeton de répétition × 3, les nombres 100 et 120, pour la deuxième maison 50, 60, 90 ou 150 ;
+- deux feuilles A3 ;
+- un gabarit d'angle découpé dans la feuille [« Gabarit d'angle de 30 degrés »](/fr/book-3/template-start-30) ;
+- un crayon, une règle, du ruban de masquage et la fiche des rôles.
 
-### À imprimer
+Dessinez à l'avance une maison avec le robot.
 
-- [Gabarit de départ 30°](/fr/book-3/template-start-30).
-- [Feuille quadrillée 1 cm avec cadre](/fr/book-3/sheet-blank-1cm).
+### Étape 1 : de quoi est faite une maison, 6 minutes
 
-### Déroulement
+Montrez la maison terminée. Demandez : « Quelles figures voyez-vous ? » Un carré et un triangle. Tous les côtés du triangle sont égaux, et les côtés du carré ont la même longueur que ceux du triangle.
 
-1. Début, 5 min. Les feuilles et les coffrets. L'adulte montre une maison terminée : « Aujourd'hui, nous dessinons ceci ». Le plan de la rue au tableau : quel groupe dessine une deuxième maison, et de quelle taille.
-2. Corps, 3 min. Un enfant-robot parcourt le toit au sol : un pas, un virage d'un tiers de tour, un pas, encore un tiers, un pas. Où est-il et où regarde-t-il ? (Au même endroit qu'au début. Il ne regarde pas comme au début : il manque encore un tiers pour un tour complet.)
-3. Prévois, 7 min. Le Programmeur lit le programme à voix haute. Quelle paire fixe la taille de la maison ? La maison 100 au crayon sur la feuille quadrillée, les pans avec le coin du gabarit, 10 cm chacun. Pari : quelle est la hauteur de la maison 100, du faîte, le point le plus haut du toit, jusqu'au sol ?
-4. Robot, 20 min. La feuille A3 debout.
-    - Au crayon, une ligne du sol à 7 cm du bord inférieur. La croix à 7 cm du bord gauche et au-dessus de la ligne du sol d'un côté de la maison : pour la maison 100, 10 cm au-dessus de la ligne. On pose le coin du gabarit sur la croix, le robot regarde dans le sens de sa flèche. On dessine la maison 100.
-    - Sa propre tâche : une deuxième maison d'une autre taille sur une nouvelle feuille. On change seulement la première paire et la croix : pour la maison 150, la croix 15 cm au-dessus de la ligne du sol.
-5. Présentation, 7 min. Les feuilles en rang au sol, les lignes du sol sur une même ligne : c'est la rue. Dans le cahier : « Un seul nombre dans la première paire change toute la maison ».
+### Étape 2 : nous étudions le programme, 10 minutes
 
-### Programmes
-
-Départ : le coin supérieur gauche des murs, le robot regarde vers le haut et 30° vers la droite.
-
-#### Maison 100
-
-En abrégé : `F100 R120 F R F FN ×3 [L F]`.
-
-Le robot dessine le pan gauche, le pan droit, le bas du toit, puis les murs.
+Écriture abrégée : `F100 R120 F R F FN ×3 [L F]`.
 
 Tableau de contrôle : rangée supérieure Avancer 100, Droite 120, Avancer, Droite, Avancer, Fonction × 3. Rangée inférieure : Gauche, Avancer.
 
@@ -71,11 +56,31 @@ Tableau de contrôle : rangée supérieure Avancer 100, Droite 120, Avancer, Dro
   </Frame>
 </Columns>
 
-#### Maison 150
+Suivez le programme avec les enfants :
 
-En abrégé : `F150 R120 F R F FN ×3 [L F]`.
+1. Avancer 100 : le robot dessine la pente gauche du toit.
+2. Droite 120, Avancer : la pente droite.
+3. Droite, Avancer : le bas du toit. Il n'y a pas de nombres, le tableau de contrôle retient 120 et 100.
+4. Fonction trois fois : un quart de tour à gauche et un mur de plus.
 
-Dans la première paire, Avancer 150, les autres jetons sont les mêmes.
+Demandez : « Où est le nombre qui fixe la taille de toute la maison ? » Sous la première commande.
+
+### Étape 3 : la maison 100, 11 minutes
+
+Posez la feuille A3 avec un petit côté vers vous.
+
+1. Avec une règle, tracez la ligne du sol à 7 cm du bord inférieur.
+2. Départ : à 7 cm du bord gauche et à 10 cm au-dessus de la ligne du sol. C'est le coin supérieur gauche des murs.
+3. Depuis le point de départ, tracez au crayon une ligne de 10 cm vers le haut. Placez le gabarit contre elle : l'angle aigu sur le point de départ, le grand côté sans flèche le long de la ligne.
+4. Tracez un trait le long du côté qui porte la flèche. Le robot regarde dans le sens de cette flèche : vers le haut et un peu vers la droite.
+
+Enlevez le gabarit et lancez le robot. La maison mesure 10 cm de large et presque 19 cm de haut.
+
+### Étape 4 : la deuxième maison, 11 minutes
+
+Le groupe choisit une taille : 50, 60, 90 ou 150. Éteignez le tableau de contrôle, rallumez-le et changez le premier nombre. Départ sur une nouvelle feuille : à 7 cm du bord gauche, et au-dessus de la ligne du sol à la hauteur du mur. Pour la maison 150, cela fait 15 cm.
+
+Écriture abrégée : `F150 R120 F R F FN ×3 [L F]`.
 
 Tableau de contrôle : rangée supérieure Avancer 150, Droite 120, Avancer, Droite, Avancer, Fonction × 3. Rangée inférieure : Gauche, Avancer.
 
@@ -90,84 +95,76 @@ Tableau de contrôle : rangée supérieure Avancer 150, Droite 120, Avancer, Dro
   </Frame>
 </Columns>
 
-### Réponse
+### Bilan, 7 minutes
 
-Pari : la maison 100 fait 187 mm de haut, du faîte au sol. Les murs 100 mm, le toit 87 mm, comme la hauteur du V de 5.1.
+Posez les feuilles en ligne sur le sol pour que les lignes du sol se rejoignent. Vous obtenez une rue.
 
-Avancer sans nombre répète le nombre de la première paire, Droite sans nombre répète le 120 de la deuxième. C'est pourquoi, après le pan droit, le robot passe exactement le long du bas du toit. Gauche n'a pas de nombre dans le programme : après l'allumage du tableau de contrôle, il tourne d'un quart de tour. Les pans du toit sont penchés de 30° par rapport à la verticale, comme les jambes du V de 5.1. On ne peut pas mettre Droite 30 en première paire : la rangée supérieure a déjà six paires. C'est pourquoi on fixe le départ avec le gabarit 30°.
-
-Tailles des maisons : la maison 100 occupe 100 × 187 mm, la maison 150 occupe 150 × 280 mm, la maison 90 occupe 90 × 168, la maison 60 occupe 60 × 112, la maison 50 occupe 50 × 93. Le robot finit dans le coin supérieur droit des murs et regarde vers le haut.
+Les enfants écrivent dans leur cahier : « Si un nombre apparaît une seule fois dans le programme, un seul jeton change la taille du dessin. »
 
 ### Trouve l'erreur
 
-Le bas du toit est parti en biais, les murs sont de travers. Quelle paire est fautive ? (La quatrième : Droite 90, alors qu'il faut Droite sans nombre, qui répète 120. Dessin de 150 × 223 mm au lieu de 100 × 187.)
+Racontez aux enfants : « Le bas du toit est parti en biais, et les murs sont sortis de travers. Quelle commande est responsable ? »
 
-En abrégé : `F100 R120 F R90 F FN ×3 [L F]`.
+Écriture abrégée : `F100 R120 F R90 F FN ×3 [L F]`.
+
+**Réponse.** La quatrième : Droite 90. Il faut « Droite » sans nombre, qui répète 120.
 
 Tableau de contrôle : rangée supérieure Avancer 100, Droite 120, Avancer, Droite 90, Avancer, Fonction × 3. Rangée inférieure : Gauche, Avancer.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
 
 <Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
+  <Frame caption="Programme avec une erreur">
     <img src="../../images/book-3/lessons/b3-7-1-2-board.svg" alt="" />
   </Frame>
-  <Frame caption="Ce que le robot va dessiner">
+  <Frame caption="Ce que le robot a dessiné">
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Pour ceux qui finissent vite
+### Pour les enfants qui ont fini plus tôt
 
-La maison 180 tiendra-t-elle sur une feuille A3 debout ? Et sur A4 ? (La maison 180 occupe 180 × 336 mm. Sur A3, 297 × 420 mm, elle tient : du bord inférieur au faîte, 7 cm et encore 336 mm, 406 mm en tout. Sur A4, 210 × 297 mm, elle ne tient pas : il manque de la hauteur.)
+Demandez : « Une maison avec un mur de 18 cm tiendra-t-elle sur une feuille A3 ? Cette maison mesure presque 34 cm de haut, et la ligne du sol est à 7 cm du bord inférieur. La feuille mesure 42 cm de haut. »
 
-## Activité 7.2. Le patron du cube
+**Réponse.** Oui, elle tiendra : 34 + 7 = 41 cm.
 
-**Nous dessinons.** Le patron d'un cube sur une feuille A2. Avec lui, nous assemblons un cube de 10 cm d'arête.
+## Activité 7.2. Un cube en papier
+
+- **45 min**
+- **en groupes de 3–4 enfants**
+- **projet**
+
+Le robot dessine six carrés disposés en croix. Si on découpe ce dessin et qu'on le plie, on obtient un cube.
 
 ### Objectifs
 
-**L'enfant sait.** Établir un plan des départs : un seul programme, plusieurs lancements depuis des endroits différents.
-
-**Nouveau.**
-- D'un dessin plat, on obtient un solide.
-- Le groupe calcule lui-même les croix du plan avec les carreaux de la feuille quadrillée. En 2.2 et 5.1, on a déjà lancé le même programme depuis des croix différentes, il y en a maintenant six.
+- Calculer sur la feuille la place de six départs.
+- Obtenir un solide à partir d'un dessin à plat.
 
 ### Matériel
 
-Une feuille de papier A2 par groupe, une feuille quadrillée 1 cm, la feuille de plan du projet, une règle, des ciseaux, du ruban adhésif. Pas de A2 : assemblez deux feuilles A3 par leurs grands côtés.
+Pour chaque groupe :
 
-Jetons :
-- Fonction, répétition × 4 ;
-- Avancer, Droite ;
-- le nombre 100 ; pour ceux qui finissent vite, aussi 50.
+- un robot, un tableau de contrôle et un feutre ;
+- des jetons : « Fonction », « Avancer », « Droite » ;
+- le jeton de répétition × 4 et le nombre 100, pour l'exercice en plus 50 ;
+- une feuille A2. Vous pouvez assembler deux feuilles A3 par leurs grands côtés, avec le ruban adhésif au dos ;
+- une feuille A4 pour l'exercice en plus ;
+- la [feuille à carreaux](/fr/book-3/sheet-blank-1cm), la page sans cadres ;
+- le [plan des départs](/fr/book-3/sheet-plan) ;
+- un crayon, une règle, des ciseaux, du ruban de masquage et la fiche des rôles.
 
-### À imprimer
+Collez à l'avance un cube en papier de 10 cm de côté. Collez-le de façon à pouvoir le rouvrir.
 
-- [Feuille quadrillée 1 cm avec cadre](/fr/book-3/sheet-blank-1cm), la page sans cadres.
-- [Feuille de plan du projet](/fr/book-3/sheet-plan).
+### Étape 1 : nous ouvrons le cube, 5 minutes
 
-### Déroulement
+Montrez le cube et ouvrez-le. On obtient une croix de six carrés. Un dessin à plat comme celui-ci s'appelle un **patron**.
 
-1. Début, 5 min. Les feuilles et les coffrets. L'adulte montre un cube assemblé et le déplie en une croix de six carrés : « Aujourd'hui, nous dessinons ceci ».
-2. Corps, 3 min. Un enfant-robot se tient sur une croix et regarde devant lui. Il fait le tour d'un carré au sol : un pas, un virage à droite, et ainsi quatre fois. De quel côté de la croix se trouve le carré ? (Devant et à droite. C'est pourquoi sur la feuille la croix est dans le coin inférieur gauche du carré.)
-3. Prévois, 7 min. Sur la feuille quadrillée 1 cm, un carreau est un carré de 10 cm.
-    - Dessiner une croix : une colonne de quatre carrés et un carré à gauche et à droite du deuxième en partant du haut.
-    - Marquer les départs. La croix de départ est dans le coin inférieur gauche du carré, la flèche vers le haut. La croix du carré du bas sur la feuille A2 : à 16 cm du bord gauche, à 14 cm du bord inférieur. Le groupe calcule les cinq autres croix avec les carreaux et les écrit sur la feuille de plan du projet, une ligne par lancement. Les numéros de lancement vont de haut en bas, dans la rangée de trois de droite à gauche : 1 le carré du haut, 3 en dessous, 6 le carré du bas.
-    - Pari : quel carré sera sur le cube en face de celui du bas ?
-4. Robot, 20 min.
-    - On reporte les croix de la feuille de plan sur la feuille A2 debout. Les bras des croix se fondent en une grille, cela ne gêne pas.
-    - Six lancements dans l'ordre des numéros, de haut en bas : ainsi, chaque nouvelle croix est à 10 cm des lignes fraîches. Entre les lancements, l'Opérateur déplace le robot en le tenant par le corps. On n'éteint pas le tableau de contrôle : il n'y a pas d'arithmétique dans le programme, et chaque lancement dessine le même carré.
-    - Sa propre tâche pendant que le robot roule : le Programmeur trace sur la feuille quadrillée un autre patron du cube.
-5. Présentation, 7 min. Écrire les numéros de lancement à l'intérieur des carrés. Découper le long du contour, plier le long des lignes intérieures, assembler avec du ruban adhésif : ici ou à la maison. Vérifier le pari sur le cube de l'adulte. Dans le cahier : « Un seul programme, six départs. C'est le plan qui décide du résultat ». Les cubes sur la table.
+### Étape 2 : le plan, 13 minutes
 
-### Programme
+Un seul programme dessine tous les carrés. Le départ est dans le coin inférieur gauche d'un carré, le robot regarde vers le haut.
 
-Départ : le coin inférieur gauche du carré, le robot regarde vers le haut.
-
-En abrégé : `FN ×4 [F100 R]`.
-
-Le carré se pose vers le haut et vers la droite depuis la croix, le robot finit sur le départ et regarde vers le haut.
+Écriture abrégée : `FN ×4 [F100 R]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Droite.
 
@@ -182,32 +179,44 @@ Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : 
   </Frame>
 </Columns>
 
-### Réponse
+Les enfants tracent le patron sur une feuille à carreaux, où un carreau représente 10 cm sur la grande feuille : une colonne de quatre carrés, plus un carré à gauche et un à droite du deuxième en partant du haut.
 
-Plan des départs sur la feuille A2 debout, toutes les flèches vers le haut :
+Posez la feuille A2 avec un petit côté vers vous. Indiquez aux enfants le départ du carré du bas : à 16 cm du bord gauche et à 14 cm du bord inférieur. Les enfants calculent eux-mêmes les autres et les notent dans le plan. Vérifiez avec le tableau :
 
 | Lancement | Carré | Depuis le bord gauche | Depuis le bord inférieur |
 |---|---|---|---|
-| 1 | le plus haut | 16 cm | 44 cm |
+| 1 | en haut | 16 cm | 44 cm |
 | 2 | à droite du deuxième en partant du haut | 26 cm | 34 cm |
 | 3 | le deuxième en partant du haut | 16 cm | 34 cm |
 | 4 | à gauche du deuxième en partant du haut | 6 cm | 34 cm |
-| 5 | le deuxième en partant du bas | 16 cm | 24 cm |
-| 6 | le plus bas de la colonne | 16 cm | 14 cm |
+| 5 | le troisième en partant du haut | 16 cm | 24 cm |
+| 6 | en bas | 16 cm | 14 cm |
 
-Six carrés de 100 × 100 mm en croix, tout le patron fait 300 × 400 mm. C'est l'un des 11 patrons du cube. Un cube de 10 cm d'arête.
+Demandez : « Sur le cube, quel carré sera en face de celui du bas ? » Vous vérifierez la réponse quand le cube sera collé.
 
-Pari : en face du carré du bas se trouve le deuxième en partant du haut, celui qui a des voisins à gauche et à droite. Dans une colonne de quatre carrés, les carrés séparés par un autre se trouvent l'un en face de l'autre.
+### Étape 3 : six lancements, 20 minutes
+
+Reportez tous les départs sur la feuille A2. Dessinez dans l'ordre du plan, de haut en bas : ainsi le robot ne roulera pas sur des lignes encore fraîches. N'éteignez pas le tableau de contrôle entre les lancements, le programme reste le même.
+
+En attendant son tour, un enfant trace sur une feuille à carreaux un autre patron de cube. Il y en a 11 en tout.
+
+### Bilan, 7 minutes
+
+Découpez le patron le long du bord extérieur, pliez-le sur les lignes intérieures et fermez-le avec du ruban adhésif. Si vous manquez de temps, terminez à la maison. Le carré en face de celui du bas est le deuxième en partant du haut.
+
+Les enfants écrivent dans leur cahier : « Un programme et six départs. C'est le plan qui décide de ce qu'on obtient. »
 
 ### Trouve l'erreur
 
-La feuille a cinq carrés, celui du haut manque. Le robot a dessiné le carré 3 deux fois. Les jetons sont bons, le robot était à chaque fois sur sa croix. Dans quel lancement s'est-on trompé et en quoi ? (Dans le premier : le robot regardait vers la droite, et non vers le haut. Le carré s'est posé en bas et à droite de la croix, à la place du carré 3. Le cube ne se monte pas.)
+Racontez aux enfants : « Le carré du haut manque, et le carré juste en dessous est tracé deux fois. Les jetons sont bons et le robot était à sa place à chaque fois. Que s'est-il passé au premier lancement ? »
 
-### Pour ceux qui finissent vite
+**Réponse.** Le robot regardait vers la droite et non vers le haut. Le carré s'est placé sous le départ, là où va le deuxième en partant du haut. Ensuite, le robot l'a tracé une nouvelle fois.
 
-Un petit cube de 5 cm d'arête : dans la rangée inférieure du tableau de contrôle, Avancer 50. Comment change le plan des départs ? (Toutes les distances entre les croix sont deux fois plus petites. Patron de 150 × 200 mm, une feuille A4 suffit. Les croix sont proches, attendez donc que la ligne sèche.)
+### Pour les enfants qui ont fini plus tôt
 
-En abrégé : `FN ×4 [F50 R]`.
+Demandez : « Comment le plan changera-t-il si le côté du cube mesure 5 cm ? » Toutes les distances entre les départs sont deux fois plus petites, et une feuille A4 suffit. Départ du carré du bas : à 8 cm du bord gauche et à 7 cm du bord inférieur. Laissez sécher chaque ligne : les départs sont proches.
+
+Écriture abrégée : `FN ×4 [F50 R]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 50, Droite.
 
@@ -224,70 +233,77 @@ Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : 
 
 ## Activité 7.3. Le même programme en texte
 
-**Nous dessinons.** Une page du cahier : un seul programme sur le tableau de contrôle, en écriture abrégée et en LOGO.
+- **45 min**
+- **en groupes de 3–4 enfants**
+- **projet**
+
+Les enfants traduisent les programmes du tableau de contrôle dans le langage Logo. À l'écran, c'est une tortue qui dessine, et elle obéit aux mêmes sortes de commandes que le robot.
 
 ### Objectifs
 
-**L'enfant sait.** Traduire un programme du tableau de contrôle en LOGO et inversement.
-
-**Nouveau.**
-- LOGO : les mêmes commandes en texte. À l'écran, c'est une tortue qui dessine : elle obéit aux commandes, comme le robot.
-- Dans le texte, chaque commande a un nombre.
-- La mémoire du tableau de contrôle est une variable dans le texte. On donne d'abord un nombre de départ à la variable : `make "a 10`. Ensuite on la change : `make "a :a + 10`.
+- Traduire en texte un programme du tableau de contrôle.
+- Voir ce qui distingue le texte des jetons.
 
 ### Matériel
 
-Le tableau « tableau de contrôle, écriture abrégée, LOGO », un cahier, une règle, un rapporteur. Sans ordinateurs, encore une feuille A3 par groupe. S'il y en a, un ordinateur ou une tablette avec un interpréteur LOGO dans le navigateur : [www.calormen.com/jslogo](https://www.calormen.com/jslogo/). On écrit le programme dans la ligne du bas et on appuie sur Run. Des exemples pour l'adulte sont sur la page [PrimaSTEM et LOGO](/fr/logo).
+Pour chaque groupe :
 
-| Tableau de contrôle | Écriture abrégée | LOGO |
-|---|---|---|
-| Avancer 100 | `F100` | `fd 100` |
-| Reculer 50 | `B50` | `bk 50` |
-| Gauche 90 | `L90` | `lt 90` |
-| Droite 90 | `R90` | `rt 90` |
-| Fonction × 4, dans la rangée inférieure du tableau de contrôle Avancer 100, Droite | `FN ×4 [F100 R]` | `repeat 4 [fd 100 rt 90]` |
-| Avancer 10, et plus loin dans le programme Avancer +10 | `F10` | `make "a 10 fd :a` |
-| Avancer +10 | `F+10` | `make "a :a + 10 fd :a` |
+- le [tableau « Tableau de contrôle, écriture abrégée, Logo, Python »](/fr/book-3/table-languages) ;
+- un cahier, une règle et un rapporteur ;
+- un ordinateur ou une tablette avec le site [calormen.com/jslogo](https://www.calormen.com/jslogo/). On tape le programme dans la ligne du bas et on appuie sur Run.
 
-Le même tableau avec une colonne Python est sur la feuille [Tableau : tableau de contrôle, écriture abrégée, LOGO, Python](/fr/book-3/table-languages).
+Si vous n'avez pas d'ordinateurs, il vous faut :
 
-Jetons :
-- avec un ordinateur, pas nécessaires ;
-- sans ordinateurs : Fonction, répétition × 18, Avancer (deux), Droite, le nombre 10, arithmétique +10.
+- le robot, le tableau de contrôle, un feutre et une feuille A3 ;
+- jetons : « Fonction », 2 « Avancer », « Droite », le jeton de répétition × 18, le nombre 10 et +10.
 
-### À imprimer
+Des exemples de programmes pour l'adulte se trouvent sur la page [PrimaSTEM et LOGO](/fr/logo).
 
-- [Tableau : tableau de contrôle, écriture abrégée, LOGO, Python](/fr/book-3/table-languages).
+### Étape 1 : un programme, trois écritures, 6 minutes
 
-### Déroulement
+Écrivez un carré de trois façons au tableau de la classe ou sur une feuille :
 
-1. Début, 5 min. L'adulte écrit au tableau un carré de trois façons : tableau de contrôle, `FN ×4 [F100 R]`, `repeat 4 [fd 100 rt 90]`. Qu'est-ce qui est pareil ?
-2. Corps, 3 min. « La tortue » : un enfant lit à voix haute le texte LOGO, un autre marche et tourne.
-3. Prévois, 7 min. Au tableau, `repeat 6 [fd 50 rt 60]`. Que va dessiner la tortue ? Pari : quelle sera la hauteur de la figure ? Dessiner la figure dans le cahier avec la règle et le rapporteur, la mesurer et l'écrire en écriture abrégée du tableau de contrôle. Ensuite, traduire en LOGO l'étoile de 2.3 : `FN ×5 [F150 R144]`.
-4. Ordinateur ou papier, 20 min. Traduire en LOGO le cercle de 3.1 (`FN ×36 [F30 R10]`) et l'escargot de 4.1 (`F10 FN ×18 [F+10 R]`). Lancer dans LOGO dans le navigateur. Combien de fois `fd` apparaît-il dans l'escargot et quel segment est le plus long ? Sans ordinateurs : échanger les cahiers. Le voisin lit le texte de l'escargot, le construit sur le tableau de contrôle et lance le robot. La feuille A3 et le départ comme en 4.1.
-5. Présentation, 7 min. Dans le cahier : « Le tableau de contrôle, l'écriture abrégée et le texte, c'est un seul programme. Dans le texte, on écrit chaque nombre, et la mémoire du tableau de contrôle devient une variable ».
+- sur le tableau de contrôle : Fonction × 4, dans la rangée inférieure Avancer 100, Droite ;
+- en écriture abrégée : `FN ×4 [F100 R]` ;
+- Logo: `repeat 4 [fd 100 rt 90]`.
 
-### Programmes
+Demandez : « Qu'est-ce qui se ressemble et qu'est-ce qui change ? » En Logo, chaque commande a un nombre, même un quart de tour.
 
-Pas de nouveaux programmes : l'alvéole de 2.2, l'étoile de 2.3, le cercle de 3.1, l'escargot de 4.1.
+### Étape 2 : nous traduisons, 12 minutes
 
-### Réponse
+1. Lisez aux enfants : `repeat 6 [fd 50 rt 60]`. Demandez : « Que va dessiner la tortue ? » Un hexagone, le même que l'alvéole du nid d'abeille de l'activité 2.2. Les enfants l'écrivent en écriture abrégée : `FN ×6 [F50 R60]`.
+2. Les enfants traduisent une étoile en Logo : `FN ×5 [F150 R144]`. **Réponse :** `repeat 5 [fd 150 rt 144]`.
+3. Et un cercle : `FN ×36 [F30 R10]`. **Réponse :** `repeat 36 [fd 30 rt 10]`.
 
-`repeat 6 [fd 50 rt 60]` est un hexagone de 50 mm de côté, l'alvéole de 2.2. La tortue finit au départ et regarde dans la même direction qu'au début : 6 × 60 = 360. Écriture abrégée : `FN ×6 [F50 R60]`.
+### Étape 3 : un escargot et une variable, 20 minutes
 
-Pari : la hauteur est de 100 mm. Les côtés gauche et droit sont verticaux, 50 mm chacun. Au-dessus et au-dessous d'eux, il y a des côtés obliques, chacun occupe 25 mm en hauteur. 25 + 50 + 25 = 100.
+Dans l'escargot de l'activité 4.1, le tableau de contrôle retient le nombre tout seul. Dans un texte, il faut donner un nom à ce nombre. Appelons-le `a` :
 
-Étoile : `repeat 5 [fd 150 rt 144]`. Cercle : `repeat 36 [fd 30 rt 10]`. Escargot : `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`.
+- `make "a 10` veut dire : retiens le nombre 10 dans `a` ;
+- `fd :a` veut dire : avance du nombre qui se trouve dans `a` ;
+- `make "a :a + 10` veut dire : ajoute dix à `a`.
 
-La première `fd :a` est la paire du haut Avancer 10, on l'oublie facilement. Sans `make "a 10`, la variable n'a pas de nombre, et LOGO affiche une erreur. L'escargot contient `fd` 19 fois, de 10 à 190 mm. Sur le dessin, les deux premiers segments se sont fondus en un trait de 30 mm, comme chez le robot en 4.1.
+Les enfants traduisent l'escargot `F10 FN ×18 [F+10 R]`.
+
+**Réponse :** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
+
+Les groupes lancent les quatre programmes sur le site.
+
+S'il n'y a pas d'ordinateurs, les groupes échangent leurs cahiers. L'autre groupe lit le texte de l'escargot, compose le programme sur le tableau de contrôle et lance le robot. Le départ est au milieu d'une feuille A3, le robot regarde vers la droite.
+
+### Bilan, 7 minutes
+
+Les enfants écrivent dans leur cahier : « Le tableau de contrôle, l'écriture abrégée et le texte, c'est le même programme. Ce que le tableau de contrôle retient tout seul, on le met dans une variable quand on écrit le texte. »
 
 ### Trouve l'erreur
 
-On a traduit le carré ainsi : `repeat 4 [fd 100 rt]`. La tortue a tracé une ligne et s'est arrêtée avec une erreur. Qu'est-ce qui manque ? (Le nombre de `rt` : `rt 90`. Sur le tableau de contrôle, Droite sans nombre tourne d'un quart de tour, dans le texte on met toujours le nombre.)
+Racontez aux enfants : « Un carré a été traduit ainsi : `repeat 4 [fd 100 rt]`. La tortue a tracé une ligne et s'est arrêtée. Qu'est-ce qui manque ? »
 
-### Pour ceux qui finissent vite
+**Réponse.** Le nombre 90 après `rt`. Sur le tableau de contrôle, « Droite » sans nombre fait un quart de tour, mais en Logo il faut toujours un nombre.
 
-Tâche difficile. La spirale sans fin de 6.2 en LOGO. `to spiral :a … end` est une fonction du nom de spiral, elle s'appelle elle-même.
+### Pour les enfants qui ont fini plus tôt
+
+C'est un exercice difficile. Voici la spirale de l'activité 6.2 en Logo. La fonction s'appelle `spiral` et elle se lance elle-même :
 
 ```
 to spiral :a
@@ -298,4 +314,8 @@ end
 fd 10 spiral 20
 ```
 
-Ajoutez une ligne pour que la spirale s'arrête toute seule. (En première ligne de la fonction : `if :a > 200 [stop]`. Le robot ne sait pas faire cela : c'est une personne qui vérifie la condition pour lui, comme en 6.2.)
+Demandez : « Quelle ligne faut-il ajouter pour que la spirale s'arrête toute seule ? »
+
+**Réponse.** Après la première ligne : `if :a > 200 [stop]`. La tortue sait vérifier une condition, mais notre robot ne le sait pas.
+
+Activité suivante : [Évaluation 2](/fr/book-3/test-2).

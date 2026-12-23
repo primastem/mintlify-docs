@@ -1,17 +1,17 @@
 ---
 title: "Lösungen zu Test 2"
-description: "Buch 3, Antworten für Erwachsene."
+description: "Buch 3, Lösungen für Erwachsene."
 icon: "book"
 mode: "default"
 ---
 
 Zum Ausdrucken: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/test-2-key.pdf)
 
-Für Erwachsene. Die Bilder stammen aus dem Simulator: das Programm auf dem Steuerboard und das, was der Roboter zeichnet. Der Link startet dasselbe Programm.
+Diese Seite ist für Erwachsene. Die Links „Im Simulator starten“ öffnen die Programme aus den Aufgaben. So können Sie die Arbeit gut mit den Kindern besprechen.
 
 ### Aufgabe 1
 
-Vorwärts merkt sich 50, 70, 140, 140, 140, 150. Zeile 4 prüft, ob das Kind weiß, dass Links das Gedächtnis von Vorwärts nicht ändert. Hat das Kind in einer Zeile einen Fehler gemacht und dann von seiner Zahl aus richtig weitergerechnet? Werten Sie die folgenden Zeilen.
+„Vorwärts“ merkt sich der Reihe nach 50, 70, 140, 140, 140, 150. Die Drehung nach links ändert nicht, was sich „Vorwärts“ merkt. Hat ein Kind in einer Zeile einen Fehler gemacht und dann mit seiner Zahl richtig weitergerechnet, werten Sie die übrigen Zeilen als richtig.
 
 Kurzschreibweise: `F50 F+20 F*2 L F F+10`.
 
@@ -28,17 +28,22 @@ Steuerboard: obere Reihe Vorwärts 50, Vorwärts +20, Vorwärts *2, Links, Vorw�
   </Frame>
 </Columns>
 
-Nicht geschafft: Wiederholen Sie die Aktivitäten 4.1 und 4.2. Die Verdopplung `*2` wird in 4.2 eingeführt.
+Hat das nicht geklappt, wiederholen Sie die Aktivitäten 4.1 und 4.2.
 
 ### Aufgabe 2
 
-Nach jedem Schritt ergibt „\*2“ 20, 40, 80, 160, 320, und „+50“ ergibt 60, 110, 160, 210, 260. Beim 4. Schritt liegt „\*2“ noch hinten (160 gegen 210), beim 5. vorne (320 gegen 260). „\*2“ überholt „+50“ beim 5. Schritt.
+Beim 5. Schritt.
 
-Nicht geschafft: Wiederholen Sie Aktivität 4.2.
+| Schritt | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| verdoppeln | 20 | 40 | 80 | 160 | 320 |
+| 50 addieren | 60 | 110 | 160 | 210 | 260 |
+
+Hat das nicht geklappt, wiederholen Sie die Aktivität 4.2.
 
 ### Aufgabe 3
 
-Die Längen halbieren, die Winkel bleiben gleich. Das letzte Vorwärts ohne Zahl wiederholt die 50.
+Die Längen sind halb so groß, die Winkel bleiben gleich. Der letzte Befehl ohne Zahl nimmt wieder die 50.
 
 Kurzschreibweise: `L45 F50 L90 F`.
 
@@ -55,11 +60,11 @@ Steuerboard: obere Reihe Links 45, Vorwärts 50, Links 90, Vorwärts.
   </Frame>
 </Columns>
 
-Das Häkchen war 141 × 71 mm groß und ist jetzt 71 × 35 mm groß. Auch richtig: `L45 F50 L90 F50`. Auf dem Steuerboard kann man die zweite 50 nicht legen: Den Zahlentoken 50 gibt es im Set nur einmal, deshalb liegt das zweite Vorwärts ohne Zahl. Häufige Fehler:
-- auch die Winkel halbiert: die Drehung an der unteren Spitze 45 statt 90, der Winkel zwischen den Schenkeln 135° statt 90°;
-- `L45 F50 L F`: Links ohne Zahl wiederholt 45 und nicht 90.
+Die Kurzschreibweise `L45 F50 L90 F50` ist auch richtig. So kann man das Programm nicht auf dem Steuerboard legen, denn im Set gibt es nur einen Token 50. Häufige Fehler:
+- Auch die Winkel wurden kleiner gemacht, und es kam eine andere Figur heraus;
+- `L45 F50 L F`: „Links“ ohne Zahl wiederholt 45 und nicht 90.
 
-Nicht geschafft: Wiederholen Sie Aktivität 5.1.
+Hat das nicht geklappt, wiederholen Sie die Aktivität 5.1.
 
 ### Aufgabe 4
 
@@ -80,24 +85,22 @@ Steuerboard: obere Reihe Funktion × 6. Untere Reihe: Vorwärts 50, Links 60.
   </Frame>
 </Columns>
 
-Der Roboter zeichnet ein Sechseck links vom Start: 6 × 60 = 360. Werten Sie auch die Übertragung in Python: `for i in range(6):`, darin `forward(50)` und `left(60)`. Werten Sie keinen Befehl ohne Zahl, zum Beispiel `lt` ohne 60: Im Text schreibt man die Zahl immer hin. Häufiger Fehler: `rt` statt `lt`, dann liegt das Sechseck rechts vom Start.
+Der Roboter zeichnet ein Sechseck. Er dreht sich nach links, deshalb liegt die Zeichnung links vom Start. Ein Befehl ohne Zahl, zum Beispiel `lt` ohne 60, ist ein Fehler: Im Text schreibt man die Zahl immer dazu. Ein häufiger Fehler ist `rt` statt `lt`. Dann entsteht das Sechseck rechts vom Start.
 
-Nicht geschafft: Wiederholen Sie Aktivität 7.3.
+Hat das nicht geklappt, wiederholen Sie die Aktivität 7.3.
 
 ### Aufgabe 5
 
-Nein, die Gruppe hat nicht recht. Ein Start zeigt nicht, was öfter vorkommt, dafür braucht man viele Starts. Bei den 20 Starts der ersten Gruppe kamen am häufigsten 2 Felder heraus: 10-mal. Bewerten Sie die Antwort „Nein“ ohne Begründung als „mit Hinweis“.
+Die Gruppe hat nicht recht. Nach einer einzigen Fahrt kann man nicht sagen, was häufiger vorkommt. Dafür braucht man viele Fahrten. Bei den 20 Fahrten der ersten Gruppe war das häufigste Ergebnis 2 Felder: 10-mal. Hat ein Kind „nicht recht“ ohne Begründung geschrieben, fragen Sie nach dem Warum.
 
-Nicht geschafft: Wiederholen Sie Aktivität 6.1.
+Wenn das Kind die Aufgabe nicht geschafft hat, wiederholen Sie Aktivität 6.1.
 
 ### So bewerten Sie
 
-Bewerten Sie jede Aufgabe auf drei Stufen, wie in der Tabelle „Das Kind kann“ im [Anhang. Kursübersicht und Materialien](/de/book-3/appendix):
+- **Allein**: vor der Besprechung richtig gelöst.
+- **Mit einem Tipp**: den Fehler während der Besprechung selbst gefunden und verbessert.
+- **Mit Hilfe**: gemeinsam mit einem Erwachsenen verbessert.
 
-- **allein**: vor der Besprechung richtig auf dem Blatt gelöst;
-- **mit Hinweis**: während der Besprechung selbst den Fehler gefunden und korrigiert;
-- **mit Hilfe**: erst gemeinsam mit dem Erwachsenen korrigiert.
+Während der Besprechung radieren die Kinder ihre Antwort nicht weg. Sie streichen sie durch und schreiben daneben. So sieht man, was sie allein gelöst haben.
 
-Während der Besprechung radieren die Kinder ihre Antwort nicht aus: Sie streichen sie durch und schreiben daneben. So sieht man, was vor der Besprechung gelöst war. Die Programme der Aufgaben 1, 3 und 4 starten Sie im Simulator über die Links in den Lösungen.
-
-Werten Sie in den Aufgaben 3 und 4 auch ein anderes Programm, wenn es richtig ist. Häufige Varianten stehen in den Antworten.
+Wenn das Programm eines Kindes anders aussieht als dieses, aber dasselbe zeichnet, ist es richtig. Prüfen Sie es im Simulator.

@@ -1,17 +1,19 @@
 ---
 title: "Lösungen zu Test 2"
-description: "Buch 2, Antworten für Erwachsene."
+description: "Buch 2, Lösungen für Erwachsene."
 icon: "book"
 mode: "default"
 ---
 
 Zum Ausdrucken: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-2/files/test-2-key.pdf)
 
-Für Erwachsene. Die Bilder stammen aus dem Simulator: das Programm auf dem Steuerboard und das, was der Roboter zeichnet. Der Link startet dasselbe Programm.
+Diese Seite ist für Erwachsene. Jeder Link öffnet ein Programm im Simulator. Damit können Sie eine Aufgabe gut mit den Kindern besprechen.
 
 ### Aufgabe 1
 
-Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts. Vorwärts ohne Zahl fährt 60, Rechts ohne Zahl dreht um 120. Ein Dreieck mit der Seite 60 mm, die Zeichnung misst 52 × 60 mm. Der Roboter steht am Start und schaut nach oben.
+Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts.
+
+Unter „Vorwärts“ in der unteren Reihe muss das Kind 60 schreiben, unter „Rechts“ 120. So entsteht ein Dreieck mit einer Seite von 6 Kästchen. Der Roboter kommt zum Start zurück und schaut nach oben.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
 
@@ -24,22 +26,22 @@ Steuerboard: obere Reihe Vorwärts 60, Rechts 120, Funktion × 2. Untere Reihe: 
   </Frame>
 </Columns>
 
-Lassen Sie es gelten, wenn unter den Tokens 60 und 120 stehen, die erste Seite 6 Kästchen nach oben geht, die dritte Ecke 3 Kästchen über dem Start und etwa 5 Kästchen weiter rechts liegt, das Dreieck geschlossen ist und der Zielpfeil am Start nach oben zeigt. Eine Abweichung der Ecke bis zu einem halben Kästchen ist kein Fehler.
+Prüfen Sie die Zeichnung: Die erste Seite geht 6 Kästchen nach oben, die rechte Ecke liegt 3 Kästchen über dem Start und etwa 5 Kästchen rechts davon. Eine Abweichung bis zu einem halben Kästchen zählt nicht als Fehler.
 
-Nicht geschafft: Wiederholen Sie Aktivität 6.1.
+Wenn das Kind die Aufgabe nicht geschafft hat, wiederholen Sie Aktivität 6.1.
 
 ### Aufgabe 2
 
 Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 100, Rückwärts 100, Rechts, Vorwärts 40, Links.
 
-| | Um wie viele mm und wohin er sich vom Start bewegt hat | Wohin er schaut |
+| Die Funktion ist gelaufen | Um wie viele mm und wohin sich der Roboter vom Start bewegt hat | Wohin er schaut |
 |---|---|---|
-| Nach dem ersten Aufruf | 40 mm nach unten | nach rechts |
-| Nach dem dritten Aufruf | 120 mm nach unten | nach rechts |
+| 1 Mal | 40 mm nach unten | nach rechts |
+| 3 Mal | 120 mm nach unten | nach rechts |
 
-Nach dem Aufruf schaut der Roboter in dieselbe Richtung wie vorher, deshalb kann man die Funktion wiederholen. Ein Kamm mit drei Zähnen, 100 × 120 mm.
+Nach jedem Zinken schaut der Roboter wieder in dieselbe Richtung wie am Anfang. Deshalb kann man die Funktion wiederholen.
 
-Der Roboter schaut am Start nach unten: Die Zähne zeigen nach unten, der Stamm geht 120 mm nach links. Der Startpfeil hat sich gedreht, also hat sich die ganze Figur gedreht.
+Schaut der Roboter am Start nach unten, dreht sich die ganze Figur: Die Zinken zeigen nach unten und der Rücken des Kamms geht nach links.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
 
@@ -52,11 +54,13 @@ Der Roboter schaut am Start nach unten: Die Zähne zeigen nach unten, der Stamm 
   </Frame>
 </Columns>
 
-Nicht geschafft: Wiederholen Sie die Aktivitäten 5.1 und 5.3.
+Wenn das Kind die Aufgabe nicht geschafft hat, wiederholen Sie die Aktivitäten 5.1 und 5.3.
 
 ### Aufgabe 3
 
-Steuerboard: obere Reihe Vorwärts 100, Rückwärts 60, Links, Vorwärts 100, Links, Vorwärts 40. Start: untere rechte Ecke des Rahmens, der Roboter schaut nach oben. Beide Rechts sind zu Links geworden, der Start ist in die andere untere Ecke gewandert.
+Steuerboard: obere Reihe Vorwärts 100, Rückwärts 60, Links, Vorwärts 100, Links, Vorwärts 40.
+
+Der Start liegt jetzt in der unteren rechten Ecke des Rahmens, der Roboter schaut nach oben. Aus beiden Befehlen „Rechts“ wurde „Links“.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,cbac.n060,clef,cfor.n100,clef,cfor.n040&s=l1047402&r=350-350-0&run)
 
@@ -69,11 +73,15 @@ Steuerboard: obere Reihe Vorwärts 100, Rückwärts 60, Links, Vorwärts 100, Li
   </Frame>
 </Columns>
 
-Nicht geschafft: Wiederholen Sie Aktivität 5.3.
+Wenn das Kind die Aufgabe nicht geschafft hat, wiederholen Sie Aktivität 5.3.
 
 ### Aufgabe 4
 
-Das erste falsche Paar ist Paar 3: Dort liegt Vorwärts 50, richtig ist Vorwärts 100. Fehlerart: Zahl. Das H ist schmal geworden, 50 × 100 mm: Der zweite Stamm steht in der Mitte des Rahmens. Korrigiertes Programm: obere Reihe Funktion, Rechts, Vorwärts 100, Links, Funktion. Untere Reihe: Vorwärts 40, Rückwärts 100, Vorwärts 60. Das reparierte H endet am rechten Stamm, der Roboter schaut nach oben.
+Der falsche Befehl ist der dritte: Dort liegt „Vorwärts“ 50, richtig ist „Vorwärts“ 100. Die Länge ist falsch. Der Querstrich ist nur halb so lang geworden, deshalb ist der Buchstabe schmal.
+
+Richtiges Programm:
+
+Steuerboard: obere Reihe Funktion, Rechts, Vorwärts 100, Links, Funktion. Untere Reihe: Vorwärts 40, Rückwärts 100, Vorwärts 60.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
 
@@ -86,16 +94,14 @@ Das erste falsche Paar ist Paar 3: Dort liegt Vorwärts 50, richtig ist Vorwärt
   </Frame>
 </Columns>
 
-Nicht geschafft: Wiederholen Sie die Aktivitäten 4.1 und 5.2.
+Wenn das Kind die Aufgabe nicht geschafft hat, wiederholen Sie die Aktivitäten 4.1 und 5.2.
 
 ### So bewerten Sie
 
-Bewerten Sie jede Aufgabe auf drei Stufen, wie in der Tabelle „Das Kind kann“ im [Anhang. Kursübersicht und Materialien](/de/book-2/appendix):
+- **Allein**: vor der Besprechung richtig gelöst.
+- **Mit einem Tipp**: den Fehler während der Besprechung selbst gefunden und verbessert.
+- **Mit Hilfe**: gemeinsam mit einem Erwachsenen verbessert.
 
-- **allein**: vor der Besprechung richtig auf dem Blatt gelöst;
-- **mit Hinweis**: während der Besprechung selbst den Fehler gefunden und korrigiert;
-- **mit Hilfe**: erst gemeinsam mit dem Erwachsenen korrigiert.
+Während der Besprechung radieren die Kinder ihre Antwort nicht weg. Sie streichen sie durch und schreiben daneben. So sieht man, was sie allein gelöst haben.
 
-Während der Besprechung radieren die Kinder ihre Antwort nicht aus: Sie streichen sie durch und schreiben daneben. So sieht man, was vor der Besprechung gelöst war.
-
-Zählen Sie auch ein anderes Programm, wenn es richtig ist. Prüfen Sie es im Simulator.
+Wenn das Programm eines Kindes anders aussieht als dieses, aber dasselbe zeichnet, ist es richtig. Prüfen Sie es im Simulator.

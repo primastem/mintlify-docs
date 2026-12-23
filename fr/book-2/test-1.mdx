@@ -1,45 +1,56 @@
 ---
-title: "Contrôle 1"
+title: "Évaluation 1"
 description: "Livre 2, après le chapitre 4. 25 minutes, sans robot."
 icon: "book"
 mode: "default"
 ---
 
-À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-1.pdf)
+À imprimer : [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-2/files/test-1.pdf)
 
-Après le chapitre 4. 25 minutes, sans robot. Carreau de la feuille : 1 cm.
+Il n'y a pas besoin du robot. L'évaluation dure 25 minutes. Un carreau de la feuille mesure 1 cm.
 
 Prénom \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Groupe \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Date \_\_\_\_\_\_\_\_\_\_
 
 ### Exercice 1. Prévois le dessin
 
-Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 60, Droite, Avancer 40. Départ : le coin inférieur gauche du cadre, le robot regarde vers le haut. Dessine sur la feuille ce qui va sortir et marque l'arrivée avec une flèche.
+Le robot est dans le coin en bas à gauche du cadre et regarde vers le haut. Que va-t-il dessiner avec ce programme ? Dessine-le dans le cadre. Là où le robot s'arrête, dessine une flèche pour montrer de quel côté il regardera.
+
+Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 60, Droite, Avancer 40.
 
 <Columns cols={2}>
   <Frame caption="Programme sur le tableau de contrôle">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Dessine ici">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Feuille de 12 × 12 carreaux avec un cadre et le départ" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Feuille de 12 × 12 carreaux avec un cadre et un départ" />
   </Frame>
 </Columns>
 
-### Exercice 2. Écris le programme d'après le dessin
+### Exercice 2. Écris le programme du dessin
 
-Le robot a dessiné une lettre T étroite. Le cadre sur l'image fait 100 × 100 mm, un carreau mesure 10 mm : compte les carreaux, ne mesure pas avec la règle. Départ : le point vert au milieu du bas du cadre, le robot regarde vers le haut. Écris le programme sur le tableau de contrôle vide : dans chaque paire, la commande est en haut, le nombre en dessous. Écris la commande avec un mot ou dessine le symbole du jeton.
+Le robot a dessiné une lettre T étroite. Il est parti du point vert et il regardait vers le haut. Écris son programme sur le tableau de contrôle vide.
+
+- Compte les carreaux pour trouver la longueur des traits. Un carreau mesure 10 mm.
+- Écris la commande dans la cellule du haut et le nombre en dessous. Tu peux écrire la commande avec des mots ou la dessiner.
 
 <Columns cols={2}>
   <Frame caption="Ce que le robot a dessiné">
-    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Lettre T étroite dans le cadre" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Une lettre T étroite dans un cadre" />
   </Frame>
   <Frame caption="Écris le programme">
-    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tableau de contrôle vide : 6 paires en haut, 5 paires en bas" />
+    <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tableau de contrôle vide : 6 paires dans la rangée supérieure, 5 paires dans la rangée inférieure" />
   </Frame>
 </Columns>
 
-### Exercice 3. Trouve la première paire fausse
+### Exercice 3. Trouve l'erreur dans la lettre J
 
-Nous voulions la lettre J. Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 100, Gauche, Avancer 50. Départ : le coin supérieur droit de la lettre, le robot regarde vers le bas. Le robot n'a pas dessiné ce qu'il fallait. Quelle est la première paire fausse ? Que faut-il mettre à sa place ? Quel est le type d'erreur : nombre, angle ou côté ?
+Nous voulions dessiner un J, mais il y a une erreur dans le programme. Le robot est parti du coin en haut à droite et il regardait vers le bas. Réponds :
+
+1. Quelle commande est fausse ? Écris son numéro dans l'ordre.
+2. Que faut-il mettre à sa place ?
+3. Qu'est-ce qui est faux : la longueur, l'angle de la rotation ou son côté (gauche, droite) ?
+
+Tableau de contrôle : rangée supérieure Avancer 100, Droite, Avancer 100, Gauche, Avancer 50.
 
 <Columns cols={3}>
   <Frame caption="Programme sur le tableau de contrôle">
@@ -57,15 +68,20 @@ Nous voulions la lettre J. Tableau de contrôle : rangée supérieure Avancer 10
 
 ### Exercice 4. Écris plus court
 
-Le robot dessine une figure : Avancer 40, Droite 60, Avancer 40, Droite 60 et ainsi de suite, jusqu'à revenir au départ. Ce programme ne tient pas dans la rangée supérieure du tableau de contrôle. Écris-le avec la Fonction : note les jetons sur le tableau de contrôle vide. Écris la commande en haut avec un mot ou un symbole, le nombre en dessous, la répétition sous la Fonction avec le signe ×. Combien de fois répéter ? Pourquoi ? Combien de millimètres le robot va-t-il parcourir ?
+Le robot roule ainsi : Avancer 40, Droite 60, Avancer 40, Droite 60, et ainsi de suite jusqu'à son retour au départ. Écris un programme plus court avec le jeton « Fonction », et écris la répétition en dessous. Puis réponds : combien de fois faut-il répéter, et pourquoi ? Combien de millimètres le robot va-t-il parcourir ?
 
-![Tableau de contrôle vide : 6 paires en haut, 5 paires en bas](../../images/book-1/attachment4-empty-board.svg)
+![Tableau de contrôle vide : 6 paires dans la rangée supérieure, 5 paires dans la rangée inférieure](../../images/book-1/attachment4-empty-board.svg)
 
 ![Lignes pour la réponse](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Exercice 5. Trouve l'erreur dans le hérisson
+### Exercice 5. Trouve l'erreur dans le soleil
 
-On voulait un hérisson de 8 rayons. Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Reculer 100, Droite 90. Seulement 4 rayons sont sortis : le robot a repassé deux fois sur chacun. Quelle paire est fausse ? Que faut-il mettre à sa place ? Quel est le type d'erreur : nombre, angle ou côté ?
+Nous voulions un soleil avec 8 rayons. Nous n'avons obtenu que 4 rayons : le robot a parcouru chacun deux fois. Réponds :
+
+1. Quelle commande est fausse ?
+2. Que faut-il mettre à sa place ?
+
+Tableau de contrôle : rangée supérieure Fonction × 8. Rangée inférieure : Avancer 100, Reculer 100, Droite 90.
 
 <Columns cols={3}>
   <Frame caption="Programme sur le tableau de contrôle">

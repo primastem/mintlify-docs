@@ -1,19 +1,19 @@
 ---
-title: "Corrigé du contrôle 2"
+title: "Corrigé de l'évaluation 2"
 description: "Livre 3, réponses pour l'adulte."
 icon: "book"
 mode: "default"
 ---
 
-À imprimer: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/test-2-key.pdf)
+À imprimer : [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/test-2-key.pdf)
 
-Pour l'adulte. Les images viennent du simulateur : le programme sur le tableau de contrôle et ce que le robot va dessiner. Le lien lance le même programme.
+Cette page est pour l'adulte. Les liens « Lancer dans le simulateur » ouvrent les programmes des exercices. Ils sont pratiques pour corriger le travail avec les enfants.
 
 ### Exercice 1
 
-Avancer retient 50, 70, 140, 140, 140, 150. La ligne 4 vérifie que Gauche ne change pas la mémoire d'Avancer. L'enfant s'est trompé à une ligne, puis a bien calculé à partir de son nombre ? Comptez les lignes suivantes comme justes.
+« Avancer » retient dans l'ordre 50, 70, 140, 140, 140, 150. La rotation à gauche ne change pas la mémoire d'« Avancer ». Si l'enfant s'est trompé à une ligne, puis a bien calculé à partir de son propre nombre, comptez les autres lignes comme justes.
 
-En abrégé : `F50 F+20 F*2 L F F+10`.
+Écriture abrégée : `F50 F+20 F*2 L F F+10`.
 
 Tableau de contrôle : rangée supérieure Avancer 50, Avancer +20, Avancer *2, Gauche, Avancer, Avancer +10.
 
@@ -28,19 +28,24 @@ Tableau de contrôle : rangée supérieure Avancer 50, Avancer +20, Avancer *2, 
   </Frame>
 </Columns>
 
-Pas réussi : refaites les activités 4.1 et 4.2. Le doublement `*2` est introduit en 4.2.
+Si l'exercice n'est pas réussi, refaites les activités 4.1 et 4.2.
 
 ### Exercice 2
 
-Après chaque étape, « \*2 » donne 20, 40, 80, 160, 320, et « +50 » donne 60, 110, 160, 210, 260. À la 4e étape, « \*2 » est encore derrière (160 contre 210), à la 5e il est devant (320 contre 260). « \*2 » dépasse « +50 » à la 5e étape.
+À l'étape 5.
 
-Pas réussi : refaites l'activité 4.2.
+| Étape | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| on double | 20 | 40 | 80 | 160 | 320 |
+| on ajoute 50 | 60 | 110 | 160 | 210 | 260 |
+
+Si l'exercice n'est pas réussi, refaites l'activité 4.2.
 
 ### Exercice 3
 
-Les longueurs sont divisées par deux, les angles restent les mêmes. Le dernier Avancer sans nombre répète 50.
+Les longueurs sont deux fois plus petites, les angles restent les mêmes. La dernière commande sans nombre reprend le même 50.
 
-En abrégé : `L45 F50 L90 F`.
+Écriture abrégée : `L45 F50 L90 F`.
 
 Tableau de contrôle : rangée supérieure Gauche 45, Avancer 50, Gauche 90, Avancer.
 
@@ -55,17 +60,17 @@ Tableau de contrôle : rangée supérieure Gauche 45, Avancer 50, Gauche 90, Ava
   </Frame>
 </Columns>
 
-Le chevron faisait 141 × 71 mm, il fait maintenant 71 × 35 mm. Aussi juste : `L45 F50 L90 F50`. Sur le tableau de contrôle, on ne peut pas mettre le deuxième 50 : le coffret n'a qu'un seul jeton 50, c'est pourquoi le deuxième Avancer est sans nombre. Erreurs fréquentes :
-- les angles aussi divisés par deux : virage tout en bas 45 au lieu de 90, angle entre les jambes 135° au lieu de 90° ;
-- `L45 F50 L F` : Gauche sans nombre répète 45, et non 90.
+L'écriture abrégée `L45 F50 L90 F50` est aussi juste. On ne peut pas la composer ainsi sur le tableau de contrôle, car le coffret ne contient qu'un seul jeton 50. Erreurs fréquentes :
+- les angles ont aussi été réduits, et la figure obtenue est différente ;
+- `L45 F50 L F` : « Gauche » sans nombre répète 45, et non 90.
 
-Pas réussi : refaites l'activité 5.1.
+Si l'exercice n'est pas réussi, refaites l'activité 5.1.
 
 ### Exercice 4
 
-En LOGO : `repeat 6 [fd 50 lt 60]`.
+En Logo : `repeat 6 [fd 50 lt 60]`.
 
-En abrégé : `FN ×6 [F50 L60]`.
+Écriture abrégée : `FN ×6 [F50 L60]`.
 
 Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : Avancer 50, Gauche 60.
 
@@ -80,24 +85,22 @@ Tableau de contrôle : rangée supérieure Fonction × 6. Rangée inférieure : 
   </Frame>
 </Columns>
 
-Le robot dessine un hexagone à gauche du départ : 6 × 60 = 360. Acceptez aussi la traduction en Python : `for i in range(6):`, à l'intérieur `forward(50)` et `left(60)`. N'acceptez pas une commande sans nombre, par exemple `lt` sans 60 : dans le texte, on met toujours le nombre. Erreur fréquente : `rt` au lieu de `lt`, alors l'hexagone sort à droite du départ.
+Le robot dessine un hexagone. Il tourne à gauche, le dessin se trouve donc à gauche du départ. Une commande sans nombre, par exemple `lt` sans 60, est une erreur : dans un texte, on écrit toujours le nombre. Une erreur fréquente est d'écrire `rt` à la place de `lt`. L'hexagone se trouve alors à droite du départ.
 
-Pas réussi : refaites l'activité 7.3.
+Si l'exercice n'est pas réussi, refaites l'activité 7.3.
 
 ### Exercice 5
 
-Le groupe a tort. Un seul lancement ne montre pas ce qui arrive plus souvent, il faut beaucoup de lancements. Sur les 20 lancements du premier groupe, c'est 2 cases qui est sorti le plus souvent : 10 fois. Évaluez une réponse « le groupe a tort » sans raison comme « avec un indice ».
+Le groupe n'a pas raison. Un seul lancement ne permet pas de dire ce qui arrive le plus souvent, il faut beaucoup de lancements. Sur les 20 lancements du premier groupe, le résultat le plus fréquent était 2 cases : 10 fois. Si l'enfant a écrit « il n'a pas raison » sans explication, demandez-lui pourquoi.
 
-Pas réussi : refaites l'activité 6.1.
+Si l'enfant n'a pas réussi, refaites l'activité 6.1.
 
-### Comment noter
+### Comment évaluer
 
-Notez chaque exercice sur trois niveaux, comme dans le tableau « L'enfant sait » de l'[Annexe. Carte du cours et matériel](/fr/book-3/appendix) :
+- **Seul** : il a trouvé la bonne réponse avant la correction en commun.
+- **Avec un indice** : il a trouvé et corrigé l'erreur seul pendant la correction en commun.
+- **Avec de l'aide** : il l'a corrigée avec un adulte.
 
-- **seul** : il a résolu juste sur la feuille avant la correction commune ;
-- **avec un indice** : il a trouvé et corrigé l'erreur lui-même pendant la correction commune ;
-- **avec de l'aide** : il a corrigé seulement avec l'adulte.
+Pendant la correction, les enfants n'effacent pas leur réponse. Ils la barrent et écrivent à côté. On voit ainsi ce qu'ils ont trouvé seuls.
 
-Pendant la correction, les enfants n'effacent pas leur réponse : ils la barrent et écrivent à côté. On voit ainsi ce qui a été résolu avant la correction. Lancez les programmes des exercices 1, 3 et 4 dans le simulateur avec les liens du corrigé.
-
-Acceptez aussi un autre programme aux exercices 3 et 4 s'il est juste. Les variantes fréquentes sont citées dans les réponses.
+Si le programme d'un enfant est différent de celui-ci mais dessine la même chose, il est juste. Vérifiez-le dans le simulateur.

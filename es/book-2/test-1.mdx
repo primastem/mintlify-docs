@@ -7,39 +7,50 @@ mode: "default"
 
 Para imprimir: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-2/files/test-1.pdf)
 
-Después del capítulo 4. 25 minutos, sin robot. La casilla de la hoja cuadriculada es de 1 cm.
+No necesitas el robot. La prueba dura 25 minutos. Una casilla de la hoja mide 1 cm.
 
 Nombre \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupo \_\_\_\_\_\_ Curso \_\_\_\_\_\_ Fecha \_\_\_\_\_\_\_\_\_\_
 
 ### Tarea 1. Predice el dibujo
 
-Tablero: fila superior Adelante 100, Derecha, Adelante 60, Derecha, Adelante 40. Salida: esquina inferior izquierda del marco, el robot mira hacia arriba. Dibuja en la hoja cuadriculada lo que saldrá y marca la meta con una flecha.
+El robot está en la esquina inferior izquierda del marco y mira hacia arriba. ¿Qué dibujará con este programa? Dibújalo en el marco. Donde se pare el robot, dibuja una flecha para mostrar hacia dónde mirará.
+
+Tablero: fila superior Adelante 100, Derecha, Adelante 60, Derecha, Adelante 40.
 
 <Columns cols={2}>
   <Frame caption="Programa en el tablero">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Dibuja aquí">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Hoja de 12 × 12 casillas con marco y salida" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Hoja de 12 × 12 casillas con un marco y una salida" />
   </Frame>
 </Columns>
 
 ### Tarea 2. Escribe el programa del dibujo
 
-El robot dibujó una letra T estrecha. El marco de la imagen mide 100 × 100 mm y una casilla son 10 mm: cuenta las casillas, no midas con regla. Salida: el punto verde en el centro del lado inferior del marco, el robot mira hacia arriba. Escribe el programa en el tablero vacío: en cada pareja, el comando arriba y el número debajo. Escribe el comando con una palabra o dibuja el símbolo de la ficha.
+El robot dibujó una letra T estrecha. Empezó en el punto verde y miraba hacia arriba. Escribe su programa en el tablero vacío.
+
+- Cuenta las casillas para saber la longitud de las líneas. Una casilla mide 10 mm.
+- Escribe el comando en la celda de arriba y el número debajo. Puedes escribir el comando con palabras o dibujarlo.
 
 <Columns cols={2}>
   <Frame caption="Lo que dibujó el robot">
-    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Letra T estrecha en el marco" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Una letra T estrecha en un marco" />
   </Frame>
   <Frame caption="Escribe el programa">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tablero vacío: fila superior 6 parejas, fila inferior 5 parejas" />
   </Frame>
 </Columns>
 
-### Tarea 3. Encuentra la primera pareja incorrecta
+### Tarea 3. Encuentra el error en la letra J
 
-Queríamos la letra J. Tablero: fila superior Adelante 100, Derecha, Adelante 100, Izquierda, Adelante 50. Salida: esquina superior derecha de la letra, el robot mira hacia abajo. El robot dibujó otra cosa. ¿Qué pareja es la primera incorrecta? ¿Qué hay que poner en su lugar? ¿Qué tipo de error es: número, ángulo o lado?
+Queríamos dibujar una J, pero el programa tiene un error. El robot empezó en la esquina superior derecha y miraba hacia abajo. Contesta:
+
+1. ¿Qué comando está mal? Escribe su número de orden.
+2. ¿Qué hay que poner en su lugar?
+3. ¿Qué está mal en él: la longitud, el ángulo del giro o el lado del giro (izquierda, derecha)?
+
+Tablero: fila superior Adelante 100, Derecha, Adelante 100, Izquierda, Adelante 50.
 
 <Columns cols={3}>
   <Frame caption="Programa en el tablero">
@@ -57,15 +68,20 @@ Queríamos la letra J. Tablero: fila superior Adelante 100, Derecha, Adelante 10
 
 ### Tarea 4. Escríbelo más corto
 
-El robot dibuja una figura: Adelante 40, Derecha 60, Adelante 40, Derecha 60 y así sucesivamente, hasta volver a la salida. Este programa no cabe en la fila superior del tablero. Escríbelo con Función: escribe las fichas en el tablero vacío. Escribe el comando arriba con una palabra o un símbolo, el número debajo, y la repetición debajo de Función con el signo ×. ¿Cuántas veces hay que repetir? ¿Por qué? ¿Cuántos milímetros recorrerá el robot?
+El robot va así: Adelante 40, Derecha 60, Adelante 40, Derecha 60, y así sucesivamente hasta que vuelve a la salida. Escribe un programa más corto con la ficha Función y escribe la repetición debajo de ella. Después contesta: ¿cuántas veces hay que repetir y por qué? ¿Cuántos milímetros avanzará el robot?
 
 ![Tablero vacío: fila superior 6 parejas, fila inferior 5 parejas](../../images/book-1/attachment4-empty-board.svg)
 
 ![Líneas para la respuesta](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Tarea 5. Encuentra el error en el erizo
+### Tarea 5. Encuentra el error en el sol
 
-Queríamos un erizo de 8 rayos. Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 90. Solo salieron 4 rayos: el robot repasó cada uno dos veces. ¿Qué pareja es incorrecta? ¿Qué hay que poner en su lugar? ¿Qué tipo de error es: número, ángulo o lado?
+Queríamos un sol con 8 rayos. Solo salieron 4 rayos: el robot recorrió cada uno dos veces. Contesta:
+
+1. ¿Qué comando está mal?
+2. ¿Qué hay que poner en su lugar?
+
+Tablero: fila superior Función × 8. Fila inferior: Adelante 100, Atrás 100, Derecha 90.
 
 <Columns cols={3}>
   <Frame caption="Programa en el tablero">

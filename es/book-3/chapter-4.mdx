@@ -1,5 +1,5 @@
 ---
-title: "Capítulo 4. Memoria y aritmética"
+title: "Capítulo 4. El tablero hace cuentas"
 description: "Libro 3. Actividades 4.1–4.3."
 icon: "book"
 mode: "default"
@@ -7,52 +7,42 @@ mode: "default"
 
 Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
 
-Objetivo del capítulo: un caracol cuadrado, dos espirales y cuatro cuadrados con una esquina común.
+El tablero recuerda el número de cada comando. En este capítulo los niños cambian ese número con fichas de cálculo: +10, +50, *2. El robot dibuja espirales en las que cada línea es más larga que la anterior.
 
-Los niños ya conocen la regla de la memoria por la actividad 0.1 de este libro o del Libro 2: sin número, el comando toma su número anterior. En este capítulo la aritmética cambia ese número, y el dibujo crece.
+## Actividad 4.1. El caracol
 
-## Actividad 4.1. El caracol y la tabla de memoria
+- **45 min**
+- **en grupos de 3–4 niños**
+- **práctica**
 
-**Dibujamos.** Un caracol cuadrado de 18 × 19 cm.
+El robot dibuja un caracol cuadrado. El programa tiene una sola regla: cada línea mide 10 mm más que la anterior.
 
 ### Objetivos
 
-**El niño sabe.** Anota en la tabla de memoria lo que recuerda cada comando después de cada pareja.
+- Descubrir cómo la ficha +10 cambia un número en la memoria del tablero.
+- Rellenar una tabla de memoria y decir con ella qué va a dibujar el robot.
 
-**Novedad.**
-- La aritmética cambia el número de la memoria: Adelante +10 suma 10 a lo que recuerda Adelante y avanza el número nuevo.
-- Un comando junto con el número que recuerda se llama variable: la variable Adelante ahora vale, por ejemplo, 150.
+### Qué se necesita
 
-### Materiales
+Para cada grupo:
 
-Dos hojas A3 por grupo: la segunda para la tarea propia. Lápiz, regla. Tabla de memoria: la hoja de seguimiento, con las columnas «pareja», «qué hace», «Adelante recuerda», «Derecha recuerda», «qué se ha dibujado». La tarjeta «lo que recuerda el robot».
+- el robot, el tablero y un rotulador;
+- fichas: Función, 2 Adelante, Derecha;
+- la ficha de repetición × 18 y la ficha +10;
+- el número 10, para el caracol de cada grupo, 5 y 20, para la tarea extra 120;
+- dos hojas A3;
+- la [tabla de memoria](/es/book-3/sheet-trace) y la [tarjeta «Lo que recuerda el tablero»](/es/book-3/card-memory);
+- un lápiz, una regla, cinta de carrocero y la tarjeta de roles.
 
-Fichas:
-- Función, repetición × 18;
-- Adelante (dos), Derecha;
-- número 10, aritmética +10;
-- para la tarea propia, además los números 5 y 20;
-- para los que terminan antes, además el número 120.
+Dibuje antes un caracol con el robot, pero no lo enseñe todavía a los niños.
 
-### Para imprimir
+### 1.ª etapa: un caracol con pasos, 5 minutos
 
-- [Hoja de seguimiento](/es/book-3/sheet-trace).
-- [Tarjeta «lo que recuerda el robot»](/es/book-3/card-memory).
+Un niño camina: 1 paso, giro a la derecha, 2 pasos, giro a la derecha, 3 pasos. Pregunte: «¿Cuántos pasos vienen ahora?». 4 y después 5.
 
-### Desarrollo de la actividad
+### 2.ª etapa: rellenamos la tabla de memoria, 11 minutos
 
-1. Inicio, 5 min. Hojas y kits. Muestre un caracol terminado: «Hoy dibujamos esto».
-2. Cuerpo, 3 min, opcional. Recorrer en el suelo el principio del caracol: 1 paso, giro a la derecha, 2 pasos, giro a la derecha, 3 pasos. ¿Cuántos pasos tiene el quinto tramo? (5.)
-3. Predice, 7 min. Rellenar 5 filas de la tabla de memoria. La primera fila: Adelante 10 de la fila superior. Después una fila por cada pareja de la función, dos llamadas. Quien termine a tiempo rellena dos llamadas más. Apuesta: ¿qué longitud tendrá el último lado del caracol, después de las 18 llamadas?
-4. Robot, 20 min.
-    - El caracol. Ejecutar, medir el primer lado y el último, compararlos con la tabla y la apuesta. Los primeros 10 y 20 mm van en la misma dirección y se juntan en una sola línea de 30 mm.
-    - El experimento de la memoria: no apagar el tablero ni tocar el robot. Quitar todas las fichas y colocar una ficha Adelante sin número. Apuesta: ¿cuánto avanzará el robot? Ejecutar y medir. Apagar el tablero y buscar en la tarjeta «lo que recuerda el robot» lo que recuerda ahora Adelante.
-    - Tarea propia en la segunda hoja: cambiar el número de la primera pareja (5 o 20) y volver a predecir el último lado.
-5. Muestra, 7 min. En el cuaderno: «El comando recuerda un número. Es una variable: el nombre es Adelante, el número ahora es 190. La aritmética cambia el número, el nombre se queda». Las hojas al suelo.
-
-### Programa
-
-Salida: cruz en el centro de la hoja, el robot mira a la derecha.
+Coloque el programa en el tablero. No enseñe la imagen del dibujo.
 
 Notación: `F10 FN ×18 [F+10 R]`.
 
@@ -69,36 +59,66 @@ Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante +10,
   </Frame>
 </Columns>
 
-### Respuesta
+Explique: «Primero el robot avanza 10 mm y el tablero recuerda 10. La ficha +10 debajo de Adelante significa: suma 10 a lo que recuerdas y avanza lo que diga el número nuevo».
 
-Tabla: después de Adelante 10, Adelante recuerda 10. Después cada llamada suma 10: 20, 30, 40, 50 después de la cuarta llamada y así hasta 190. Derecha recuerda siempre 90: la aritmética solo está en Adelante. El último lado mide 190 mm, el caracol 180 × 190 mm. El primer lado en la hoja mide 30 mm: Adelante 10 y el primer Adelante +10 van en la misma dirección, y 10 y 20 se juntaron.
+Rellene con los niños las primeras filas de la tabla:
 
-Experimento: la línea mide 190 mm, no 150. Adelante recuerda el último número del caracol. Después del caracol el robot está en la esquina inferior derecha y mira a la izquierda, por eso la línea nueva va por debajo del caracol, 2 cm más abajo que su lado inferior. Después de apagar, Adelante vuelve a recordar 150, como dice la tarjeta. Por eso se apaga el tablero antes de un programa nuevo.
+| Comando | Adelante recuerda | Lo que dibujó el robot |
+|---|---|---|
+| Adelante 10 | 10 | una línea de 10 mm |
+| Adelante +10 | 20 | una línea de 20 mm |
+| Derecha | 20 | un giro |
+| Adelante +10 | 30 | una línea de 30 mm |
+| Derecha | 30 | un giro |
 
-Tarea propia: con 5, el último lado mide 5 + 180 = 185 mm, el caracol 175 × 185 mm. Con 20, el último lado mide 200 mm, el caracol 190 × 200 mm. Los dos caben en una A3 desde una cruz en el centro.
+Pregunte: «La función se ejecuta 18 veces. ¿Cuánto medirá la última línea?». 10 + 18 × 10 = 190 mm.
+
+### 3.ª etapa: dibujamos y comprobamos la memoria, 12 minutos
+
+La salida está en el centro de una hoja A3 y el robot mira a la derecha. Ejecute el programa y mida la última línea. Las dos primeras líneas, de 10 y 20 mm, van en la misma dirección. Por eso en la hoja forman una sola línea de 30 mm.
+
+Ahora un experimento. No apague el tablero ni toque el robot. Quite todas las fichas y ponga una sola ficha Adelante sin número. Pregunte: «¿Cuánto avanzará el robot?». Pulse **▶ Inicio** y mida. Son 190 mm: el tablero recuerda el último número.
+
+Apague el tablero. Mire en la tarjeta «Lo que recuerda el tablero» qué número tendrá Adelante al encenderlo de nuevo. 150.
+
+### 4.ª etapa: hacemos nuestro propio caracol, 10 minutos
+
+El grupo cambia el primer número por 5 o por 20 y calcula la última línea antes de la ejecución. Dibuja en una segunda hoja con la misma salida.
+
+**Respuesta.** Con el número 5 la última línea mide 185 mm, con el número 20 mide 200 mm.
+
+### Cierre, 7 minutos
+
+Cuente a los niños: «En programación, algo que guarda un número y puede cambiarlo se llama **variable**. Nuestro tablero tiene una variable llamada Adelante, y ahora guarda 190».
+
+Los niños escriben en el cuaderno: «Adelante +10: el tablero suma 10 al número que recuerda y avanza lo que diga el número nuevo».
 
 ### Encuentra el error
 
-El caracol no crece. ¿Qué pareja tiene la culpa? (La primera de la fila inferior: Adelante sin número, y hace falta Adelante +10. Adelante sin número toma 10 de la fila superior, y el robot recorre una y otra vez un cuadradito de 10 mm. El dibujo mide 20 × 10 mm.)
+Cuente a los niños: «El caracol no crece: el robot da vueltas en el mismo sitio. ¿Qué comando tiene la culpa?».
 
 Notación: `F10 FN ×18 [F R]`.
+
+**Respuesta.** Adelante en la fila inferior. Sin número avanza cada vez los mismos 10 mm. Falta la ficha +10.
 
 Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante, Derecha.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n010,cfun.r018&fn=cfor,crig&s=l1047402&r=290-295-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Programa en el tablero">
+  <Frame caption="Programa con un error">
     <img src="../../images/book-3/lessons/b3-4-1-1-board.svg" alt="" />
   </Frame>
-  <Frame caption="Lo que dibujará el robot">
+  <Frame caption="Lo que dibujó el robot">
     <img src="../../images/book-3/lessons/b3-4-1-1-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Para los que terminan antes
 
-Un caracol triangular en el reverso de la primera hoja, con la misma salida. ¿Qué número hay que poner a Derecha en la fila inferior? (120: el giro del robot y el ángulo del triángulo, 60, suman 180, como en la 2.2. El caracol mide 185 × 165 mm, el último lado 190 mm, la primera línea en la hoja también 30 mm.)
+Dibuje un caracol triangular en el dorso de la primera hoja, con la misma salida. Pregunte: «¿Qué número hay que poner debajo de Derecha?».
+
+**Respuesta.** 120, como en un triángulo.
 
 Notación: `F10 FN ×18 [F+10 R120]`.
 
@@ -117,45 +137,53 @@ Tablero: fila superior Adelante 10, Función × 18. Fila inferior: Adelante +10,
 
 ## Actividad 4.2. Sumar o duplicar
 
-**Dibujamos.** Dos espirales, «+50» y «*2», y la tabla de crecimiento.
+- **45 min**
+- **en grupos de 3–4 niños**
+- **práctica**
+
+Dos espirales empiezan igual. En una, cada línea mide 50 mm más que la anterior. En la otra, cada línea mide el doble. Los niños averiguan cuál se adelanta.
 
 ### Objetivos
 
-**El niño sabe.** Compara el crecimiento con dos reglas.
+- Comparar dos reglas: sumar y duplicar.
+- Rellenar una tabla y encontrar el paso en el que la regla de duplicar se adelanta.
 
-**Novedad.**
-- La suma crece de forma regular; la duplicación crece despacio al principio y después adelanta.
-- El tablero cuenta hasta 5000. Si el resultado es mayor, la celda parpadea en rojo y el número no cambia.
+### Qué se necesita
 
-### Materiales
+Para cada grupo:
 
-Dos hojas A3 por grupo, la hoja «Tabla de las dos reglas» para 10 pasos, dos reglas de 30 cm: las últimas líneas miden más de 30 cm.
+- el robot, el tablero y un rotulador;
+- fichas: Función, 2 Adelante, Derecha;
+- la ficha de repetición × 6, el número 5, las fichas +50 y *2, para la tarea «Encuentra el error» también +2;
+- dos hojas A3;
+- la [tabla de las dos reglas](/es/book-3/table-two-rules);
+- dos reglas de 30 cm;
+- un lápiz, cinta de carrocero y la tarjeta de roles.
 
-Fichas:
-- Función, repetición × 6;
-- Adelante (dos), Derecha;
-- número 5; aritmética +50, *2;
-- para «Encuentra el error», además +2.
+Si tiene menos de diez niños, haga el juego de la primera etapa con cubos o monedas.
 
-### Para imprimir
+### 1.ª etapa: formamos dos filas, 6 minutos
 
-- [Tabla de las dos reglas](/es/book-3/table-two-rules).
+Coloque a los niños en dos filas de cinco. En la primera fila, cada niño da 3 pasos más que el anterior: 1, 4, 7, 10, 13. En la segunda fila, cada niño da el doble que el anterior: 1, 2, 4, 8, 16.
 
-### Desarrollo de la actividad
+Compare al tercer niño de cada fila: el de la primera llegó más lejos, 7 contra 4. Compare al quinto: ahora va delante el de la segunda, 16 contra 13.
 
-1. Inicio, 5 min. Hojas y kits. Muestre las dos espirales: «Hoy dibujamos esto».
-2. Cuerpo, 3 min, opcional. Dos filas de cinco niños.
-    - En la primera fila, el primero da 1 paso y cada siguiente 3 pasos más: 1, 4, 7, 10, 13. En la segunda fila, cada siguiente da el doble: 1, 2, 4, 8, 16.
-    - Comparen a los terceros de las filas: ¿quién llegó más lejos? ¿Y los quintos? (De los terceros, la primera fila, 7 contra 4. De los quintos, la segunda fila, 16 contra 13.)
-3. Predice, 7 min. Apuesta antes de la tabla: ¿en qué paso «*2» adelantará a «+50»? Después rellenar la tabla de 10 pasos, las dos filas empiezan en 5. Rodear el paso en el que «*2» es por primera vez mayor que «+50».
-4. Robot, 20 min. Cada programa en su propia hoja A3, la salida se marca antes de ejecutar. El robot da 6 pasos. Medir la última línea en las dos hojas: ¿cuál es más larga y cuánto? Tarea propia: el tablero solo cuenta hasta 5000. ¿En qué paso de «*2» parpadeará en rojo y qué número recordará?
-5. Muestra, 7 min. En el cuaderno: «La suma crece de forma regular, la duplicación acaba adelantando a cualquier suma». Las hojas al suelo.
+### 2.ª etapa: rellenamos la tabla, 12 minutos
 
-### Programas
+Diga: «El robot empieza con 5 mm. Con la primera regla suma 50 cada vez, con la segunda duplica. ¿En qué paso la segunda regla adelantará a la primera?». Cada niño dice un paso y después el grupo rellena la tabla.
 
-La salida es la misma en las dos hojas: la hoja con el lado corto hacia usted, la cruz a 12 cm del borde izquierdo y a 12 cm del borde superior, el robot mira a la derecha.
+| Paso | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
+| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
 
-#### Duplicación
+Se adelanta en el paso 6: 320 es más que 305.
+
+### 3.ª etapa: dibujamos dos espirales, 20 minutos
+
+Cada espiral se dibuja en su propia hoja A3. Coloque la hoja con un lado corto hacia usted. Salida: a 12 cm del borde izquierdo y a 12 cm del borde superior, el robot mira a la derecha.
+
+#### Duplicamos
 
 Notación: `F5 FN ×6 [F*2 R]`.
 
@@ -172,7 +200,7 @@ Tablero: fila superior Adelante 5, Función × 6. Fila inferior: Adelante *2, De
   </Frame>
 </Columns>
 
-#### Suma
+#### Sumamos
 
 Notación: `F5 FN ×6 [F+50 R]`.
 
@@ -189,78 +217,76 @@ Tablero: fila superior Adelante 5, Función × 6. Fila inferior: Adelante +50, D
   </Frame>
 </Columns>
 
-### Respuesta
+Mida la última línea en las dos hojas: 32 cm en una y 30 cm y 5 mm en la otra.
 
-| Paso | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| +50 | 55 | 105 | 155 | 205 | 255 | 305 | 355 | 405 | 455 | 505 |
-| *2 | 10 | 20 | 40 | 80 | 160 | 320 | 640 | 1280 | 2560 | 5120 |
+### Cierre, 7 minutos
 
-«*2» es por primera vez mayor que «+50» en el paso 6: 320 contra 305, por 15 mm. En el robot hay 6 pasos: duplicación 160 × 320 mm, suma 255 × 305 mm. Los dos dibujos caben en una A3 desde una cruz a 12 cm de los bordes. En el paso 10 sale 5120, más de 5000: el tablero parpadeará en rojo y dejará 2560.
+Pregunte: «El tablero solo cuenta hasta 5000. ¿Qué paso de la duplicación ya no podrá hacer?». El décimo: saldría 5120. La celda parpadea en rojo y en la memoria se queda 2560.
+
+Los niños escriben en el cuaderno: «Si sumamos, el número crece de forma regular. Si duplicamos, al principio crece despacio y después muy deprisa».
 
 ### Encuentra el error
 
-Queríamos duplicar, pero salió un caracol diminuto. ¿Qué ficha tiene la culpa? (+2; hace falta *2: +2 suma 2, y *2 duplica. El dibujo mide 16 × 17 mm.)
+Cuente a los niños: «Queríamos duplicar, pero la espiral ha salido diminuta. ¿Qué ficha tiene la culpa?».
 
 Notación: `F5 FN ×6 [F+2 R]`.
+
+**Respuesta.** Está puesta la ficha +2 y tiene que ser *2. La ficha +2 suma dos y *2 multiplica por dos.
 
 Tablero: fila superior Adelante 5, Función × 6. Fila inferior: Adelante +2, Derecha.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n005,cfun.r006&fn=cfor.a002,crig&s=l1047402&r=292-296-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Programa en el tablero">
+  <Frame caption="Programa con un error">
     <img src="../../images/book-3/lessons/b3-4-3-2-board.svg" alt="" />
   </Frame>
-  <Frame caption="Lo que dibujará el robot">
+  <Frame caption="Lo que dibujó el robot">
     <img src="../../images/book-3/lessons/b3-4-3-2-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Para los que terminan antes
 
-¿En qué paso «*2» pasará de 1000? ¿Y «+50»? La fila «+50» del paso 11 al 20 está al final de la hoja. («*2» en el paso 8, 1280. «+50» en el 20: 5 + 20 × 50 = 1005.)
+Pregunte: «¿En qué paso pasa de 1000 cada regla?». Continúe la fila «+50» en la parte de abajo de la hoja.
 
-## Actividad 4.3. Cuadrados anidados
+**Respuesta.** Al duplicar, en el paso 8: 1280. Al sumar, en el paso 20: 5 + 20 × 50 = 1005.
 
-**Dibujamos.** Cuatro cuadrados con una esquina común, de 17, 19, 21 y 23 cm.
+## Actividad 4.3. Cuadrados desde una misma esquina
+
+- **45 min**
+- **en grupos de 3–4 niños**
+- **práctica**
+
+Los niños ejecutan el mismo programa cuatro veces seguidas, y cada vez el cuadrado sale 2 cm más grande.
 
 ### Objetivos
 
-**El niño sabe.** Predice el lado de cada cuadrado siguiente cuando se presiona ▶ varias veces seguidas y el tablero recuerda el número.
+- Ver que el tablero recuerda un número de una ejecución a la siguiente.
+- Hallar el tamaño de un cuadrado a partir del número de la ejecución.
 
-**Novedad.**
-- Las pulsaciones de ▶ seguidas funcionan como un contador. Adelante +20 en la fila superior suma 20 en cada pulsación, y cada cuadrado es 2 cm más grande que el anterior.
+### Qué se necesita
 
-### Materiales
+Para cada grupo:
 
-Una hoja A3 por grupo, regla, la tarjeta «lo que recuerda el robot».
+- el robot, el tablero y un rotulador;
+- fichas: Función, 2 Adelante, 2 Derecha;
+- la ficha de repetición × 3 y la ficha +20, para la tarea extra −20;
+- una hoja A3, para la tarea extra otra más;
+- la tarjeta «Lo que recuerda el tablero»;
+- un lápiz, una regla, cinta de carrocero y la tarjeta de roles.
 
-Fichas:
-- Función, repetición × 3;
-- Adelante (dos), Derecha (dos);
-- aritmética +20;
-- para los que terminan antes, además −20.
+Dibuje antes los cuatro cuadrados con el robot.
 
-### Para imprimir
+### 1.ª etapa: contamos palmadas, 5 minutos
 
-- [Tarjeta «lo que recuerda el robot»](/es/book-3/card-memory).
+Un niño empieza con el número 150. Con cada palmada de usted suma 20 y dice el número nuevo: 170, 190, 210, 230.
 
-### Desarrollo de la actividad
+### 2.ª etapa: analizamos el programa, 11 minutos
 
-1. Inicio, 5 min. Hojas y kits. Muestre cuatro cuadrados con una esquina común: «Hoy dibujamos esto».
-2. Cuerpo, 3 min, opcional. «El contador»: un niño empieza en 150. Con cada palmada suma 20 y dice el número.
-3. Predice, 7 min. Con la tarjeta «lo que recuerda el robot»: después de encender, Adelante recuerda 150. ¿Qué lado tiene el primer cuadrado? ¿Y el segundo, y el cuarto? ¿Dónde está el robot después del primer cuadrado y hacia dónde mira? Apuesta.
-4. Robot, 20 min. Apagar y encender el tablero: hoy se hace una sola vez, al principio. Presionar ▶, esperar la melodía, presionar otra vez. En total cuatro veces. Entre pulsaciones no apagar el tablero ni tocar el robot. Medir los lados. Tarea propia: el lado del décimo cuadrado, en papel.
-5. Muestra, 7 min. En el cuaderno: «El tablero recuerda el número entre pulsaciones de ▶: cada pulsación sigue desde el número anterior. El lado del cuadrado n = 150 + 20 × n». Las hojas al suelo.
-
-### Programa
-
-Salida: cruz junto a la esquina inferior izquierda de la hoja, a 4 cm de los bordes, el robot mira hacia arriba. Presionar ▶ cuatro veces.
+Coloque el programa en el tablero.
 
 Notación: `F+20 R FN ×3 [F R]`.
-
-Las imágenes muestran la primera pulsación. Haga las pulsaciones siguientes con el botón ▶ del simulador.
 
 Tablero: fila superior Adelante +20, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
 
@@ -275,21 +301,41 @@ Tablero: fila superior Adelante +20, Derecha, Función × 3. Fila inferior: Adel
   </Frame>
 </Columns>
 
-### Respuesta
+Recorra el programa junto con los niños:
 
-170, 190, 210, 230 mm, el dibujo mide 230 × 230 mm. Después de cada cuadrado el robot está en la salida y mira hacia arriba, por eso el cuadrado siguiente empieza en la misma esquina. Décimo cuadrado: 150 + 20 × 10 = 350 mm.
+1. Al encender el tablero, Adelante recuerda 150. El primer comando suma 20 y el robot avanza 170 mm.
+2. En la fila inferior, Adelante no tiene número: avanza los mismos 170. La función se ejecuta tres veces y el cuadrado está listo.
+3. El robot está en la salida y mira hacia arriba, y el tablero recuerda 170.
+
+Pregunte: «¿Qué pasará si pulsamos Inicio otra vez?». El programa suma 20 a 170 y desde la misma esquina sale un cuadrado de 190 mm.
+
+### 3.ª etapa: hacemos cuatro ejecuciones, 22 minutos
+
+Coloque la hoja A3 con un lado corto hacia usted. Salida: a 4 cm del borde izquierdo y a 4 cm del borde inferior, el robot mira hacia arriba. Apague el tablero y enciéndalo de nuevo. No lo apague más.
+
+Pulse **▶ Inicio** cuatro veces. Espere cada vez a que el robot termine. No toque el robot. Antes de cada pulsación pregunte: «¿Cuánto medirá el lado?».
+
+Mida los lados: 17, 19, 21 y 23 cm. La imagen muestra la primera ejecución. En el simulador, pulse **▶** usted mismo las otras tres veces.
+
+Después pregunte: «¿Cuánto mediría el lado del décimo cuadrado?». 150 + 20 × 10 = 350 mm.
+
+### Cierre, 7 minutos
+
+Los niños escriben en el cuaderno: «El tablero recuerda el número de una ejecución a otra. Cada ejecución sigue desde el último número».
 
 ### Encuentra el error
 
-Los cuatro cuadrados quedaron uno encima de otro, con lados de 170. Las fichas están bien colocadas. ¿Qué hizo mal el Operador? (Apagaba y encendía el tablero antes de cada pulsación de ▶: después de encender, Adelante vuelve a recordar 150.)
+Cuente a los niños: «Los cuatro cuadrados han quedado uno encima de otro, con lados de 17 cm. Las fichas estaban bien puestas. ¿Qué hizo mal el grupo?».
+
+**Respuesta.** El grupo apagó el tablero antes de cada ejecución. El tablero olvidaba cada vez el número y empezaba desde 150.
 
 ### Para los que terminan antes
 
-Programa nuevo, hoja nueva: primero apagar y encender el tablero. En la fila superior del tablero, Adelante −20 en lugar de Adelante +20, ▶ cuatro veces. ¿Qué cuadrados saldrán? (130, 110, 90, 70: cada cuadrado es más pequeño que el anterior. ¿No apagaron el tablero? Entonces Adelante recuerda 230, y los cuadrados serán 210, 190, 170, 150.)
+Apague el tablero, enciéndalo de nuevo y tome una hoja nueva. Cambie +20 por −20. Pregunte: «¿Qué cuadrados saldrán en cuatro ejecuciones?».
+
+**Respuesta.** De 130, 110, 90 y 70 mm: cada uno es más pequeño que el anterior.
 
 Notación: `F−20 R FN ×3 [F R]`.
-
-Las imágenes muestran la primera pulsación.
 
 Tablero: fila superior Adelante −20, Derecha, Función × 3. Fila inferior: Adelante, Derecha.
 
