@@ -7,29 +7,34 @@ mode: "default"
 
 För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-1.pdf)
 
-Efter kapitel 4. 25 minuter, utan robot. Rutnätets ruta är 1 cm.
+Du behöver ingen robot. Du har 25 minuter på dig. En ruta på bladet är 1 cm.
 
 Namn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupp \_\_\_\_\_\_ Klass \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
-### Uppgift 1. Förutse teckningen
+### Uppgift 1. Förutsäg teckningen
 
-Kontrollpanel: övre raden Framåt 100, Höger, Framåt 60, Höger, Framåt 40. Start: ramens nedre vänstra hörn, roboten tittar uppåt. Rita på rutnätet vad det blir och markera målet med en pil.
+Roboten står i ramens nedre vänstra hörn och tittar uppåt. Vad ritar den med det här programmet? Rita i ramen. Rita en pil där roboten stannar, så att den visar åt vilket håll roboten tittar då.
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 60, Höger, Framåt 40.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Rita här">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Rutnät 12 × 12 rutor med ram och start" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Blad med 12 × 12 rutor med en ram och en start" />
   </Frame>
 </Columns>
 
 ### Uppgift 2. Skriv programmet efter teckningen
 
-Roboten ritade ett smalt T. Ramen på bilden är 100 × 100 mm, en ruta är 10 mm: räkna rutorna, mät inte med linjal. Start: den gröna pricken i mitten av ramens nederkant, roboten tittar uppåt. Skriv programmet i den tomma kontrollpanelen: i varje dubbelcell står kommandot överst och talet under. Skriv kommandot med ord eller rita brickans symbol.
+Roboten har ritat ett smalt T. Den började i den gröna punkten och tittade uppåt. Skriv robotens program på den tomma kontrollpanelen.
+
+- Räkna rutorna för att få linjernas längd. En ruta är 10 mm.
+- Skriv kommandot i den övre cellen och talet under det. Du kan skriva kommandot med ord eller rita det.
 
 <Columns cols={2}>
-  <Frame caption="Det roboten ritade">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Ett smalt T i en ram" />
   </Frame>
   <Frame caption="Skriv programmet">
@@ -37,9 +42,15 @@ Roboten ritade ett smalt T. Ramen på bilden är 100 × 100 mm, en ruta är 10 m
   </Frame>
 </Columns>
 
-### Uppgift 3. Hitta den första felaktiga dubbelcellen
+### Uppgift 3. Hitta felet i bokstaven J
 
-Vi ville ha bokstaven J. Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Vänster, Framåt 50. Start: bokstavens övre högra hörn, roboten tittar nedåt. Roboten ritade fel. Vilken dubbelcell är den första felaktiga? Vad ska ligga där i stället? Vilken typ av fel är det: tal, vinkel eller håll?
+Vi ville rita ett J, men det är ett fel i programmet. Roboten började i det övre högra hörnet och tittade nedåt. Svara:
+
+1. Vilket kommando är fel? Skriv vilket nummer i ordningen det har.
+2. Vad ska ligga där i stället?
+3. Vad är fel i det: längden, svängens vinkel eller svängens håll (vänster, höger)?
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Vänster, Framåt 50.
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelen">
@@ -48,7 +59,7 @@ Vi ville ha bokstaven J. Kontrollpanel: övre raden Framåt 100, Höger, Framåt
   <Frame caption="Det vi ville ha">
     <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritade">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
   </Frame>
 </Columns>
@@ -57,15 +68,20 @@ Vi ville ha bokstaven J. Kontrollpanel: övre raden Framåt 100, Höger, Framåt
 
 ### Uppgift 4. Skriv kortare
 
-Roboten ritar en figur: Framåt 40, Höger 60, Framåt 40, Höger 60 och så vidare tills den är tillbaka vid start. Ett sådant program får inte plats i kontrollpanelens övre rad. Skriv det med Funktionen: skriv brickorna i den tomma kontrollpanelen. Skriv kommandot överst med ord eller symbol och talet under det, skriv upprepningen under Funktion med tecknet ×. Hur många gånger ska det upprepas? Varför? Hur många millimeter kör roboten?
+Roboten kör så här: Framåt 40, Höger 60, Framåt 40, Höger 60 och så vidare tills den är tillbaka på start. Skriv ett kortare program med brickan ”Funktion” och skriv upprepningen under den. Svara sedan: hur många gånger ska det upprepas, och varför? Hur många millimeter kör roboten?
 
 ![Tom kontrollpanel: övre raden 6 dubbelceller, nedre raden 5 dubbelceller](../../images/book-1/attachment4-empty-board.svg)
 
 ![Rader för svaret](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Uppgift 5. Hitta felet i igelkotten
+### Uppgift 5. Hitta felet i solen
 
-Vi ville ha en igelkott med 8 strålar. Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 90. Det blev bara 4 strålar: roboten ritade varje två gånger. Vilken dubbelcell är fel? Vad ska ligga där i stället? Vilken typ av fel är det: tal, vinkel eller håll?
+Vi ville ha en sol med 8 strålar. Det blev bara 4 strålar, för roboten körde längs varje stråle två gånger. Svara:
+
+1. Vilket kommando är fel?
+2. Vad ska ligga där i stället?
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 90.
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelen">
@@ -74,7 +90,7 @@ Vi ville ha en igelkott med 8 strålar. Kontrollpanel: övre raden Funktion × 8
   <Frame caption="Det vi ville ha">
     <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritade">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/tests/b2r-test1-hedge90-field.svg" alt="" />
   </Frame>
 </Columns>

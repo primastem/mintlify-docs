@@ -7,39 +7,50 @@ mode: "default"
 
 For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-1.pdf)
 
-Etter kapittel 4. 25 minutter, uten robot. Rutene på arket er 1 cm.
+Du trenger ikke roboten. Du har 25 minutter på prøven. Én rute på arket er 1 cm.
 
 Navn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppe \_\_\_\_\_\_ Klasse \_\_\_\_\_\_ Dato \_\_\_\_\_\_\_\_\_\_
 
 ### Oppgave 1. Forutsi tegningen
 
-Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 60, Høyre, Fremover 40. Start: nedre venstre hjørne av rammen, roboten ser oppover. Tegn på arket det som blir resultatet, og marker målet med en pil.
+Roboten står i hjørnet nederst til venstre i rammen og ser oppover. Hva tegner den med dette programmet? Tegn det i rammen. Der roboten stopper, tegner du en pil som viser hvilken vei den ser.
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 60, Høyre, Fremover 40.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
   <Frame caption="Tegn her">
-    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Rutenett på 12 × 12 ruter med ramme og start" />
+    <img src="../../images/book-2/tests/test1-task1-blank.svg" alt="Ark med 12 × 12 ruter med ramme og start" />
   </Frame>
 </Columns>
 
-### Oppgave 2. Skriv programmet etter tegningen
+### Oppgave 2. Skriv programmet til tegningen
 
-Roboten tegnet en smal T. Rammen på bildet er 100 × 100 mm, en rute er 10 mm: tell rutene, ikke mål med linjal. Start: den grønne prikken midt på nederste side av rammen, roboten ser oppover. Skriv programmet inn på det tomme kontrollpanelet: i hvert par står kommandoen øverst og tallet under. Skriv kommandoen med ord eller tegn symbolet på brikken.
+Roboten har tegnet en smal bokstav T. Ved start sto den på den grønne prikken og så oppover. Skriv programmet på det tomme kontrollpanelet.
+
+- Tell rutene for å finne lengden på strekene. Én rute er 10 mm.
+- Skriv kommandoen i den øverste cellen og tallet under den. Du kan skrive kommandoen med ord eller tegne den.
 
 <Columns cols={2}>
-  <Frame caption="Hva roboten tegnet">
-    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="En smal T i rammen" />
+  <Frame caption="Dette tegnet roboten">
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="En smal bokstav T i en ramme" />
   </Frame>
   <Frame caption="Skriv programmet">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Tomt kontrollpanel: øverste rad 6 par, nederste rad 5 par" />
   </Frame>
 </Columns>
 
-### Oppgave 3. Finn det første feile paret
+### Oppgave 3. Finn feilen i bokstaven J
 
-Vi ville ha bokstaven J. Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100, Venstre, Fremover 50. Start: øvre høyre hjørne av bokstaven, roboten ser nedover. Roboten tegnet noe annet. Hvilket par er det første feile? Hva skal ligge der i stedet? Hva slags feil er det: tall, vinkel eller retning?
+Vi ville tegne en J, men det er en feil i programmet. Ved start sto roboten i hjørnet øverst til høyre og så nedover. Svar:
+
+1. Hvilken kommando er feil? Skriv hvilket nummer den har i rekken.
+2. Hva skal ligge der i stedet?
+3. Hva er feil i den: lengden, hvor mye roboten svinger, eller retningen på svingen (venstre, høyre)?
+
+Kontrollpanel: øverste rad Fremover 100, Høyre, Fremover 100, Venstre, Fremover 50.
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -48,7 +59,7 @@ Vi ville ha bokstaven J. Kontrollpanel: øverste rad Fremover 100, Høyre, Fremo
   <Frame caption="Dette ville vi ha">
     <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegnet">
+  <Frame caption="Dette tegnet roboten">
     <img src="../../images/book-2/tests/test1-jwrong-field.svg" alt="" />
   </Frame>
 </Columns>
@@ -57,15 +68,20 @@ Vi ville ha bokstaven J. Kontrollpanel: øverste rad Fremover 100, Høyre, Fremo
 
 ### Oppgave 4. Skriv kortere
 
-Roboten tegner en figur: Fremover 40, Høyre 60, Fremover 40, Høyre 60 og så videre til den er tilbake på start. Et slikt program får ikke plass i øverste rad på kontrollpanelet. Skriv det med Funksjon: skriv brikkene inn på det tomme kontrollpanelet. Skriv kommandoen øverst med ord eller symbol og tallet under, skriv gjentakelsen under Funksjon med tegnet ×. Hvor mange ganger må det gjentas? Hvorfor? Hvor mange millimeter kjører roboten?
+Roboten kjører slik: Fremover 40, Høyre 60, Fremover 40, Høyre 60, og så videre til den er tilbake på start. Skriv et kortere program med brikken «Funksjon», og skriv gjentakelsen under den. Svar så: Hvor mange ganger må det gjentas, og hvorfor? Hvor mange millimeter kjører roboten?
 
 ![Tomt kontrollpanel: øverste rad 6 par, nederste rad 5 par](../../images/book-1/attachment4-empty-board.svg)
 
 ![Linjer til svaret](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Oppgave 5. Finn feilen i pinnsvinet
+### Oppgave 5. Finn feilen i solen
 
-Vi ville ha et pinnsvin med 8 stråler. Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 100, Høyre 90. Det ble bare 4 stråler: roboten tegnet hver av dem to ganger. Hvilket par er feil? Hva skal ligge der i stedet? Hva slags feil er det: tall, vinkel eller retning?
+Vi ville ha en sol med 8 stråler. Vi fikk bare 4 stråler: Roboten kjørte langs hver av dem to ganger. Svar:
+
+1. Hvilken kommando er feil?
+2. Hva skal ligge der i stedet?
+
+Kontrollpanel: øverste rad Funksjon × 8. Nederste rad: Fremover 100, Bakover 100, Høyre 90.
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -74,7 +90,7 @@ Vi ville ha et pinnsvin med 8 stråler. Kontrollpanel: øverste rad Funksjon × 
   <Frame caption="Dette ville vi ha">
     <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegnet">
+  <Frame caption="Dette tegnet roboten">
     <img src="../../images/book-2/tests/b2r-test1-hedge90-field.svg" alt="" />
   </Frame>
 </Columns>

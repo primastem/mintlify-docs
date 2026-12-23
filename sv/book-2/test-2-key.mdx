@@ -1,17 +1,19 @@
 ---
 title: "Facit till prov 2"
-description: "Bok 2, svar för den vuxna."
+description: "Bok 2, facit för den vuxne."
 icon: "book"
 mode: "default"
 ---
 
 För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-2-key.pdf)
 
-För den vuxna. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+Den här sidan är för den vuxne. Varje länk öppnar ett program i simulatorn. Där är det lätt att gå igenom uppgiften med barnen.
 
 ### Uppgift 1
 
-Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger. Framåt utan tal kör 60, Höger utan tal svänger 120. Triangel med sidan 60 mm, teckningen är 52 × 60 mm. Roboten står på starten och tittar uppåt.
+Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger.
+
+Barnet ska skriva 60 under ”Framåt” i nedre raden och 120 under ”Höger”. Det blir en triangel med sidan 6 rutor. Roboten kommer tillbaka till start och tittar uppåt.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
 
@@ -19,27 +21,27 @@ Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: F
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Godkänn om det står 60 och 120 under brickorna, den första sidan går 6 rutor uppåt, det tredje hörnet ligger 3 rutor ovanför start och ungefär 5 rutor till höger, triangeln är sluten och målpilen vid start pekar uppåt. Ett fel på hörnet på upp till en halv ruta räknas inte.
+Kontrollera teckningen: den första sidan går 6 rutor uppåt, och det högra hörnet ligger 3 rutor ovanför starten och cirka 5 rutor till höger om den. Ett fel på upp till en halv ruta räknas inte.
 
-Klarade inte uppgiften: upprepa aktivitet 6.1.
+Om det inte gick, gör om aktivitet 6.1.
 
 ### Uppgift 2
 
 Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 40, Vänster.
 
-| | Hur många mm och åt vilket håll den har flyttat sig från start | Åt vilket håll den tittar |
+| Funktionen har körts | Hur många mm och åt vilket håll roboten har flyttat sig från start | Åt vilket håll den tittar |
 |---|---|---|
-| Efter det första anropet | 40 mm nedåt | åt höger |
-| Efter det tredje anropet | 120 mm nedåt | åt höger |
+| 1 gång | 40 mm nedåt | åt höger |
+| 3 gånger | 120 mm nedåt | åt höger |
 
-Efter anropet tittar roboten åt samma håll som före anropet, därför kan funktionen upprepas. En kam med tre tänder, 100 × 120 mm.
+Efter varje tand tittar roboten åt samma håll som i början. Därför går det att upprepa funktionen.
 
-Roboten tittar nedåt vid start: tänderna pekar nedåt, stapeln går 120 mm åt vänster. Startpilen vreds, hela figuren vreds.
+Om roboten tittar nedåt vid starten vrids hela figuren: tänderna pekar nedåt och kammens rygg går åt vänster.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
 
@@ -47,16 +49,18 @@ Roboten tittar nedåt vid start: tänderna pekar nedåt, stapeln går 120 mm åt
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktiviteterna 5.1 och 5.3.
+Om det inte gick, gör om aktiviteterna 5.1 och 5.3.
 
 ### Uppgift 3
 
-Kontrollpanel: övre raden Framåt 100, Bakåt 60, Vänster, Framåt 100, Vänster, Framåt 40. Start: ramens nedre högra hörn, roboten tittar uppåt. Båda Höger blev Vänster, starten flyttade till det andra nedre hörnet.
+Kontrollpanel: övre raden Framåt 100, Bakåt 60, Vänster, Framåt 100, Vänster, Framåt 40.
+
+Starten har flyttats till ramens nedre högra hörn och roboten tittar uppåt. Båda kommandona ”Höger” har blivit ”Vänster”.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n060,clef,cfor.n100,clef,cfor.n040&s=l1047402&r=350-350-0&run)
 
@@ -64,16 +68,20 @@ Kontrollpanel: övre raden Framåt 100, Bakåt 60, Vänster, Framåt 100, Vänst
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/b2r-test2-chairmirror-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/b2r-test2-chairmirror-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktivitet 5.3.
+Om det inte gick, gör om aktivitet 5.3.
 
 ### Uppgift 4
 
-Den första felaktiga dubbelcellen är 3: där ligger Framåt 50, det ska vara Framåt 100. Typ av fel: tal. H blev smalt, 50 × 100 mm: den andra stapeln står mitt i ramen. Rättat program: övre raden Funktion, Höger, Framåt 100, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60. Det rättade H:et slutar på den högra stapeln, roboten tittar uppåt.
+Det tredje kommandot är fel: där ligger Framåt 50, men det ska vara Framåt 100. Längden är fel. Tvärstrecket blev hälften så långt och därför är bokstaven smal.
+
+Rättat program:
+
+Kontrollpanel: övre raden Funktion, Höger, Framåt 100, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
 
@@ -81,21 +89,19 @@ Den första felaktiga dubbelcellen är 3: där ligger Framåt 50, det ska vara F
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktiviteterna 4.1 och 5.2.
+Om det inte gick, gör om aktiviteterna 4.1 och 5.2.
 
 ### Så bedömer du
 
-Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-2/appendix):
+- **Själv**: barnet löste uppgiften rätt före genomgången.
+- **Med en ledtråd**: barnet hittade och rättade felet själv under genomgången.
+- **Med hjälp**: barnet rättade felet tillsammans med en vuxen.
 
-- **själv**: löste rätt på bladet före genomgången;
-- **med ledtråd**: hittade och rättade felet själv under genomgången;
-- **med hjälp**: rättade bara tillsammans med en vuxen.
+Under genomgången suddar barnen inte sina svar. De stryker över svaret och skriver bredvid. Då ser du vad de löste själva.
 
-Under genomgången suddar barnen inte sitt svar: de stryker över och skriver bredvid. Då syns vad de löste före genomgången.
-
-Räkna också ett annat program som rätt, om det är rätt. Kontrollera det i simulatorn.
+Om barnets program skiljer sig från det här men ritar samma sak är det rätt. Kontrollera det i simulatorn.

@@ -1,17 +1,19 @@
 ---
 title: "Fasit til prøve 2"
-description: "Bok 2, svar til den voksne."
+description: "Bok 2, fasit for voksne."
 icon: "book"
 mode: "default"
 ---
 
 For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-2-key.pdf)
 
-Til den voksne. Bildene er tatt i simulatoren: programmet på kontrollpanelet og det roboten tegner. Lenken kjører det samme programmet.
+Denne siden er for den voksne. Hver lenke åpner et program i simulatoren. Der er det lett å gå gjennom oppgaven sammen med barna.
 
 ### Oppgave 1
 
-Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre. Fremover uten tall kjører 60, Høyre uten tall svinger 120. Trekant med side 60 mm, tegningen er 52 × 60 mm. Roboten står ved start og ser oppover.
+Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre.
+
+Barnet skal skrive 60 under «Fremover» i nederste rad og 120 under «Høyre». Det blir en trekant med sider på 6 ruter. Roboten kommer tilbake til start og ser oppover.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n060,crig.n120,cfun.r002&fn=cfor,crig&s=l1047402&r=274-330-0&run)
 
@@ -19,27 +21,27 @@ Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegner">
+  <Frame caption="Dette tegner roboten">
     <img src="../../images/book-2/tests/test2-tri-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Godta svaret hvis det står 60 og 120 under brikkene, den første siden går 6 ruter opp, det tredje hjørnet er 3 ruter over start og omtrent 5 ruter til høyre, trekanten er lukket, og målpilen ved start peker oppover. En feil på inntil en halv rute i hjørnet teller ikke.
+Sjekk tegningen: Den første siden går 6 ruter opp, og hjørnet til høyre ligger 3 ruter over start og omtrent 5 ruter til høyre for start. En feil på opptil en halv rute teller ikke.
 
-Fikk barnet det ikke til: gjenta aktivitet 6.1.
+Hvis barnet ikke fikk det til, gjentar dere aktivitet 6.1.
 
 ### Oppgave 2
 
 Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 40, Venstre.
 
-| | Hvor mange mm og hvilken vei den har flyttet seg fra start | Hvor den ser |
+| Funksjonen er utført | Hvor mange mm og hvilken vei roboten har flyttet seg fra start | Hvilken vei den ser |
 |---|---|---|
-| Etter det første kallet | 40 mm ned | mot høyre |
-| Etter det tredje kallet | 120 mm ned | mot høyre |
+| 1 gang | 40 mm ned | til høyre |
+| 3 ganger | 120 mm ned | til høyre |
 
-Etter kallet ser roboten samme vei som før kallet, derfor kan funksjonen gjentas. En kam med tre tenner, 100 × 120 mm.
+Etter hver tann ser roboten samme vei som i begynnelsen. Derfor kan funksjonen gjentas.
 
-Roboten ser nedover ved start: tennene peker nedover, stolpen går 120 mm mot venstre. Startpilen snudde seg, og hele figuren snudde seg.
+Hvis roboten ser nedover på start, dreier hele figuren seg: Tennene peker nedover, og stolpen går mot venstre.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfun.r003&fn=cfor.n100,cbac.n100,crig,cfor.n040,clef&s=l1047402&r=250-240-90&run)
 
@@ -47,16 +49,18 @@ Roboten ser nedover ved start: tennene peker nedover, stolpen går 120 mm mot ve
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-2/tests/test2-comb-board.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegner">
+  <Frame caption="Dette tegner roboten">
     <img src="../../images/book-2/tests/test2-comb-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Fikk barnet det ikke til: gjenta aktivitetene 5.1 og 5.3.
+Hvis barnet ikke fikk det til, gjentar dere aktivitetene 5.1 og 5.3.
 
 ### Oppgave 3
 
-Kontrollpanel: øverste rad Fremover 100, Bakover 60, Venstre, Fremover 100, Venstre, Fremover 40. Start: nedre høyre hjørne av rammen, roboten ser oppover. Begge Høyre ble til Venstre, og starten flyttet seg til det andre nedre hjørnet.
+Kontrollpanel: øverste rad Fremover 100, Bakover 60, Venstre, Fremover 100, Venstre, Fremover 40.
+
+Start er flyttet til hjørnet nederst til høyre i rammen, og roboten ser oppover. Begge «Høyre»-kommandoene er blitt til «Venstre».
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,cbac.n060,clef,cfor.n100,clef,cfor.n040&s=l1047402&r=350-350-0&run)
 
@@ -64,16 +68,20 @@ Kontrollpanel: øverste rad Fremover 100, Bakover 60, Venstre, Fremover 100, Ven
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-2/tests/b2r-test2-chairmirror-board.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegner">
+  <Frame caption="Dette tegner roboten">
     <img src="../../images/book-2/tests/b2r-test2-chairmirror-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Fikk barnet det ikke til: gjenta aktivitet 5.3.
+Hvis barnet ikke fikk det til, gjentar dere aktivitet 5.3.
 
 ### Oppgave 4
 
-Det første feile paret er 3: der ligger Fremover 50, det skal være Fremover 100. Typen feil: tall. H-en ble smal, 50 × 100 mm: den andre stolpen står midt i rammen. Rettet program: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60. Den rettede H-en slutter på den høyre stolpen, roboten ser oppover.
+Den tredje kommandoen er feil: Der ligger Fremover 50, men det skal være Fremover 100. Det er lengden som er feil. Tverrstreken ble bare halvparten så lang, derfor er bokstaven smal.
+
+Rettet program:
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 100, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,crig,cfor.n100,clef,cfun&fn=cfor.n040,cbac.n100,cfor.n060&s=l1047402&r=250-290-0&run)
 
@@ -81,21 +89,19 @@ Det første feile paret er 3: der ligger Fremover 50, det skal være Fremover 10
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-2/tests/test2-hfixed-board.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegner">
+  <Frame caption="Dette tegner roboten">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Fikk barnet det ikke til: gjenta aktivitetene 4.1 og 5.2.
+Hvis barnet ikke fikk det til, gjentar dere aktivitetene 4.1 og 5.2.
 
 ### Slik vurderer du
 
-Vurder hver oppgave på tre nivåer, som i tabellen «Barnet kan» i [Vedlegg. Kurskart og materialer](/no/book-2/appendix):
+- **Selv**: løste oppgaven riktig før dere gikk gjennom den.
+- **Med et hint**: fant og rettet feilen selv mens dere gikk gjennom den.
+- **Med hjelp**: rettet den sammen med en voksen.
 
-- **selv**: løste riktig på arket før gjennomgangen;
-- **med et hint**: fant og rettet feilen selv under gjennomgangen;
-- **med hjelp**: rettet bare sammen med den voksne.
+Når dere går gjennom svarene, visker barna ikke ut svaret sitt. De setter strek over det og skriver ved siden av. Da ser du hva de klarte selv.
 
-Under gjennomgangen visker barna ikke ut svaret sitt: de stryker over og skriver ved siden av. Slik ser man hva som ble løst før gjennomgangen.
-
-Tell også et annet program som riktig hvis det er riktig. Sjekk det i simulatoren.
+Hvis programmet til et barn er annerledes enn dette, men tegner det samme, er det riktig. Sjekk det i simulatoren.

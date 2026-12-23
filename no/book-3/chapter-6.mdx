@@ -7,51 +7,50 @@ mode: "default"
 
 For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
 
-Målet med kapitlet: klassens diagram «hvor robotens tur endte» og en kvadratisk spiral som vokser til noen stopper den.
+I dette kapittelet oppfører roboten seg uvanlig. I den første aktiviteten vet ingen på forhånd hvor den kjører. I den andre slutter programmet aldri av seg selv.
 
-Ordet «sannsynlighet» innfører vi ikke. Vi sier «forsøk», «oftere», «sjeldnere», «like ofte» og teller.
+## Aktivitet 6.1. En tilfeldig tur
 
-## Aktivitet 6.1. Tilfeldig tur og terning
+- **45 min**
+- **i grupper på 3–4 barn**
+- **praktisk arbeid**
 
-**Vi tegner.** Klassens diagram «hvor robotens tur endte». Det henger på veggen ved siden av tegningene.
+Roboten tar seks tilfeldige steg på kartet. Barna starter den mange ganger, teller hvor den stoppet, og tegner et diagram.
 
 ### Mål
 
-**Barnet kan.** Gjennomfører et forsøk, teller resultatene med tellestreker og trekker en konklusjon fra opptellingen.
+- Gjøre et forsøk og skrive ned resultatene.
+- Finne ut hvorfor én kjøring ikke er nok til å si hva som skjer oftest.
 
-**Nytt.**
-- Forsøk: én kjøring viser ikke hva som skjer oftest. Mange kjøringer viser det.
-- Søylediagram fra opptellingen.
+### Dette trenger du
 
-### Materialer
+Til hver gruppe:
 
-Kartet 6 × 6 fra Bok 1 med ruter på 15 cm på gulvet, ett per gruppe. Har dere ikke kart: lim opp et likt rutenett av malertape på gulvet før timen. Dere trenger også et telleark per gruppe, en vanlig terning til trinnet «Kropp» og et stort ark til klassens diagram. Ta tusjen ut av roboten: roboten tegner ikke på kartet.
+- roboten og kontrollpanelet. Ta tusjen ut av roboten;
+- brikken «Tilfeldig bevegelse», gjentakelsesbrikkene × 5 og × 6;
+- kartet på 6 × 6 fra Bok 1, med ruter på 15 cm. Har du ikke kartet, kan du lage det samme rutenettet på gulvet med malertape;
+- [Telleark](/no/book-3/sheet-count);
+- en blyant og rollekortet.
 
-Brikker:
-- Tilfeldig bevegelse;
-- gjentakelser × 6, × 5.
+Til hele klassen trenger du en terning og et stort ark til et felles diagram.
 
-### For utskrift
+### Del 1: en tur med terning, 7 minutter
 
-- [Telleark](/no/book-3/sheet-count).
+Ett barn stiller seg på en rute på kartet, et annet kaster terningen:
 
-### Gjennomføring
+- 1: et steg fremover;
+- 2: et steg bakover;
+- 3: sving til venstre og ta et steg;
+- 4: sving til høyre og ta et steg;
+- 5 og 6: kast en gang til.
 
-1. Start, 5 min. Kart og sett. Den voksne viser et tomt telleark: «Roboten tar 6 tilfeldige steg. Hvor havner den? I dag gir klassen svaret».
-2. Kropp, 3 min. Et barn spiller robot og står på en rute på kartet, naboen kaster terningen: 1 er et steg fremover, 2 et steg bakover, 3 en sving til venstre og et steg, 4 en sving til høyre og et steg, 5 og 6 kast en gang til. Hvor er barnet etter 6 trekk? Brikken Tilfeldig bevegelse gjør det samme som terningen: den velger selv ett av fire trekk.
-3. Forutsi, 7 min. Målet teller vi i ruter fra start langs rutenettet, uten diagonaler: rutene til siden pluss rutene opp eller ned. Eksempel på tavlen: 1 til siden og 3 ned, det er søylen 4. Roboten stoppet utenfor kartet: en tellestrek bare i søylen «utenfor kartet», rutene teller vi ikke. Gjetning: hvilken søyle på arket blir høyest?
-4. Robot, 20 min. 10 kjøringer per gruppe. Etter hver kjøring teller Måleren rutene, Kontrolløren setter en tellestrek, Programmereren setter roboten tilbake på start. Kontrollpanelet slås ikke av mellom kjøringene. Egen oppgave: legg × 5 i stedet for × 6 og gjør 10 kjøringer til fra samme start. Sett tellestrekene på linjen «× 5». Hvilke søyler er tomme nå?
-5. Vis, 7 min. Hver gruppe fargelegger diagrammet på sitt ark etter tellestrekene med × 6. Gruppene skriver tallene fra linjen «Totalt med × 6» på tavlen. Den voksne legger dem sammen søyle for søyle og tegner diagrammet på det store arket. Hvilken søyle er høyest? Hvilke søyler er tomme, og hvorfor? I skriveboken: «Én kjøring viser ikke hva som skjer oftest. Mange kjøringer viser det». Diagrammet på veggen.
+Spør: «Hvor står barnet etter 6 trekk?» Det går ikke an å si på forhånd. Brikken «Tilfeldig bevegelse» virker på samme måte: roboten velger selv ett av fire trekk. Hver gang flytter den seg til naboruten.
 
-### Program
+### Del 2: slik teller vi, 7 minutter
 
-Start: ruten C3, den tredje fra venstre og den tredje ovenfra. Roboten ser oppover, mot rad 1.
-
-Kortskrift: `? ×6`, tegnet `?` betyr tilfeldig bevegelse.
+Start er i rute C3: den tredje fra venstre og den tredje ovenfra. Roboten ser oppover.
 
 Kontrollpanel: øverste rad Tilfeldig bevegelse × 6.
-
-Hver kjøring går på sin egen måte. På bildet er én kjøring: roboten stoppet i ruten B2, det er 1 rute til venstre og 1 opp, søylen 2.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
 
@@ -64,68 +63,78 @@ Hver kjøring går på sin egen måte. På bildet er én kjøring: roboten stopp
   </Frame>
 </Columns>
 
-Tilfeldig bevegelse kjører standardsteget. Det er 150 mm, nøyaktig en rute på kartet, hvis steget ikke er endret med brikken Standardsteg. Hvordan dere sjekker det, står i innledningen, i avsnittet «Før den første timen».
+Bildet viser én av kjøringene. Roboten stoppet 1 rute til venstre for start og 1 rute over start. Vi teller: 1 til siden og 1 opp, 2 til sammen. På tellearket setter vi en strek i kolonne 2. Stoppet roboten utenfor kanten av kartet, settes streken i kolonnen «utenfor kartet».
 
-### Svar
+Spør: «Hvilken søyle blir høyest?» Hvert barn sier hva det tror.
 
-Det finnes ikke noe ferdig svar, dette er et forsøk. Brikken Tilfeldig bevegelse velger hver gang ett av fire trekk: en rute fremover, sving til venstre og en rute, sving til høyre og en rute, en rute bakover. Alle fire trekkene kommer like ofte. Roboten flytter seg alltid til en naborute. Vanligvis ser klassen dette.
-- Søylene 1, 3 og 5 er tomme. På et kart i sjakkmønster veksler hvite og fargede ruter. Hvert steg fører til en naborute, og den har den andre fargen: fra hvit til farget, fra farget til hvit. Det er 6 steg, et partall. Derfor stopper roboten på en rute med samme farge som start. På rutenettet av tape fargelegger dere rutene i hodet.
-- Oftest er målet 2 ruter fra start: omtrent 5 kjøringer av 10. 4 ruter og utenfor kartet omtrent 2 av 10 hver, på start 1 av 10, 6 ruter nesten aldri. Dette er regnet ut. I én gruppe kan rekkefølgen på søylene bli en annen, se på hele klassen.
-- Egen oppgave: med × 5 er antall steg et oddetall. Da blir søylene 0, 2, 4 og 6 tomme. 1 og 3 ruter får omtrent 4 kjøringer av 10 hver, utenfor kartet omtrent 1 av 10.
+### Del 3: vi gjør forsøket, 18 minutter
+
+1. Gruppen kjører roboten 10 ganger med gjentakelsesbrikken × 6. Etter hver kjøring setter de en strek og setter roboten tilbake på start.
+2. Så legger de gjentakelsesbrikken × 5 på kontrollpanelet og kjører 10 ganger til. Disse strekene settes i raden «× 5».
+
+Har dere dårlig tid? Gjør kjøringene med × 5 i simulatoren.
+
+### Del 4: det felles diagrammet, 6 minutter
+
+Legg sammen resultatene fra alle gruppene med gjentakelsesbrikken × 6, og tegn søyler på et stort ark. Spør: «Hvilken er høyest? Hvilke er tomme?»
+
+Oftest stopper roboten 2 ruter fra start, omtrent 5 av 10 ganger. Én gruppe kan få noe annet, og derfor trenger vi kjøringene til alle gruppene.
+
+Søylene 1, 3 og 5 er tomme. Vis hvorfor: rutene på kartet er vekselvis lyse og mørke. Hvert steg går til en rute med den andre fargen. Etter seks steg står roboten igjen på en rute med samme farge som startruten. Slike ruter ligger alltid 0, 2, 4 eller 6 ruter unna.
+
+Med gjentakelsesbrikken × 5 er det omvendt: søylene 0, 2, 4 og 6 er tomme.
+
+### Oppsummering, 7 minutter
+
+Barna skriver i skriveboken: «Én kjøring viser ikke hva som skjer oftest. Vi trenger mange kjøringer.»
 
 ### Finn feilen
 
-Roboten kjører hver gang rett frem og kjører ut av kartet på det tredje steget. Alle tellestrekene havner i søylen «utenfor kartet». På kontrollpanelet ligger Fremover × 6. Hvilken brikke er skyld i det? (Fremover, det skal være Tilfeldig bevegelse: uten den blir det ikke noe forsøk.)
+Fortell barna: «I én gruppe kjører roboten rett opp hver gang og forlater kartet på det tredje steget. Gjentakelsesbrikken × 6 ligger riktig. Hvilken brikke er feil?»
 
-### For de som blir raskt ferdige
+**Svar.** På kontrollpanelet ligger «Fremover» i stedet for «Tilfeldig bevegelse». Alle kjøringene blir like, så det er ingenting å telle.
 
-Med × 5 stoppet roboten aldri på start. Hvorfor? Med hvilket antall steg kan den komme tilbake til start? (Med et partall: 2, 4, 6. Med et oddetall steg stopper roboten alltid på en rute med den andre fargen enn start.)
+### For dem som blir raskt ferdige
 
-## Aktivitet 6.2. Den uendelige spiralen
+Spør: «Med gjentakelsesbrikken × 5 stoppet roboten ikke på start en eneste gang. Hvorfor? Med hvilken gjentakelsesbrikke kan den komme tilbake dit?»
 
-**Vi tegner.** En kvadratisk spiral på A2. Den vokser til noen stopper den.
+**Svar.** Med et partall: 2, 4, 6. Etter et odde antall steg står den på en rute med den andre fargen.
+
+## Aktivitet 6.2. En spiral uten ende
+
+- **45 min**
+- **i grupper på 3–4 barn**
+- **praktisk arbeid**
+
+Roboten tegner en snegle som vokser helt til noen stopper den. Barna bestemmer selv når de skal trykke på knappen.
 
 ### Mål
 
-**Barnet kan.** Stopper et program som ikke slutter av seg selv, etter en stoppregel.
+- Finne ut at en funksjon kan starte seg selv.
+- Finne på en stoppregel og følge den.
 
-**Nytt.**
-- Funksjonen kaller seg selv, og programmet slutter ikke.
-- Et menneske sjekker stoppregelen: roboten kan ikke sjekke.
+### Dette trenger du
 
-### Materialer
+Til hver gruppe:
 
-Ett A2-ark per gruppe (den andre kjøringen på baksiden), linjal.
+- roboten, kontrollpanelet og en tusj;
+- brikker: 2 «Funksjon», 2 «Fremover», «Høyre», «Pause»;
+- tallet 10 og brikken +10;
+- ett A2-ark. Du kan lage det av to A3-ark som du taper sammen langs langsidene, med tapen på baksiden;
+- et A3-ark til gruppens egen stoppregel;
+- blyant, linjal, malertape og rollekortet.
 
-Brikker:
-- Funksjon (to);
-- Fremover (to), Høyre, Pause;
-- tallet 10;
-- aritmetikk +10;
-- til «Finn feilen»: aritmetikk +100.
+### Del 1: en gang til og en gang til, 5 minutter
 
-### Gjennomføring
+Si til et barn: «Ta et steg og sving til høyre. Gjør så det samme igjen, men ett steg lenger. Og fortsett slik.» Barnet går til du sier «stopp».
 
-1. Start, 5 min. Ark og sett. Den voksne kjører spiralen i simulatoren og stopper den med ▶-knappen: «I dag tegner vi dette. Programmet stopper ikke av seg selv».
-2. Kropp, 3 min. Et barn tar et steg, svinger til høyre og sier til seg selv: «En gang til, et steg lenger». Barnet går til den voksne sier «stopp». Hvem stoppet det? (Et menneske utenfra. Etter denne regelen stopper barnet ikke av seg selv.)
-3. Forutsi, 7 min. Programmet står på tavlen.
-    - Hvor er den andre Funksjon-brikken? (I nederste rad: funksjonen kaller seg selv.) Én runde gjennom nederste rad er ett kall. Hvert kall slutter med en pause: roboten står 1 s.
-    - Stoppregel: Kontrolløren følger med på alle kantene av arket. Linjen har kommet nærmere en kant enn 3 cm: Kontrolløren sier «kant», Operatøren trykker ▶ i den nærmeste pausen, og roboten stopper.
-    - Gjetning: hvor mange kall rekker roboten? Den som er nærmest, får poeng.
-4. Robot, 20 min.
-    - Kjøring 1, til kanten av arket. Kontrolløren teller pausene høyt.
-    - Kjøring 2 på baksiden, en annen Operatør, regelen «nøyaktig 10 kall». Før kjøringen regner gruppen ut den siste siden: 10 + 10 × 10 = 110 mm. Måleren måler den: 110 betyr stopp i tide, 120 betyr ett kall for sent.
-    - Egen oppgave: gruppen velger sin egen stoppregel og prøver den fra et nytt kors på baksiden: 15 cm fra venstre og 15 cm fra øverste kant, roboten ser til høyre, langs den lange siden. Eksempler: «etter 6 kall», «når linjen har nådd en strek som er tegnet på forhånd».
-5. Vis, 7 min.
-    - Fikk gruppene like mange kall? Hvorfor er tallet nesten det samme? (Programmet, arket og starten er de samme. En forskjell på ett eller to kall: Kontrolløren sa «kant» tidligere eller senere.)
-    - Den voksne tegner et beslutningstre på tavlen: romben «Er linjen ved kanten av arket?», en pil «ja» til «stopp», en pil «nei» til «ett kall til». Slik ville regelen sett ut hvis roboten kunne sjekke.
-    - I skriveboken: «En funksjon kan kalle seg selv. På kontrollpanelet stopper et slikt program ikke av seg selv: roboten kan ikke sjekke. Et menneske sjekker stoppregelen». Arkene på gulvet.
+Spør: «Hvem stoppet turen?» Det gjorde du. Selve regelen tar aldri slutt.
 
-### Program
+### Del 2: vi undersøker programmet, 8 minutter
 
-Start: korset midt på arket, roboten ser til høyre, langs den lange siden av arket. Er arket tapet sammen av to A3: flytt korset 3 cm til høyre for skjøten.
+Legg programmet på kontrollpanelet.
 
-Kortskrift: `F10 FN [F+10 R W FN]`, `W` er Pause.
+Kortskrift: `F10 FN [F+10 R W FN]`. Bokstaven W betyr «Pause».
 
 Kontrollpanel: øverste rad Fremover 10, Funksjon. Nederste rad: Fremover +10, Høyre, Pause, Funksjon.
 
@@ -135,23 +144,43 @@ Kontrollpanel: øverste rad Fremover 10, Funksjon. Nederste rad: Fremover +10, H
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegner på 10 kall">
+  <Frame caption="Dette tegner roboten">
     <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Svar
+Spør: «Hvor ligger den andre brikken ‘Funksjon’?» Til slutt i nederste rad. Roboten kjører nederste rad, kommer til «Funksjon» og begynner på raden igjen. Slik fortsetter det uten ende.
 
-Dette er den kvadratiske sneglen fra 4.1, bare uten gjentakelse: funksjonen kaller seg selv. De første 10 og 20 mm kjører roboten i samme retning, og de blir én strek på 30 mm, som i 4.1. Deretter er sidene 30, 40, 50 mm, hver 10 mm lengre enn den forrige. Etter 10 kall er den siste siden 110 mm, tegningen 100 × 110 mm.
+Etter hver linje står roboten stille i 1 sekund. I denne pausen er det lett å stoppe den: trykk på **▶ Start**.
 
-Kjøring 1: gjetningen er 34 kall. Linjen kommer nærmere kanten enn 3 cm på det 34. kallet, Operatøren trykker ▶ i pausen til dette kallet. Kommer trykket en pause for sent, blir det 35. Linjen ville først truffet kanten av arket på det 38. kallet, så det er god margin.
+### Del 3: helt til kanten av arket, 12 minutter
 
-Pause uten tall venter 1 s: husk at dette er tallet til Pause etter at kontrollpanelet er slått på. Det er Operatørens tid.
+Legg A2-arket med langsiden mot deg. Start er midt på arket, roboten ser til høyre. Er arket tapet sammen, flytter du start 3 cm bort fra skjøten.
+
+Stoppregel: ett barn følger med på kantene av arket. Når linjen er nærmere en kant enn 3 cm, sier barnet «kant», og et annet barn trykker på **▶ Start** i neste pause.
+
+Spør før kjøringen: «Hvor mange linjer rekker roboten å tegne?» Tell pausene høyt. Det blir 34 eller 35.
+
+### Del 4: deres egen regel, 13 minutter
+
+Snu arket, og slå kontrollpanelet av og på. Start er midt på arket. Regelen: nøyaktig 10 pauser. Gruppen regner ut den siste linjen før kjøringen: 10 + 10 × 10 = 110 mm. Så måler de den. Ble den 120, ble knappen trykket en pause for sent.
+
+Har dere tid igjen? Gruppen finner på sin egen stoppregel, for eksempel «når linjen kommer til streken». Ta et A3-ark. Start er midt på arket, roboten ser til høyre.
+
+### Oppsummering, 7 minutter
+
+Skriv spørsmålet «Er linjen nær kanten?» på tavlen eller på et ark, og tegn to piler fra det. «Ja» går til ordet «stopp», «nei» går til ordene «en gang til». Si: «En slik regel kalles en **betingelse**. Roboten vår kan ikke sjekke betingelser, derfor var det dere som sjekket.»
+
+Barna skriver i skriveboken: «En funksjon kan starte seg selv. Da er det et menneske som stopper programmet.»
 
 ### Finn feilen
 
-Spiralen nådde kanten av arket nesten med en gang. I nederste rad ligger Fremover +100, Høyre, Pause, Funksjon. Hvilken brikke er skyld i det? (+100, det skal være +10. Fremover husker 110, 210, 310. Den andre siden på 210 mm går helt til kanten av arket: fra midten til den lange kanten er det akkurat 210 mm. Den tredje siden går helt i kanten.) Kjører dere med roboten: stopp med en gang.
+Fortell barna: «I nederste rad ligger Fremover +100, Høyre, Pause, Funksjon. Spiralen kom til kanten av arket allerede på den andre linjen. Hvilken brikke har skylden?»
 
-### For de som blir raskt ferdige
+**Svar.** +100, det skal være +10. Linjene vokser for fort: 110, 210, 310 mm.
 
-Hvor lang er siden etter 15 kall? På hvilket kall blir siden 200 mm? (10 + 15 × 10 = 160 mm. På det 19.: 10 + 19 × 10 = 200.)
+### For dem som blir raskt ferdige
+
+Spør: «Hvilken linje tegner roboten før den 15. pausen? Og før hvilken pause blir linjen 200 mm?»
+
+**Svar.** Før den 15. pausen blir den 10 + 15 × 10 = 160 mm. Linjen på 200 mm kommer før den 19. pausen: 10 + 19 × 10 = 200.

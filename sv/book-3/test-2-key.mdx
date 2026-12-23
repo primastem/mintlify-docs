@@ -1,17 +1,17 @@
 ---
 title: "Facit till prov 2"
-description: "Bok 3, svar för den vuxna."
+description: "Bok 3, facit för den vuxne."
 icon: "book"
 mode: "default"
 ---
 
 För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/test-2-key.pdf)
 
-För den vuxna. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+Den här sidan är för den vuxne. Länkarna ”Kör i simulatorn” öppnar programmen i uppgifterna. Med dem är det lätt att gå igenom provet med barnen.
 
 ### Uppgift 1
 
-Framåt minns 50, 70, 140, 140, 140, 150. Rad 4 kontrollerar att Vänster inte ändrar Framåts minne. Har barnet gjort fel på en rad men sedan räknat rätt från sitt eget tal? Godkänn de följande raderna.
+”Framåt” minns i tur och ordning 50, 70, 140, 140, 140, 150. Svängen åt vänster ändrar inte vad ”Framåt” minns. Om barnet har gjort fel på en rad men sedan räknat rätt från sitt eget tal, godkänn de andra raderna.
 
 Kortskrift: `F50 F+20 F*2 L F F+10`.
 
@@ -23,22 +23,27 @@ Kontrollpanel: övre raden Framåt 50, Framåt +20, Framåt *2, Vänster, Framå
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-3/tests/b3-t2-1-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-3/tests/b3-t2-1-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktiviteterna 4.1 och 4.2. Fördubblingen `*2` införs i 4.2.
+Om uppgiften inte gick bra, gör om aktiviteterna 4.1 och 4.2.
 
 ### Uppgift 2
 
-Efter varje steg ger ”\*2” 20, 40, 80, 160, 320, och ”+50” ger 60, 110, 160, 210, 260. På steg 4 ligger ”\*2” fortfarande efter (160 mot 210), på steg 5 ligger det före (320 mot 260). ”\*2” går om ”+50” på steg 5.
+Vid steg 5.
 
-Klarade inte uppgiften: upprepa aktivitet 4.2.
+| Steg | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| dubbla | 20 | 40 | 80 | 160 | 320 |
+| lägg till 50 | 60 | 110 | 160 | 210 | 260 |
+
+Om uppgiften inte gick bra, gör om aktivitet 4.2.
 
 ### Uppgift 3
 
-Längderna halveras, vinklarna är desamma. Den sista Framåt utan tal upprepar 50.
+Längderna är hälften så långa, vinklarna är desamma. Det sista kommandot utan tal tar samma 50.
 
 Kortskrift: `L45 F50 L90 F`.
 
@@ -50,16 +55,16 @@ Kontrollpanel: övre raden Vänster 45, Framåt 50, Vänster 90, Framåt.
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-3/tests/b3r-t2-checkhalf-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-3/tests/b3r-t2-checkhalf-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Bocken var 141 × 71 mm och blev 71 × 35 mm. Också rätt: `L45 F50 L90 F50`. På kontrollpanelen kan man inte lägga en andra 50: brickan 50 finns bara en i setet, därför ligger den andra Framåt utan tal. Vanliga fel:
-- vinklarna halverades också: svängen i botten blev 45 i stället för 90, vinkeln mellan benen 135° i stället för 90°;
-- `L45 F50 L F`: Vänster utan tal upprepar 45, inte 90.
+Kortskriften `L45 F50 L90 F50` är också rätt. Så går det inte att lägga brickorna på kontrollpanelen, eftersom setet bara har en bricka med 50. Vanliga fel:
+- barnet har minskat vinklarna också, och då blev det en annan figur;
+- `L45 F50 L F`: ”Vänster” utan tal tar 45 igen, inte 90.
 
-Klarade inte uppgiften: upprepa aktivitet 5.1.
+Om uppgiften inte gick bra, gör om aktivitet 5.1.
 
 ### Uppgift 4
 
@@ -75,29 +80,27 @@ Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 50, Vänster 60.
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-3/tests/b3r-t2-hexl-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-3/tests/b3r-t2-hexl-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Roboten ritar en sexhörning till vänster om start: 6 × 60 = 360. Godkänn också översättningen till Python: `for i in range(6):`, inuti `forward(50)` och `left(60)`. Godkänn inte ett kommando utan tal, till exempel `lt` utan 60: i texten skriver man alltid ett tal. Vanligt fel: `rt` i stället för `lt`, då hamnar sexhörningen till höger om start.
+Roboten ritar en sexhörning. Den svänger åt vänster, så teckningen hamnar till vänster om start. Ett kommando utan tal, till exempel `lt` utan 60, är fel: i text skriver man alltid talet. Ett vanligt fel: `rt` i stället för `lt`, och då hamnar sexhörningen till höger om start.
 
-Klarade inte uppgiften: upprepa aktivitet 7.3.
+Om uppgiften inte gick bra, gör om aktivitet 7.3.
 
 ### Uppgift 5
 
-Gruppen har fel. En körning visar inte vad som händer oftare, det behövs många körningar. I den första gruppens 20 körningar blev det oftast 2 rutor: 10 gånger. Svaret ”de har fel” utan någon förklaring bedöms som ”med ledtråd”.
+Gruppen har inte rätt. En enda körning visar inte vad som händer oftast, det behövs många körningar. I den första gruppens 20 körningar var det vanligaste resultatet 2 rutor: 10 gånger. Om ett barn har skrivit ”inte rätt” utan att säga varför, fråga varför.
 
-Klarade inte uppgiften: upprepa aktivitet 6.1.
+Om det inte gick, gör om aktivitet 6.1.
 
 ### Så bedömer du
 
-Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-3/appendix):
+- **Själv**: barnet löste uppgiften rätt före genomgången.
+- **Med en ledtråd**: barnet hittade och rättade felet själv under genomgången.
+- **Med hjälp**: barnet rättade felet tillsammans med en vuxen.
 
-- **själv**: löste rätt på bladet före genomgången;
-- **med ledtråd**: hittade och rättade felet själv under genomgången;
-- **med hjälp**: rättade bara tillsammans med en vuxen.
+Under genomgången suddar barnen inte sina svar. De stryker över svaret och skriver bredvid. Då ser du vad de löste själva.
 
-Under genomgången suddar barnen inte sitt svar: de stryker över och skriver bredvid. Då syns vad de löste före genomgången. Kör programmen till uppgifterna 1, 3 och 4 i simulatorn med länkarna i facit.
-
-Godkänn också ett annat program i uppgifterna 3 och 4 om det är rätt. De vanliga varianterna nämns i svaren.
+Om barnets program skiljer sig från det här men ritar samma sak är det rätt. Kontrollera det i simulatorn.

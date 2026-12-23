@@ -1,5 +1,5 @@
 ---
-title: "Kapitel 4. Felsökning steg för steg"
+title: "Kapitel 4. Vi hittar och rättar fel"
 description: "Bok 2. Aktivitet 4.1."
 icon: "book"
 mode: "default"
@@ -7,84 +7,81 @@ mode: "default"
 
 För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/book-2.pdf)
 
-Kapitlets uppgift: en reparationsverkstad. En teckning blev felaktig. Verkstaden hittar dubbelcellen som förstörde den och byter en bricka.
+Roboten ritade inte det ni ville ha. Då brukar barn ta bort alla brickor och börja om från början. I det här kapitlet lär de sig att hitta den enda felaktiga brickan och byta bara den.
 
-I Bok 1 letade barnen efter ett fel, saknat eller överflödigt kommando. Nu har kommandot ett tal, och man kan ta fel på det också: fel tal, fel vinkel. Fel håll på svängen (Vänster i stället för Höger) är det bekanta felet med fel kommando.
+Ordningen är alltid densamma. Den står på kortet [”Så hittar du felet”](/sv/book-2/card-protocol). Från och med den här aktiviteten ligger kortet framme på bordet ända till slutet av boken.
 
-[Kort med felsökningssteg](/sv/book-2/card-protocol) ligger på varje grupps bord till kursens slut:
-1. Förutse: rita med blyerts det som ska bli.
-2. Kör.
-3. Jämför robotens teckning med förutsägelsen.
-4. Hitta den första dubbelcellen där roboten går fel.
-5. Byt en bricka och kör igen.
+1. Rita med blyertspenna hur det ska bli.
+2. Starta programmet.
+3. Jämför robotens linje med blyertsteckningen.
+4. Hitta det första kommandot efter vilket roboten körde fel.
+5. Byt en bricka och starta igen.
 
 ## Aktivitet 4.1. Verkstaden
 
-**Vi ritar.** En etta med ett streck upptill och en flagga: först med fel, sedan lagade.
+- **45 min**
+- **i grupper med 3–4 barn**
+- **praktiskt arbete**
+
+Gruppen blir en reparationsverkstad. ”Kunden” ville ha siffran 1 och en liten flagga, men det finns fel i programmen. Barnen hittar felen och lagar programmen.
 
 ### Mål
 
-**Barnet kan.** Gå igenom felsökningsstegen: säga vilken som är den första felaktiga dubbelcellen och vilken typ felet är (tal, vinkel, håll), rätta det med en bricka.
+- Lära sig att leta efter det första felaktiga kommandot, inte det sista.
+- Lära sig att en felaktig sväng syns först på nästa linje.
+- Lära sig att sätta namn på felet: fel tal, fel sväng, fel håll.
 
-**Nytt.**
-- Fem felsökningssteg.
-- Första felaktiga dubbelcellen: i den ligger fel bricka. En sväng ritar ingenting, därför syns dess fel först på nästa linje.
-- Tre typer av fel. Tal: hur många millimeter roboten ska köra eller hur många gånger det ska upprepas. Vinkel: hur mycket den ska svänga. Håll: Vänster eller Höger.
+### Det här behöver du
 
-### Material
+Till varje grupp:
 
-Ett kort med felsökningssteg per grupp. Rutnät 1 cm med ram: ett per barn och ett extra per grupp för programmet med fel. Rutnät 1 cm utan ram: två per grupp för flaggan, tre om gruppen lagar båda beställningarna. Lappar med programmen för beställning 2 och 3: skriv av raderna ”Kontrollpanel” för beställning 2 och 3 i avsnittet ”Program”, en lapp per grupp. Tuschpenna, blyertspenna, linjal, tejp.
+- roboten, kontrollpanelen och en tuschpenna;
+- brickor: 3 ”Framåt”, 1 ”Bakåt”, 2 ”Vänster”, 1 ”Höger”, ”Funktion”, upprepningsbricka × 3;
+- talen 15, 40, 50, 90, 100 (två brickor), 120, 135 och 150;
+- kortet ”Så hittar du felet”;
+- en blyertspenna, en linjal, målartejp och rollkortet.
 
-Brickor: Framåt (3), Bakåt (2, den andra till ”Hitta felet”), Vänster (2), Höger, Funktion, × 3; talen 100 (2), 15, 40, 50, 90, 120, 135, 150.
+Skriv ut [rutnät 1 cm](/sv/book-2/sheet-blank-1cm):
 
-### För utskrift
+- med ram: ett till varje barn och två i reserv till gruppen;
+- utan ram: två till gruppen.
 
-- [Kort med felsökningssteg](/sv/book-2/card-protocol), ett per grupp.
-- [Rutnät 1 cm](/sv/book-2/sheet-blank-1cm): med ram ett per barn och ett extra per grupp, utan ram två per grupp (tre om gruppen lagar båda beställningarna).
+Skriv av programmen till den andra och den tredje beställningen på två lappar. Hälften av grupperna får den andra beställningen och hälften den tredje. Har du bara en grupp lagar den båda, en i taget. Förbered i så fall två blad till utan ram.
 
-### Så går aktiviteten till
+### Del 1: var en felaktig sväng syns, 5 minuter
 
-1. Start, 5 min. Blad och set, kortet med felsökningssteg på bordet. Visa ettan med strecket upptill och flaggan, bredvid beställning 1 med fel: ”Verkstaden är öppen. Kunden beställde en etta, men roboten ritade det här. Vi lagar efter kortet.” Läs de fem stegen på kortet tillsammans med barnen.
-2. Kropp, 3 min, frivilligt. Alla står vända mot tavlan. Ett kvarts varv åt vänster och ett steg framåt. Gå tillbaka. Ett kvarts varv åt höger och ett steg framåt. Vad hade själva svängen ritat? (Ingenting: roboten står stilla på stället.) Och steget efter den? (En linje åt ett annat håll.)
-3. Förutse, 7 min. Steg 1 på kortet.
-    - Ettan ritar var och en på ett rutnät med ram. Startkorset i ramens nedre vänstra hörn, pilen åt höger. Foten går längs ramens nederkant, stapeln från mitten av foten upp till ramens överkant, strecket upptill från toppen nedåt och åt vänster, nästan tre rutor på diagonalen.
-    - Flaggan ritar en i gruppen på ett rutnät utan ram. Startkorset 10 cm från vänsterkanten och 2 cm från nederkanten, pilen uppåt. Det är rutnätets nedersta linje, 8 rutor åt höger från dess hörn. Skaftet går 15 cm uppåt från start, på det en liten triangel från 3.2 med spetsen åt höger, sida 5 rutor. Hela flaggan är 20 cm hög.
-    - Programmet för beställning 1 med fel står på tavlan. Gissning: i vilken dubbelcell ligger fel bricka?
-4. Roboten, 20 min. Steg 2–5 på kortet.
-    - Beställning 1, alla grupper. Kör programmet med fel på det extra rutnätet. Kontrollanten följer förutsägelsen med fingret och säger ”stopp”, Programmeraren säger vilken dubbelcell som blinkar. Stoppet kommer vid den sjätte dubbelcellen: strecket upptill gick åt höger.
-    - Fråga: vad gjorde roboten precis före den linjen? Den svängde åt fel håll. Gruppen byter en bricka i den femte dubbelcellen och kör ettan på rutnätet med förutsägelsen. Har ni tid: de andra kör den på sina rutnät.
-    - Beställning 2 och 3, flaggan. Hälften av grupperna får lappen med beställning 2, hälften med beställning 3. Programmet med fel på ett rent rutnät med likadant kors, den lagade flaggan på rutnätet med förutsägelsen. Mätaren skriver på baksidan vilken bricka som byttes mot vilken.
-    - Har en grupp kört fast? Ge en ledtråd: ”Linjen gick åt fel håll: titta på svängen före den. Linjen har fel längd: titta på dess tal.”
-    - En grupp som lagar båda beställningarna gör dem i tur och ordning på sitt set.
-5. Visa, 7 min.
-    - Lägg teckningarna med fel från beställning 2 och 3 bredvid varandra: flaggan beställdes likadant, men felen är olika. Varje grupp säger vilken dubbelcell det var.
-    - Säg namnen på de tre typerna av fel: i beställning 1 fel håll, i beställning 2 fel tal, i beställning 3 fel vinkel.
-    - Regel i skrivboken: ”Jag letar efter den första felaktiga dubbelcellen. Jag byter en bricka. Felet kan vara ett fel tal, en fel vinkel eller fel håll.” Teckningarna får barnen ta hem.
+Läs de fem stegen på kortet tillsammans med barnen.
 
-### Program
+Be ett barn svänga åt vänster och ta ett steg. Sedan går barnet tillbaka, svänger åt höger och tar ett steg igen. Fråga: ”Vad skulle roboten rita medan den svänger?” Ingenting: den snurrar på stället. Svängen syns först på nästa linje.
 
-Ettan. Start: ramens nedre vänstra hörn, roboten tittar åt höger.
+### Del 2: den första beställningen, siffran 1, 18 minuter
 
-Flaggan. Rutnätet utan ram med kortsidan mot dig. Start: 10 cm från vänsterkanten och 2 cm från nederkanten, roboten tittar uppåt.
+Kunden ville ha en etta med fot och näbb. Varje barn ritar den med blyertspenna på ett blad med ram:
 
-Här har varje kommando sitt eget tal, Vänster 90 är ett kvarts varv. Så stör inte kontrollpanelens gamla talen när programmet körs flera gånger i rad.
+1. Foten går längs ramens nedre sida, 10 rutor.
+2. Stapeln går från mitten av foten upp till ramens överkant.
+3. Räkna från stapelns topp 3 rutor åt vänster och 3 nedåt, sätt en punkt och dra näbben dit.
 
-#### Beställning 1, ettan med fel
+Start är i ramens nedre vänstra hörn, och roboten tittar åt höger.
+
+Gruppen lägger kundens program och startar det på ett reservblad. Ett barn följer blyertsteckningen med fingret och säger ”stopp” när roboten kör fel.
 
 Kontrollpanel: övre raden Framåt 100, Bakåt 50, Vänster 90, Framåt 100, Höger 135, Framåt 40.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cfor.n040&s=l1047402&r=250-350-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
+  <Frame caption="Program med fel">
     <img src="../../images/book-2/lessons/b2r-4-1-onebad-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/lessons/b2r-4-1-onebad-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Ettan efter lagningen
+Barnen säger ”stopp” vid det sista strecket: näbben gick åt höger. Fråga: ”Strecket är fel. Vad gjorde roboten precis före det?” Den svängde åt höger, men den skulle svänga åt vänster. Det första felaktiga kommandot är alltså det femte, inte det sjätte.
+
+Be barnen byta en bricka: ”Höger” mot ”Vänster”. Talet 135 är rätt, så det rör man inte. Starta programmet på bladet med blyertsteckningen. Nu stämmer linjerna överens.
 
 Kontrollpanel: övre raden Framåt 100, Bakåt 50, Vänster 90, Framåt 100, Vänster 135, Framåt 40.
 
@@ -94,42 +91,54 @@ Kontrollpanel: övre raden Framåt 100, Bakåt 50, Vänster 90, Framåt 100, Vä
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/lessons/b2r-4-1-one-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/lessons/b2r-4-1-one-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Beställning 2, flaggan med fel
+### Del 3: den andra och den tredje beställningen, en liten flagga, 15 minuter
+
+Kunden ville ha en liten flagga: en 15 cm lång stång med en liten triangel ovanför. Triangelns vänstra sida är 5 cm och förlänger stången uppåt, och spetsen pekar åt höger. Hela flaggan är 20 cm hög. Ett barn ritar en sådan flagga med blyertspenna på ett blad utan ram.
+
+På båda bladen utan ram är start på rutnätets nedersta linje, 8 rutor till höger om dess vänstra hörn. Roboten tittar uppåt. Dra ett streck 15 rutor uppåt från punkten och ett streck 8 rutor åt höger. Rita en pil längst ut på strecket uppåt.
+
+Gruppen lägger programmet från sin lapp och startar det på ett tomt blad. Sedan jämför barnen med blyertsflaggan, byter en bricka och startar det rättade programmet på bladet med blyertsteckningen.
+
+#### Den andra beställningen
 
 Kontrollpanel: övre raden Framåt 15, Funktion × 3. Nedre raden: Framåt 50, Höger 120.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n015,cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-333-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
+  <Frame caption="Program med fel">
     <img src="../../images/book-2/lessons/b2r-4-1-flag15-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/lessons/b2r-4-1-flag15-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Beställning 3, flaggan med fel
+**Fel.** Det första kommandot: talet 15 i stället för 150. Stången blev 10 gånger för kort. Triangeln är rätt.
+
+#### Den tredje beställningen
 
 Kontrollpanel: övre raden Framåt 150, Funktion × 3. Nedre raden: Framåt 50, Höger 90.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n150,cfun.r003&fn=cfor.n050,crig.n090&s=l1047402&r=275-400-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
+  <Frame caption="Program med fel">
     <img src="../../images/book-2/lessons/b2r-4-1-flag90-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/lessons/b2r-4-1-flag90-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Flaggan efter lagningen
+**Fel.** Det andra kommandot i nedre raden: svängen 90 i stället för 120. I stället för en triangel blev det tre sidor av en kvadrat.
+
+#### Flaggan efter reparationen
 
 Kontrollpanel: övre raden Framåt 150, Funktion × 3. Nedre raden: Framåt 50, Höger 120.
 
@@ -139,44 +148,44 @@ Kontrollpanel: övre raden Framåt 150, Funktion × 3. Nedre raden: Framåt 50, 
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/lessons/b2r-4-1-flag-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/lessons/b2r-4-1-flag-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Svar
+Om en grupp inte hittar felet, ge en ledtråd: ”Gick linjen åt fel håll? Titta på svängen före den. Har linjen fel längd? Titta på dess tal.”
 
-Gissning: den femte dubbelcellen.
+### Avslutning, 7 minuter
 
-Beställning 1. Den första felaktiga dubbelcellen är den femte: där ligger Höger, det ska vara Vänster. Talet 135 är rätt, felet är fel håll. Själva dubbelcellen ritar ingenting, roboten svänger på stället. Det syns på robotens nos, men på papperet först från den sjätte dubbelcellen: ettans streck upptill gick åt höger. Efter lagningen är ettan 100 × 100 mm. Roboten står i änden av strecket upptill och tittar nedåt och åt vänster.
+Lägg flaggorna från den andra och den tredje beställningen bredvid varandra. Barnen ville ha samma sak, men felen är olika. Be barnen nämna alla tre:
 
-Beställning 2. Den felaktiga dubbelcellen är den första i övre raden: 15 i stället för 150, ett fel tal. Skaftet blev 15 mm i stället för 150, och roboten började direkt med triangeln. Det blev en flagga nästan utan skaft, 43 × 65 mm i stället för 43 × 200. Triangeln är rätt, bara skaftet är kort: vi tittar på talet i dubbelcellen som ritar det.
+- i ettan är hållet fel: höger i stället för vänster;
+- i den andra beställningen är talet fel: 15 i stället för 150;
+- i den tredje beställningen är svängens vinkel fel: 90 i stället för 120.
 
-Beställning 3. Den felaktiga dubbelcellen är den andra i nedre raden: 90 i stället för 120, en fel vinkel. I stället för en triangel blev det tre sidor av en kvadrat, flaggan slöts inte. Teckningen är 50 × 200 mm, roboten står 5 cm till höger om skaftet och tittar mot det. Svängen ritar återigen ingenting: felet syns på nästa linje.
-
-Efter lagningen är flaggan 43 × 200 mm. Roboten står på skaftet 15 cm från start och tittar uppåt.
+Barnen skriver i sina skrivböcker: ”Jag letar efter det första felaktiga kommandot. Jag byter en bricka.”
 
 ### Hitta felet
 
-Kirill lagade beställning 1. Han såg att strecket upptill gick åt fel håll vid den sjätte dubbelcellen och bytte Framåt 40 i den mot Bakåt 40. Vad blev det? (Strecket hamnade till vänster om stapeln men pekar uppåt och sticker ut 28 mm över ramen. Teckningen är 100 × 128 mm. Roboten tittar fortfarande åt fel håll: svängen är kvar fel. Man ska laga den första felaktiga dubbelcellen, den femte.)
+Berätta för barnen: ”Kalle lagade ettan. Han såg att näbben gick fel och ändrade det sista kommandot: han lade ’Bakåt 40’ i stället för ’Framåt 40’. Lyckades han?”
 
-Start som för ettan.
+**Svar.** Nej. Näbben hamnade till vänster, men den pekar uppåt och sticker ut utanför ramen. Kalle bytte det kommando där felet syntes. Men det var kommandot före, svängen, som var fel.
 
 Kontrollpanel: övre raden Framåt 100, Bakåt 50, Vänster 90, Framåt 100, Höger 135, Bakåt 40.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cbac.n040&s=l1047402&r=250-364-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Programmet på kontrollpanelen">
+  <Frame caption="Program med fel">
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### För dem som blir klara snabbt
+### För dem som blir klara tidigt
 
-Beställning till grannarna. Ta programmet för din bokstav från kapitel 1 eller för triangeln från 3.2 och byt en bricka: Vänster mot Höger, ett längdtal, en vinkel eller upprepningen. Rita den rätta teckningen. Skriv programmet med felet på en lapp och ge det till grannarna tillsammans med teckningen. Grannarna bygger det på sin kontrollpanel, lagar det efter kortet och säger dubbelcellen och typen av fel.
+Ett barn förbereder en beställning till gruppen bredvid. Barnet tar programmet för en bokstav från kapitel 1 och byter en bricka i det. Sedan ritar barnet hur det ska bli och skriver programmet med felet på en lapp. Grannarna lägger programmet och letar efter felet.
 
 Nästa aktivitet: [Prov 1](/sv/book-2/test-1).

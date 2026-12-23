@@ -7,56 +7,77 @@ mode: "default"
 
 For utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-2/files/test-2.pdf)
 
-På slutten av kurset. 20 minutter, uten robot. Rutene på arket er 1 cm.
+Du trenger ikke roboten. Du har 20 minutter på prøven. Én rute på arket er 1 cm.
 
 Navn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppe \_\_\_\_\_\_ Klasse \_\_\_\_\_\_ Dato \_\_\_\_\_\_\_\_\_\_
 
 ### Oppgave 1. Forutsi tegningen
 
-Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre. Start: den grønne prikken, roboten ser oppover. Under hver brikke uten tall, i den tomme cellen, skriver du hvilket tall den tar. Tegn på arket det som blir resultatet, og marker målet med en pil.
+Roboten står på den grønne prikken og ser oppover. Før dette ble kontrollpanelet slått av og på igjen.
+
+1. Finn kommandoene uten tall i nederste rad på bildet av kontrollpanelet. Skriv under hver av dem hvilket tall den kommer til å bruke.
+2. Tegn på arket det roboten lager. Der roboten stopper, tegner du en pil som viser hvilken vei den ser.
+
+Kontrollpanel: øverste rad Fremover 60, Høyre 120, Funksjon × 2. Nederste rad: Fremover, Høyre.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelet">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
   <Frame caption="Tegn her">
-    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Rutenett på 10 × 10 ruter med start nederst" />
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Ark med 10 × 10 ruter med start nederst" />
   </Frame>
 </Columns>
 
-### Oppgave 2. Funksjonsavtale
+### Oppgave 2. Hvor roboten er etter funksjonen
 
-Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 40, Venstre. Ved start ser roboten mot høyre. Fyll ut funksjonsavtalen.
+Dette programmet tegner en kam. På start ser roboten til høyre. Fyll ut tabellen.
+
+Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 100, Bakover 100, Høyre, Fremover 40, Venstre.
 
 ![Programmet på kontrollpanelet](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Hvor mange mm og hvilken vei den har flyttet seg fra start | Hvor den ser |
+| Funksjonen er utført | Hvor mange mm og hvilken vei roboten har flyttet seg fra start | Hvilken vei den ser |
 |---|---|---|
-| Etter det første kallet | | |
-| Etter det tredje kallet | | |
+| 1 gang | | |
+| 3 ganger | | |
 
-Programmet er det samme, men ved start ser roboten nedover. Hvilken vei kommer tennene på kammen til å peke? Hvilken vei fra start går stolpen, og hvor mange millimeter?
+Tenk deg nå at roboten ser nedover på start. Programmet er det samme. Svar:
+
+1. Hvilken vei peker tennene?
+2. Hvilken vei fra start går stolpen på kammen?
 
 ![Linjer til svaret](../../images/book-2/tests/lines-2.svg)
 
 ### Oppgave 3. Speilbilde
 
-Kontrollpanel: øverste rad Fremover 100, Bakover 60, Høyre, Fremover 100, Høyre, Fremover 40. Roboten tegnet en stol. Start: nedre venstre hjørne av rammen, roboten ser oppover. Skriv programmet for en speilvendt stol, speilet fra venstre mot høyre, som i et speil på siden: skriv brikkene inn på det tomme kontrollpanelet, i hvert par står kommandoen øverst og tallet under. Skriv kommandoen med ord eller tegn symbolet på brikken. I den tomme rammen setter du start for den speilvendte stolen og en pil.
+Roboten har tegnet en stol. Ved start sto den i hjørnet nederst til venstre i rammen og så oppover. Vi trenger en lik stol som vender den andre veien, som i et speil: med stolryggen til høyre.
+
+1. Tegn startpunktet og pilen for den nye stolen i den tomme rammen.
+2. Skriv det nye programmet på det tomme kontrollpanelet.
+
+Kontrollpanel: øverste rad Fremover 100, Bakover 60, Høyre, Fremover 100, Høyre, Fremover 40.
 
 <Columns cols={2}>
-  <Frame caption="Hva roboten tegnet">
-    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="En stol i rammen med start" />
+  <Frame caption="Dette tegnet roboten">
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="En stol i en ramme med start" />
   </Frame>
-  <Frame caption="Tegn starten for den speilvendte stolen">
-    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tom ramme på 10 × 10 ruter" />
+  <Frame caption="Tegn start for den speilvendte stolen">
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tom ramme med 10 × 10 ruter" />
   </Frame>
 </Columns>
 
 ![Tomt kontrollpanel: øverste rad 6 par, nederste rad 5 par](../../images/book-1/attachment4-empty-board.svg)
 
-### Oppgave 4. Finn det første feile paret
+### Oppgave 4. Finn feilen i bokstaven H
 
-Vi ville ha bokstaven H i en ramme på 100 × 100 mm. Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 50, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60. Start: venstre side av rammen, 60 mm fra bunnen, roboten ser oppover. Roboten tegnet noe annet. Hvilket par er det første feile? Hva skal ligge der i stedet? Hva slags feil er det: tall, vinkel eller retning?
+Vi ville ha en bred bokstav H, 10 ganger 10 ruter. Den ble smal. Svar:
+
+1. Hvilken kommando i øverste rad er feil? Skriv hvilket nummer den har i rekken.
+2. Hva skal ligge der i stedet?
+3. Hva er feil i den: lengden, hvor mye roboten svinger, eller retningen på svingen (venstre, høyre)?
+
+Kontrollpanel: øverste rad Funksjon, Høyre, Fremover 50, Venstre, Funksjon. Nederste rad: Fremover 40, Bakover 100, Fremover 60.
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelet">
@@ -65,7 +86,7 @@ Vi ville ha bokstaven H i en ramme på 100 × 100 mm. Kontrollpanel: øverste ra
   <Frame caption="Dette ville vi ha">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
-  <Frame caption="Hva roboten tegnet">
+  <Frame caption="Dette tegnet roboten">
     <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>

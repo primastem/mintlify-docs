@@ -1,17 +1,19 @@
 ---
 title: "Facit till prov 1"
-description: "Bok 2, svar för den vuxna."
+description: "Bok 2, facit för den vuxne."
 icon: "book"
 mode: "default"
 ---
 
 För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-1-key.pdf)
 
-För den vuxna. Bilderna är tagna i simulatorn: programmet på kontrollpanelen och det roboten ritar. Länken kör samma program.
+Den här sidan är för den vuxne. Varje länk öppnar ett program i simulatorn. Där är det lätt att gå igenom uppgiften med barnen.
 
 ### Uppgift 1
 
-Kontrollpanel: övre raden Framåt 100, Höger, Framåt 60, Höger, Framåt 40. Det blir en krok på 60 × 100 mm: 10 rutor uppåt, 6 åt höger, 4 nedåt. Målet ligger 6 rutor till höger om och 6 rutor ovanför start, roboten tittar nedåt.
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 60, Höger, Framåt 40.
+
+Det blir en krok: 10 rutor uppåt, 6 åt höger och 4 nedåt. Roboten stannar 6 rutor till höger om starten och 6 rutor ovanför den och tittar nedåt.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n060,crig,cfor.n040&s=l1047402&r=270-350-0&run)
 
@@ -19,16 +21,18 @@ Kontrollpanel: övre raden Framåt 100, Höger, Framåt 60, Höger, Framåt 40. 
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/b2r-test1-hook-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/b2r-test1-hook-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktivitet 1.1.
+Om det inte gick, gör om aktivitet 1.1.
 
 ### Uppgift 2
 
-Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 30, Bakåt 60. Start i mitten av ramens nederkant, roboten tittar uppåt. Ett T som är 100 mm högt och 60 mm brett.
+Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 30, Bakåt 60.
+
+Ett T som är 10 rutor högt och 6 rutor brett.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,clef,cfor.n030,cbac.n060&s=l1047402&r=300-350-0&run)
 
@@ -36,18 +40,24 @@ Kontrollpanel: övre raden Framåt 100, Vänster, Framåt 30, Bakåt 60. Start i
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/b2r-test1-t60-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/b2r-test1-t60-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Även rätt: Höger i stället för Vänster, talet 90 vid svängen. Står det Framåt 50 och Bakåt 100 i svaret? Det är T från aktivitet 1.3, det är bredare: be barnet räkna rutorna.
+”Höger” i stället för ”Vänster” är också rätt, och talet 90 under svängen likaså. Om barnet har skrivit Framåt 50 och Bakåt 100 har det kommit ihåg det breda T:et från aktivitet 1.3. Be barnet räkna rutorna.
 
-Klarade inte uppgiften: upprepa aktivitet 1.3.
+Om det inte gick, gör om aktivitet 1.3.
 
 ### Uppgift 3
 
-Den första felaktiga dubbelcellen är 4: där ligger Vänster, det ska vara Höger. Typ av fel: håll. Svaret ”femte dubbelcellen, Bakåt 50 i stället för Framåt 50” ritar samma J: godkänn lagningen och fråga vart roboten svängde i den fjärde dubbelcellen och vart den borde ha svängt. Rättat program: övre raden Framåt 100, Höger, Framåt 100, Höger, Framåt 50. Målet ligger på bokstavens vänstra sida, roboten tittar uppåt.
+Det fjärde kommandot är fel: där ligger ”Vänster”, men det ska vara ”Höger”. Svängen går åt fel håll.
+
+Barnet kan svara på ett annat sätt: byta Framåt 50 mot Bakåt 50 i det femte kommandot. Teckningen blir också rätt då, så godkänn svaret. Fråga sedan åt vilket håll roboten svängde i det fjärde kommandot och åt vilket håll den skulle svänga.
+
+Rättat program:
+
+Kontrollpanel: övre raden Framåt 100, Höger, Framåt 100, Höger, Framåt 50.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100,crig,cfor.n050&s=l1047402&r=350-250-180&run)
 
@@ -55,16 +65,21 @@ Den första felaktiga dubbelcellen är 4: där ligger Vänster, det ska vara Hö
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/test1-jfixed-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/test1-jfixed-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktivitet 4.1.
+Om det inte gick, gör om aktivitet 4.1.
 
 ### Uppgift 4
 
-Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 40, Höger 60. Upprepas 6 gånger: 60 är ett sjättedels varv, 6 sjättedelar är ett helt varv, och roboten kom tillbaka till start. Programmet har 3 dubbelceller i stället för 12. Roboten kör 6 × 40 = 240 mm, det är omkretsen. Det blir en sexhörning på 69 × 80 mm.
+Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 40, Höger 60.
+
+1. Det ska upprepas 6 gånger. En sväng på 60 är ett sjättedels varv och sex sådana svängar blir ett helt varv.
+2. Roboten kör 6 × 40 = 240 mm.
+
+Det blir en sexhörning.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n040,crig.n060&s=l1047402&r=265-320-0&run)
 
@@ -72,18 +87,20 @@ Kontrollpanel: övre raden Funktion × 6. Nedre raden: Framåt 40, Höger 60. Up
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/b2r-test1-hex40-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/tests/b2r-test1-hex40-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Även rätt: Vänster 60 i stället för Höger 60, då hamnar sexhörningen till vänster om start.
+Om barnet har skrivit Vänster 60 blir sexhörningen spegelvänd och hamnar till vänster om starten. Fråga åt vilket håll roboten svängde i uppgiften.
 
-Klarade inte uppgiften: upprepa aktivitet 3.2.
+Om det inte gick, gör om aktivitet 3.2.
 
 ### Uppgift 5
 
-Den felaktiga dubbelcellen är den tredje i nedre raden: där ligger Höger 90, det ska vara Höger 45. Typ av fel: vinkel. Godkänn svaret ”tal” om barnet byter 90 mot 45. 90 är ett kvarts varv, på 8 svängar gjorde roboten två hela varv. 45 är ett åttondels varv, 8 åttondelar är ett varv och 8 olika strålar.
+Det tredje kommandot i nedre raden är fel: där ligger Höger 90, men det ska vara Höger 45. En sväng på 90 är ett kvarts varv. Med 8 upprepningar gjorde roboten därför två hela varv och körde längs varje stråle två gånger. En sväng på 45 är ett åttondels varv: åtta åttondels varv blir ett helt varv och 8 olika strålar.
+
+Kontrollpanel: övre raden Funktion × 8. Nedre raden: Framåt 100, Bakåt 100, Höger 45.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfun.r008&fn=cfor.n100,cbac.n100,crig.n045&s=l1047402&r=300-300-0&run)
 
@@ -91,21 +108,19 @@ Den felaktiga dubbelcellen är den tredje i nedre raden: där ligger Höger 90, 
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/lessons/b2-2-2-0-board.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritar">
+  <Frame caption="Det här ritar roboten">
     <img src="../../images/book-2/lessons/b2-2-2-0-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Klarade inte uppgiften: upprepa aktiviteterna 2.2 och 4.1.
+Om det inte gick, gör om aktiviteterna 2.2 och 4.1.
 
 ### Så bedömer du
 
-Bedöm varje uppgift på tre nivåer, som i tabellen ”Barnet kan” i [Bilaga. Kursöversikt och material](/sv/book-2/appendix):
+- **Själv**: barnet löste uppgiften rätt före genomgången.
+- **Med en ledtråd**: barnet hittade och rättade felet själv under genomgången.
+- **Med hjälp**: barnet rättade felet tillsammans med en vuxen.
 
-- **själv**: löste rätt på bladet före genomgången;
-- **med ledtråd**: hittade och rättade felet själv under genomgången;
-- **med hjälp**: rättade bara tillsammans med en vuxen.
+Under genomgången suddar barnen inte sina svar. De stryker över svaret och skriver bredvid. Då ser du vad de löste själva.
 
-Under genomgången suddar barnen inte sitt svar: de stryker över och skriver bredvid. Då syns vad de löste före genomgången.
-
-Räkna också ett annat program som rätt, om det är rätt. Kontrollera det i simulatorn.
+Om barnets program skiljer sig från det här men ritar samma sak är det rätt. Kontrollera det i simulatorn.

@@ -7,56 +7,77 @@ mode: "default"
 
 För utskrift: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-2/files/test-2.pdf)
 
-I slutet av kursen. 20 minuter, utan robot. Rutnätets ruta är 1 cm.
+Du behöver ingen robot. Du har 20 minuter på dig. En ruta på bladet är 1 cm.
 
 Namn \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Grupp \_\_\_\_\_\_ Klass \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
-### Uppgift 1. Förutse teckningen
+### Uppgift 1. Förutsäg teckningen
 
-Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger. Start: den gröna pricken, roboten tittar uppåt. Skriv under varje bricka utan tal, i den tomma cellen, vilket tal den tar. Rita på rutnätet vad det blir och markera målet med en pil.
+Roboten står på den gröna punkten och tittar uppåt. Kontrollpanelen har just stängts av och slagits på igen.
+
+1. Leta upp kommandona utan tal i nedre raden på bilden av kontrollpanelen. Skriv under varje kommando vilket tal det använder.
+2. Rita på bladet vad det blir. Rita en pil där roboten stannar, så att den visar åt vilket håll roboten tittar då.
+
+Kontrollpanel: övre raden Framåt 60, Höger 120, Funktion × 2. Nedre raden: Framåt, Höger.
 
 <Columns cols={2}>
   <Frame caption="Programmet på kontrollpanelen">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
   <Frame caption="Rita här">
-    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Rutnät 10 × 10 rutor med start nederst" />
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="Blad med 10 × 10 rutor med en start längst ned" />
   </Frame>
 </Columns>
 
-### Uppgift 2. Funktionsavtal
+### Uppgift 2. Var roboten är efter funktionen
 
-Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 40, Vänster. Vid start tittar roboten åt höger. Fyll i funktionsavtalet.
+Det här programmet ritar en kam. Vid starten tittar roboten åt höger. Fyll i tabellen.
+
+Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 100, Bakåt 100, Höger, Framåt 40, Vänster.
 
 ![Programmet på kontrollpanelen](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Hur många mm och åt vilket håll den har flyttat sig från start | Åt vilket håll den tittar |
+| Funktionen har körts | Hur många mm och åt vilket håll roboten har flyttat sig från start | Åt vilket håll den tittar |
 |---|---|---|
-| Efter det första anropet | | |
-| Efter tredje anropet | | |
+| 1 gång | | |
+| 3 gånger | | |
 
-Samma program, men vid start tittar roboten nedåt. Åt vilket håll pekar kammens tänder? Åt vilket håll går stapeln från start och hur många millimeter?
+Tänk dig nu att roboten tittar nedåt vid starten. Programmet är detsamma. Svara:
+
+1. Åt vilket håll pekar tänderna?
+2. Åt vilket håll från starten går kammens rygg?
 
 ![Rader för svaret](../../images/book-2/tests/lines-2.svg)
 
 ### Uppgift 3. Spegelbild
 
-Kontrollpanel: övre raden Framåt 100, Bakåt 60, Höger, Framåt 100, Höger, Framåt 40. Roboten ritade en stol. Start: ramens nedre vänstra hörn, roboten tittar uppåt. Skriv programmet för en spegelvänd stol, speglad från vänster till höger, som i en spegel från sidan: skriv brickorna i den tomma kontrollpanelen, i varje dubbelcell står kommandot överst och talet under. Skriv kommandot med ord eller rita brickans symbol. Sätt ut starten för den spegelvända stolen i den tomma ramen och rita en pil.
+Roboten har ritat en stol. Den började i ramens nedre vänstra hörn och tittade uppåt. Nu behövs en likadan stol, men vänd åt andra hållet, som i en spegel: med ryggstödet till höger.
+
+1. Rita en startpunkt och en pil för den nya stolen i den tomma ramen.
+2. Skriv det nya programmet på den tomma kontrollpanelen.
+
+Kontrollpanel: övre raden Framåt 100, Bakåt 60, Höger, Framåt 100, Höger, Framåt 40.
 
 <Columns cols={2}>
-  <Frame caption="Det roboten ritade">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="En stol i en ram med start" />
   </Frame>
   <Frame caption="Rita starten för den spegelvända stolen">
-    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tom ram på 10 × 10 rutor" />
+    <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Tom ram med 10 × 10 rutor" />
   </Frame>
 </Columns>
 
 ![Tom kontrollpanel: övre raden 6 dubbelceller, nedre raden 5 dubbelceller](../../images/book-1/attachment4-empty-board.svg)
 
-### Uppgift 4. Hitta den första felaktiga dubbelcellen
+### Uppgift 4. Hitta felet i bokstaven H
 
-Vi ville ha bokstaven H i en ram 100 × 100 mm. Kontrollpanel: övre raden Funktion, Höger, Framåt 50, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60. Start: ramens vänstra sida, 60 mm från nederkanten, roboten tittar uppåt. Roboten ritade fel. Vilken dubbelcell är den första felaktiga? Vad ska ligga där i stället? Vilken typ av fel är det: tal, vinkel eller håll?
+Vi ville ha ett brett H, 10 rutor gånger 10. Det blev smalt. Svara:
+
+1. Vilket kommando i övre raden är fel? Skriv vilket nummer i ordningen det har.
+2. Vad ska ligga där i stället?
+3. Vad är fel i det: längden, svängens vinkel eller svängens håll (vänster, höger)?
+
+Kontrollpanel: övre raden Funktion, Höger, Framåt 50, Vänster, Funktion. Nedre raden: Framåt 40, Bakåt 100, Framåt 60.
 
 <Columns cols={3}>
   <Frame caption="Programmet på kontrollpanelen">
@@ -65,7 +86,7 @@ Vi ville ha bokstaven H i en ram 100 × 100 mm. Kontrollpanel: övre raden Funkt
   <Frame caption="Det vi ville ha">
     <img src="../../images/book-2/tests/test2-hfixed-field.svg" alt="" />
   </Frame>
-  <Frame caption="Det roboten ritade">
+  <Frame caption="Det här ritade roboten">
     <img src="../../images/book-2/tests/b2r-test2-hnarrow-field.svg" alt="" />
   </Frame>
 </Columns>
