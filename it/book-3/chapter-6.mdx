@@ -1,57 +1,56 @@
 ---
-title: "Capitolo 6. Caso e infinito"
+title: "Capitolo 6. Il caso e l'infinito"
 description: "Libro 3. Attività 6.1–6.2."
 icon: "book"
 mode: "default"
 ---
 
-Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
+Da stampare: [PDF di tutto il libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
 
-Il compito del capitolo: l'istogramma della classe "dove è finita la passeggiata del robot" e una spirale quadrata che cresce finché qualcuno non la ferma.
+In questo capitolo il robot si comporta in modo insolito. Nella prima attività nessuno sa in anticipo dove andrà. Nella seconda il programma non finisce mai da solo.
 
-La parola "probabilità" non la introduciamo. Diciamo "esperimento", "più spesso", "meno spesso", "lo stesso numero di volte" e contiamo.
+## Attività 6.1. Una passeggiata a caso
 
-## Attività 6.1. Passeggiata casuale e dado
+- **45 min**
+- **in gruppi di 3–4 bambini**
+- **pratica**
 
-**Disegniamo.** L'istogramma della classe "dove è finita la passeggiata del robot". Resta appeso al muro accanto ai disegni.
+Il robot fa sei passi a caso sulla mappa. I bambini lo avviano molte volte, contano dove si è fermato e disegnano un grafico.
 
 ### Obiettivi
 
-**Il bambino sa.** Fa un esperimento, conta i risultati con le tacche e trae una conclusione dal conteggio.
+- Fare un esperimento e scrivere i risultati.
+- Scoprire perché da un solo avvio non si può capire che cosa succede più spesso.
 
-**Novità.**
-- Esperimento: un avvio non mostra cosa succede più spesso. Molti avvii lo mostrano.
-- Istogramma dal conteggio.
+### Che cosa serve
 
-### Materiali
+Per ogni gruppo:
 
-La mappa 6 × 6 del Libro 1 con celle da 15 cm sul pavimento, una per gruppo. Se non ci sono mappe: prima della lezione faccia sul pavimento la stessa griglia con il nastro carta. Servono anche un foglio di conteggio per gruppo, un normale dado per il passo "Corpo" e un grande foglio per l'istogramma della classe. Tolga il pennarello dal robot: sulla mappa il robot non disegna.
+- il robot e la pulsantiera. Tolga il pennarello dal robot;
+- la tessera "Movimento casuale", le tessere "Ripeti" × 5 e × 6;
+- la mappa 6 × 6 del Libro 1, con caselle da 15 cm. Se non ha la mappa, faccia la stessa griglia sul pavimento con il nastro di carta;
+- il [foglio di conteggio](/it/book-3/sheet-count);
+- una matita e la scheda dei ruoli.
 
-Tessere:
-- Movimento casuale;
-- ripetizioni × 6, × 5.
+Per tutta la classe servono un dado e un foglio di carta grande per il grafico comune.
 
-### Da stampare
+### Fase 1: una passeggiata con il dado, 7 minuti
 
-- [Foglio di conteggio](/it/book-3/sheet-count).
+Un bambino si mette su una casella della mappa, un altro lancia il dado:
 
-### Svolgimento
+- 1: un passo avanti;
+- 2: un passo indietro;
+- 3: gira a sinistra e fa un passo;
+- 4: gira a destra e fa un passo;
+- 5 e 6: lancia di nuovo.
 
-1. Inizio, 5 min. Mappe e kit. L'adulto mostra il foglio di conteggio vuoto: "Il robot farà 6 passi casuali. Dove si troverà? Oggi la risposta la dà la classe".
-2. Corpo, 3 min. Un bambino-robot sta su una cella della mappa, il vicino lancia il dado: 1 un passo avanti, 2 un passo indietro, 3 giro a sinistra e un passo, 4 giro a destra e un passo, 5 e 6 si lancia di nuovo. Dove si trova dopo 6 mosse? La tessera Movimento casuale fa la stessa cosa del dado: sceglie da sola una di quattro mosse.
-3. Prevedi, 7 min. L'arrivo si conta in celle dalla partenza lungo la griglia, senza diagonali: le celle di lato più le celle in alto o in basso. Esempio alla lavagna: 1 di lato e 3 in basso, è la colonna 4. Il robot ha finito fuori dalla mappa: una tacca solo nella colonna "fuori dalla mappa", le celle non si contano. Ipotesi: quale colonna del foglio verrà più alta?
-4. Robot, 20 min. 10 avvii per gruppo. Dopo ogni avvio il Misuratore conta le celle, il Controllore segna una tacca, il Programmatore riporta il robot alla partenza. Tra un avvio e l'altro la pulsantiera non si spegne. Compito personale: mettete × 5 invece di × 6 e fate altri 10 avvii dalla stessa partenza. Segnate le tacche nella riga "× 5". Quali colonne sono vuote ora?
-5. Mostra, 7 min. Ogni gruppo colora l'istogramma sul proprio foglio secondo le sue tacche con × 6. I gruppi scrivono alla lavagna i numeri della riga "Totale con × 6". L'adulto li somma colonna per colonna e disegna l'istogramma su un grande foglio. Quale colonna è la più alta? Quali colonne sono vuote e perché? Nel quaderno: "Un avvio non mostra cosa succede più spesso. Molti avvii lo mostrano". L'istogramma va al muro.
+Chieda: "Dove sarà il bambino dopo 6 mosse?" Non si può dire in anticipo. La tessera "Movimento casuale" funziona allo stesso modo: il robot sceglie da solo una delle quattro mosse. Ogni volta va in una casella vicina.
 
-### Programma
+### Fase 2: come contare, 7 minuti
 
-Partenza: cella C3, la terza da sinistra e la terza dall'alto. Il robot guarda in alto, verso la riga 1.
-
-Scrittura breve: `? ×6`, il segno `?` significa movimento casuale.
+La partenza è nella casella C3: la terza da sinistra, la terza dall'alto. Il robot guarda in alto.
 
 Pulsantiera: riga in alto Movimento casuale × 6.
-
-Ogni avvio va in modo diverso. Nell'immagine c'è un avvio: il robot ha finito nella cella B2, è 1 cella a sinistra e 1 in alto, colonna 2.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=crnd.r006&s=l1147602&r=375-375-0&run)
 
@@ -59,73 +58,83 @@ Ogni avvio va in modo diverso. Nell'immagine c'è un avvio: il robot ha finito n
   <Frame caption="Programma sulla pulsantiera">
     <img src="../../images/book-3/lessons/b3r-6-1-walk-board.svg" alt="" />
   </Frame>
-  <Frame caption="Percorso del robot in un avvio">
+  <Frame caption="Percorso del robot in un solo avvio">
     <img src="../../images/book-3/lessons/b3r-6-1-walk-field.svg" alt="" />
   </Frame>
 </Columns>
 
-Movimento casuale va avanti del passo predefinito. Sono 150 mm, esattamente una cella della mappa, se il passo non è stato cambiato con la tessera Passo predefinito. Come controllarlo è detto nell'introduzione, nella sezione "Prima della prima lezione".
+L'immagine mostra uno degli avvii. Il robot si è fermato 1 casella più a sinistra e 1 casella più in alto della partenza. Contiamo: 1 di lato e 1 in alto, in tutto 2. Sul foglio di conteggio facciamo una stanghetta nella colonna 2. Se il robot si è fermato oltre il bordo della mappa, la stanghetta va nella colonna "fuori dalla mappa".
 
-### Risposta
+Chieda: "Quale colonna sarà la più alta?" Ogni bambino dice la sua.
 
-Non c'è una risposta pronta, è un esperimento. La tessera Movimento casuale sceglie ogni volta una di quattro mosse: una cella avanti, giro a sinistra e una cella, giro a destra e una cella, una cella indietro. Tutte e quattro le mosse escono con la stessa frequenza. Il robot si sposta sempre in una cella vicina. Di solito la classe vede questo.
-- Le colonne 1, 3 e 5 sono vuote. Su una mappa a scacchiera le celle bianche si alternano a quelle colorate. Ogni passo porta in una cella vicina, che è di un altro colore: da bianca a colorata, da colorata a bianca. I passi sono 6, un numero pari. Per questo il robot finisce su una cella dello stesso colore della partenza. Sulla griglia di nastro colorate le celle con la mente.
-- L'arrivo più frequente è a 2 celle dalla partenza: circa 5 avvii su 10. A 4 celle e fuori dalla mappa circa 2 su 10 ciascuno, alla partenza 1 su 10, a 6 celle quasi mai. È un calcolo. In un gruppo l'ordine delle colonne può venire diverso, guardate tutta la classe.
-- Compito personale: con × 5 i passi sono in numero dispari. Restano vuote le colonne 0, 2, 4 e 6. A 1 e a 3 celle circa 4 avvii su 10 ciascuno, fuori dalla mappa circa 1 su 10.
+### Fase 3: l'esperimento, 18 minuti
+
+1. Il gruppo avvia il robot 10 volte con la tessera "Ripeti" × 6. Dopo ogni avvio fa una stanghetta e rimette il robot sulla partenza.
+2. Poi mette la tessera "Ripeti" × 5 e fa altri 10 avvii. Queste stanghette vanno nella riga "× 5".
+
+Non c'è abbastanza tempo? Faccia gli avvii con × 5 nel simulatore.
+
+### Fase 4: il grafico comune, 6 minuti
+
+Sommi i risultati di tutti i gruppi con la tessera "Ripeti" × 6 e disegni le colonne su un foglio grande. Chieda: "Qual è la più alta? Quali sono vuote?"
+
+Il più delle volte il robot si ferma a 2 caselle dalla partenza, circa 5 volte su 10. Un gruppo da solo può ottenere un risultato diverso: per questo servono gli avvii di tutti i gruppi.
+
+Le colonne 1, 3 e 5 sono vuote. Mostri il perché: le caselle della mappa si alternano, chiare e scure. Ogni passo porta su una casella dell'altro colore. Dopo sei passi il robot è di nuovo su una casella dello stesso colore della partenza. Queste caselle distano sempre 0, 2, 4 o 6.
+
+Con la tessera "Ripeti" × 5 è il contrario: sono vuote le colonne 0, 2, 4 e 6.
+
+### Conclusione, 7 minuti
+
+I bambini scrivono sul quaderno: "Un solo avvio non mostra che cosa succede più spesso. Servono molti avvii".
 
 ### Trova l'errore
 
-Il robot ogni volta va dritto in alto ed esce dalla mappa al terzo passo. Tutte le tacche sono in una sola colonna, "fuori dalla mappa". Sulla pulsantiera Avanti × 6. Quale tessera è sbagliata? (Avanti, serve Movimento casuale: senza di essa non c'è esperimento.)
+Dica ai bambini: "A un gruppo il robot va ogni volta dritto in su e al terzo passo esce dalla mappa. La tessera 'Ripeti' × 6 è al posto giusto. Quale tessera è sbagliata?"
+
+**Risposta.** Sulla pulsantiera c'è "Avanti" invece di "Movimento casuale". Tutti gli avvii sono uguali e non c'è niente da contare.
 
 ### Per chi finisce prima
 
-Con × 5 il robot non ha finito nemmeno una volta alla partenza. Perché? Con quale numero di passi può tornare alla partenza? (Con un numero pari: 2, 4, 6. Con un numero dispari di passi il robot finisce sempre su una cella di colore diverso dalla partenza.)
+Chieda: "Con la tessera 'Ripeti' × 5 il robot non si è mai fermato sulla partenza. Perché? Con quale tessera 'Ripeti' può tornarci?"
 
-## Attività 6.2. La spirale infinita
+**Risposta.** Con un numero pari: 2, 4, 6. Dopo un numero dispari di passi il robot è su una casella dell'altro colore.
 
-**Disegniamo.** Una spirale quadrata su A2. Cresce finché qualcuno non la ferma.
+## Attività 6.2. La spirale senza fine
+
+- **45 min**
+- **in gruppi di 3–4 bambini**
+- **pratica**
+
+Il robot disegna una chiocciola che cresce finché qualcuno non lo ferma. I bambini decidono da soli quando premere il pulsante.
 
 ### Obiettivi
 
-**Il bambino sa.** Ferma con una regola di arresto un programma che da solo non finisce.
+- Scoprire che una funzione può avviare sé stessa.
+- Inventare una regola per fermare il robot e rispettarla.
 
-**Novità.**
-- La funzione chiama sé stessa, e il programma non finisce.
-- La regola di arresto la controlla una persona: il robot non sa controllare.
+### Che cosa serve
 
-### Materiali
+Per ogni gruppo:
 
-Un foglio A2 per gruppo (il secondo avvio sul retro), righello.
+- il robot, la pulsantiera e un pennarello;
+- tessere: 2 Funzione, 2 Avanti, Destra, Pausa;
+- il numero 10 e la tessera +10;
+- un foglio A2. Si può ottenere da due fogli A3 uniti lungo i lati lunghi, con il nastro adesivo sul retro;
+- un foglio A3 per la regola di arresto inventata dal gruppo;
+- una matita, un righello, nastro di carta e la scheda dei ruoli.
 
-Tessere:
-- Funzione (due);
-- Avanti (due), Destra, Pausa;
-- numero 10;
-- aritmetica +10;
-- per "Trova l'errore": aritmetica +100.
+### Fase 1: ancora e ancora, 5 minuti
 
-### Svolgimento
+Dica a un bambino: "Fai un passo e gira a destra. Poi fai la stessa cosa, ma con un passo in più. E vai avanti così". Il bambino cammina finché Lei non dice "stop".
 
-1. Inizio, 5 min. Fogli e kit. L'adulto avvia la spirale nel simulatore e la ferma con il pulsante ▶: "Oggi disegniamo questo. Il programma da solo non finisce".
-2. Corpo, 3 min. Un bambino fa un passo, si gira a destra e dice tra sé: "Ancora una volta, un passo più lungo". Va avanti finché l'adulto non dice "stop". Chi ha fermato? (Una persona da fuori. Il bambino da solo con questa regola non si ferma.)
-3. Prevedi, 7 min. Il programma è alla lavagna.
-    - Dove è la seconda Funzione? (Nella riga in basso: la funzione chiama sé stessa.) Un passaggio della riga in basso è una chiamata. Ogni chiamata finisce con una pausa: il robot sta fermo 1 s.
-    - Regola di arresto: il Controllore guarda tutti i bordi del foglio. La linea è arrivata a meno di 3 cm da un bordo: lui dice "bordo", l'Operatore preme ▶ nella pausa più vicina, e il robot si ferma.
-    - Ipotesi: quante chiamate farà in tempo il robot? Il punto va a chi si avvicina di più.
-4. Robot, 20 min.
-    - Avvio 1, fino al bordo del foglio. Il Controllore conta le pause ad alta voce.
-    - Avvio 2 sul retro, un altro Operatore, regola "esattamente 10 chiamate". Prima dell'avvio il gruppo calcola l'ultimo lato: 10 + 10 × 10 = 110 mm. Il Misuratore lo misura: 110 vuol dire stop in tempo, 120 vuol dire una chiamata dopo.
-    - Compito personale: il gruppo sceglie la propria regola di arresto e la prova da una nuova croce sul retro: a 15 cm dal bordo sinistro e a 15 cm dal bordo superiore, il robot guarda a destra, lungo il lato lungo. Esempi: "dopo 6 chiamate", "quando la linea è arrivata a un segno tracciato prima".
-5. Mostra, 7 min.
-    - Il numero di chiamate è lo stesso nei gruppi? Perché è quasi uguale? (Il programma, il foglio e la partenza sono gli stessi. La differenza di una o due chiamate: il Controllore ha detto "bordo" prima o dopo.)
-    - L'adulto disegna alla lavagna l'albero delle decisioni: il rombo "La linea è al bordo del foglio?", la freccia "sì" verso "stop", la freccia "no" verso "un'altra chiamata". Così sarebbe la regola, se il robot sapesse controllare.
-    - Nel quaderno: "Una funzione può chiamare sé stessa. Sulla pulsantiera un programma così non finisce da solo: il robot non sa controllare. La regola di arresto la controlla una persona". I fogli sul pavimento.
+Chieda: "Chi lo ha fermato?" Lei. La regola da sola non finisce mai.
 
-### Programma
+### Fase 2: studiamo il programma, 8 minuti
 
-Partenza: croce al centro del foglio, il robot guarda a destra, lungo il lato lungo del foglio. Il foglio è unito da due A3: sposti la croce di 3 cm a destra della giuntura.
+Componga il programma sulla pulsantiera.
 
-Scrittura breve: `F10 FN [F+10 R W FN]`, `W` è la Pausa.
+Scrittura breve: `F10 FN [F+10 R W FN]`. La lettera W vuol dire Pausa.
 
 Pulsantiera: riga in alto Avanti 10, Funzione. Riga in basso: Avanti +10, Destra, Pausa, Funzione.
 
@@ -135,23 +144,43 @@ Pulsantiera: riga in alto Avanti 10, Funzione. Riga in basso: Avanti +10, Destra
   <Frame caption="Programma sulla pulsantiera">
     <img src="../../images/book-3/lessons/b3r-6-2-spiral-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot in 10 chiamate">
+  <Frame caption="Cosa disegnerà il robot">
     <img src="../../images/book-3/lessons/b3r-6-2-spiral-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Risposta
+Chieda: "Dov'è la seconda tessera 'Funzione'?" In fondo alla riga in basso. Il robot esegue la riga in basso, arriva a "Funzione" e ricomincia la riga. E così senza fine.
 
-È la chiocciola quadrata della 4.1, solo senza ripetizione: la funzione chiama sé stessa. I primi 10 e 20 mm il robot li percorre nella stessa direzione, e si uniscono in una linea di 30 mm, come nella 4.1. Poi i lati sono 30, 40, 50 mm, ognuno 10 mm più lungo del precedente. Dopo 10 chiamate l'ultimo lato è 110 mm, disegno 100 × 110 mm.
+Dopo ogni linea il robot sta fermo 1 secondo. Durante questa pausa è facile fermarlo: prema **▶ Start**.
 
-Avvio 1: ipotesi 34 chiamate. La linea arriva a meno di 3 cm dal bordo alla 34ª chiamata, l'Operatore preme ▶ nella pausa di questa chiamata. Se manca la pausa: saranno 35. La linea toccherebbe il bordo del foglio solo alla 38ª chiamata, quindi c'è margine.
+### Fase 3: fino al bordo del foglio, 12 minuti
 
-Pausa senza numero aspetta 1 s: ricordiamo che dopo l'accensione della pulsantiera è il suo numero. È il tempo dell'Operatore.
+Metta il foglio A2 con un lato lungo verso di sé. La partenza è al centro del foglio, il robot guarda a destra. Se il foglio è formato da più fogli uniti con il nastro, sposti la partenza di 3 cm dalla giuntura.
+
+Regola di arresto: un bambino controlla i bordi del foglio. Quando la linea arriva a meno di 3 cm da un bordo, dice "bordo" e un altro bambino preme **▶ Start** alla prima pausa.
+
+Prima dell'avvio chieda: "Quante linee farà in tempo a disegnare il robot?" Conti le pause ad alta voce. Saranno 34 o 35.
+
+### Fase 4: la vostra regola, 13 minuti
+
+Giri il foglio, spenga e riaccenda la pulsantiera. La partenza è al centro. La regola: esattamente 10 pause. Il gruppo calcola l'ultima linea prima dell'avvio: 10 + 10 × 10 = 110 mm. Poi la misura. Se è di 120, il pulsante è stato premuto con una pausa di ritardo.
+
+Resta del tempo? Il gruppo inventa la sua regola di arresto, per esempio "quando la linea arriva al segno". Prenda un foglio A3. La partenza è al centro del foglio, il robot guarda a destra.
+
+### Conclusione, 7 minuti
+
+Alla lavagna o su un foglietto scriva la domanda "La linea è vicina al bordo?" e disegni due frecce che partono dalla domanda. "Sì" porta alla parola "stop", "no" alle parole "ancora una volta". Dica: "Una regola così si chiama **condizione**. Il nostro robot non sa controllare le condizioni, perciò le avete controllate voi".
+
+I bambini scrivono sul quaderno: "Una funzione può avviare sé stessa. In questo caso è una persona a fermare il programma".
 
 ### Trova l'errore
 
-La spirale è arrivata quasi subito al bordo del foglio. Nella riga in basso Avanti +100, Destra, Pausa, Funzione. Quale tessera è sbagliata? (+100, serve +10. Avanti ricorda 110, 210, 310. Il secondo lato di 210 mm arriva fino al bordo del foglio: dal centro al bordo lungo sono proprio 210 mm. Il terzo lato va proprio sul bordo.) Se avviate con il robot: fermatelo subito.
+Dica ai bambini: "Nella riga in basso ci sono Avanti +100, Destra, Pausa, Funzione. La spirale è arrivata al bordo del foglio già alla seconda linea. Quale tessera è la colpevole?"
+
+**Risposta.** +100, ci vuole +10. Le linee crescono troppo in fretta: 110, 210, 310 mm.
 
 ### Per chi finisce prima
 
-Quanto è lungo il lato dopo 15 chiamate? A quale chiamata il lato sarà di 200 mm? (10 + 15 × 10 = 160 mm. Alla 19ª: 10 + 19 × 10 = 200.)
+Chieda: "Quale linea disegnerà il robot prima della 15ª pausa? E prima di quale pausa la linea sarà di 200 mm?"
+
+**Risposta.** Prima della 15ª pausa è di 10 + 15 × 10 = 160 mm. La linea di 200 mm viene prima della 19ª pausa: 10 + 19 × 10 = 200.

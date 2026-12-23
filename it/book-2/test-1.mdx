@@ -7,13 +7,15 @@ mode: "default"
 
 Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-1.pdf)
 
-Dopo il capitolo 4. 25 minuti, senza robot. Il quadretto del foglio è di 1 cm.
+Il robot non serve. Hai 25 minuti. Un quadretto sul foglio è 1 cm.
 
 Nome \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppo \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
 
 ### Esercizio 1. Prevedi il disegno
 
-Pulsantiera: riga in alto Avanti 100, Destra, Avanti 60, Destra, Avanti 40. Partenza: angolo in basso a sinistra della cornice, il robot guarda in alto. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
+Il robot è nell'angolo in basso a sinistra della cornice e guarda in alto. Che cosa disegnerà con questo programma? Disegnalo nella cornice. Dove il robot si ferma, disegna una freccia per mostrare dove guarderà.
+
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 60, Destra, Avanti 40.
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
@@ -24,22 +26,31 @@ Pulsantiera: riga in alto Avanti 100, Destra, Avanti 60, Destra, Avanti 40. Part
   </Frame>
 </Columns>
 
-### Esercizio 2. Scrivi il programma dal disegno
+### Esercizio 2. Scrivi il programma del disegno
 
-Il robot ha disegnato una lettera T stretta. La cornice nell'immagine è di 100 × 100 mm, un quadretto è 10 mm: conta i quadretti, non misurare con il righello. Partenza: punto verde a metà del lato inferiore della cornice, il robot guarda in alto. Scrivi il programma sulla pulsantiera vuota: in ogni coppia il comando sta sopra, il numero sotto. Il comando scrivilo a parole o disegna il simbolo della tessera.
+Il robot ha disegnato una lettera T stretta. È partito dal punto verde e guardava in alto. Scrivi il suo programma sulla pulsantiera vuota.
+
+- Conta i quadretti per trovare la lunghezza delle linee. Un quadretto è 10 mm.
+- Scrivi il comando nella cella in alto e il numero sotto. Puoi scrivere il comando a parole oppure disegnarlo.
 
 <Columns cols={2}>
   <Frame caption="Cosa ha disegnato il robot">
-    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Lettera T stretta nella cornice" />
+    <img src="../../images/book-2/tests/b2r-test1-task2-T60.svg" alt="Lettera T stretta in una cornice" />
   </Frame>
   <Frame caption="Scrivi il programma">
     <img src="../../images/book-1/attachment4-empty-board.svg" alt="Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie" />
   </Frame>
 </Columns>
 
-### Esercizio 3. Trova la prima coppia sbagliata
+### Esercizio 3. Trova l'errore nella lettera J
 
-Volevamo la lettera J. Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Sinistra, Avanti 50. Partenza: angolo in alto a destra della lettera, il robot guarda in basso. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto? Che tipo di errore è: numero, angolo o lato?
+Volevamo disegnare una J, ma nel programma c'è un errore. Il robot è partito dall'angolo in alto a destra e guardava in basso. Rispondi:
+
+1. Quale comando è sbagliato? Scrivi il suo numero, contando dal primo.
+2. Che cosa bisogna mettere al suo posto?
+3. Che cosa è sbagliato: la lunghezza, l'angolo di rotazione o la direzione della rotazione (a sinistra, a destra)?
+
+Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100, Sinistra, Avanti 50.
 
 <Columns cols={3}>
   <Frame caption="Programma sulla pulsantiera">
@@ -55,17 +66,22 @@ Volevamo la lettera J. Pulsantiera: riga in alto Avanti 100, Destra, Avanti 100,
 
 ![Righe per la risposta](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Esercizio 4. Scrivi più breve
+### Esercizio 4. Scrivi in modo più breve
 
-Il robot disegna una figura: Avanti 40, Destra 60, Avanti 40, Destra 60 e così via, finché non torna alla partenza. Un programma così non entra nella riga in alto della pulsantiera. Scrivilo con la Funzione: scrivi le tessere nella pulsantiera vuota. Il comando scrivilo sopra a parole o con il simbolo, il numero sotto, la ripetizione sotto Funzione con il segno ×. Quante volte ripetere? Perché? Quanti millimetri percorrerà il robot?
+Il robot si muove così: Avanti 40, Destra 60, Avanti 40, Destra 60 e così via, finché torna alla partenza. Scrivi un programma più breve con la tessera "Funzione" e sotto la tessera scrivi la ripetizione. Poi rispondi: quante volte bisogna ripetere e perché? Quanti millimetri percorrerà il robot?
 
 ![Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie](../../images/book-1/attachment4-empty-board.svg)
 
 ![Righe per la risposta](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Esercizio 5. Trova l'errore nel riccio
+### Esercizio 5. Trova l'errore nel sole
 
-Volevamo un riccio di 8 raggi. Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 90. Sono venuti solo 4 raggi: il robot ha ripassato ognuno due volte. Quale coppia è sbagliata? Cosa va messo al suo posto? Che tipo di errore è: numero, angolo o lato?
+Volevamo un sole con 8 raggi. Sono venuti solo 4 raggi: il robot ha percorso ognuno due volte. Rispondi:
+
+1. Quale comando è sbagliato?
+2. Che cosa bisogna mettere al suo posto?
+
+Pulsantiera: riga in alto Funzione × 8. Riga in basso: Avanti 100, Indietro 100, Destra 90.
 
 <Columns cols={3}>
   <Frame caption="Programma sulla pulsantiera">

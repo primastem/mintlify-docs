@@ -1,90 +1,87 @@
 ---
-title: "Capitolo 4. Trovare gli errori passo dopo passo"
+title: "Capitolo 4. Cerchiamo e correggiamo gli errori"
 description: "Libro 2. Attività 4.1."
 icon: "book"
 mode: "default"
 ---
 
-Da stampare: [PDF dell'intero libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/book-2.pdf)
+Da stampare: [PDF di tutto il libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/book-2.pdf)
 
-Compito del capitolo: un'officina di riparazione. Un disegno è venuto con un difetto. L'officina trova la coppia che l'ha rovinato e cambia una tessera.
+Il robot non ha disegnato quello che volevamo. In questi casi di solito i bambini tolgono tutte le tessere e ricominciano da capo. In questo capitolo imparano a trovare la tessera sbagliata e a cambiare solo quella.
 
-Nel Libro 1 i bambini cercavano il comando sbagliato, mancante o in più. Ora il comando ha un numero, e si può sbagliare anche quello: numero sbagliato, angolo sbagliato. Il lato sbagliato della rotazione (Sinistra invece di Destra) è il comando sbagliato che conoscono già.
+L'ordine è sempre lo stesso. È scritto sulla scheda ["Come trovare l'errore"](/it/book-2/card-protocol). Da questa attività in poi la scheda resta sul tavolo fino alla fine del libro.
 
-La [Scheda dei passi del debug](/it/book-2/card-protocol) resta sul tavolo di ogni gruppo fino alla fine del corso:
-1. Prevedi: disegna a matita cosa deve venire fuori.
-2. Avvia.
-3. Confronta il disegno del robot con la previsione.
-4. Trova la prima coppia dopo la quale il robot ha sbagliato strada.
+1. Disegna a matita quello che deve venire fuori.
+2. Avvia il programma.
+3. Confronta la linea del robot con il disegno a matita.
+4. Trova il primo comando dopo il quale il robot ha sbagliato.
 5. Cambia una tessera e avvia di nuovo.
 
-## Attività 4.1. Officina
+## Attività 4.1. L'officina delle riparazioni
 
-**Disegniamo.** L'uno con il beccuccio e la bandierina: prima difettosi, poi riparati.
+- **45 min**
+- **in gruppi di 3–4 bambini**
+- **pratica**
+
+Il gruppo diventa un'officina delle riparazioni. Il "cliente" voleva la cifra 1 e una bandierina, ma i programmi hanno degli errori. I bambini trovano gli errori e riparano i programmi.
 
 ### Obiettivi
 
-**Il bambino sa.** Segue i passi del debug: indica la prima coppia sbagliata e il tipo di errore (numero, angolo, lato), poi lo corregge con una tessera.
+- Imparare a cercare il primo comando sbagliato, non l'ultimo.
+- Scoprire che una rotazione sbagliata si vede solo nella linea successiva.
+- Imparare a dare un nome all'errore: numero sbagliato, rotazione sbagliata, direzione sbagliata.
 
-**Novità.**
-- I cinque passi del debug.
-- La prima coppia sbagliata: contiene la tessera sbagliata. Una rotazione non disegna nulla, perciò il suo errore si vede solo sulla linea successiva.
-- Tre tipi di errore. Numero: quanti millimetri percorrere o quante volte ripetere. Angolo: di quanto girare. Lato: Sinistra o Destra.
+### Che cosa serve
 
-### Materiali
+Per ogni gruppo:
 
-Una scheda dei passi del debug per gruppo. Foglio con griglia da 1 cm con cornice: uno per bambino e uno di scorta per gruppo per il programma difettoso. Foglio con griglia da 1 cm senza cornice: due per gruppo per la bandierina, tre se il gruppo ripara tutti e due gli ordini. Foglietti con i programmi degli ordini 2 e 3: copi le righe "Pulsantiera" degli ordini 2 e 3 dalla sezione "Programmi", un foglietto per gruppo. Pennarello, matita, righello, nastro adesivo.
+- il robot, la pulsantiera e un pennarello;
+- tessere: 3 "Avanti", 1 "Indietro", 2 "Sinistra", 1 "Destra", "Funzione", "Ripeti 3";
+- i numeri: 15, 40, 50, 90, 100 (due tessere), 120, 135 e 150;
+- la scheda "Come trovare l'errore";
+- una matita, un righello, nastro di carta e la scheda dei ruoli.
 
-Tessere: Avanti (3), Indietro (2, la seconda per "Trova l'errore"), Sinistra (2), Destra, Funzione, × 3; numeri 100 (2), 15, 40, 50, 90, 120, 135, 150.
+Stampi il [foglio a quadretti da 1 cm](/it/book-2/sheet-blank-1cm):
 
-### Da stampare
+- con la cornice: uno per ogni bambino e due di riserva per il gruppo;
+- senza cornice: due per gruppo.
 
-- [Scheda dei passi del debug](/it/book-2/card-protocol), una per gruppo.
-- [Foglio con griglia da 1 cm](/it/book-2/sheet-blank-1cm): con cornice uno per bambino e uno di scorta per gruppo, senza cornice due per gruppo (tre, se il gruppo ripara tutti e due gli ordini).
+Copi su due foglietti i programmi del secondo e del terzo ordine. Metà dei gruppi riceve il secondo ordine, l'altra metà il terzo. Se ha un solo gruppo, li ripara tutti e due, uno dopo l'altro. In questo caso prepari altri due fogli senza cornice.
 
-### Svolgimento
+### Fase 1: dove si vede una rotazione sbagliata, 5 minuti
 
-1. Inizio, 5 min. Fogli e kit, la scheda dei passi del debug sul tavolo. Mostri l'uno con il beccuccio e la bandierina, accanto il difetto dell'ordine 1: "L'officina è aperta. Il cliente ha ordinato un uno, e il robot ha disegnato questo. Lo ripariamo seguendo la scheda". Legga con i bambini i cinque passi della scheda.
-2. Corpo, 3 min, facoltativo. Tutti in piedi di fronte alla lavagna. Un quarto di giro a sinistra e un passo avanti. Si torna. Un quarto di giro a destra e un passo avanti. Che cosa disegnerebbe la rotazione da sola? (Nulla: il robot sta fermo sul posto.) E il passo dopo di lei? (Una linea nell'altra direzione.)
-3. Prevedi, 7 min. Passo 1 della scheda.
-    - L'uno, lo disegna ognuno sul foglio con la cornice. La croce di partenza nell'angolo in basso a sinistra della cornice, la freccia verso destra. La base va lungo il fondo della cornice, l'asta dal centro della base fino in alto nella cornice, il beccuccio dalla cima in basso a sinistra, quasi tre quadretti in diagonale.
-    - La bandierina, la disegna uno del gruppo sul foglio senza cornice. La croce di partenza a 10 cm dal bordo sinistro e a 2 cm dal bordo inferiore, la freccia in alto. È la linea in basso della griglia, 8 quadretti a destra del suo angolo. Un'asta di 15 cm in alto dalla partenza, sopra un piccolo triangolo della 3.2 con il vertice a destra, lato di 5 quadretti. Tutta la bandierina è alta 20 cm.
-    - Il programma difettoso dell'ordine 1 è scritto sulla lavagna. Ipotesi: in quale coppia c'è la tessera sbagliata?
-4. Robot, 20 min. Passi 2–5 della scheda.
-    - Ordine 1, tutti i gruppi. Il programma difettoso si avvia sul foglio di scorta. Il Controllore segue la previsione con il dito e dice "stop", il Programmatore dice la coppia che lampeggia. Lo stop sarà alla sesta coppia: il beccuccio è andato a destra.
-    - Chieda: che cosa ha fatto il robot subito prima di questa linea? Ha girato dalla parte sbagliata. Il gruppo cambia una tessera nella quinta coppia e avvia l'uno sul foglio con la previsione. Se c'è tempo, gli altri lo avviano sui loro fogli.
-    - Ordini 2 e 3, la bandierina. Metà dei gruppi riceve il foglietto con l'ordine 2, metà con l'ordine 3. Il programma difettoso su un foglio pulito con la stessa croce, la bandierina riparata sul foglio con la previsione. Il Misuratore scrive sul retro quale tessera è stata sostituita con quale.
-    - Il gruppo è bloccato? Dia un suggerimento: "La linea è andata dalla parte sbagliata: guarda la rotazione prima. La linea non ha la lunghezza giusta: guarda il suo numero".
-    - Il gruppo che ripara tutti e due gli ordini li fa uno dopo l'altro sul suo kit.
-5. Mostra, 7 min.
-    - I programmi difettosi degli ordini 2 e 3 si mettono vicini: la bandierina ordinata era una, il difetto è diverso. Ogni gruppo dice la sua coppia.
-    - Dite i tre tipi di errore: nell'ordine 1 lato sbagliato, nell'ordine 2 numero sbagliato, nell'ordine 3 angolo sbagliato.
-    - Regola sul quaderno: "Cerco la prima coppia sbagliata. Cambio una tessera. L'errore può essere nel numero, nell'angolo, nel lato". I disegni vanno a casa.
+Legga insieme ai bambini i cinque passi sulla scheda.
 
-### Programmi
+Chieda a un bambino di girarsi a sinistra e fare un passo. Poi il bambino torna indietro, si gira a destra e fa di nuovo un passo. Chieda: "Che cosa disegnerebbe il robot mentre gira?" Niente: gira su se stesso senza spostarsi. La rotazione si vede solo dalla linea successiva.
 
-L'uno. Partenza: angolo in basso a sinistra della cornice, il robot guarda a destra.
+### Fase 2: il primo ordine, la cifra 1, 18 minuti
 
-La bandierina. Foglio senza cornice con il lato corto verso di sé. Partenza: a 10 cm dal bordo sinistro e a 2 cm dal bordo inferiore, il robot guarda in alto.
+Il cliente voleva la cifra uno con la base e il beccuccio. Ogni bambino la disegna a matita su un foglio con la cornice:
 
-Qui ogni comando ha il suo numero, Sinistra 90 è un quarto di giro. Così i numeri che la pulsantiera ricorda non disturbano quando il programma si avvia più volte di seguito.
+1. La base corre lungo il lato in basso della cornice, 10 quadretti.
+2. L'asta va dal centro della base fino al lato in alto della cornice.
+3. Dalla cima dell'asta conta 3 quadretti a sinistra e 3 in giù, metti un punto e disegna il beccuccio fino al punto.
 
-#### Ordine 1, l'uno difettoso
+La partenza è nell'angolo in basso a sinistra della cornice, con il robot che guarda a destra.
+
+Il gruppo compone il programma del cliente e lo avvia su un foglio di riserva. Un bambino segue con il dito il disegno a matita e dice "stop" quando il robot va dalla parte sbagliata.
 
 Pulsantiera: riga in alto Avanti 100, Indietro 50, Sinistra 90, Avanti 100, Destra 135, Avanti 40.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cfor.n040&s=l1047402&r=250-350-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Programma sulla pulsantiera">
+  <Frame caption="Programma con un errore">
     <img src="../../images/book-2/lessons/b2r-4-1-onebad-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot">
+  <Frame caption="Cosa ha disegnato il robot">
     <img src="../../images/book-2/lessons/b2r-4-1-onebad-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### L'uno dopo la riparazione
+I bambini diranno "stop" all'ultima linea: il beccuccio è andato a destra. Chieda: "La linea è sbagliata. Che cosa ha fatto il robot subito prima?" Ha girato a destra, ma doveva girare a sinistra. Quindi il primo comando sbagliato è il quinto, non il sesto.
+
+Chieda ai bambini di cambiare una sola tessera: "Sinistra" al posto di "Destra". Il numero 135 è giusto, non va toccato. Avvii il programma sul foglio con il disegno a matita. Adesso le linee coincidono.
 
 Pulsantiera: riga in alto Avanti 100, Indietro 50, Sinistra 90, Avanti 100, Sinistra 135, Avanti 40.
 
@@ -94,40 +91,52 @@ Pulsantiera: riga in alto Avanti 100, Indietro 50, Sinistra 90, Avanti 100, Sini
   <Frame caption="Programma sulla pulsantiera">
     <img src="../../images/book-2/lessons/b2r-4-1-one-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot">
+  <Frame caption="Cosa disegnerà il robot">
     <img src="../../images/book-2/lessons/b2r-4-1-one-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Ordine 2, la bandierina difettosa
+### Fase 3: il secondo e il terzo ordine, una bandierina, 15 minuti
+
+Il cliente voleva una bandierina: un'asta lunga 15 cm con sopra un piccolo triangolo. Il lato sinistro del triangolo, di 5 cm, prolunga l'asta verso l'alto, e la punta guarda a destra. Tutta la bandierina è alta 20 cm. Un bambino disegna a matita questa bandierina su un foglio senza cornice.
+
+Su tutti e due i fogli senza cornice la partenza è sulla linea in basso della quadrettatura, 8 quadretti a destra del suo angolo sinistro. Il robot guarda in alto. Dal punto tracci una linea di 15 quadretti in su e una linea di 8 quadretti a destra. Disegni una freccia in cima alla linea in su.
+
+Il gruppo compone il programma del suo foglietto e lo avvia su un foglio bianco. Poi confronta il risultato con la bandierina a matita, cambia una tessera e avvia il programma corretto sul foglio con il disegno a matita.
+
+#### Secondo ordine
 
 Pulsantiera: riga in alto Avanti 15, Funzione × 3. Riga in basso: Avanti 50, Destra 120.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n015,cfun.r003&fn=cfor.n050,crig.n120&s=l1047402&r=278-333-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Programma sulla pulsantiera">
+  <Frame caption="Programma con un errore">
     <img src="../../images/book-2/lessons/b2r-4-1-flag15-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot">
+  <Frame caption="Cosa ha disegnato il robot">
     <img src="../../images/book-2/lessons/b2r-4-1-flag15-field.svg" alt="" />
   </Frame>
 </Columns>
 
-#### Ordine 3, la bandierina difettosa
+**Errore.** Il primo comando ha il numero 15 al posto di 150. L'asta è venuta 10 volte più corta. Il triangolo è giusto.
+
+#### Terzo ordine
 
 Pulsantiera: riga in alto Avanti 150, Funzione × 3. Riga in basso: Avanti 50, Destra 90.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n150,cfun.r003&fn=cfor.n050,crig.n090&s=l1047402&r=275-400-0&run)
 
 <Columns cols={2}>
-  <Frame caption="Programma sulla pulsantiera">
+  <Frame caption="Programma con un errore">
     <img src="../../images/book-2/lessons/b2r-4-1-flag90-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot">
+  <Frame caption="Cosa ha disegnato il robot">
     <img src="../../images/book-2/lessons/b2r-4-1-flag90-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Errore.** Il secondo comando della riga in basso ha una rotazione di 90 al posto di 120. Invece di un triangolo il robot ha disegnato tre lati di un quadrato.
 
 #### La bandierina dopo la riparazione
 
@@ -139,44 +148,44 @@ Pulsantiera: riga in alto Avanti 150, Funzione × 3. Riga in basso: Avanti 50, D
   <Frame caption="Programma sulla pulsantiera">
     <img src="../../images/book-2/lessons/b2r-4-1-flag-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot">
+  <Frame caption="Cosa disegnerà il robot">
     <img src="../../images/book-2/lessons/b2r-4-1-flag-field.svg" alt="" />
   </Frame>
 </Columns>
 
-### Risposta
+Se un gruppo non riesce a trovare l'errore, dia un suggerimento: "La linea è andata dalla parte sbagliata? Guarda la rotazione prima. La linea ha la lunghezza sbagliata? Guarda il suo numero".
 
-Ipotesi: la quinta coppia.
+### Conclusione, 7 minuti
 
-Ordine 1. La prima coppia sbagliata è la quinta: c'è Destra, serve Sinistra. Il numero 135 è giusto, l'errore è nel lato. La coppia da sola non disegna nulla, il robot gira sul posto. Si vede dal muso del robot, e sulla carta solo dalla sesta coppia: il beccuccio dell'uno è andato a destra. Dopo la riparazione l'uno è 100 × 100 mm. Il robot si trova alla fine del beccuccio e guarda in basso a sinistra.
+Metta vicine le bandierine del secondo e del terzo ordine. Volevano la stessa cosa, ma gli errori sono diversi. Chieda ai bambini di dare un nome a tutti e tre gli errori:
 
-Ordine 2. La coppia sbagliata è la prima della riga in alto: 15 invece di 150, numero sbagliato. L'asta è venuta di 15 mm invece di 150, e il robot ha cominciato subito il triangolo. È venuta una bandierina quasi senza asta, 43 × 65 mm invece di 43 × 200. Il triangolo è giusto, è corta solo l'asta: guardiamo il numero nella coppia che la disegna.
+- nella cifra uno, la direzione sbagliata: a destra invece che a sinistra;
+- nel secondo ordine, il numero sbagliato: 15 al posto di 150;
+- nel terzo ordine, l'angolo di rotazione sbagliato: 90 al posto di 120.
 
-Ordine 3. La coppia sbagliata è la seconda della riga in basso: 90 invece di 120, angolo sbagliato. Invece del triangolo sono venuti tre lati di un quadrato, la bandierina non si è chiusa. Il disegno è 50 × 200 mm, il robot si trova 5 cm a destra dell'asta e guarda verso di lei. La rotazione di nuovo non disegna nulla: il difetto si vede sulla linea successiva.
-
-Dopo la riparazione la bandierina è 43 × 200 mm. Il robot è sull'asta, a 15 cm dalla partenza, e guarda in alto.
+I bambini scrivono sul quaderno: "Cerco il primo comando sbagliato. Cambio una tessera".
 
 ### Trova l'errore
 
-Kirill riparava l'ordine 1. Ha visto che il beccuccio andava nella direzione sbagliata alla sesta coppia e lì ha cambiato Avanti 40 con Indietro 40. Cosa è venuto fuori? (Il beccuccio è finito a sinistra dell'asta, ma punta in alto ed è uscito dalla cornice di 28 mm. Il disegno è 100 × 128 mm. Il robot guarda ancora dalla parte sbagliata: la rotazione è rimasta sbagliata. Bisogna riparare la prima coppia sbagliata, la quinta.)
+Racconti ai bambini: "Luca stava riparando la cifra uno. Ha visto che il beccuccio andava dalla parte sbagliata e ha cambiato l'ultimo comando: ha messo 'Indietro 40' al posto di 'Avanti 40'. Ci è riuscito?"
 
-Partenza come per l'uno.
+**Risposta.** No. Il beccuccio adesso è a sinistra, ma punta verso l'alto ed esce dalla cornice. Luca ha cambiato il comando in cui si è visto l'errore. Ma il comando sbagliato era quello prima, la rotazione.
 
 Pulsantiera: riga in alto Avanti 100, Indietro 50, Sinistra 90, Avanti 100, Destra 135, Indietro 40.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,cbac.n050,clef.n090,cfor.n100,crig.n135,cbac.n040&s=l1047402&r=250-364-90&run)
 
 <Columns cols={2}>
-  <Frame caption="Programma sulla pulsantiera">
+  <Frame caption="Programma con un errore">
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-board.svg" alt="" />
   </Frame>
-  <Frame caption="Cosa disegna il robot">
+  <Frame caption="Cosa ha disegnato il robot">
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
 
 ### Per chi finisce prima
 
-Un ordine per i vicini. Prendete il programma della vostra lettera del capitolo 1 o del triangolo della 3.2 e cambiate una tessera: Sinistra con Destra, il numero della lunghezza, l'angolo o la ripetizione. Disegnate il disegno giusto. Scrivete il programma con l'errore su un foglietto e datelo ai vicini insieme al disegno. I vicini lo compongono sulla loro pulsantiera, lo riparano con la scheda e dicono la coppia e il tipo di errore.
+Un bambino prepara un ordine per il gruppo vicino. Prende il programma di una lettera del capitolo 1 e cambia una tessera. Poi disegna quello che deve venire fuori e scrive su un foglietto il programma con l'errore. L'altro gruppo lo compone e cerca l'errore.
 
 Prossima attività: [Verifica 1](/it/book-2/test-1).

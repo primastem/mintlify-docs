@@ -1,23 +1,23 @@
 ---
 title: "Rješenja provjere 2"
-description: "Knjiga 3, rješenja za odraslu osobu."
+description: "Knjiga 3, rješenja za odrasle."
 icon: "book"
 mode: "default"
 ---
 
 Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/test-2-key.pdf)
 
-Za odraslu osobu. Slike su snimljene u simulatoru: program na ploči i što će robot nacrtati. Poveznica pokreće isti program.
+Ova je stranica za odrasle. Poveznice „Pokreni u simulatoru” otvaraju programe iz zadataka: uz njih je lako s djecom proći provjeru.
 
 ### Zadatak 1
 
-Naprijed pamti 50, 70, 140, 140, 140, 150. Redak 4 provjerava da Lijevo ne mijenja pamćenje za Naprijed. Ako je dijete pogriješilo u jednom retku, a dalje točno računalo od svog broja, priznajte sljedeće retke.
+Naprijed redom pamti 50, 70, 140, 140, 140, 150. Okret ulijevo ne mijenja ono što pamti Naprijed. Ako je dijete pogriješilo u jednom retku, a dalje točno računalo od svog broja, priznajte ostale retke.
 
 Zapis: `F50 F+20 F*2 L F F+10`.
 
 Ploča: gornji red Naprijed 50, Naprijed +20, Naprijed *2, Lijevo, Naprijed, Naprijed +10.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
+[Pokrenite u simulatoru](https://simulator.primastem.com/#top=cfor.n050,cfor.a020,cfor.m002,clef,cfor,cfor.a010&s=l1047402&r=445-430-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -28,23 +28,28 @@ Ploča: gornji red Naprijed 50, Naprijed +20, Naprijed *2, Lijevo, Naprijed, Nap
   </Frame>
 </Columns>
 
-Nije uspjelo: ponovite aktivnosti 4.1 i 4.2. Udvostručivanje `*2` uvodi se u 4.2.
+Ako zadatak nije uspio, ponovite aktivnosti 4.1 i 4.2.
 
 ### Zadatak 2
 
-Nakon svakog koraka „\*2” daje 20, 40, 80, 160, 320, a „+50” daje 60, 110, 160, 210, 260. Na 4. koraku „\*2” je još iza (160 prema 210), na 5. je ispred (320 prema 260). „\*2” prestiže „+50” na 5. koraku.
+Na 5. koraku.
 
-Nije uspjelo: ponovite aktivnost 4.2.
+| Korak | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| udvostručivanje | 20 | 40 | 80 | 160 | 320 |
+| dodajemo 50 | 60 | 110 | 160 | 210 | 260 |
+
+Ako zadatak nije uspio, ponovite aktivnost 4.2.
 
 ### Zadatak 3
 
-Duljine na pola, kutovi isti. Zadnji Naprijed bez broja ponovit će 50.
+Duljine su upola manje, a kutovi isti. Zadnja naredba bez broja uzet će istih 50.
 
 Zapis: `L45 F50 L90 F`.
 
 Ploča: gornji red Lijevo 45, Naprijed 50, Lijevo 90, Naprijed.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
+[Pokrenite u simulatoru](https://simulator.primastem.com/#top=clef.n045,cfor.n050,clef.n090,cfor&s=l1047402&r=265-282-180&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -55,11 +60,11 @@ Ploča: gornji red Lijevo 45, Naprijed 50, Lijevo 90, Naprijed.
   </Frame>
 </Columns>
 
-Kvačica je bila 141 × 71 mm, sada je 71 × 35 mm. Također točno: `L45 F50 L90 F50`. Na ploči se drugi 50 ne može staviti: žeton 50 u kompletu je jedan, zato drugi Naprijed ide bez broja. Česte pogreške:
-- i kutovi su prepolovljeni: okret na dnu 45 umjesto 90, kut između nogu 135° umjesto 90°;
+Zapis `L45 F50 L90 F50` također je točan. Na ploči se tako ne može složiti jer je u kompletu samo jedan žeton 50. Česte pogreške:
+- smanjeni su i kutovi pa je ispao drugi lik;
 - `L45 F50 L F`: Lijevo bez broja ponovit će 45, a ne 90.
 
-Nije uspjelo: ponovite aktivnost 5.1.
+Ako zadatak nije uspio, ponovite aktivnost 5.1.
 
 ### Zadatak 4
 
@@ -69,7 +74,7 @@ Zapis: `FN ×6 [F50 L60]`.
 
 Ploča: gornji red Funkcija × 6. Donji red: Naprijed 50, Lijevo 60.
 
-[Pokreni u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
+[Pokrenite u simulatoru](https://simulator.primastem.com/#top=cfun.r006&fn=cfor.n050,clef.n060&s=l1047402&r=343-325-0&run)
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -80,24 +85,22 @@ Ploča: gornji red Funkcija × 6. Donji red: Naprijed 50, Lijevo 60.
   </Frame>
 </Columns>
 
-Robot crta šesterokut lijevo od starta: 6 × 60 = 360. Priznajte i prijevod u Python: `for i in range(6):`, unutra `forward(50)` i `left(60)`. Ne priznajte naredbu bez broja, na primjer `lt` bez 60: u tekstu se broj piše uvijek. Česta pogreška: `rt` umjesto `lt`, tada šesterokut ispadne desno od starta.
+Robot crta šesterokut. Okreće se ulijevo pa je crtež lijevo od starta. Naredba bez broja, na primjer `lt` bez 60, pogreška je: u tekstu se broj uvijek piše. Česta pogreška: `rt` umjesto `lt`, i tada šesterokut ispadne desno od starta.
 
-Nije uspjelo: ponovite aktivnost 7.3.
+Ako zadatak nije uspio, ponovite aktivnost 7.3.
 
 ### Zadatak 5
 
-Nije u pravu. Jedno pokretanje ne pokazuje što se događa češće, treba mnogo pokretanja. U 20 pokretanja prve skupine najčešće su ispala 2 polja: 10 puta. Odgovor „nije u pravu” bez razloga ocijenite kao „uz natuknicu”.
+Skupina nije u pravu. Po jednom pokretanju ne može se reći što se događa češće, treba mnogo pokretanja. U 20 pokretanja prve skupine robot je najčešće stao 2 polja od starta: 10 puta. Ako je dijete napisalo „nije u pravu” bez razloga, pitajte zašto.
 
-Nije uspjelo: ponovite aktivnost 6.1.
+Ako dijete nije uspjelo, ponovite aktivnost 6.1.
 
 ### Kako ocijeniti
 
-Svaki zadatak ocijenite prema tri razine, kao u tablici „Dijete zna” na stranici [Dodatak. Karta tečaja i materijali](/en-hr/book-3/appendix):
+- **Samostalno**: točno riješeno prije zajedničke provjere.
+- **Uz natuknicu**: dijete je samo pronašlo i ispravilo pogrešku tijekom zajedničke provjere.
+- **Uz pomoć**: ispravljeno zajedno s odraslom osobom.
 
-- **samostalno**: riješio je točno na listu prije rasprave;
-- **uz natuknicu**: sam je pronašao i ispravio pogrešku tijekom rasprave;
-- **uz pomoć**: ispravio je tek zajedno s odraslom osobom.
+Tijekom zajedničke provjere djeca ne brišu odgovor. Precrtaju ga i pišu pokraj njega. Tako se vidi što su riješila sama.
 
-Tijekom rasprave djeca ne brišu svoj odgovor: precrtaju ga i pišu pokraj. Tako se vidi što je riješeno prije rasprave. Programe zadataka 1, 3 i 4 pokrenite u simulatoru preko poveznica iz rješenja.
-
-Drugi program u zadacima 3 i 4 također priznajte ako je točan. Česte inačice navedene su u odgovorima.
+Ako se djetetov program razlikuje od ovoga, ali crta isto, točan je. Provjerite ga u simulatoru.

@@ -7,13 +7,18 @@ mode: "default"
 
 Da stampare: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-2/files/test-2.pdf)
 
-Alla fine del corso. 20 minuti, senza robot. Il quadretto del foglio è 1 cm.
+Il robot non serve. Hai 20 minuti. Un quadretto sul foglio è 1 cm.
 
 Nome \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Gruppo \_\_\_\_\_\_ Classe \_\_\_\_\_\_ Data \_\_\_\_\_\_\_\_\_\_
 
 ### Esercizio 1. Prevedi il disegno
 
-Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: Avanti, Destra. Partenza: punto verde, il robot guarda in alto. Sotto ogni tessera senza numero, nella cella vuota, scrivi quale numero prende. Disegna sul foglio cosa viene fuori e segna l'arrivo con una freccia.
+Il robot è sul punto verde e guarda in alto. Prima di iniziare, la pulsantiera è stata spenta e riaccesa.
+
+1. Nel disegno della pulsantiera trova i comandi senza numero nella riga in basso. Sotto ognuno scrivi quale numero prenderà.
+2. Disegna sul foglio che cosa verrà. Dove il robot si ferma, disegna una freccia per mostrare dove guarderà.
+
+Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: Avanti, Destra.
 
 <Columns cols={2}>
   <Frame caption="Programma sulla pulsantiera">
@@ -24,28 +29,38 @@ Pulsantiera: riga in alto Avanti 60, Destra 120, Funzione × 2. Riga in basso: A
   </Frame>
 </Columns>
 
-### Esercizio 2. Accordo della funzione
+### Esercizio 2. Dove si trova il robot dopo la funzione
 
-Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 40, Sinistra. Alla partenza il robot guarda a destra. Compila l'accordo della funzione.
+Questo programma disegna un pettine. Alla partenza il robot guarda a destra. Completa la tabella.
+
+Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 100, Indietro 100, Destra, Avanti 40, Sinistra.
 
 ![Programma sulla pulsantiera](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Di quanti mm e verso dove si è spostato dalla partenza | Dove guarda |
+| La funzione è stata eseguita | Di quanti mm e verso dove il robot si è spostato dalla partenza | Dove guarda |
 |---|---|---|
-| Dopo la prima chiamata | | |
-| Dopo la terza chiamata | | |
+| 1 volta | | |
+| 3 volte | | |
 
-Il programma è lo stesso, ma alla partenza il robot guarda in basso. Dove guarderanno i denti del pettine? Dove andrà l'asta dalla partenza e di quanti millimetri?
+Adesso immagina che alla partenza il robot guardi in basso. Il programma è lo stesso. Rispondi:
+
+1. Da che parte saranno rivolti i denti?
+2. Da che parte rispetto alla partenza andrà il dorso del pettine, cioè la linea che unisce i denti?
 
 ![Righe per la risposta](../../images/book-2/tests/lines-2.svg)
 
 ### Esercizio 3. Specchio
 
-Pulsantiera: riga in alto Avanti 100, Indietro 60, Destra, Avanti 100, Destra, Avanti 40. Il robot ha disegnato una sedia. Partenza: angolo in basso a sinistra della cornice, il robot guarda in alto. Scrivi il programma della sedia allo specchio, riflessa da sinistra a destra, come in uno specchio di lato: scrivi le tessere nella pulsantiera vuota, in ogni coppia il comando sta sopra, il numero sotto. Il comando scrivilo a parole o disegna il simbolo della tessera. Nella cornice vuota segna la partenza della sedia allo specchio e la freccia.
+Il robot ha disegnato una sedia. È partito dall'angolo in basso a sinistra della cornice e guardava in alto. Serve la stessa sedia, ma girata dall'altra parte, come in uno specchio: con lo schienale a destra.
+
+1. Nella cornice vuota disegna il punto di partenza e la freccia per la nuova sedia.
+2. Scrivi il nuovo programma sulla pulsantiera vuota.
+
+Pulsantiera: riga in alto Avanti 100, Indietro 60, Destra, Avanti 100, Destra, Avanti 40.
 
 <Columns cols={2}>
   <Frame caption="Cosa ha disegnato il robot">
-    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Sedia nella cornice con la partenza" />
+    <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Una sedia in una cornice con la partenza" />
   </Frame>
   <Frame caption="Disegna la partenza della sedia allo specchio">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Cornice vuota di 10 × 10 quadretti" />
@@ -54,9 +69,15 @@ Pulsantiera: riga in alto Avanti 100, Indietro 60, Destra, Avanti 100, Destra, A
 
 ![Pulsantiera vuota: riga in alto 6 coppie, riga in basso 5 coppie](../../images/book-1/attachment4-empty-board.svg)
 
-### Esercizio 4. Trova la prima coppia sbagliata
+### Esercizio 4. Trova l'errore nella lettera H
 
-Volevamo la lettera H nella cornice 100 × 100 mm. Pulsantiera: riga in alto Funzione, Destra, Avanti 50, Sinistra, Funzione. Riga in basso: Avanti 40, Indietro 100, Avanti 60. Partenza: lato sinistro della cornice, a 60 mm dal basso, il robot guarda in alto. Il robot ha disegnato un'altra cosa. Quale coppia è la prima sbagliata? Cosa va messo al suo posto? Che tipo di errore è: numero, angolo o lato?
+Volevamo una lettera H larga, di 10 quadretti per 10. È venuta stretta. Rispondi:
+
+1. Quale comando della riga in alto è sbagliato? Scrivi il suo numero, contando dal primo.
+2. Che cosa bisogna mettere al suo posto?
+3. Che cosa è sbagliato: la lunghezza, l'angolo di rotazione o la direzione della rotazione (a sinistra, a destra)?
+
+Pulsantiera: riga in alto Funzione, Destra, Avanti 50, Sinistra, Funzione. Riga in basso: Avanti 40, Indietro 100, Avanti 60.
 
 <Columns cols={3}>
   <Frame caption="Programma sulla pulsantiera">

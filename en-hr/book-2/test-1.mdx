@@ -7,13 +7,15 @@ mode: "default"
 
 Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-1.pdf)
 
-Nakon poglavlja 4. 25 minuta, bez robota. Kvadratić na listu s mrežom je 1 cm.
+Robot nije potreban. Za provjeru imaš 25 minuta. Jedan kvadratić na listu je 1 cm.
 
 Ime \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Skupina \_\_\_\_\_\_ Razred \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
 ### Zadatak 1. Predvidi crtež
 
-Ploča: gornji red Naprijed 100, Desno, Naprijed 60, Desno, Naprijed 40. Start: donji lijevi kut okvira, robot gleda prema gore. Nacrtaj na listu s mrežom što će ispasti i strelicom označi cilj.
+Robot stoji u donjem lijevom kutu okvira i gleda prema gore. Što će nacrtati po ovom programu? Nacrtaj to u okviru. Ondje gdje će robot stati nacrtaj strelicu koja pokazuje kamo će gledati.
+
+Ploča: gornji red Naprijed 100, Desno, Naprijed 60, Desno, Naprijed 40.
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
@@ -26,7 +28,10 @@ Ploča: gornji red Naprijed 100, Desno, Naprijed 60, Desno, Naprijed 40. Start: 
 
 ### Zadatak 2. Napiši program prema crtežu
 
-Robot je nacrtao usko slovo T. Okvir na slici je 100 × 100 mm, jedan kvadratić je 10 mm: broji kvadratiće, ne mjeri ravnalom. Start: zelena točka na sredini donje stranice okvira, robot gleda prema gore. Upiši program na praznu ploču: u svakom paru naredba je gore, a broj ispod nje. Naredbu napiši riječju ili nacrtaj znak sa žetona.
+Robot je nacrtao usko slovo T. Krenuo je od zelene točke i gledao prema gore. Napiši njegov program na praznoj ploči.
+
+- Duljinu crta odredi brojenjem kvadratića. Jedan kvadratić je 10 mm.
+- Naredbu napiši u gornji utor, a broj ispod nje. Naredbu možeš napisati riječima ili nacrtati.
 
 <Columns cols={2}>
   <Frame caption="Što je robot nacrtao">
@@ -37,9 +42,15 @@ Robot je nacrtao usko slovo T. Okvir na slici je 100 × 100 mm, jedan kvadratić
   </Frame>
 </Columns>
 
-### Zadatak 3. Pronađi prvi pogrešan par
+### Zadatak 3. Pronađi pogrešku u slovu J
 
-Htjeli smo slovo J. Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo, Naprijed 50. Start: gornji desni kut slova, robot gleda prema dolje. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što staviti umjesto njega? Koja je to vrsta pogreške: broj, kut ili strana?
+Htjeli smo nacrtati J, ali u programu je pogreška. Robot je krenuo iz gornjeg desnog kuta i gledao prema dolje. Odgovori:
+
+1. Koja je naredba pogrešna? Napiši njezin redni broj.
+2. Što treba staviti umjesto nje?
+3. Što je u njoj pogrešno: duljina, kut okreta ili strana okreta (lijevo, desno)?
+
+Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo, Naprijed 50.
 
 <Columns cols={3}>
   <Frame caption="Program na ploči">
@@ -57,15 +68,20 @@ Htjeli smo slovo J. Ploča: gornji red Naprijed 100, Desno, Naprijed 100, Lijevo
 
 ### Zadatak 4. Zapiši kraće
 
-Robot crta lik: Naprijed 40, Desno 60, Naprijed 40, Desno 60 i tako dalje, dok se ne vrati na start. Takav program ne stane u gornji red ploče. Zapiši ga s Funkcijom: upiši žetone na praznu ploču. Naredbu napiši gore riječju ili znakom, broj ispod nje, a ponavljanje napiši pod Funkcijom sa znakom ×. Koliko puta ponoviti? Zašto? Koliko će milimetara robot prijeći?
+Robot vozi ovako: Naprijed 40, Desno 60, Naprijed 40, Desno 60 i tako dalje, dok se ne vrati na start. Zapiši kraći program sa žetonom Funkcija, a broj ponavljanja napiši ispod njega. Zatim odgovori: koliko puta treba ponoviti i zašto? Koliko će milimetara robot prijeći?
 
 ![Prazna ploča: gornji red 6 parova, donji red 5 parova](../../images/book-1/attachment4-empty-board.svg)
 
 ![Crte za odgovor](../../images/book-2/tests/b2r-lines-3.svg)
 
-### Zadatak 5. Pronađi pogrešku u ježiću
+### Zadatak 5. Pronađi pogrešku u suncu
 
-Htjeli smo ježića od 8 zraka. Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 90. Ispale su samo 4 zrake: robot je svaku prešao dvaput. Koji je par pogrešan? Što staviti umjesto njega? Koja je to vrsta pogreške: broj, kut ili strana?
+Htjeli smo sunce s 8 zraka. Dobile su se samo 4 zrake: robot je po svakoj prošao dvaput. Odgovori:
+
+1. Koja je naredba pogrešna?
+2. Što treba staviti umjesto nje?
+
+Ploča: gornji red Funkcija × 8. Donji red: Naprijed 100, Natrag 100, Desno 90.
 
 <Columns cols={3}>
   <Frame caption="Program na ploči">

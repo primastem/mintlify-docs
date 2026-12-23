@@ -7,56 +7,77 @@ mode: "default"
 
 Za ispis: [PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-2/files/test-2.pdf)
 
-Na kraju tečaja. 20 minuta, bez robota. Kvadratić mreže na listu je 1 cm.
+Robot nije potreban. Za provjeru imaš 20 minuta. Jedan kvadratić na listu je 1 cm.
 
 Ime \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Skupina \_\_\_\_\_\_ Razred \_\_\_\_\_\_ Datum \_\_\_\_\_\_\_\_\_\_
 
 ### Zadatak 1. Predvidi crtež
 
-Ploča: gornji red Naprijed 60, Desno 120, Funkcija × 2. Donji red: Naprijed, Desno. Start: zelena točka, robot gleda prema gore. Pod svakim žetonom bez broja, u praznom utoru, napiši koji će broj uzeti. Nacrtaj na listu s mrežom što će ispasti i strelicom označi cilj.
+Robot stoji na zelenoj točki i gleda prema gore. Prije toga upravljačka je ploča isključena i ponovno uključena.
+
+1. Na slici ploče pronađi naredbe bez broja u donjem redu. Ispod svake napiši koji će broj uzeti.
+2. Nacrtaj na listu što će se dobiti. Ondje gdje će robot stati nacrtaj strelicu koja pokazuje kamo će gledati.
+
+Ploča: gornji red Naprijed 60, Desno 120, Funkcija × 2. Donji red: Naprijed, Desno.
 
 <Columns cols={2}>
   <Frame caption="Program na ploči">
     <img src="../../images/book-2/tests/test2-tri-board.svg" alt="" />
   </Frame>
   <Frame caption="Nacrtaj ovdje">
-    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="List s mrežom 10 × 10 kvadratića sa startom dolje" />
+    <img src="../../images/book-2/tests/test2-task1-blank.svg" alt="List s mrežom 10 × 10 kvadratića sa startom pri dnu" />
   </Frame>
 </Columns>
 
-### Zadatak 2. Dogovor funkcije
+### Zadatak 2. Gdje je robot nakon funkcije
 
-Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 40, Lijevo. Na startu robot gleda udesno. Ispuni dogovor funkcije.
+Ovaj program crta češalj. Na startu robot gleda udesno. Ispuni tablicu.
+
+Ploča: gornji red Funkcija × 3. Donji red: Naprijed 100, Natrag 100, Desno, Naprijed 40, Lijevo.
 
 ![Program na ploči](../../images/book-2/tests/test2-comb-board.svg)
 
-| | Za koliko se mm i kamo pomaknuo od starta | Kamo gleda |
+| Funkcija se izvršila | Za koliko se mm i kamo robot pomaknuo od starta | Kamo gleda |
 |---|---|---|
-| Nakon prvog poziva | | |
-| Nakon trećeg poziva | | |
+| 1 put | | |
+| 3 puta | | |
 
-Program je isti, ali na startu robot gleda prema dolje. Kamo će gledati zupci češlja? Kamo će od starta ići stup i koliko milimetara?
+Sada zamisli da robot na startu gleda prema dolje. Program je isti. Odgovori:
+
+1. Na koju će stranu biti okrenuti zupci?
+2. Na koju će stranu od starta ići crta koja spaja zupce češlja?
 
 ![Crte za odgovor](../../images/book-2/tests/lines-2.svg)
 
 ### Zadatak 3. Zrcalo
 
-Ploča: gornji red Naprijed 100, Natrag 60, Desno, Naprijed 100, Desno, Naprijed 40. Robot je nacrtao stolac. Start: donji lijevi kut okvira, robot gleda prema gore. Napiši program za zrcalni stolac, preslikan slijeva nadesno, kao u zrcalu sa strane: upiši žetone na praznu ploču, u svakom paru naredba je gore, a broj ispod nje. Naredbu napiši riječju ili nacrtaj znak sa žetona. U prazni okvir ucrtaj start zrcalnog stolca i strelicu.
+Robot je nacrtao stolac. Krenuo je iz donjeg lijevog kuta okvira i gledao prema gore. Treba nacrtati isti takav stolac, ali okrenut na drugu stranu, kao u zrcalu: s naslonom zdesna.
+
+1. U praznom okviru nacrtaj točku starta i strelicu za novi stolac.
+2. Napiši novi program na praznoj ploči.
+
+Ploča: gornji red Naprijed 100, Natrag 60, Desno, Naprijed 100, Desno, Naprijed 40.
 
 <Columns cols={2}>
   <Frame caption="Što je robot nacrtao">
     <img src="../../images/book-2/tests/b2r-test2-task3-chair.svg" alt="Stolac u okviru sa startom" />
   </Frame>
-  <Frame caption="Nacrtaj start zrcalnog stolca">
+  <Frame caption="Nacrtaj start za zrcalni stolac">
     <img src="../../images/book-2/tests/test2-task3-blank.svg" alt="Prazan okvir 10 × 10 kvadratića" />
   </Frame>
 </Columns>
 
 ![Prazna ploča: gornji red 6 parova, donji red 5 parova](../../images/book-1/attachment4-empty-board.svg)
 
-### Zadatak 4. Pronađi prvi pogrešan par
+### Zadatak 4. Pronađi pogrešku u slovu H
 
-Htjeli smo slovo H u okviru 100 × 100 mm. Ploča: gornji red Funkcija, Desno, Naprijed 50, Lijevo, Funkcija. Donji red: Naprijed 40, Natrag 100, Naprijed 60. Start: lijeva stranica okvira, 60 mm od dna, robot gleda prema gore. Robot je nacrtao nešto drugo. Koji je par prvi pogrešan? Što staviti umjesto njega? Koja je to vrsta pogreške: broj, kut ili strana?
+Htjeli smo široko slovo H, 10 kvadratića puta 10. Ispalo je usko. Odgovori:
+
+1. Koja je naredba u gornjem redu pogrešna? Napiši njezin redni broj.
+2. Što treba staviti umjesto nje?
+3. Što je u njoj pogrešno: duljina, kut okreta ili strana okreta (lijevo, desno)?
+
+Ploča: gornji red Funkcija, Desno, Naprijed 50, Lijevo, Funkcija. Donji red: Naprijed 40, Natrag 100, Naprijed 60.
 
 <Columns cols={3}>
   <Frame caption="Program na ploči">
