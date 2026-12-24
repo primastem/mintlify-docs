@@ -7,7 +7,7 @@ mode: "default"
 
 Spausdinti: [visos knygos PDF, A4](https://github.com/primastem/mintlify-docs/raw/main/en-lt/book-3/files/book-3.pdf)
 
-Paskutiniame skyriuje naujų žetonų nėra. Vaikai nupiešia namelių gatvę, suklijuoja kubą ir užrašo savo programas tikra programavimo kalba.
+Paskutiniame skyriuje naujų žetonų nėra. Vaikai nupiešia namelių gatvę bei kubo išklotinę ir užrašo savo programas tikra programavimo kalba.
 
 ## 7.1 užsiėmimas. Namelių gatvė
 
@@ -61,7 +61,7 @@ Eikite per programą kartu su vaikais:
 1. Pirmyn 100: robotas nupiešia kairįjį stogo šlaitą.
 2. Dešinėn 120, Pirmyn: dešinysis šlaitas.
 3. Dešinėn, Pirmyn: stogo apačia. Skaičių nėra, pultas įsimena 120 ir 100.
-4. Funkcija tris kartus: ketvirtadalis apsisukimo į kairę ir dar viena siena.
+4. Funkcija tris kartus: ketvirtadalis apsisukimo į kairę ir dar viena kvadrato kraštinė.
 
 Paklauskite: „Kur yra skaičius, nuo kurio priklauso viso namelio dydis?“ Po pirmąja komanda.
 
@@ -71,7 +71,7 @@ A3 lapą padėkite trumpąja kraštine į save.
 
 1. Liniuote nubrėžkite žemės liniją 7 cm nuo apatinio krašto.
 2. Startas: 7 cm nuo kairiojo krašto ir 10 cm virš žemės linijos. Tai viršutinis kairysis sienų kampas.
-3. Nuo starto taško pieštuku nubrėžkite 10 cm liniją aukštyn. Pridėkite prie jos kampelį: smailų galą ant starto taško, ilgąją kraštinę be rodyklės išilgai linijos.
+3. Nuo starto taško pieštuku nubrėžkite 10 cm liniją aukštyn. Pridėkite prie jos kampelį: žalią tašką ant starto, kairįjį kraštą išilgai linijos.
 4. Apveskite kraštinę su rodykle. Robotas žiūri šios rodyklės kryptimi: aukštyn ir truputį į dešinę.
 
 Kampelį nuimkite ir paleiskite robotą. Namelis užima 10 cm į plotį ir beveik 19 cm į aukštį.
@@ -107,8 +107,6 @@ Pasakykite vaikams: „Stogo apačia nuėjo įstrižai, ir sienos atsigulė krei
 
 Užrašas: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Atsakymas.** Ketvirtoji: Dešinėn 90. Ten reikia „Dešinėn“ be skaičiaus, ji pakartos 120.
-
 Pultas: viršutinė eilė Pirmyn 100, Dešinėn 120, Pirmyn, Dešinėn 90, Pirmyn, Funkcija × 3. Apatinė eilė: Kairėn, Pirmyn.
 
 [Paleisti simuliatoriuje](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Pultas: viršutinė eilė Pirmyn 100, Dešinėn 120, Pirmyn, Dešinėn 90, Pirmy
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Atsakymas.** Ketvirtoji: Dešinėn 90. Ten reikia „Dešinėn“ be skaičiaus, ji pakartos 120.
 
 ### Tiems, kurie baigė anksčiau
 
@@ -139,7 +139,7 @@ Robotas nupiešia šešis kvadratus, išdėstytus kryžiumi. Jei šį piešinį 
 ### Tikslai
 
 - Apskaičiuoti šešių startų vietas lape.
-- Iš plokščio piešinio padaryti erdvinę figūrą.
+- Pamatyti, kaip kubas išsiskleidžia į plokščią piešinį.
 
 ### Ko prireiks
 
@@ -152,7 +152,7 @@ Kiekvienai grupei:
 - A4 lapas papildomai užduočiai;
 - [tinklelio lapas](/en-lt/book-3/sheet-blank-1cm), puslapis be rėmelių;
 - [startų planas](/en-lt/book-3/sheet-plan);
-- pieštukas, liniuotė, žirklės, dažymo juosta ir vaidmenų kortelė.
+- pieštukas, liniuotė, dažymo juosta ir vaidmenų kortelė.
 
 Iš anksto suklijuokite popierinį kubą su 10 cm kraštine. Klijuokite taip, kad jį vėl būtų galima išskleisti.
 
@@ -252,11 +252,6 @@ Kiekvienai grupei:
 - sąsiuvinis;
 - kompiuteris arba planšetė su svetaine [calormen.com/jslogo](https://www.calormen.com/jslogo/). Programą įrašykite į eilutę apačioje ir paspauskite Run.
 
-Jei kompiuterių nėra, reikės:
-
-- robotas, pultas, flomasteris ir A3 lapas;
-- žetonai: „Funkcija“, 2 „Pirmyn“, „Dešinėn“, kartojimo žetonas × 18, skaičius 10 ir +10.
-
 Programų pavyzdžiai suaugusiajam yra puslapyje [PrimaSTEM ir LOGO](/en-lt/logo).
 
 ### 1 etapas: viena programa, trys užrašai, 6 minutės
@@ -287,9 +282,9 @@ Vaikai išverčia sraigę `F10 FN ×18 [F+10 R]`.
 
 **Atsakymas:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Grupės svetainėje paleidžia visas keturias programas.
+Grupės svetainėje paleidžia visas keturias programas. Prieš kiekvieną naują įveskite `cs`: ekranas išsivalys.
 
-Jei kompiuterių nėra, grupės apsikeičia sąsiuviniais. Kita grupė perskaito sraigės tekstą, sudeda ją ant pulto ir paleidžia robotą. Startas yra A3 lapo viduryje, robotas žiūri į dešinę.
+Jei kompiuterių nėra, grupės palygina savo tekstą su atsakymu.
 
 ### Apibendrinimas, 7 minutės
 
@@ -303,7 +298,7 @@ Pasakykite vaikams: „Kvadratą išvertė taip: `repeat 4 [fd 100 rt]`. Vėžly
 
 ### Tiems, kurie baigė anksčiau
 
-Tai sunki užduotis. Štai spiralė iš 6.2 užsiėmimo Logo kalba. Funkcija vadinasi `spiral` ir paleidžia pati save:
+Tai sunki užduotis. Štai spiralė iš 6.2 užsiėmimo Logo kalba. Funkcija vadinasi `spiral` ir paleidžia pati save. Kad galėtumėte ją surinkti eilutėmis, išskleiskite įvesties lauką rodykle dešiniajame jo kampe:
 
 ```
 to spiral :a

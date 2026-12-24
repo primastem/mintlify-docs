@@ -13,7 +13,7 @@ mode: "default"
 - Kontrollpanel for robot
 - Kommando-, verdi- og aritmetikkbrikker som du setter sammen programmet av
 
-> Pakkeinnhold og utseende kan variere litt. Vennligst sjekk ved kjøp.
+> Pakkeinnhold og utseende kan variere litt. Sjekk dette ved kjøp.
 
 ### Lekerobot
 
@@ -21,7 +21,7 @@ Dimensjoner: D=120 mm, H=44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-Roboten har en på/av-knapp, LED-lys, en høyttaler, en funksjonsknapp og en USB-C-port for lading av batteriet.
+Roboten har to knapper på toppen. Av/på-knappen er merket med en ring med en strek. Den andre knappen sitter i en hel ring og kalles videre «robotknappen». Roboten har også LED-lys, en høyttaler og en USB-C-port for lading av batteriet.
 
 I midten av roboten kan du sette inn en tusj med diameter opptil 10 mm. Da tegner roboten enkle former mens den kjører.
 
@@ -29,11 +29,11 @@ Utseendet kan variere litt mellom ulike utgaver. Funksjonene er de samme.
 
 ### Kontrollpanel
 
-Dimensjoner: L=317 mm, W=217 mm, H=62 mm.
+Dimensjoner: L=317 mm, B=217 mm, H=62 mm.
 
 ![control](../images/usermanual/control.png)
 
-Kontrollpanelet har 11 par celler for kommando- og verdibrikker. 6 par øverst er for hovedprogrammet, 5 par nederst for underprogrammet.
+Kontrollpanelet har 11 par celler for kommando- og verdibrikker: 6 par øverst til hovedprogrammet, 5 par nederst til underprogrammet.
 
 Kontrollpanelet har to knapper. Den venstre slår på kontrollpanelet. Den høyre, **▶ Start / Stopp**, starter og stopper programmet.
 
@@ -62,15 +62,13 @@ Med disse brikkene setter du sammen programmet:
 - **Venstre**: roboten svinger 90° mot klokken.
 - **Bakover**: roboten kjører bakover (15 cm som standard).
 - **Funksjon**: roboten utfører underprogrammet fra den nederste raden på kontrollpanelet.
-- **Tilfeldig Bevegelse**: roboten tar ett steg fremover eller bakover, eller svinger 90° til venstre eller høyre og tar straks ett steg fremover. Steget har standard steglengde. Det finnes ingen sving på stedet uten steg.
+- **Tilfeldig bevegelse**: roboten tar ett steg fremover eller bakover, eller svinger 90° til venstre eller høyre og tar straks ett steg fremover. Steget har standard steglengde. Det finnes ingen sving på stedet uten steg.
 - **Pause**: roboten står stille i N sekunder (1–999 s). Uten tall brukes det siste tallet for pausen, først 1 s.
-- **Gjentakelsesbrikker (Løkker)**: de har prikker fra 2 til 6 eller et gjentakelsessymbol med tallet inni. Brikken med en terning gir et tilfeldig antall gjentakelser fra 1 til 6.
-
-> Tall- og aritmetikkbrikker utvider programmet. Med dem kan du gjenta en kommando eller endre vinkel og distanse.
+- **Gjentakelsesbrikker (løkker)**: de har prikker fra 2 til 6 eller et gjentakelsessymbol med tallet inni. Brikken med en terning gir et tilfeldig antall gjentakelser fra 1 til 6.
 
 #### Verdibrikker
 
-Det finnes vinkel- og distansebrikker: 30°, 36°, 45° og multipler av dem (60°, 72° og andre). Vinkler angis i grader, distanser i millimeter. Som standard svinger roboten 90° og kjører 150 mm (15 cm).
+På brikken står det et tall fra 1 til 999. I par med «Fremover» eller «Bakover» er det millimeter, med en sving grader, med «Pause» sekunder. Som standard svinger roboten 90° og kjører 150 mm (15 cm).
 
 #### Aritmetiske operasjonsbrikker
 
@@ -98,15 +96,22 @@ Divisjon og kvadratrot rundes av til nærmeste hele tall. For eksempel: 150 ÷ 4
 
 Slå på roboten først, deretter kontrollpanelet.
 
-Plasser roboten på en flat overflate før tilkobling. Så lenge det ikke er tilkobling, lyser roboten og kontrollpanelet lyseblått. Når tilkoblingen er der, blir LED-lysene hvite.
+Plasser roboten på en flat overflate før tilkobling. Så lenge det ikke er tilkobling, lyser roboten og kontrollpanelet lyseblått. Når tilkoblingen er der, blir øverste rad på kontrollpanelet og robotens øyne hvite. Nederste rad lyser når «Funksjon» ligger i øverste rad.
 
 Sjekk tilkoblingen: legg inn brikken «Fremover» og trykk **▶ Start**.
 
-Kontrollpanelet husker roboten sin og kobler seg bare til den. Har du flere sett, merk hvilket kontrollpanel som hører til hvilken robot. Vil du bytte robot, koble sammen på nytt.
+Kontrollpanelet husker roboten sin og kobler seg bare til den. Har du flere sett, merk hvilket kontrollpanel som hører til hvilken robot. Vil du bytte robot, koble sammen på nytt, slik det er beskrevet nedenfor.
 
-Hvis det ikke er tilkobling, ta ladekabelen ut av roboten: under lading kan det hende at den ikke kobler seg til og ikke kjører. Slå deretter begge enhetene av og på. Er lyset rødt når du slår på, lad enheten først. Nær kilder til sterke elektromagnetiske felt (mobiltelefon, Wi-Fi-punkt) kan tilkoblingen falle ut en kort stund.
+Hvis det ikke er tilkobling, ta ladekabelen ut av roboten: under lading kan det hende at den ikke kobler seg til og ikke kjører. Slå deretter begge enhetene av og på. Lyser de fortsatt lyseblått, koble dem sammen på nytt. Er lyset rødt når du slår på, lad enheten først. Nær kilder til sterke elektromagnetiske felt (mobiltelefon, Wi-Fi-punkt) kan tilkoblingen falle ut en kort stund.
 
-> **Etter oppdatering av fastvaren** må du kanskje koble enhetene sammen på nytt. Er andre roboter i nærheten på, slå dem av. Slå på roboten, deretter kontrollpanelet. Er kontrollpanelet hvitt, er det allerede koblet til en robot, og sammenkoblingen starter ikke: slå av den roboten først. Når begge lyser lyseblått, hold **▶ Start** på kontrollpanelet i mer enn 10 sekunder. Etter 5 sekunder kommer et kort signal: ikke slipp knappen. Etter 10 sekunder starter sammenkoblingen.
+### Koble sammen på nytt
+
+Du kan måtte koble sammen på nytt etter en fastvareoppdatering, når du bytter robot, eller når tilkoblingen ikke kommer. Lyser kontrollpanelet hvitt og roboten din kjører på kommando, trenger du ikke å gjøre noe.
+
+1. Slå av andre roboter i nærheten. Lyser kontrollpanelet hvitt mens roboten din ikke kjører, er kontrollpanelet koblet til en annen robot, og sammenkoblingen starter ikke så lenge den er på.
+2. Sett roboten din på gulvet. Slå den på, deretter kontrollpanelet.
+3. Når begge lyser lyseblått, hold **▶ Start** på kontrollpanelet i mer enn 10 sekunder. Etter 5 sekunder kommer et kort signal: ikke slipp knappen.
+4. Etter 10 sekunder starter sammenkoblingen. Roboten svinger litt og starter på nytt, det er normalt. Når lysene blir hvite, er enhetene koblet sammen.
 
 ### Styr roboten ved å vippe kontrollpanelet
 
@@ -121,7 +126,7 @@ Så snart kontrollpanelet er koblet til roboten, kan du styre roboten uten brikk
 
 Vippestyringen slås av så snart du legger en brikke i en celle eller trykker **▶ Start**. Den slås på igjen når kontrollpanelet kobler seg til roboten på nytt, for eksempel etter at du har slått roboten av og på.
 
-## Hvordan fungerer det
+## Slik fungerer det
 
 For å programmere bevegelse legger du kommandobrikker i cellene på kontrollpanelet, for eksempel «Fremover», «Venstre», «Funksjon». Til kommandoene kan du legge til antall gjentakelser, vinkler, distanser og aritmetiske operasjoner.
 
@@ -155,34 +160,33 @@ Som standard:
 
 ### Viktige funksjoner
 
-- **Avbryt** programmet ved å trykke **▶ Start** igjen under bevegelse.
+- **Avbryt** programmet ved å trykke **▶ Start** igjen mens roboten kjører.
 - Hvis du trykker **▶ Start** uten brikker i øverste rad, kaster kontrollpanelet en terning: 1 til 6 lilla lys tennes i 2 sekunder.
 - Kontrollpanelet husker den siste **innstilte verdien** (distanse eller vinkel) for hver bevegelseskommando til strømmen slås av. For eksempel: hvis «Fremover» fikk 100, kjører alle påfølgende «Fremover» også 100 mm.
 - Verdier etter aritmetikk lagres også, så hver ny start regner videre: «Fremover» og «+50» kjører 200 mm, så 250, så 300. For å begynne på nytt slår du kontrollpanelet av og på.
-- **Standardsteget** endrer du med servicebrikken «Standardsteg». Den endrer steget for «Fremover» og «Bakover». For eksempel, for 12 cm legger du den inn med tallet 120. Verdien lagres også etter at strømmen er slått av. Tall fra 1 til 999 fungerer. Uten tall setter brikken steget tilbake til 150 mm. Med aritmetikk eller null blinker cellen rødt, og steget endres ikke.
-- Kontrollpanelet og roboten **slår seg av selv** hvis ingenting skjer på 15 minutter.
+- **Standardsteget** endrer du med servicebrikken «Standardsteg». Den endrer steget for «Fremover» og «Bakover». For eksempel, for 12 cm legger du den i par med tallet 120 og trykker **▶ Start**. Verdien lagres også etter at strømmen er slått av. Tall fra 1 til 999 fungerer. Uten tall setter brikken steget tilbake til 150 mm. Med aritmetikk eller null blinker cellen rødt, og steget endres ikke.
+- For å **slå av** roboten eller kontrollpanelet trykker du på av/på-knappen en gang til: enheten slår seg av med en gang. Hvis ingenting skjer på 15 minutter, slår de seg av selv.
 - Mens roboten venter på en kommando, blinker den med øynene. Slik ser man at den er på og klar.
-- **Trykk kort på robotknappen**, og roboten leser brikken under seg og sier hva den er.
-- **Alle lydene til roboten** slås av og på når du holder robotknappen i 5 sekunder. Vent på det korte signalet og slipp. Roboten blinker rødt hvis lyden ble slått av, og grønt hvis den ble slått på.
+- **Roboten leser brikken under seg** etter hver bevegelseskommando og sier hva den er. For å lese en brikke uten program trykker du kort på robotknappen.
+- **Alle lydene til roboten** slås av og på når du holder robotknappen i 5 sekunder. Vent på det korte signalet og slipp. Ikke hold lenger: etter 10 sekunder nullstilles innstillingene til roboten. Roboten blinker rødt hvis lyden ble slått av, og grønt hvis den ble slått på.
 - **Kontrollpanelets lyd** slås av og på når du holder **▶ Start** i 5 sekunder. Vent på det korte signalet og slipp. Mens et program kjører, virker ikke dette.
 - **Etter en fastvareoppdatering** kan roboten trenge kalibrering av bevegelsen.
 - **Tilbakestilling av robotens innstillinger**: hold robotknappen i 10 sekunder (mer i avsnittet «Robotkalibrering»).
-- **Sammenkobling av kontrollpanel og robot** kan være nødvendig etter en fastvareoppdatering. Når kontrollpanelet lyser lyseblått, hold **▶ Start** i mer enn 10 sekunder. Signalet etter 5 sekunder betyr at du skal fortsette å holde.
 
 ### Robotkalibrering
 
 - Oppdater roboten og kontrollpanelet til den nyeste stabile fastvaren på [update.primastem.com](https://update.primastem.com) ([slik oppdaterer du](/no/update)) før du kalibrerer. Med gammel fastvare kan kalibreringen bli unøyaktig.
-- Kjør først brikken «Kalibrering» uten tall. Roboten måler motorpolariteten, fjerner slark og stiller inn rettlinjet bevegelse. Dette tar opptil 2 minutter. Det første halve minuttet må roboten stå helt stille, ikke rør den. Robotknappen virker ikke i denne tiden.
-- Grønt lys og «Lagret»: kalibreringen er lagret. Rødt lys og «Feil!»: kjør den en gang til. Hvis roboten legger til «Sjekk motoren» og dette gjentar seg, skriv til [kundestøtte](/no/contacts).
+- Sett roboten på en flat overflate. Legg den røde brikken med et tannhjul («Kalibrering») uten tall på kontrollpanelet og trykk **▶ Start**. Roboten måler motorpolariteten, fjerner slark og stiller inn rettlinjet bevegelse. Dette tar opptil 2 minutter. Det første halve minuttet må roboten stå helt stille, ikke rør den. Robotknappen virker ikke i denne tiden.
+- Grønt lys og «Lagret»: kalibreringen er lagret. Rødt lys og «Feil!»: kjør den en gang til. Hvis roboten også sier «Sjekk motoren» og dette gjentar seg, skriv til [kundestøtte](/no/contacts).
 - Hvis roboten sier «Trenger kalibrering» når du slår den på, kjør brikken «Kalibrering» uten tall.
 - Kalibrer deretter svingvinklene. Merk robotens nøyaktige retning på bordet. Du trenger 32 svinger på 90° med klokken: sett sammen programmet «Gjenta 8» og «Høyre» og kjør det fire ganger. Roboten skal gjøre åtte hele omdreininger (90 × 32 = 2880°) og komme tilbake til sin opprinnelige retning.
-- Se hvor mye roboten avviker fra markeringen, og korriger med brikken «Kalibrering» og et tall. Hvis roboten stopper før markeringen, legg til «+», for eksempel «Kalibrering» og «+5». Hvis den går forbi, legg til «−», for eksempel «Kalibrering» og «−5». Trykk deretter **▶ Start**. Tallet viser hvor mange grader roboten bommet med på alle 32 svingene til sammen. Roboten tar imot tall opp til 180. Er tallet større, eller klarer ikke roboten å lagre korreksjonen, blinker roboten rødt tre ganger og sier «Feil!», og alle lysene på kontrollpanelet blinker rødt. Et vanlig tall uten «+» eller «−» ved siden av «Kalibrering» virker ikke: cellen lyser rødt med en gang, før du trykker **▶ Start**.
+- Se hvor mye roboten avviker fra markeringen, og korriger med brikken «Kalibrering» og et tall. Hvis roboten stopper før markeringen, legg til «+», for eksempel «Kalibrering» og «+5». Hvis den går forbi, legg til «−», for eksempel «Kalibrering» og «−5». Trykk deretter **▶ Start**. Tallet viser hvor mange grader roboten bommet med på alle 32 svingene til sammen. Et avvik på 1 cm ved kanten av roboten er omtrent 10°. Korreksjonene legges sammen: finnes ikke tallet du trenger, ta det nærmeste lavere og gjenta testen. Roboten tar imot tall opp til 180. Er tallet større, eller klarer ikke roboten å lagre korreksjonen, blinker roboten rødt tre ganger og sier «Feil!», og alle lysene på kontrollpanelet blinker rødt. Et vanlig tall uten «+» eller «−» ved siden av «Kalibrering» virker ikke: cellen lyser rødt med en gang, før du trykker **▶ Start**.
 - Gjenta til roboten kommer nøyaktig tilbake til sin opprinnelige retning.
 - Kalibreringen lagres etter avslåing.
-- Merk! Tilbakestilling av kalibrering: hold robotknappen i 10 sekunder, lysene blinker rødt, grønt, blått og hvitt. Tilbakestillingen sletter kalibreringen av kjøring og svinger, volumet og avslått lyd. Sammenkoblingen med kontrollpanelet blir værende. Slå roboten av og på etterpå, og gjør kalibreringen på nytt fra begynnelsen.
+- Merk! Tilbakestilling av robotens innstillinger: hold robotknappen i 10 sekunder, lysene blinker rødt, grønt, blått og hvitt. Tilbakestillingen sletter kalibreringen av kjøring og svinger og setter volum og lyd tilbake til standard. Sammenkoblingen med kontrollpanelet blir værende. Slå roboten av og på etterpå, og gjør kalibreringen på nytt fra begynnelsen.
 
 <Accordion icon="rectangle-terminal" title="Kalibrering av første enhetsversjon (MVP) med robot på 10 cm i diameter">
-Denne metoden gjelder bare for den første versjonen (MVP). Med ny fastvare virker ikke «Kalibrering» med et vanlig tall: cellen blinker rødt.
+Denne metoden gjelder bare for den første versjonen (MVP). Med ny fastvare virker ikke «Kalibrering» med et vanlig tall: cellen lyser rødt.
 
 1. For å kalibrere gyroskopet plasserer du roboten på en horisontal overflate, legger brikken «Kalibrering» i kontrollpanelet og trykker **▶ Start**.
 2. For å kalibrere distansen måler du hvor langt roboten faktisk kjører med kommandoen «Fremover». Legg inn «Kalibrering» og brikken med ønsket verdi, og trykk deretter **▶ Start**. Du kan skrive verdien til en hvilken som helst NFC-brikke med en mobiltelefon med NFC: som tekst i formen nXXX (for eksempel n095 for 95 mm). Etter dette kjører roboten nøyaktig distanse.
@@ -190,7 +194,7 @@ Denne metoden gjelder bare for den første versjonen (MVP). Med ny fastvare virk
 
 ### Programmering av NFC-brikker
 
-Du kan endre brikker eller **lage dine egne**: kommandoer, tall eller aritmetiske operasjoner. Du trenger en telefon med NFC og en app for å lese og skrive tagger, for eksempel «NFC Tools». Koden skrives på en tom NFC-tagg som enkel tekst på 4 tegn.
+Du kan endre brikker eller **lage dine egne**: kommandoer, tall eller aritmetiske operasjoner. Du trenger en telefon med NFC og en app for å lese og skrive tagger, for eksempel «NFC Tools». Koden skrives på en tom NFC-tagg som enkel tekst på 4 tegn. Koder og video finner du på siden [Kommandobrikker](/no/nfc).
 
 ## Viktig
 
@@ -200,7 +204,7 @@ Alle sikkerhetsadvarsler og regelverksinformasjon finner du på siden [Bruksanvi
 
 Enheten inneholder Li-ion-batterier. **Lad dem kun under tilsyn** av voksne, med standard USB 5 V og USB-C-kabel.
 
-En time lading av kontrollpanel og robot er nok til 1–2 leksjoner. Full ladning (2–3 timer) er nok til 3 leksjoner på 30–45 minutter. Over tid kan batterikapasiteten bli mindre. Forhandleren eller et verksted kan bytte dem ut med nye (16340 Li-ion).
+En time lading av kontrollpanel og robot er nok til 1–2 økter. Full ladning (2–3 timer) er nok til 3 økter på 30–45 minutter. Over tid kan batterikapasiteten bli mindre. Forhandleren eller et verksted kan bytte batteriene (16340 Li-ion).
 
 Når du slår på, viser lysene batterinivået: grønt, gult eller rødt. Rødt når du slår på, betyr at du snart må lade. Når batteriet er tomt, sier enheten (robot eller kontrollpanel) «Lad meg opp» og slår seg av.
 

@@ -7,7 +7,7 @@ mode: "default"
 
 Zum Ausdrucken: [PDF des ganzen Buchs, A4](https://github.com/primastem/mintlify-docs/raw/main/de/book-3/files/book-3.pdf)
 
-Im letzten Kapitel gibt es keine neuen Tokens. Die Kinder zeichnen eine Straße mit Häusern, kleben einen Würfel und schreiben ihre Programme in einer richtigen Programmiersprache auf.
+Im letzten Kapitel gibt es keine neuen Tokens. Die Kinder zeichnen eine Straße mit Häusern und ein Würfelnetz und schreiben ihre Programme in einer richtigen Programmiersprache auf.
 
 ## Aktivität 7.1. Eine Straße mit Häusern
 
@@ -61,7 +61,7 @@ Gehen Sie das Programm gemeinsam mit den Kindern durch:
 1. Vorwärts 100: Der Roboter zeichnet die linke Dachschräge.
 2. Rechts 120, Vorwärts: die rechte Dachschräge.
 3. Rechts, Vorwärts: die Unterkante des Daches. Es gibt keine Zahlen, das Steuerboard merkt sich 120 und 100.
-4. Dreimal die Funktion: eine Vierteldrehung nach links und noch eine Wand.
+4. Dreimal die Funktion: eine Vierteldrehung nach links und noch eine Seite des Quadrats.
 
 Fragen Sie: „Wo liegt die Zahl, die die Größe des ganzen Hauses bestimmt?“ Unter dem ersten Befehl.
 
@@ -71,7 +71,7 @@ Legen Sie das A3-Blatt mit der kurzen Seite zu sich.
 
 1. Ziehen Sie mit dem Lineal 7 cm vom unteren Rand die Bodenlinie.
 2. Start: 7 cm vom linken Rand und 10 cm über der Bodenlinie. Das ist die linke obere Ecke der Wände.
-3. Ziehen Sie vom Startpunkt mit Bleistift eine 10 cm lange Linie nach oben. Legen Sie die Winkelschablone daran an: die spitze Ecke auf den Startpunkt, die lange Kante ohne Pfeil entlang der Linie.
+3. Ziehen Sie vom Startpunkt mit Bleistift eine 10 cm lange Linie nach oben. Legen Sie die Winkelschablone daran an: den grünen Punkt auf den Start, die linke Kante entlang der Linie.
 4. Fahren Sie die Kante mit dem Pfeil nach. Der Roboter schaut in die Richtung dieses Pfeils: nach oben und etwas nach rechts.
 
 Nehmen Sie die Schablone weg und starten Sie den Roboter. Das Haus ist 10 cm breit und fast 19 cm hoch.
@@ -107,8 +107,6 @@ Erzählen Sie den Kindern: „Die Unterkante des Daches ging schräg weg, und di
 
 Kurzschreibweise: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Lösung.** Der vierte: Rechts 90. Dort gehört „Rechts“ ohne Zahl hin, dann dreht sich der Roboter wieder um 120.
-
 Steuerboard: obere Reihe Vorwärts 100, Rechts 120, Vorwärts, Rechts 90, Vorwärts, Funktion × 3. Untere Reihe: Links, Vorwärts.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Steuerboard: obere Reihe Vorwärts 100, Rechts 120, Vorwärts, Rechts 90, Vorwä
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Lösung.** Der vierte: Rechts 90. Dort gehört „Rechts“ ohne Zahl hin, dann dreht sich der Roboter wieder um 120.
 
 ### Für Kinder, die früher fertig sind
 
@@ -139,7 +139,7 @@ Der Roboter zeichnet sechs Quadrate in Form eines Kreuzes. Schneidet man diese Z
 ### Ziele
 
 - Auf einem Blatt die Plätze für sechs Starts berechnen.
-- Aus einer flachen Zeichnung eine räumliche Figur machen.
+- Sehen, wie sich ein Würfel zu einer flachen Zeichnung aufklappt.
 
 ### Das brauchen Sie
 
@@ -152,7 +152,7 @@ Für jede Gruppe:
 - ein A4-Blatt für die Zusatzaufgabe;
 - das [Karoblatt](/de/book-3/sheet-blank-1cm), die Seite ohne Rahmen;
 - der [Startplan](/de/book-3/sheet-plan);
-- ein Bleistift, ein Lineal, eine Schere, Malerkrepp und die Rollenkarte.
+- Bleistift, Lineal, Malerkrepp und die Rollenkarte.
 
 Kleben Sie vorher aus Papier einen Würfel mit 10 cm Seitenlänge. Kleben Sie ihn so, dass man ihn wieder aufklappen kann.
 
@@ -252,11 +252,6 @@ Für jede Gruppe:
 - ein Heft;
 - ein Computer oder Tablet mit der Website [calormen.com/jslogo](https://www.calormen.com/jslogo/). Man tippt das Programm in die Zeile unten ein und drückt Run.
 
-Wenn Sie keine Computer haben, brauchen Sie:
-
-- den Roboter, das Steuerboard, einen Marker und ein A3-Blatt;
-- Tokens: „Funktion“, 2 „Vorwärts“, „Rechts“, der Wiederholungs-Token × 18, die Zahl 10 und +10.
-
 Beispielprogramme für Erwachsene stehen auf der Seite [PrimaSTEM und LOGO](/de/logo).
 
 ### Teil 1: Wir schreiben ein Programm auf drei Arten, 6 Minuten
@@ -287,9 +282,9 @@ Die Kinder übertragen die Schnecke `F10 FN ×18 [F+10 R]`.
 
 **Lösung:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Die Gruppen starten alle vier Programme auf der Website.
+Die Gruppen starten alle vier Programme auf der Website. Geben Sie vor jedem neuen Programm `cs` ein: Der Bildschirm wird gelöscht.
 
-Wenn Sie keine Computer haben, tauschen die Gruppen ihre Hefte. Die andere Gruppe liest den Text der Schnecke, legt das Programm auf das Steuerboard und startet den Roboter. Der Start ist in der Mitte eines A3-Blattes, der Roboter schaut nach rechts.
+Wenn Sie keine Computer haben, vergleichen die Gruppen ihren Text mit der Lösung.
 
 ### Abschluss, 7 Minuten
 
@@ -303,7 +298,7 @@ Erzählen Sie den Kindern: „Ein Quadrat wurde so übertragen: `repeat 4 [fd 10
 
 ### Für Kinder, die früher fertig sind
 
-Das ist eine schwere Aufgabe. Hier ist die Spirale aus Aktivität 6.2 in Logo. Die Funktion heißt `spiral` und startet sich selbst:
+Das ist eine schwere Aufgabe. Hier ist die Spirale aus Aktivität 6.2 in Logo. Die Funktion heißt `spiral` und startet sich selbst. Um sie Zeile für Zeile einzutippen, klappen Sie das Eingabefeld mit dem Pfeil in seiner rechten Ecke auf:
 
 ```
 to spiral :a

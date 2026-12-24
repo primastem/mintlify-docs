@@ -89,7 +89,7 @@ De inhoud hangt af van de uitvoering.
 ### De robot en de bediening aanzetten
 
 1. Zet de robot aan: de knop zit bovenop, met het aan-uitteken eromheen, een ring met een streepje. Zet daarna de bediening aan met de knop linksvoor.
-2. Zolang er geen verbinding is, branden ze allebei lichtblauw. Als er verbinding is, lichten de vrije cellen van de bediening wit op.
+2. Zolang er geen verbinding is, branden ze allebei lichtblauw. Als er verbinding is, licht de bovenste rij van de bediening wit op.
 3. De robot is klaar als hij met zijn ogen knippert.
 
 Zolang er geen kaartjes op de bediening liggen, houdt u die vlak: de robot rijdt de kant op waarheen u de bediening kantelt. Zodra u het eerste kaartje neerlegt, houdt dat op.
@@ -138,7 +138,7 @@ Druk nog een keer op **▶ Start** om de robot te stoppen. Controleer daarna:
 
 1. Stond de robot op het goede vakje en keek hij de goede kant op?
 2. Liggen alle kaartjes op volgorde, van links naar rechts?
-3. Brandt er een rood lampje op de bediening? Een cel licht rood op als de kaartjes daar verkeerd liggen. De robot slaat die cel over.
+3. Brandt er een rood lampje op de bediening? Een paar cellen licht rood op als de kaartjes daar verkeerd liggen. De robot slaat dat paar over.
 
 ## De robot en de bediening
 
@@ -167,7 +167,7 @@ Voor de activiteiten in dit boek hebt u Vooruit, Links, Rechts en Functie nodig.
 
 - **A** is de bovenste rij: 6 paar cellen. Hier komt het programma.
 - **B** is de knop **▶ Start**. Hij start het programma en stopt de robot terwijl die rijdt.
-- **C** is de onderste rij: 5 paar cellen. Hier komen de commando's voor het kaartje Functie.
+- **C** is de onderste rij: 5 paar cellen. Hier komen de commando's voor het kaartje Functie. Deze rij brandt alleen als Functie in de bovenste rij ligt.
 - **D** zijn de twee cellen van één paar. Meestal komt het commando in de bovenste cel en een herhaalkaartje of getal in de onderste.
 - **E** is een lijn met pijlen. Die laat zien in welke volgorde de robot de commando's uitvoert.
 - **F** is een lampje. Elk paar heeft er een.
@@ -208,11 +208,16 @@ Hier liggen in de onderste rij Vooruit en Rechts. Komt de robot in de bovenste r
 
 U kunt Functie een paar keer neerleggen. In het volgende programma liggen er drie, en onder de laatste ligt Herhaal 2. In totaal voert de robot de onderste rij vier keer uit en rijdt hij een vierkant.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Start in de simulator](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Programma op de bediening">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="De weg van de robot">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Stroom
 
@@ -226,7 +231,7 @@ De robot en de bediening maken zelf verbinding via Bluetooth, tot op 5 meter afs
 
 Is uw robot nieuw of komt er geen verbinding, koppel de apparaten dan opnieuw:
 
-1. Zet de robot aan en daarna de bediening.
+1. Staan er andere robots in de buurt, zet die dan uit. Zet uw eigen robot aan en daarna de bediening.
 2. Druk op **▶ Start** en houd de knop langer dan 10 seconden ingedrukt. Na 5 seconden klinkt een kort piepje: laat de knop niet los.
 3. Na 10 seconden beginnen de robot en de bediening te koppelen.
 
@@ -252,7 +257,7 @@ Een leeg speelveld:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Hetzelfde speelveld met plaatjes:
+Een voorbeeld van een speelveld met plaatjes:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Wijs de kinderen hierop: "Bij een draai gaat de robot niet naar een ander vakje.
 
 ### Deel 4: we proberen het zelf, 6 minuten
 
-De kinderen leggen om de beurt een programma van drie kaartjes, in de volgorde die ze willen, en starten het. Voor de start zegt ieder kind wat de robot eerst doet en wat daarna.
-
 Laat twee regels zien:
 
 - in één paar cellen komt één commando;
 - de robot voert de commando's van links naar rechts uit.
+
+De kinderen leggen om de beurt een programma van drie kaartjes, in de volgorde die ze willen, en starten het. Voor de start zegt ieder kind wat de robot eerst doet en wat daarna.
 
 Komt de robot bij de rand van de tafel, stop hem dan: druk nog een keer op **▶ Start**.
 
@@ -380,7 +385,7 @@ Bij activiteit 2 reed de robot zelf. Nu verplaatsen de kinderen hem met de hand 
 
 - het speelveld, de robot en de bediening;
 - kaartjes: 3 Vooruit, 1 Links en 1 Rechts;
-- [missiekaarten](/nl/book-1/attachment-2), één setje per groep. Het laatste blad met de oplossingen houdt u zelf;
+- [missiekaarten](/nl/book-1/attachment-2), één setje per groep. Het laatste blad met de antwoorden houdt u zelf;
 - briefjes voor het speelveld: een rondje voor de start en een vlag voor het doel. In plaats van briefjes kunt u stickers, blokjes of poppetjes gebruiken. Zet een blokje in de hoek van het vakje, zodat de robot er niet tegenaan rijdt.
 
 Leg het startrondje op het derde vakje van links in de vierde rij van boven. Het blijft daar de hele activiteit liggen.
@@ -477,7 +482,7 @@ Bediening: bovenste rij Vooruit, Vooruit, Rechts, Vooruit.
 
 De kinderen leggen het programma van de kaart op de bediening. Leg de vlag op het speelveld, zet de robot neer zoals in een van de missies en druk op **▶ Start**. De robot rijdt nu zelf de weg waarlangs de kinderen hem met de hand hebben verplaatst.
 
-Kies daarna een andere missie. Laat de kaartjes liggen en draai alleen de robot.
+Kies daarna een andere missie: verleg de vlag, zet de robot terug op de start en draai hem zoals bij die missie hoort. Laat de kaartjes liggen.
 
 ### Afsluiting, 5 minuten
 
@@ -501,7 +506,7 @@ De kinderen zien een programma en tekenen op de vakjes hoe de robot gaat rijden.
 ### Wat u nodig hebt
 
 - voor ieder kind de bladen "[Bijlage 3. Teken de weg bij het programma](/nl/book-1/attachment-3)";
-- potloden;
+- potloden, en voor het voorbeeld een groot vel papier;
 - om te controleren: het speelveld, de robot, de bediening en kaartjes: 4 Vooruit, 1 Links, 1 Rechts.
 
 ### Deel 1: samen een voorbeeld, 8 minuten
@@ -510,7 +515,7 @@ Teken op een groot blad vakjes en de robot in de hoek linksonder, met de ogen na
 
 ### Deel 2: we tekenen, 17 minuten
 
-Op de bladen staan vier speelvelden. Programma A is één programma voor twee speelvelden: de robot kijkt daar verschillende kanten op. Op het blad met programma B heeft elk speelveld een eigen programma. De kinderen tekenen de weg en markeren het vakje waar de robot stopt.
+Op de bladen staan vier speelvelden. Programma A is één programma voor twee speelvelden: de robot kijkt daar verschillende kanten op. Programma's B en C hebben elk één speelveld. De kinderen tekenen de weg en markeren het vakje waar de robot stopt.
 
 Vindt een kind het moeilijk, geef het dan een klein speelgoedje in plaats van de robot. Het kind schuift het over het speelveld op het blad en draait het bij elk commando.
 
@@ -554,7 +559,7 @@ Bediening: bovenste rij Vooruit, Vooruit, Vooruit.
   </Frame>
 </Columns>
 
-**Programma B, eerste speelveld.** De robot kijkt naar boven, draait naar rechts en rijdt twee vakjes.
+**Programma B.** De robot kijkt naar boven, draait naar rechts en rijdt twee vakjes.
 
 Bediening: bovenste rij Rechts, Vooruit, Vooruit.
 
@@ -569,7 +574,7 @@ Bediening: bovenste rij Rechts, Vooruit, Vooruit.
   </Frame>
 </Columns>
 
-**Programma B, tweede speelveld.** De robot rijdt één vakje omhoog, draait naar rechts en rijdt er nog een. Dan draait hij naar links en rijdt twee vakjes omhoog.
+**Programma C.** De robot rijdt één vakje omhoog, draait naar rechts en rijdt er nog een. Dan draait hij naar links en rijdt twee vakjes omhoog.
 
 Bediening: bovenste rij Vooruit, Rechts, Vooruit, Links, Vooruit, Vooruit.
 
@@ -692,7 +697,7 @@ Bediening: bovenste rij Vooruit, Vooruit, Links, Vooruit.
 ### Deel 2: we spelen, 32 minuten
 
 1. Het eerste kind gooit twee keer met de dobbelsteen. Het eerste getal is de kolom, tel van links. Het tweede is de rij, tel van boven. De anderen leggen de vlag op dat vakje.
-2. Het tweede kind beslist welke kant de robot bij de start op kijkt en legt het programma.
+2. Het tweede kind beslist welke kant de robot bij de start op kijkt en legt het programma. Zijn zes paar cellen niet genoeg? Zet de robot met de ogen naar de vlag en kies een weg met één draai.
 3. Het derde kind verplaatst de robot met de hand volgens de commando's en controleert of hij bij de vlag komt.
 4. Zet de robot terug op de start, draai hem zoals afgesproken en druk op **▶ Start**.
 5. Kwam de robot niet aan? Zoek samen de fout, verbeter die en start opnieuw.
@@ -740,7 +745,7 @@ Een kind legt twee kaartjes Vooruit in de bovenste rij en start de robot. De rob
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Nu legt het kind de twee kaartjes Vooruit in de onderste rij en één kaartje Functie in de bovenste rij. Vraag: "Wat gaat de robot doen?"
+Nu haalt het kind de twee kaartjes Vooruit weg en legt het één kaartje Functie in de bovenste rij. De onderste rij gaat branden. Het kind legt daar de twee kaartjes Vooruit in. Vraag: "Wat gaat de robot doen?"
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ De robot rijdt twee vakjes en draait naar rechts.
 
 ### Deel 3: we leggen vier keer Functie, 7 minuten
 
-Haal alles uit de bovenste rij. Laat in de onderste rij één Vooruit liggen en leg Rechts in het volgende paar rechts daarvan. Leg vier kaartjes Functie in de bovenste rij.
+Laat in de bovenste rij Functie liggen, haal Rechts weg en leg er nog drie kaartjes Functie bij. Nu zijn het er vier. Laat in de onderste rij één Vooruit liggen en leg Rechts in het volgende paar rechts daarvan.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ De weg is lang en er zijn maar vier kaartjes Vooruit. De kinderen ontdekken zelf
 
 De start is in de hoek rechtsonder van het speelveld. Leg het briefje met de nachtelijke hemel 4 vakjes hoger en 4 vakjes meer naar links dan de start: dat is het tweede vakje van links in de tweede rij van boven. Op het plaatje van de weg, verderop, staan nog meer tekeningen, die hoeft u niet neer te leggen.
 
-Hebt u meer groepen, dan maakt elke groep het programma op tafel met kaartjes of met papiertjes waarop de groep zelf de commando's heeft getekend, 4 van elke soort. De robot en de bediening hebt u alleen nodig om te controleren.
+Hebt u meer groepen en maar één set, dan werkt één groep met de bediening. De andere groepen maken het programma op tafel met papiertjes waarop ze zelf de commando's hebben getekend, 4 van elke soort. De papiertjes leggen ze in twee rijen, net als op de bediening: boven het programma, onder de commando's voor Functie. De robot en de bediening hebben deze groepen alleen nodig om te controleren.
 
 ### Deel 1: we kiezen een weg, 10 minuten
 
@@ -807,11 +812,11 @@ De kinderen laten wegen zien. Eén kind verplaatst de robot met de hand en de an
 
 ### Deel 2: we hebben te weinig kaartjes, 18 minuten
 
-Vraag de kinderen het programma te leggen. Al snel zijn de kaartjes Vooruit op: het zijn er vier en er zijn er acht nodig.
+Vraag de kinderen het programma te leggen: de groep met de bediening legt kaartjes op de bediening, de groepen zonder bediening leggen papiertjes op tafel. Al snel zijn de kaartjes Vooruit op: het zijn er vier en er zijn er acht nodig.
 
-Vraag: "Welk kaartje vervangt een paar andere?" Geef de kinderen tijd om na te denken. Leg op tafel twee rijen, net als op de bediening: boven het programma, onder de commando's voor Functie.
+Vraag: "Welk kaartje vervangt een paar andere?" Geef de kinderen tijd om na te denken. Leg op de bediening eerst Functie in de bovenste rij: de onderste rij gaat branden en daar kunnen commando's in.
 
-Lukt het niet, geef dan een hint: "We leggen alle vier de kaartjes Vooruit in de onderste rij. Hoeveel vakjes rijdt de robot als hij Functie ziet?" Lukt het niet met de gekozen weg, stel dan een rechte weg voor: vier vakjes omhoog en vier naar links.
+Lukt het niet, geef dan een hint: "We leggen Functie in de bovenste rij en alle vier de kaartjes Vooruit in de onderste rij. Hoeveel vakjes rijdt de robot als hij Functie ziet?" Lukt het niet met de gekozen weg, stel dan een rechte weg voor: vier vakjes omhoog en vier naar links.
 
 **Eerste oplossing.** De robot rijdt vier vakjes omhoog, draait naar links en rijdt er nog vier.
 
@@ -828,7 +833,7 @@ Bediening: bovenste rij Functie, Links, Functie. Onderste rij: Vooruit, Vooruit,
   </Frame>
 </Columns>
 
-**Tweede oplossing.** De robot rijdt een trapje: een vakje omhoog, een vakje naar links, en dat vier keer.
+**Tweede oplossing, een trapje.** Die is moeilijker. Stel haar in deel 3 voor aan kinderen bij wie de eerste al gelukt is, als er tijd over is. De robot rijdt zo: een vakje omhoog, een vakje naar links, en dat vier keer.
 
 Bediening: bovenste rij Functie, Functie, Functie, Functie. Onderste rij: Vooruit, Links, Vooruit, Rechts.
 
@@ -838,13 +843,13 @@ Bediening: bovenste rij Functie, Functie, Functie, Functie. Onderste rij: Voorui
 
 ### Deel 3: we starten de robot, 12 minuten
 
-De kinderen leggen het programma op de bediening. Zet de robot in de hoek rechtsonder, met de ogen naar boven, en druk op **▶ Start**.
+Zet de robot in de hoek rechtsonder, met de ogen naar boven. De groep met de bediening drukt op **▶ Start**. Daarna leggen de groepen zonder bediening om de beurt hun programma met kaartjes op de bediening en starten ook de robot.
 
 Kwam de robot niet aan? Zoek het kaartje waarna hij verkeerd afsloeg. Verbeter het programma en start nog eens.
 
 ### Afsluiting, 5 minuten
 
-Vraag: "Waarom waren vier kaartjes Vooruit genoeg?" Ze lagen in de onderste rij en de robot voerde ze twee keer uit. In de oplossing met het trapje waren zelfs twee genoeg.
+Vraag: "Waarom waren vier kaartjes Vooruit genoeg?" Ze lagen in de onderste rij en de robot voerde ze twee keer uit. Hebben kinderen het trapje geprobeerd, vertel dan dat daar zelfs twee genoeg waren.
 
 ---
 
@@ -905,7 +910,7 @@ Bediening: bovenste rij Vooruit, Links, Vooruit, Rechts, Vooruit.
 
 [Start in de simulator](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-De robot stopte een vakje onder de berg. Vraag: "Wat ontbreekt er?"
+De robot stopte een vakje onder de berg. Vraag: "Wat klopt er niet in het programma?"
 
 **Antwoord.** Eén kaartje Vooruit na Links. Het goede programma is hetzelfde als in het eerste deel.
 
@@ -931,8 +936,8 @@ In de programma's zitten weer fouten, maar de robot staat nog niet op tafel. De 
 ### Wat u nodig hebt
 
 - voor ieder kind de bladen "[Bijlage 4. Zoek en verbeter de fout in het programma](/nl/book-1/attachment-4)";
-- potloden in twee kleuren;
-- om te controleren: het speelveld, de robot, de bediening en kaartjes: 4 Vooruit, 1 Links en 2 Rechts.
+- potloden, maar geen blauwe: op het blad staan blauwe pijlen;
+- om te controleren: het speelveld, de robot, de bediening en kaartjes: 4 Vooruit, 3 Links en 2 Rechts.
 
 ### Deel 1: we bekijken het blad, 5 minuten
 
@@ -949,10 +954,10 @@ Vertel welke fouten er kunnen zijn:
 De kinderen werken bij elk programma zo:
 
 1. Ze tekenen met potlood hoe de robot rijdt met het programma met de fout.
-2. Ze zoeken de plek waar die weg afwijkt van de blauwe pijlen.
+2. Ze zoeken de plek waar die weg afwijkt van de blauwe pijlen of ophoudt voor de vlag.
 3. Ze tekenen of schrijven het goede programma op de lege bediening. In plaats van woorden mogen ze pijlen tekenen.
 
-In programma 3 kijkt de robot op de start naar links, waarschuw de kinderen daarvoor. Door de fout rijdt hij over de rand van het speelveld. De kinderen trekken de lijn ook tot daar.
+Bekijk programma 3 samen, dat is het moeilijkste. De robot kijkt op de start naar links, laat dat aan de kinderen zien. Door de fout rijdt hij over de rand van het speelveld. De kinderen trekken de lijn ook tot daar.
 
 Vindt een kind het moeilijk, laat het dan een klein speelgoedje over het speelveld schuiven en het bij elk commando draaien.
 
@@ -996,7 +1001,7 @@ Op het eerste plaatje is de fout rood aangegeven, op het tweede staat het verbet
   </Frame>
 </Columns>
 
-**Programma 3.** Aan het begin is de tweede Rechts vergeten. De robot kijkt naar links, en om naar rechts te rijden moet hij twee keer draaien.
+**Programma 3.** Aan het begin is de tweede Rechts vergeten. De robot kijkt naar links, en om naar rechts te rijden moet hij twee keer draaien. Twee kaartjes Links leggen mag ook, dat is ook goed.
 
 <Columns cols={3}>
   <Frame caption="Programma met een fout">
@@ -1088,7 +1093,7 @@ De robot komt uit op het vakje dat één vakje hoger en één vakje rechts van d
 
 ### Deel 2: we spelen, 32 minuten
 
-1. **Programma.** Een kind zet de robot in een hoek van het speelveld. Het legt twee commando's in de onderste rij en één tot drie kaartjes in de bovenste, en minstens een daarvan is Functie.
+1. **Programma.** Een kind zet de robot in een hoek van het speelveld. Het legt één tot drie kaartjes in de bovenste rij, en minstens een daarvan is Functie. In de onderste rij legt het twee commando's.
 2. **Raden.** De anderen leggen hun briefje in de hoek van een vakje. Herinner ze eraan: "Zie je Functie, lees dan de onderste rij."
 3. **Controleren.** Eén kind verplaatst de robot met de hand volgens het programma. Daarna zetten de kinderen de robot terug in de hoek en drukken op **▶ Start**.
 
@@ -1118,7 +1123,7 @@ De printplaat van de robot bestuurt twee motoren van 5 V, twee gekleurde lampjes
 
 ### Eigen kaartjes
 
-U kunt extra kaartjes maken, bijvoorbeeld Herhaal 15 of nog een paar kaartjes Vooruit. Daarvoor hebt u lege kaartjes met NFC-stickers en een telefoon met NFC nodig. De meeste stickers met een frequentie van 13,56 MHz werken.
+U kunt extra kaartjes maken, bijvoorbeeld Herhaal 15 of nog een paar kaartjes Vooruit. Daarvoor hebt u lege kaartjes met NFC-stickers en een telefoon met NFC nodig. Geschikt zijn stickers van 13,56 MHz van het type NTAG213, NTAG215 of NTAG216.
 
 Op ons YouTube-kanaal staat een video-instructie: https://www.youtube.com/@primastem
 

@@ -21,7 +21,7 @@ Wymiary: D=120 mm, H=44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-Robot ma przycisk zasilania, diody LED, głośnik, przycisk funkcyjny i port USB-C do ładowania akumulatora.
+Robot ma na górze dwa przyciski. Przycisk zasilania jest oznaczony pierścieniem z kreską. Drugi przycisk ma pełny pierścień, dalej nazywamy go „przyciskiem robota”. Są też diody LED, głośnik i port USB-C do ładowania akumulatora.
 
 Na środku robota można zamontować pisak o średnicy do 10 mm. Wtedy robot rysuje proste kształty podczas jazdy.
 
@@ -33,7 +33,7 @@ Wymiary: L=317 mm, W=217 mm, H=62 mm.
 
 ![control](../images/usermanual/control.png)
 
-Pilot ma 11 par gniazd na żetony poleceń i wartości. 6 par u góry służy do programu głównego, 5 par na dole do podprogramu.
+Pilot ma 11 par gniazd na żetony poleceń i wartości: 6 par u góry dla programu głównego, 5 par na dole dla podprogramu.
 
 Pilot ma dwa przyciski. Lewy włącza pilota. Prawy, **▶ Start / Stop**, uruchamia i zatrzymuje program.
 
@@ -66,11 +66,9 @@ Z tych żetonów układa się program:
 - **Pauza**: robot stoi N sekund (1–999 s). Bez liczby obowiązuje ostatnia liczba pauzy, na początku 1 s.
 - **Żetony powtórzeń (pętle)**: mają kropki od 2 do 6 albo znak powtórzenia z liczbą w środku. Żeton z kostką zadaje losową liczbę powtórzeń od 1 do 6.
 
-> Żetony liczb i działań arytmetycznych rozszerzają program. Za ich pomocą można powtórzyć polecenie albo zmienić kąt lub odległość.
-
 #### Żetony wartości
 
-Są żetony kąta i odległości: 30°, 36°, 45° i ich wielokrotności (60°, 72° itd.). Kąty podaje się w stopniach, odległości w milimetrach. Domyślnie robot obraca się o 90° i jedzie 150 mm (15 cm).
+Na żetonie jest liczba od 1 do 999. W parze z „Naprzód” lub „Wstecz” oznacza milimetry, z obrotem stopnie, a z „Pauzą” sekundy. Domyślnie robot obraca się o 90° i jedzie 150 mm (15 cm).
 
 #### Żetony działań arytmetycznych
 
@@ -98,15 +96,22 @@ Dzielenie i pierwiastek zaokrąglają wynik do najbliższej liczby całkowitej. 
 
 Najpierw prosimy włączyć robota, potem pilota.
 
-Przed połączeniem prosimy postawić robota na płaskiej powierzchni. Dopóki połączenia nie ma, robot i pilot świecą na błękitno. Po połączeniu diody LED zaświecą się na biało.
+Przed połączeniem prosimy postawić robota na płaskiej powierzchni. Dopóki połączenia nie ma, robot i pilot świecą na błękitno. Po połączeniu górny rząd pilota i oczy robota świecą na biało. Dolny rząd zapala się, gdy w górnym leży „Funkcja”.
 
 Aby sprawdzić połączenie, należy włożyć żeton „Naprzód” i nacisnąć **▶ Start**.
 
-Pilot pamięta swojego robota i łączy się tylko z nim. Jeśli zestawów jest kilka, prosimy oznaczyć, który pilot należy do którego robota. Aby zmienić robota, należy powtórzyć parowanie.
+Pilot pamięta swojego robota i łączy się tylko z nim. Jeśli zestawów jest kilka, prosimy oznaczyć, który pilot należy do którego robota. Aby zmienić robota, należy powtórzyć parowanie, jak opisano poniżej.
 
-Jeśli połączenia nie ma, prosimy odłączyć kabel ładowania od robota: podczas ładowania robot może się nie łączyć i nie jechać. Potem należy wyłączyć i włączyć oba urządzenia. Jeśli przy włączeniu światło jest czerwone, najpierw należy naładować urządzenie. W pobliżu silnych źródeł pola elektromagnetycznego (telefon komórkowy, punkt dostępu Wi-Fi) połączenie może na chwilę zanikać.
+Jeśli połączenia nie ma, prosimy odłączyć kabel ładowania od robota: podczas ładowania robot może się nie łączyć i nie jechać. Potem należy wyłączyć i włączyć oba urządzenia. Jeśli nadal świecą na błękitno, należy sparować je ponownie. Jeśli przy włączeniu światło jest czerwone, najpierw należy naładować urządzenie. W pobliżu silnych źródeł pola elektromagnetycznego (telefon komórkowy, punkt dostępu Wi-Fi) połączenie może na chwilę zanikać.
 
-> **Po aktualizacji oprogramowania** może być potrzebne ponowne parowanie urządzeń. Jeśli w pobliżu są inne włączone roboty, należy je wyłączyć. Należy włączyć robota, potem pilota. Jeśli pilot świeci na biało, jest już połączony z robotem i parowanie się nie zacznie: najpierw należy wyłączyć tego robota. Gdy oba urządzenia świecą na błękitno, należy przytrzymać **▶ Start** na pilocie dłużej niż 10 sekund. W 5. sekundzie zabrzmi krótki sygnał: nie należy puszczać przycisku. W 10. sekundzie zacznie się parowanie.
+### Ponowne parowanie
+
+Parowanie bywa potrzebne po aktualizacji oprogramowania, przy zmianie robota albo gdy połączenie się nie pojawia. Jeśli pilot świeci na biało, a Państwa robot jedzie zgodnie z poleceniem, nic nie trzeba robić.
+
+1. Wyłączyć inne roboty w pobliżu. Jeśli pilot świeci na biało, a Państwa robot nie jedzie, pilot jest połączony z innym robotem i parowanie się nie zacznie, dopóki tamten jest włączony.
+2. Postawić swojego robota na podłodze. Włączyć go, a potem pilota.
+3. Gdy oba urządzenia świecą na błękitno, przytrzymać **▶ Start** na pilocie dłużej niż 10 sekund. W 5. sekundzie zabrzmi krótki sygnał: nie puszczać przycisku.
+4. W 10. sekundzie zacznie się parowanie. Robot lekko się obróci i uruchomi ponownie, to normalne. Gdy światła zrobią się białe, urządzenia są połączone.
 
 ### Sterowanie robotem przez przechylanie pilota
 
@@ -160,30 +165,29 @@ Domyślnie:
 - Jeśli nacisną Państwo **▶ Start**, gdy w górnym rzędzie nie ma żetonów, pilot rzuca kostką: na 2 sekundy zapala się od 1 do 6 liliowych świateł.
 - Pilot pamięta ostatnią **ustawioną wartość** (odległość lub kąt) każdego polecenia ruchu do wyłączenia zasilania. Na przykład jeśli „Naprzód” dostało 100, wszystkie kolejne „Naprzód” też przejadą 100 mm.
 - Wartości po działaniach arytmetycznych też są zapamiętywane, więc każde nowe uruchomienie liczy dalej: „Naprzód” i „+50” przejedzie 200 mm, potem 250, potem 300. Aby zacząć od nowa, należy wyłączyć i włączyć pilota.
-- **Domyślny krok** zmienia żeton serwisowy „Domyślny krok”. Zmienia on krok dla „Naprzód” i „Wstecz”. Na przykład dla 12 cm należy włożyć go z liczbą 120. Wartość zostaje po wyłączeniu zasilania. Pasują liczby od 1 do 999. Bez liczby żeton przywraca 150 mm. Z działaniem arytmetycznym albo zerem gniazdo mignie na czerwono, a krok się nie zmieni.
-- Pilot i robot **wyłączają się same**, jeśli przez 15 minut nic się nie dzieje.
+- **Domyślny krok** dla „Naprzód” i „Wstecz” można zmienić żetonem serwisowym „Domyślny krok”. Na przykład dla 12 cm należy włożyć go do pary z liczbą 120 i nacisnąć **▶ Start**. Wartość zostaje po wyłączeniu zasilania. Pasują liczby od 1 do 999. Bez liczby żeton przywraca 150 mm. Z działaniem arytmetycznym albo zerem gniazdo mignie na czerwono, a krok się nie zmieni.
+- Aby **wyłączyć** robota lub pilota, należy jeszcze raz nacisnąć przycisk zasilania: urządzenie od razu się wyłączy. Jeśli przez 15 minut nic się nie dzieje, wyłączają się same.
 - Gdy robot czeka na polecenie, mruga oczami. Widać wtedy, że jest włączony i gotowy.
-- **Gdy krótko nacisną Państwo przycisk robota**, robot odczyta żeton pod sobą i powie, co to jest.
-- **Wszystkie dźwięki robota** wyłączą i włączą Państwo, przytrzymując przycisk robota przez 5 sekund. Należy poczekać na krótki sygnał i puścić przycisk. Robot mignie na czerwono, jeśli dźwięk się wyłączył, i na zielono, jeśli się włączył.
-- **Dźwięk pilota** wyłączą i włączą Państwo, przytrzymując **▶ Start** przez 5 sekund. Należy poczekać na krótki sygnał i puścić przycisk. Gdy program jest wykonywany, przytrzymanie nie działa.
+- **Robot odczytuje żeton pod sobą** po każdym poleceniu ruchu i wymawia jego nazwę. Aby odczytać żeton bez programu, należy krótko nacisnąć przycisk robota.
+- **Wszystkie dźwięki robota** można wyłączyć i włączyć, przytrzymując przycisk robota przez 5 sekund. Należy poczekać na krótki sygnał i puścić przycisk. Nie należy trzymać dłużej: w 10. sekundzie zresetują się ustawienia robota. Robot mignie na czerwono, jeśli dźwięk się wyłączył, i na zielono, jeśli się włączył.
+- **Dźwięk pilota** można wyłączyć i włączyć, przytrzymując **▶ Start** przez 5 sekund. Należy poczekać na krótki sygnał i puścić przycisk. Gdy program jest wykonywany, przytrzymanie nie działa.
 - **Po aktualizacji oprogramowania** robot może potrzebować kalibracji ruchu.
 - **Reset ustawień robota**: należy przytrzymać przycisk robota przez 10 sekund (więcej w sekcji „Kalibracja robota”).
-- **Parowanie pilota z robotem** może być potrzebne po aktualizacji oprogramowania. Gdy pilot świeci na błękitno, należy przytrzymać **▶ Start** dłużej niż 10 sekund. Sygnał w 5. sekundzie oznacza, że trzeba trzymać dalej.
 
 ### Kalibracja robota
 
 - Przed kalibracją prosimy zaktualizować robota i pilota do najnowszej stabilnej wersji oprogramowania na [update.primastem.com](https://update.primastem.com) ([jak zaktualizować](/pl/update)). Na starym oprogramowaniu kalibracja może wyjść niedokładna.
-- Najpierw należy uruchomić żeton „Kalibracja” bez liczby. Robot sprawdzi biegunowość silników, usunie luzy i ustawi jazdę po linii prostej. Trwa to do 2 minut. Przez pierwsze pół minuty robot musi stać nieruchomo, prosimy go nie dotykać. Przycisk robota w tym czasie nie działa.
+- Postawić robota na płaskiej powierzchni. Położyć na pilocie czerwony żeton z kołem zębatym („Kalibracja”) bez liczby i nacisnąć **▶ Start**. Robot sprawdzi biegunowość silników, usunie luzy i ustawi jazdę po linii prostej. Trwa to do 2 minut. Przez pierwsze pół minuty robot musi stać nieruchomo, prosimy go nie dotykać. Przycisk robota w tym czasie nie działa.
 - Zielone światło i „Zapisano”: kalibracja jest zapisana. Czerwone światło i „Błąd!”: należy uruchomić ją jeszcze raz. Jeśli robot doda „Sprawdź silnik” i to się powtarza, prosimy napisać do [wsparcia](/pl/contacts).
 - Jeśli po włączeniu robot mówi „Potrzebna kalibracja”, należy uruchomić żeton „Kalibracja” bez liczby.
 - Potem należy skalibrować kąty obrotu. Na blacie należy zaznaczyć dokładne ustawienie robota. Potrzeba 32 obrotów o 90° w prawo: należy zbudować program z żetonów „Powtórzenie 8” i „Prawo” i uruchomić go cztery razy. Robot powinien wykonać osiem pełnych obrotów (90 × 32 = 2880°) i wrócić do pierwotnego ustawienia.
-- Należy ocenić odchylenie od znaku i wprowadzić poprawkę żetonem „Kalibracja” z liczbą. Jeśli robot zatrzymał się przed znakiem, należy dodać „+”, na przykład „Kalibracja” i „+5”. Jeśli przekroczył znak, należy dodać „−”, na przykład „Kalibracja” i „−5”. Potem należy nacisnąć **▶ Start**. Liczba mówi, o ile stopni robot pomylił się łącznie we wszystkich 32 obrotach. Robot przyjmuje liczby do 180. Jeśli liczba jest większa albo robot nie może zapisać poprawki, robot trzy razy mignie na czerwono i powie „Błąd!”, a wszystkie światła pilota migną na czerwono. Zwykła liczba bez „+” lub „−” przy „Kalibracji” nie działa: gniazdo od razu zaświeci się na czerwono, jeszcze przed naciśnięciem **▶ Start**.
+- Należy ocenić odchylenie od znaku i wprowadzić poprawkę żetonem „Kalibracja” z liczbą. Jeśli robot zatrzymał się przed znakiem, należy dodać „+”, na przykład „Kalibracja” i „+5”. Jeśli przekroczył znak, należy dodać „−”, na przykład „Kalibracja” i „−5”. Potem należy nacisnąć **▶ Start**. Liczba mówi, o ile stopni robot pomylił się łącznie we wszystkich 32 obrotach. Przesunięcie o 1 cm przy brzegu robota to około 10°. Poprawki się sumują: jeśli nie ma potrzebnej liczby, należy wziąć najbliższą mniejszą i powtórzyć sprawdzenie. Robot przyjmuje liczby do 180. Jeśli liczba jest większa albo robot nie może zapisać poprawki, robot trzy razy mignie na czerwono i powie „Błąd!”, a wszystkie światła pilota migną na czerwono. Zwykła liczba bez „+” lub „−” przy „Kalibracji” nie działa: gniazdo od razu zaświeci się na czerwono, jeszcze przed naciśnięciem **▶ Start**.
 - Powtarzać, aż robot wróci dokładnie do pierwotnego ustawienia.
 - Kalibracja zostaje po wyłączeniu zasilania.
-- Uwaga! Reset kalibracji: należy przytrzymać przycisk robota przez 10 sekund, światła mrugną na czerwono, zielono, niebiesko i biało. Reset kasuje kalibrację jazdy i obrotów, głośność i wyłączony dźwięk. Parowanie z pilotem zostaje. Po resecie należy wyłączyć i włączyć robota, a potem powtórzyć kalibrację od początku.
+- Uwaga! Reset ustawień robota: należy przytrzymać przycisk robota przez 10 sekund, światła mrugną na czerwono, zielono, niebiesko i biało. Reset kasuje kalibrację jazdy i obrotów, głośność i wyłączony dźwięk. Parowanie z pilotem zostaje. Po resecie należy wyłączyć i włączyć robota, a potem powtórzyć kalibrację od początku.
 
 <Accordion title="Kalibracja pierwszej wersji urządzenia (MVP) z robotem o średnicy 10 cm" icon="rectangle-terminal">
-  Ten sposób dotyczy tylko pierwszej wersji (MVP). W nowym oprogramowaniu „Kalibracja” ze zwykłą liczbą nie działa, gniazdo mignie na czerwono.
+Ten sposób dotyczy tylko pierwszej wersji (MVP). W nowym oprogramowaniu „Kalibracja” ze zwykłą liczbą nie działa, gniazdo świeci na czerwono.
 
   1. Aby skalibrować żyroskop, należy postawić robota na poziomej powierzchni, włożyć żeton „Kalibracja” do pilota i nacisnąć **▶ Start**.
   2. Aby skalibrować odległość, należy zmierzyć, ile robot naprawdę przejechał po poleceniu „Naprzód”. Potem należy włożyć „Kalibracja” oraz żeton z potrzebną wartością i nacisnąć **▶ Start**. Wartość można zapisać na dowolnym żetonie NFC telefonem z NFC: tekstem w postaci nXXX (na przykład n095 dla 95 mm). Potem robot będzie przejeżdżał dokładną odległość.
@@ -191,7 +195,7 @@ Domyślnie:
 
 ### Programowanie żetonów NFC
 
-Mogą Państwo zmieniać żetony albo **tworzyć własne**: polecenia, liczby lub działania arytmetyczne. Potrzebny jest telefon z NFC i aplikacja do odczytu i zapisu znaczników, na przykład „NFC Tools”. Kod zapisuje się na pustym znaczniku NFC zwykłym tekstem z 4 znaków.
+Mogą Państwo zmieniać żetony albo **tworzyć własne**: polecenia, liczby lub działania arytmetyczne. Potrzebny jest telefon z NFC i aplikacja do odczytu i zapisu znaczników, na przykład „NFC Tools”. Kod zapisuje się na pustym znaczniku NFC zwykłym tekstem z 4 znaków. Kody i film są na stronie [Żetony poleceń](/pl/nfc).
 
 ## Ważne
 
@@ -209,7 +213,7 @@ Jeśli zestaw długo leży nieużywany, należy ładować akumulatory **raz na 2
 
 **Nie otwierać urządzenia** samodzielnie. Jeśli się zepsuło albo trzeba wymienić akumulatory, należy skontaktować się ze sprzedawcą lub serwisem elektroniki.
 
-Zestaw należy przechowywać, używać i ładować w suchym pomieszczeniu w temperaturze od \+5 do \+35 °C. Należy chronić go przed bezpośrednim słońcem, cieczami, kurzem i nagłymi zmianami temperatury lub wilgotności: od nich skrapla się woda.
+Zestaw należy przechowywać, używać i ładować w suchym pomieszczeniu w temperaturze od \+5 do \+35 °C. Należy chronić go przed bezpośrednim słońcem, cieczami, kurzem i nagłymi zmianami temperatury lub wilgotności: mogą one powodować skraplanie się pary wodnej.
 
 Urządzenie należy chronić przed wstrząsami i drganiami. Należy je przewozić i przechowywać w oryginalnym opakowaniu w temperaturze od \+5 do \+35 °C, chroniąc przed uszkodzeniami i wilgocią.
 

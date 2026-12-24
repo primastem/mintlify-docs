@@ -32,15 +32,13 @@ Ta strona jest dla nauczycieli, którzy znają LOGO lub Scratch, i dla wszystkic
 
 Każde polecenie ma własną zapamiętaną wartość: jeśli zmienią Państwo Naprzód, Lewo się nie zmieni. Po wyłączeniu pilota wszystkie wartości wracają do domyślnych: 150 mm, 90°, 1 s dla Pauzy. Domyślny krok można zmienić na stałe żetonem serwisowym „Domyślny krok” (zobacz [Urządzenie i konfiguracja](/pl/usermanual)).
 
-Liczy dziecko. Robot dokładnie wykonuje program.
-
 ## Przykłady: ten sam program na pilocie i w LOGO
 
-Każdy przykład ma link. Otwiera on [symulator](https://simulator.primastem.com) z tym programem na pilocie i go uruchamia. Przed każdym przykładem należy wyłączyć i włączyć pilota: pamięta on ostatnią liczbę.
+Każdy przykład ma link. Otwiera on [symulator](https://simulator.primastem.com) z tym programem na pilocie i go uruchamia. Na prawdziwym pilocie przed każdym przykładem należy wyłączyć i włączyć pilota: pamięta on ostatnią liczbę.
 
 ### Kwadrat
 
-Pilot: górny rząd Funkcja × 4. Dolny rząd: Naprzód 100, Prawo.
+Pilot: górny rząd Funkcja i Powtórzenie 4. Dolny rząd: Naprzód 100, Prawo.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Dla dzieci w wieku 4–6 lat liczby można pominąć: Naprzód i Prawo bez liczb
 
 ### Trójkąt równoboczny
 
-Pilot: górny rząd Funkcja × 3. Dolny rząd: Naprzód 150, Prawo 120.
+Pilot: górny rząd Funkcja i Powtórzenie 3. Dolny rząd: Naprzód 150, Prawo 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Dlaczego 120, a nie 60? Robot skręca o kąt zewnętrzny. Trzy obroty razem musz
 
 ### Gwiazda pięcioramienna
 
-Pilot: górny rząd Funkcja × 5. Dolny rząd: Naprzód 150, Prawo 144.
+Pilot: górny rząd Funkcja i Powtórzenie 5. Dolny rząd: Naprzód 150, Prawo 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Koło
 
-Pilot: górny rząd Funkcja × 36. Dolny rząd: Naprzód 20, Prawo 10.
+Pilot: górny rząd Funkcja i Powtórzenie 36. Dolny rząd: Naprzód 20, Prawo 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Koło powstaje tu jako wielokąt z wieloma krótkimi bokami: 36 × 10° = 360°.
 
 ### Kwadratowa spirala (zmienna i arytmetyka)
 
-Pilot: górny rząd Naprzód 20, Funkcja × 18. Dolny rząd: Prawo, Naprzód +20.
+Pilot: górny rząd Naprzód 20, Funkcja i Powtórzenie 18. Dolny rząd: Prawo, Naprzód +20. Rysunek zajmuje 36 × 38 cm, potrzebna jest kartka A2.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Naprzód 20 ustawia zapamiętaną wartość. Przy każdym uruchomieniu funkcji �
 
 ### Sześciokąt (kąt przez dzielenie)
 
-Pilot: górny rząd Prawo 360, Prawo ÷2, Prawo ÷3, Funkcja × 6. Dolny rząd: Naprzód 100, Prawo.
+Pilot: górny rząd Prawo 360, Prawo ÷2, Prawo ÷3, Funkcja i Powtórzenie 6. Dolny rząd: Naprzód 100, Prawo.
 
 ```
 make "angle 360 / 2 / 3
@@ -171,7 +169,7 @@ repeat 6 [forward 100 right :angle]
 
 Prawo 360 wykonuje pełny obrót i zapamiętuje 360. Prawo ÷2 dzieli zapamiętaną wartość i otrzymuje 180. Prawo ÷3 dzieli jeszcze raz i otrzymuje 60. W funkcji Prawo bez liczby znowu bierze 60°. Trzy obroty na początku zmieniają tylko to, w którą stronę patrzy robot przed rysowaniem. Figura pozostaje sześciokątem.
 
-Pilot dzieli i zaokrągla wynik do najbliższej liczby całkowitej. Żeby figura się zamknęła, należy dzielić 360 przez liczbę, przez którą 360 dzieli się bez reszty: 3, 4, 5, 6, 8, 9, 10, 12. Na przykład 360 ÷ 7 = 51,4 da 51°, a siedmiokąt nie zamknie się o 3°.
+Pilot dzieli i zaokrągla wynik do najbliższej liczby całkowitej. Żeby figura się zamknęła, należy dzielić 360 przez liczbę, przez którą 360 dzieli się bez reszty: 3, 4, 5, 6, 8, 9, 10, 12. Na przykład 360 ÷ 7 = 51,4 da 51°, a do zamknięcia siedmiokąta zabraknie 3°.
 
 Więcej rysunków: [Przykłady rysunków](/pl/mathdrawings).
 
@@ -180,7 +178,7 @@ Więcej rysunków: [Przykłady rysunków](/pl/mathdrawings).
 PrimaSTEM obejmuje podstawy grafiki żółwia z LOGO. Niektóre rzeczy działają inaczej i tak zostało to zaprojektowane:
 
 - **W parze jest jedno polecenie i jedna wartość.** W parze gniazd leży polecenie i najwyżej jedna wartość: liczba, powtórzenie lub działanie. Dlatego program przeczyta nawet czterolatek.
-- **Nie ma warunków (`if`).** Program za każdym razem wykonuje się tak samo. Losowość dają tylko kostka i Losowy ruch.
+- **Nie ma warunków (`if`).** Robot nie wybiera, co robić dalej. Losowość dają tylko kostka i Losowy ruch.
 - **Funkcja nie ma nazwanych parametrów.** Wywołuje się ją z powtórzeniem i bierze wartości ustawione przed wywołaniem (zobacz tabelę wyżej).
 - **Długość programu:** 6 par w głównym rzędzie, 5 w Funkcji.
 - **Pisak wkłada się ręką**, gdy dziecko chce, żeby robot rysował.

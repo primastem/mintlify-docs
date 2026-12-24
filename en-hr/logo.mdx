@@ -32,15 +32,13 @@ Ova stranica je za učitelje koji poznaju LOGO ili Scratch i za sve koji žele r
 
 Svaka naredba ima svoju spremljenu vrijednost: ako promijenite Naprijed, Lijevo se ne mijenja. Kad se ploča isključi, sve se vrijednosti vraćaju na zadane: 150 mm, 90°, 1 s za Pauzu. Zadani korak može se trajno promijeniti servisnim žetonom „Zadani korak“ (vidi [Uređaj i postavke](/en-hr/usermanual)).
 
-Računa dijete. Robot točno izvodi program.
-
 ## Primjeri: isti program na ploči i u LOGO-u
 
-Svaki primjer ima poveznicu. Ona otvara [simulator](https://simulator.primastem.com) s tim programom na ploči i pokreće ga. Prije svakog primjera isključite i uključite ploču: ona pamti zadnji broj.
+Svaki primjer ima poveznicu. Ona otvara [simulator](https://simulator.primastem.com) s tim programom na ploči i pokreće ga. Na pravoj ploči prije svakog primjera isključite i uključite ploču: ona pamti zadnji broj.
 
 ### Kvadrat
 
-Ploča: gornji red Funkcija × 4. Donji red: Naprijed 100, Desno.
+Ploča: gornji red Funkcija i Ponovi 4. Donji red: Naprijed 100, Desno.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Za djecu od 4 do 6 godina brojevi nisu potrebni: Naprijed i Desno bez brojeva na
 
 ### Jednakostranični trokut
 
-Ploča: gornji red Funkcija × 3. Donji red: Naprijed 150, Desno 120.
+Ploča: gornji red Funkcija i Ponovi 3. Donji red: Naprijed 150, Desno 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Zašto 120, a ne 60? Robot se zaokreće za vanjski kut. Tri zaokreta zajedno mor
 
 ### Zvijezda s pet krakova
 
-Ploča: gornji red Funkcija × 5. Donji red: Naprijed 150, Desno 144.
+Ploča: gornji red Funkcija i Ponovi 5. Donji red: Naprijed 150, Desno 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Krug
 
-Ploča: gornji red Funkcija × 36. Donji red: Naprijed 20, Desno 10.
+Ploča: gornji red Funkcija i Ponovi 36. Donji red: Naprijed 20, Desno 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Krug ovdje nastaje kao mnogokut s mnogo kratkih stranica: 36 × 10° = 360°.
 
 ### Kvadratna spirala (varijabla i aritmetika)
 
-Ploča: gornji red Naprijed 20, Funkcija × 18. Donji red: Desno, Naprijed +20.
+Ploča: gornji red Naprijed 20, Funkcija i Ponovi 18. Donji red: Desno, Naprijed +20. Crtež zauzima 36 × 38 cm, treba list A2.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Naprijed 20 postavlja spremljenu vrijednost. Pri svakom pokretanju funkcije „+
 
 ### Šesterokut (kut dijeljenjem)
 
-Ploča: gornji red Desno 360, Desno ÷2, Desno ÷3, Funkcija × 6. Donji red: Naprijed 100, Desno.
+Ploča: gornji red Desno 360, Desno ÷2, Desno ÷3, Funkcija i Ponovi 6. Donji red: Naprijed 100, Desno.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,7 +178,7 @@ Više crteža: [Primjeri crteža](/en-hr/mathdrawings).
 PrimaSTEM pokriva osnovu grafike kornjače iz LOGO-a. Neke stvari rade drukčije, i to namjerno:
 
 - **U paru je jedna naredba i jedna vrijednost.** U paru utora nalazi se naredba i najviše jedna vrijednost: broj, ponavljanje ili operacija. Zato program može pročitati i četverogodišnje dijete.
-- **Nema uvjeta (`if`).** Program se svaki put izvodi jednako. Nasumičnost daju samo kockica i Nasumično kretanje.
+- **Nema uvjeta (`if`).** Robot ne bira što će sljedeće učiniti. Nasumičnost daju samo kockica i Nasumično kretanje.
 - **Funkcija nema imenovane parametre.** Poziva se s ponavljanjem i uzima vrijednosti postavljene prije poziva (vidi tablicu gore).
 - **Duljina programa:** 6 parova u glavnom redu, 5 u Funkciji.
 - **Flomaster se umeće rukom** kad dijete želi da robot crta.

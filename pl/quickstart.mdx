@@ -31,21 +31,21 @@ PrimaSTEM uczy dzieci w wieku 4–10+ lat programowania, logiki i matematyki bez
 
 <Steps>
   <Step title="Włącz robota, potem pilota" icon="power">
-    Każde urządzenie odtwarza krótki dźwięk. Zielony wskaźnik zasilania oznacza, że urządzenie jest włączone.
+    Przycisk zasilania robota jest na górze, wokół niego pierścień z kreską. Przycisk pilota jest z przodu po lewej. Aby wyłączyć urządzenie, należy nacisnąć ten sam przycisk jeszcze raz. Każde urządzenie odtwarza krótki dźwięk. Zielony wskaźnik zasilania oznacza, że urządzenie jest włączone. Pozostałe światła przy włączaniu pokazują stan naładowania: zielone, żółte lub czerwone. Czerwone oznacza, że czas naładować urządzenie (USB-C, 5 V).
   </Step>
   <Step title="Biały: jest połączenie" icon="check">
-    Wolne gniazda na pilocie świecą na **biało**, oczy robota mrugają na **biało**. Można zaczynać.
+    Górny rząd pilota świeci na **biało**, oczy robota mrugają na **biało**. Można zaczynać. Dolny rząd zaświeci się, gdy w górnym położą Państwo żeton „Funkcja”.
   </Step>
   <Step title="Błękitny: brak połączenia" icon="bluetooth">
-    Robot i pilot świecą na błękitno. Jeśli połączenie się nie pojawi, należy wyłączyć inne roboty w pobliżu: pilot może połączyć się z niewłaściwym robotem. Potem należy przytrzymać **▶ Start** na pilocie **dłużej niż 10 sekund**. W 5. sekundzie zabrzmi sygnał, nie należy puszczać przycisku. Urządzenia się sparują, a robot uruchomi się ponownie.
+    Robot i pilot świecą na błękitno. Jeśli połączenie się nie pojawi, należy wyłączyć inne roboty w pobliżu: pilot może połączyć się z niewłaściwym robotem. Potem należy przytrzymać **▶ Start** na pilocie **dłużej niż 10 sekund**. W 5. sekundzie zabrzmi sygnał, nie należy puszczać przycisku. Urządzenia się sparują, robot lekko się obróci i uruchomi ponownie.
   </Step>
 </Steps>
 
-**Na początek.** Prosimy włożyć żeton **Naprzód** do pierwszej pary, do dowolnego z dwóch gniazd, i nacisnąć **▶ Start**. Robot przejedzie 15 cm do przodu i się zatrzyma. *Napisali Państwo pierwszy program z jednego polecenia.*
+**Na początek.** Prosimy postawić robota na podłodze. Pilota trzymać poziomo: dopóki nie ma na nim żetonów, robot jedzie w stronę, w którą przechylono pilota. Prosimy włożyć żeton **Naprzód** do pierwszej pary, do dowolnego z dwóch gniazd, i nacisnąć **▶ Start**. Robot przejedzie 15 cm do przodu i się zatrzyma. *Napisali Państwo pierwszy program z jednego polecenia.*
 
 ## 3. Jak działa program
 
-Pilot ma **dwa rzędy gniazd połączonych w pary**. Żetony wkłada się do gniazd, które świecą na biało, i program jest gotowy. Po naciśnięciu **▶ Start** robot go wykona.
+Pilot ma **dwa rzędy gniazd połączonych w pary**. Żetony wkłada się do gniazd górnego rzędu i program jest gotowy. Po naciśnięciu **▶ Start** robot go wykona.
 
 <Frame caption="Układ pilota. Oznaczenia A–F opisujemy niżej">
   <img src="../images/book-1/control-labels.svg" alt="Schemat pilota z oznaczeniami od A do F" />
@@ -58,7 +58,7 @@ Pilot ma **dwa rzędy gniazd połączonych w pary**. Żetony wkłada się do gni
 | **C** | **Funkcja**: 5 par gniazd, wywołuje je żeton Funkcja |
 | **D** | Jedno **gniazdo** pary |
 | **E** | **Linia wykonania**, która łączy dwa gniazda w parę |
-| **F** | **Wielokolorowy wskaźnik** przy każdym gnieździe |
+| **F** | **Wielokolorowy wskaźnik** pary |
 
 **Para to dwa połączone gniazda.** Góra i dół nie mają znaczenia. Polecenie wkłada się do dowolnego gniazda pary, a żeton powtórzenia, liczby lub działania do drugiego. Jeśli drugie gniazdo jest puste, polecenie używa ostatniej liczby, jaką dostało od włączenia pilota. Dopóki liczby nie ustawiono, robot robi krok 15 cm i obrót 90°. To wystarcza małym dzieciom.
 
@@ -68,23 +68,23 @@ Kolory wskaźników podczas pracy:
 | :---: | :---: | :---: | :---: |
 | Gniazdo wolne | W parze jest polecenie | Polecenie z liczbą, powtórzeniem lub działaniem | Błąd, para jest pomijana |
 
-Robot pomija puste gniazda i czerwone pary. Wskaźnik miga przy gnieździe, które robot właśnie wykonuje.
+Robot pomija puste gniazda i czerwone pary. Miga wskaźnik tej pary, którą robot właśnie wykonuje.
 
 ## 4. Żetony według grup
 
 | Grupa | Co robią żetony |
 | --- | --- |
 | **Ruch** | Naprzód, Wstecz, Lewo, Prawo |
-| **Powtórzenie** | Dwie strzałki w pętli, w środku kropki od 2 do 6 (jak na kostce, dla małych dzieci) lub cyfry. W parze z poleceniem powtarza je. |
+| **Powtórzenie** | Dwie strzałki ułożone w koło, w środku kropki od 2 do 6 (jak na kostce, dla małych dzieci) lub cyfry. W parze z poleceniem powtarza je. |
 | **Liczby** | Od `1` do `999`. Ustawiają odległość w milimetrach lub kąt obrotu w stopniach. |
 | **Działania** | `+N` `−N` `×N` `÷N` `√` `^N`. Jeden żeton zawiera działanie i liczbę. Zmienia on zapamiętaną wartość ruchu lub obrotu. Jeśli wynik jest ujemny, robot jedzie lub obraca się w przeciwną stronę. W zestawie nie ma żetonów √ i ^, ale można [zrobić je samodzielnie](/pl/nfc). |
 | **Funkcja** | Wywołuje dolny rząd jako podprogram. Z żetonem powtórzenia dolny rząd wykonuje się zadaną liczbę razy. |
-| **Domyślny krok** | Żeton serwisowy. Razem z liczbą zmienia domyślną długość kroku. Na przykład dla siatki 10 cm należy włożyć liczbę 100 (w milimetrach). Krok zostaje zapisany po wyłączeniu zasilania. |
+| **Domyślny krok** | Żeton serwisowy. Razem z liczbą zmienia domyślną długość kroku. Na przykład dla siatki 10 cm należy włożyć go do pary z liczbą 100 (w milimetrach) i nacisnąć **▶ Start**. Krok zostaje zapisany po wyłączeniu zasilania. |
 
 ## 5. Wartości domyślne i zapamiętana wartość
 
 <Note>
-**Naprzód przejeżdża 150 mm (15 cm), obrót wynosi 90°.** Żeton **Domyślny krok** zmienia domyślną odległość, a zmiana zostaje po wyłączeniu zasilania. Przydaje się to do map z siatką dla dowolnego robota.
+**Naprzód przejeżdża 150 mm (15 cm), obrót wynosi 90°.** Żeton **Domyślny krok** zmienia domyślną odległość, a zmiana zostaje po wyłączeniu zasilania. Dzięki temu pilot dopasowuje się do map od dowolnych robotów.
 
 Dopóki pilot jest włączony, każde polecenie ruchu zachowuje **własną** wartość:
 
@@ -100,7 +100,7 @@ Po wyłączeniu pilota zapamiętane wartości są kasowane. Domyślny krok zosta
 | --- | --- | --- |
 | `Naprzód` bez liczby | 150 mm (15 cm) | wartość domyślna |
 | `Naprzód` i `100` | 100 mm | liczba zastąpiła wartość |
-| `Naprzód` i `+50` | 150 mm (było 100, dodano 50) | działanie zmieniło wartość |
+| `Naprzód` i `+20` | 120 mm (było 100, dodano 20) | działanie zmieniło wartość |
 | `Lewo` bez liczby | 90° | wartość domyślna |
 | `Lewo` i `45` | 45° | liczba zastąpiła wartość |
 | `Lewo` i `−10` | 35° (było 45°, odjęto 10°) | działanie zmieniło wartość |
@@ -108,7 +108,7 @@ Po wyłączeniu pilota zapamiętane wartości są kasowane. Domyślny krok zosta
 
 ## 6. Robot rysuje to, co zaprogramują Państwo
 
-Prosimy wypróbować te przykłady, a zobaczą Państwo, co potrafi urządzenie. Pisak należy włożyć na środku robota. Wtedy robot **rysuje** podczas jazdy.
+Prosimy wypróbować te przykłady, a zobaczą Państwo, co potrafi urządzenie. Pisak należy włożyć w otwór na środku robota. Wtedy robot **rysuje** podczas jazdy.
 
 <CardGroup cols={2}>
   <Card title="Gwiazda: liczby i powtórzenie">
@@ -140,8 +140,8 @@ Więcej przykładów jest na stronie [Przykłady rysunków](/pl/mathdrawings).
 
 1. Naprzód
 2. Obroty
-3. Powtórzenie
-4. Funkcja
+3. Funkcja
+4. Powtórzenie
 5. Liczby
 6. Działania
 
@@ -161,13 +161,13 @@ Kolejny żeton należy dodawać dopiero wtedy, gdy dziecko pewnie opanowało pop
     Po włożeniu pisaka robot **rysuje** swoją trasę na papierze. Wychodzą proste linie, wielokąty, gwiazdy, spirale i fraktale.
   </Card>
   <Card title="Głos" icon="volume-2">
-    Pilot czyta na głos każdy żeton. Głos działa **w 22 językach**, w tym w arabskim, fińskim, chorwackim, litewskim i koreańskim. Inny język dodamy na życzenie. Głos pomaga małym dzieciom i tym, które jeszcze nie czytają. Są też litery alfabetu i miejsca: Dom, Szkoła, Sklep, Las i inne.
+    Pilot czyta na głos każdy żeton. Głos działa **w 22 językach**, w tym w arabskim, fińskim, chorwackim, litewskim i koreańskim. Inny język dodamy na życzenie. Głos pomaga małym dzieciom i tym, które jeszcze nie czytają. Są też nagrania liter alfabetu i nazw miejsc: Dom, Szkoła, Sklep, Las i inne.
   </Card>
   <Card title="Dźwiękowe naklejki NFC i mapy" icon="map">
-    Można nakleić znaczniki NFC na mapę i zapisać na nich z telefonu dowolny dostępny dźwięk. Robot ma od spodu antenę. Gdy robot zatrzyma się na znaczniku, odtwarza nagrany dźwięk.
+    Można nakleić znaczniki NFC na mapę i zapisać na nich z telefonu kod dźwięku ze [spisu](/pl/sounds_reference). Robot ma od spodu antenę. Gdy robot zatrzyma się na znaczniku, odtwarza ten dźwięk.
   </Card>
   <Card title="Otwarta platforma NFC" icon="nfc">
-    Można robić własne żetony. Potrzebny jest dowolny znacznik NFC 13,56 MHz (tanie znaczniki różnych rodzajów są na każdym marketplace) i kod tekstowy z naszej dokumentacji. Zapis zajmuje 10 sekund w darmowej aplikacji NFC Tools na telefonie.
+    Można robić własne żetony. Nadaje się znacznik NFC 13,56 MHz typu NTAG213, NTAG215 lub NTAG216. Kod tekstowy można znaleźć w naszej dokumentacji. Zapis zajmuje 10 sekund w darmowej aplikacji NFC Tools na telefonie.
   </Card>
 </CardGroup>
 

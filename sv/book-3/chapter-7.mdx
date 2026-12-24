@@ -7,7 +7,7 @@ mode: "default"
 
 För utskrift: [PDF för hela boken, A4](https://github.com/primastem/mintlify-docs/raw/main/sv/book-3/files/book-3.pdf)
 
-Det sista kapitlet har inga nya brickor. Barnen ritar en gata med hus, limmar ihop en kub och skriver sina program i ett riktigt programmeringsspråk.
+Det sista kapitlet har inga nya brickor. Barnen ritar en gata med hus och kubens utvikning och skriver sina program i ett riktigt programmeringsspråk.
 
 ## Aktivitet 7.1. En gata med hus
 
@@ -61,7 +61,7 @@ Gå igenom programmet tillsammans med barnen:
 1. Framåt 100: roboten ritar takets vänstra sida.
 2. Höger 120, Framåt: takets högra sida.
 3. Höger, Framåt: takets underkant. Här finns inga tal, kontrollpanelen minns 120 och 100.
-4. Funktion tre gånger: ett kvarts varv åt vänster och en vägg till.
+4. Funktion tre gånger: ett kvarts varv åt vänster och en sida till av kvadraten.
 
 Fråga: ”Var ligger talet som bestämmer hur stort hela huset blir?” Under det första kommandot.
 
@@ -71,7 +71,7 @@ Lägg A3-bladet med kortsidan mot dig.
 
 1. Dra marklinjen med linjal 7 cm från nederkanten.
 2. Start: 7 cm från vänsterkanten och 10 cm ovanför marklinjen. Det är väggarnas övre vänstra hörn.
-3. Dra en blyertslinje på 10 cm uppåt från startpunkten. Lägg hörnmallen mot linjen: den vassa spetsen på startpunkten och den långa kanten utan pil längs linjen.
+3. Dra en blyertslinje på 10 cm uppåt från startpunkten. Lägg hörnmallen mot linjen: den gröna punkten på start och vänstra kanten längs linjen.
 4. Rita längs kanten med pilen. Roboten tittar åt samma håll som pilen: uppåt och lite åt höger.
 
 Ta bort hörnmallen och starta roboten. Huset är 10 cm brett och nästan 19 cm högt.
@@ -107,8 +107,6 @@ Berätta för barnen: ”Takets underkant gick snett, och väggarna blev sneda. 
 
 Kortskrift: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Svar.** Det fjärde: ”Höger” 90. Där ska det ligga ”Höger” utan tal, som upprepar 120.
-
 Kontrollpanel: övre raden Framåt 100, Höger 120, Framåt, Höger 90, Framåt, Funktion × 3. Nedre raden: Vänster, Framåt.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Kontrollpanel: övre raden Framåt 100, Höger 120, Framåt, Höger 90, Framåt,
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Svar.** Det fjärde: ”Höger” 90. Där ska det ligga ”Höger” utan tal, som upprepar 120.
 
 ### För dem som blir klara tidigt
 
@@ -139,7 +139,7 @@ Roboten ritar sex kvadrater i form av ett kors. Klipper man ut teckningen och vi
 ### Mål
 
 - Räkna ut var de sex startpunkterna ska ligga på ett blad.
-- Göra en tredimensionell figur av en platt teckning.
+- Se hur en kub vecklas ut till en platt teckning.
 
 ### Det här behöver du
 
@@ -152,7 +152,7 @@ Till varje grupp:
 - ett A4-blad till extrauppgiften;
 - [rutnätet](/sv/book-3/sheet-blank-1cm), sidan utan ramar;
 - [startplanen](/sv/book-3/sheet-plan);
-- en blyertspenna, en linjal, en sax, målartejp och rollkortet.
+- en blyertspenna, en linjal, målartejp och rollkortet.
 
 Limma i förväg en kub av papper med sidan 10 cm. Limma den så att den går att öppna igen.
 
@@ -252,11 +252,6 @@ Till varje grupp:
 - en skrivbok;
 - en dator eller surfplatta med webbplatsen [calormen.com/jslogo](https://www.calormen.com/jslogo/). Skriv programmet på raden längst ner och tryck på Run.
 
-Har ni inga datorer behöver ni:
-
-- roboten, kontrollpanelen, en tuschpenna och ett A3-blad;
-- brickor: ”Funktion”, 2 ”Framåt”, ”Höger”, upprepningsbrickan × 18, talet 10 och +10.
-
 Exempel på program för den vuxne finns på sidan [PrimaSTEM och LOGO](/sv/logo).
 
 ### Del 1: ett program, tre sätt att skriva det, 6 minuter
@@ -287,9 +282,9 @@ Barnen översätter snäckan `F10 FN ×18 [F+10 R]`.
 
 **Svar:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Grupperna kör alla fyra programmen på webbplatsen.
+Grupperna kör alla fyra programmen på webbplatsen. Skriv `cs` före varje nytt program, så töms skärmen.
 
-Har ni inga datorer byter grupperna skrivböcker med varandra. Den andra gruppen läser snäckans text, lägger programmet på kontrollpanelen och startar roboten. Start är mitt på ett A3-blad, roboten tittar åt höger.
+Har ni inga datorer jämför grupperna sin text med facit.
 
 ### Avslutning, 7 minuter
 
@@ -303,7 +298,7 @@ Berätta för barnen: ”En kvadrat översattes så här: `repeat 4 [fd 100 rt]`
 
 ### För dem som blir klara tidigt
 
-Det här är en svår uppgift. Här är spiralen från aktivitet 6.2 i Logo. Funktionen heter `spiral` och startar sig själv:
+Det här är en svår uppgift. Här är spiralen från aktivitet 6.2 i Logo. Funktionen heter `spiral` och startar sig själv. Vill du skriva den rad för rad, öppna inmatningsfältet med pilen i dess högra hörn:
 
 ```
 to spiral :a

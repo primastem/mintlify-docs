@@ -13,7 +13,7 @@ This page is for teachers who know LOGO or Scratch, and for anyone who wants to 
 
 | Concept | On the PrimaSTEM control board | In LOGO |
 |---|---|---|
-| Sequence | Tokens run left to right along the top row. The LED of the running pair blinks, then goes dark | one command after another |
+| Sequence | Commands run from left to right along the top row. The LED of the running pair blinks, then goes dark | one command after another |
 | Command | Forward, Backward, Left, Right, Pause, Random Movement | `forward`, `back`, `left`, `right`, `wait` |
 | Parameter | A number token in the same pair: Forward and 100 | `forward 100` |
 | Default value | Forward with no number moves 150 mm, Left and Right with no number turn 90° | |
@@ -26,21 +26,19 @@ This page is for teachers who know LOGO or Scratch, and for anyone who wants to 
 | Arithmetic on a variable | Forward and "+20": the control board adds 20 to the saved value, and the robot moves | `make "step :step + 20 forward :step` |
 | Operations | + − × ÷ √ ^ on the saved value, from −5000 to 5000, whole numbers. The kit has no √ and ^ tokens, but you can [write them yourself](/en/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
 | Negative values | A negative result reverses the move: Forward −50 goes back 50 mm, Left −30 turns right 30° | `forward -50` |
-| Randomness | The repeat token with the dice (1 to 6 times) and the Random Movement token | `random 6` |
-| Pen | A marker in the centre of the robot | `pendown` |
+| Randomness | The repeat token with the die (1 to 6 times) and the Random Movement token | `random 6` |
+| Pen | A marker in the center of the robot | `pendown` |
 | Debugging | Watch the robot, find the wrong token, swap it | edit the line |
 
 Each command has its own saved value: changing Forward does not change Left. When the control board is switched off, all values go back to the defaults: 150 mm, 90°, 1 s for Pause. To change the default step for good, use the "Default Step" service token (see [Device & setup](/en/usermanual)).
 
-The child does the calculating. The robot carries out the program exactly.
-
 ## Examples: the same program on the control board and in LOGO
 
-Each example has a link. It opens the [simulator](https://simulator.primastem.com) with this program on the control board and runs it. Switch the control board off and on before each example: it remembers the last number.
+Each example has a link. It opens the [simulator](https://simulator.primastem.com) with this program on the control board and runs it. On a real control board, switch it off and on before each example: it remembers the last number.
 
 ### Square
 
-Control board: top row Function × 4. Bottom row: Forward 100, Right.
+Control board: top row Function and Repeat 4. Bottom row: Forward 100, Right.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ For ages 4–6, you can leave out the numbers: Forward and Right with no numbers
 
 ### Equilateral triangle
 
-Control board: top row Function × 3. Bottom row: Forward 150, Right 120.
+Control board: top row Function and Repeat 3. Bottom row: Forward 150, Right 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -78,11 +76,11 @@ repeat 3 [forward 150 right 120]
   </Frame>
 </Columns>
 
-Why 120 and not 60? The robot turns by the outer angle. The three turns together must make a full turn: 3 × 120 = 360.
+Why 120 and not 60? The robot turns through the exterior angle. The three turns together must make a full turn: 3 × 120 = 360.
 
 ### Five-pointed star
 
-Control board: top row Function × 5. Bottom row: Forward 150, Right 144.
+Control board: top row Function and Repeat 5. Bottom row: Forward 150, Right 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -99,11 +97,11 @@ repeat 5 [forward 150 right 144]
   </Frame>
 </Columns>
 
-5 × 144 = 720: the robot turns around twice, and the line closes into a star.
+5 × 144 = 720: the robot makes two full turns, and the line closes into a star.
 
 ### Circle
 
-Control board: top row Function × 36. Bottom row: Forward 20, Right 10.
+Control board: top row Function and Repeat 36. Bottom row: Forward 20, Right 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Here the robot draws a circle as a polygon with many short sides: 36 × 10° = 3
 
 ### Square spiral (variable and arithmetic)
 
-Control board: top row Forward 20, Function × 18. Bottom row: Right, Forward +20.
+Control board: top row Forward 20, Function and Repeat 18. Bottom row: Right, Forward +20. The drawing takes up 36 × 38 cm, so you need an A2 sheet.
 
 ```
 make "side 20
@@ -149,9 +147,9 @@ repeat 18 [
 
 Forward 20 sets the saved value. Each time the function runs, "+20" makes the side 20 mm longer: 40, 60, 80 and so on. The first Forward 20 resets the value, so if you press ▶ Start again, you get the same spiral.
 
-### Hexagon (an angle from division)
+### Hexagon (getting an angle by division)
 
-Control board: top row Right 360, Right ÷2, Right ÷3, Function × 6. Bottom row: Forward 100, Right.
+Control board: top row Right 360, Right ÷2, Right ÷3, Function and Repeat 6. Bottom row: Forward 100, Right.
 
 ```
 make "angle 360 / 2 / 3
@@ -169,7 +167,7 @@ repeat 6 [forward 100 right :angle]
   </Frame>
 </Columns>
 
-Right 360 makes one full turn and saves 360. Right ÷2 divides the saved value and gets 180. Right ÷3 divides again and gets 60. In the function, Right with no number takes 60° again. The three turns at the start only change where the robot faces before it draws. The shape stays a hexagon.
+Right 360 makes one full turn and saves 360. Right ÷2 divides the saved value and gets 180. Right ÷3 divides again and gets 60. In the function, Right with no number uses the saved 60°. The three turns at the start only change where the robot faces before it draws. The shape stays a hexagon.
 
 The control board divides and rounds to the nearest whole number. For the shape to close, divide 360 by a number that leaves no remainder: 3, 4, 5, 6, 8, 9, 10, 12. For example, 360 ÷ 7 = 51.4 gives 51°, and the heptagon falls 3° short of closing.
 
@@ -180,7 +178,7 @@ More drawings: [Drawing examples](/en/mathdrawings).
 PrimaSTEM covers the core of LOGO turtle graphics. A few things work differently, and this is on purpose:
 
 - **A pair has one command and one value.** A pair of cells holds a command and at most one value: a number, a repeat or an operation. This keeps a program readable even for a four-year-old.
-- **No conditions (`if`).** The program runs the same way every time. Only the dice and Random Movement add chance.
+- **No conditions (`if`).** The robot does not choose what to do next. Only the die and Random Movement add chance.
 - **The Function has no named parameters.** You call it with a repeat, and it uses the values set before the call (see the table above).
 - **Program length:** 6 pairs in the main row, 5 in the Function.
 - **You put the marker in by hand** when the child wants the robot to draw.

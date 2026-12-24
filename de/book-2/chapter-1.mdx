@@ -45,7 +45,7 @@ Zeigen Sie den Kindern ein fertiges L, eine 7 und ein J. Sagen Sie: „Der Robot
 
 Legen Sie das Blatt mit dem Rahmen mit der kurzen Seite zum Kind. Das obere Ende des Buchstabens liegt an der Blattseite, die weiter vom Kind entfernt ist. Um eine Linie von oben nach unten zu ziehen, muss der Roboter nach unten schauen, also zum Kind. So zeigt es das Bild „So liegt das Blatt und dorthin schaut der Roboter“.
 
-Stellen Sie jetzt den Roboter so auf den Tisch, dass er zu den Kindern schaut, und drehen Sie ihn mit der Hand um eine Vierteldrehung nach links. Fragen Sie die Gruppe: „In welche Richtung hat er sich für euch gedreht?“ Für die Gruppe hat er sich nach rechts gedreht. Wenn der Roboter uns ansieht, ist sein Links für uns rechts. Kommt ein Kind durcheinander, soll es sich hinter den Roboter stellen und dorthin schauen, wohin der Roboter schaut.
+Stellen Sie jetzt den Roboter so auf den Tisch, dass er zu den Kindern schaut, und drehen Sie ihn mit der Hand um eine Vierteldrehung gegen den Uhrzeigersinn. So dreht der Token „Links“. Fragen Sie die Gruppe: „In welche Richtung hat er sich für euch gedreht?“ Für die Gruppe hat er sich nach rechts gedreht. Wenn der Roboter uns ansieht, ist sein Links für uns rechts. Kommt ein Kind durcheinander, soll es sich hinter den Roboter stellen und dorthin schauen, wohin der Roboter schaut.
 
 ### Teil 2: Wir bereiten die Blätter vor, 10 Minuten
 
@@ -61,7 +61,7 @@ Die Kinder wählen ihr Zeichen. Jedes Kind macht auf seinem Blatt Folgendes:
 | 7 | linke obere Ecke | nach rechts |
 | J | rechte obere Ecke | nach unten |
 
-Fragen Sie vor der Fahrt jedes Kind: „In welcher Ecke hört der Roboter auf? Wohin schaut er dann?“
+Fragen Sie vor der Fahrt jedes Kind: „Wo hört der Roboter auf? Wohin schaut er dann?“
 
 ### Teil 3: Wir zeichnen, 20 Minuten
 
@@ -130,8 +130,6 @@ Heben Sie ein L für die nächste Aktivität auf.
 
 Zeigen Sie den Kindern das Programm und die Zeichnung. Erzählen Sie: „Der Roboter sollte eine 7 zeichnen. Die Tokens liegen richtig, aber es ist ein L herausgekommen, das in die andere Richtung zeigt. Wo liegt der Fehler?“
 
-**Lösung.** Der Roboter wurde mit den Augen nach unten hingestellt, er hätte nach rechts schauen müssen. Deshalb ist er zuerst nach unten gefahren und dann nach links, aus dem Rahmen heraus.
-
 Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 100.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.n100&s=l1047402&r=250-250-180&run)
@@ -144,6 +142,8 @@ Steuerboard: obere Reihe Vorwärts 100, Rechts, Vorwärts 100.
     <img src="../../images/book-2/lessons/b2r-1-1-3-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Lösung.** Der Roboter wurde mit den Augen nach unten hingestellt, er hätte nach rechts schauen müssen. Deshalb ist er zuerst nach unten gefahren und dann nach links, aus dem Rahmen heraus.
 
 ### Für Kinder, die früher fertig sind
 
@@ -271,8 +271,6 @@ Die Kinder schreiben in ihr Heft: „Eine Funktion zeichnet verschiedene Buchsta
 
 Erzählen Sie den Kindern: „Eine Gruppe wollte ein C zeichnen, aber es wurde ein O. Welcher Token ist zu viel oder falsch?“
 
-**Lösung.** Wiederholungs-Token × 4 statt × 3. Der Roboter hat eine vierte Seite gezeichnet, und der Buchstabe hat sich geschlossen.
-
 Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Links.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor.n100,clef&s=l1047402&r=350-250-270&run)
@@ -285,6 +283,8 @@ Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Links.
     <img src="../../images/book-2/lessons/b2-1-2-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Lösung.** Wiederholungs-Token × 4 statt × 3. Der Roboter hat eine vierte Seite gezeichnet, und der Buchstabe hat sich geschlossen.
 
 ### Für Kinder, die früher fertig sind
 
@@ -388,23 +388,6 @@ Steuerboard: obere Reihe Vorwärts 100, Rückwärts 40, Rechts, Vorwärts 100, R
   </Frame>
 </Columns>
 
-#### Die Ziffer 1 und der Buchstabe I
-
-Das ist einfach eine Linie. Sie muss jetzt nicht gezeichnet werden, das Programm wird in Aktivität 1.4 für das Wort gebraucht. Der Start ist derselbe wie beim T.
-
-Steuerboard: obere Reihe Vorwärts 100.
-
-[Im Simulator starten](https://simulator.primastem.com/#top=cfor.n100&s=l1047402&r=300-350-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-2/lessons/b2-1-3-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Das zeichnet der Roboter">
-    <img src="../../images/book-2/lessons/b2-1-3-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
 ### Abschluss, 7 Minuten
 
 Bitten Sie die Kinder, am Buchstaben T die Stelle zu zeigen, wo der Roboter rückwärts gefahren ist.
@@ -414,8 +397,6 @@ Die Kinder schreiben in ihr Heft: „Beim Token ‚Rückwärts‘ fährt der Rob
 ### Finde den Fehler
 
 Erzählen Sie den Kindern: „Statt eines T ist eine Ecke entstanden, mit einer langen Linie nach links, die aus dem Rahmen hinausgeht. Welcher Token ist falsch?“
-
-**Lösung.** Der letzte: Statt „Rückwärts“ wurde „Vorwärts“ gelegt. Der Roboter ist nicht zurückgefahren, sondern weiter nach links.
 
 Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 50, Vorwärts 100.
 
@@ -429,6 +410,8 @@ Steuerboard: obere Reihe Vorwärts 100, Links, Vorwärts 50, Vorwärts 100.
     <img src="../../images/book-2/lessons/b2-1-3-4-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Lösung.** Der letzte: Statt „Rückwärts“ wurde „Vorwärts“ gelegt. Der Roboter ist nicht zurückgefahren, sondern weiter nach links.
 
 ### Für Kinder, die früher fertig sind
 
@@ -469,14 +452,14 @@ Für jede Gruppe:
 - Roboter, Steuerboard und ein Marker;
 - Tokens: 3 „Vorwärts“, 1 „Rückwärts“, 2 „Links“, 2 „Rechts“, „Funktion“, Wiederholungs-Token × 3 und × 4;
 - Zahlen: 100 (zwei Tokens), 60, 50 und 40;
-- die ersten zwei Blätter der [Buchstaben- und Zahlenkarten](/de/book-2/cards-font), sie müssen zerschnitten werden. Heben Sie die Karten bis Kapitel 7 auf;
+- die ersten zwei Blätter der [Buchstaben- und Zahlenkarten](/de/book-2/cards-font), sie müssen zerschnitten werden. Legen Sie die Karten M und F vorerst zurück: Diese Buchstaben haben die Kinder noch nicht gezeichnet. Heben Sie alle Karten bis Kapitel 7 auf;
 - Bleistift, Lineal, Malerkrepp und die Rollenkarte.
 
 Drucken Sie die Blätter mit Rahmen aus: eines für jeden Buchstaben des Wortes und zwei als Reserve. Lassen Sie den Roboter vorher die Buchstaben C, A und T zeichnen, jeden auf ein eigenes Blatt.
 
 ### Teil 1: Wir wählen ein Wort, 6 Minuten
 
-Zeigen Sie das Wort CAT aus drei Blättern. Erklären Sie, warum die Buchstaben auf verschiedenen Blättern stehen: Der Roboter ist 12 cm breit, neben einem fertigen Buchstaben hat er keinen Platz.
+Zeigen Sie das Wort CAT aus drei Blättern. Erklären Sie, warum die Buchstaben auf verschiedenen Blättern stehen: Ein Buchstabe ist 10 cm breit, ein Blatt 21 cm, und zwei Buchstaben würden dicht aneinander und an den Blatträndern stehen.
 
 Die Gruppe wählt ein Wort. Es gibt Karten mit den Buchstaben L, U, C, O, T, A, J und I. Daraus entstehen die Wörter CAT, TOOL, TACO, LOLA. Das Wort braucht mindestens so viele Buchstaben, wie Kinder in der Gruppe sind.
 
@@ -484,7 +467,7 @@ Die Gruppe wählt ein Wort. Es gibt Karten mit den Buchstaben L, U, C, O, T, A, 
 
 1. Schreiben Sie das Wort groß auf einen extra Zettel. Schreiben Sie unter jeden Buchstaben den Namen des Kindes, das ihn zeichnet. Einen übrigen Buchstaben bekommt, wer zuerst fertig ist.
 2. Jedes Kind sucht die Karte für seinen Buchstaben. Darauf sind der Buchstabe, ein grüner Startpunkt und ein Pfeil, unter der Zeichnung steht das Programm.
-3. Das Kind überträgt Start und Pfeil auf sein Blatt und zeichnet den Buchstaben mit Bleistift.
+3. Das Kind setzt auf seinem Blatt den Startpunkt und zieht von ihm einen langen Pfeil in dieselbe Richtung wie auf der Karte. Bei T und I liegt der Start nicht in der Ecke: Vom Punkt aus braucht man zwei Linien von je 8 Kästchen, nach oben und nach rechts, wie in Aktivität 1.3. Dann zeichnet es den Buchstaben mit Bleistift.
 
 Geben Sie den Buchstaben A einem Kind, das ihn in der letzten Aktivität schon gezeichnet hat. Gibt es kein solches Kind, legen Sie das Programm gemeinsam.
 

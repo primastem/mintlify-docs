@@ -18,7 +18,7 @@ PrimaSTEM bringt Kindern von 4 bis 10+ Jahren Programmierung, Logik und Mathemat
     Roboter aus Holz in Form eines Marienkäfers, auf zwei Rädern. Markerhalter oben. Er hat Lautsprecher, USB-C und Bluetooth.
   </Card>
   <Card title="Steuerboard" icon="grid-3x3">
-    Das Steuerboard hat gepaarte Zellen für das Programm und mehrfarbige Anzeigen. Es hat eine ▶ Start/Stopp-Taste, Lautsprecher, USB-C und Bluetooth.
+    Das Steuerboard hat Zellenpaare für das Programm und mehrfarbige Anzeigen. Es hat eine ▶ Start/Stopp-Taste, Lautsprecher, USB-C und Bluetooth.
   </Card>
   <Card title="Befehls-Tokens" icon="square-stack">
     Pappquadrate mit NFC-Aufklebern. Ein Token gibt einen Befehl im Programm.
@@ -31,21 +31,21 @@ PrimaSTEM bringt Kindern von 4 bis 10+ Jahren Programmierung, Logik und Mathemat
 
 <Steps>
   <Step title="Roboter, dann Steuerboard einschalten" icon="power">
-    Jedes Gerät gibt einen kurzen Ton aus. Die grüne Betriebsanzeige bedeutet, dass das Gerät eingeschaltet ist.
+    Der Ein-/Ausschalter des Roboters ist oben, um ihn herum ist ein Ring mit einem kleinen Strich. Die Taste des Steuerboards ist vorne links. Zum Ausschalten drücken Sie dieselbe Taste noch einmal. Jedes Gerät gibt einen kurzen Ton aus. Die grüne Betriebsanzeige bedeutet, dass das Gerät eingeschaltet ist. Die anderen Lichter zeigen beim Einschalten den Ladestand: grün, gelb oder rot. Rot bedeutet, dass Sie laden müssen (USB-C, 5 V).
   </Step>
   <Step title="Weiß: verbunden" icon="check">
-    Freie Zellen des Steuerboards leuchten **weiß**, die Augen des Roboters blinken **weiß**. Sie können loslegen.
+    Die obere Reihe des Steuerboards leuchtet **weiß**, die Augen des Roboters blinken **weiß**. Sie können loslegen. Die untere Reihe leuchtet auf, wenn Sie den Token „Funktion“ in die obere Reihe legen.
   </Step>
   <Step title="Hellblau: keine Verbindung" icon="bluetooth">
-    Roboter und Steuerboard leuchten hellblau. Kommt die Verbindung nicht zustande, schalten Sie andere Roboter in der Nähe aus: Das Steuerboard kann sich mit einem fremden Roboter verbinden. Halten Sie dann **▶ Start** am Steuerboard **länger als 10 Sekunden** gedrückt. In der 5. Sekunde ertönt ein Signal. Lassen Sie die Taste nicht los. Die Geräte koppeln sich, und der Roboter startet neu.
+    Roboter und Steuerboard leuchten hellblau. Kommt die Verbindung nicht zustande, schalten Sie andere Roboter in der Nähe aus: Das Steuerboard kann sich mit einem fremden Roboter verbinden. Halten Sie dann **▶ Start** am Steuerboard **länger als 10 Sekunden** gedrückt. In der 5. Sekunde ertönt ein Signal. Lassen Sie die Taste nicht los. Die Geräte koppeln sich, der Roboter dreht sich ein wenig und startet neu.
   </Step>
 </Steps>
 
-**Probieren Sie es gleich aus.** Legen Sie ein **Vorwärts**-Token in das erste Paar, in eine der beiden Zellen. Drücken Sie **▶ Start**. Der Roboter fährt 15 cm vorwärts und hält. *Sie haben Ihr erstes Programm aus einem Befehl geschrieben.*
+**Probieren Sie es gleich aus.** Stellen Sie den Roboter auf den Boden. Halten Sie das Steuerboard gerade: Solange keine Tokens darauf liegen, fährt der Roboter dorthin, wohin das Steuerboard geneigt wird. Legen Sie den Token **Vorwärts** in das erste Paar, in eine der beiden Zellen. Drücken Sie **▶ Start**. Der Roboter fährt 15 cm vorwärts und hält. *Sie haben Ihr erstes Programm aus einem Befehl geschrieben.*
 
 ## 3. Wie ein Programm aufgebaut ist
 
-Das Steuerboard hat **zwei Reihen gepaarter Zellen**. Legen Sie Tokens in die weiß leuchtenden Zellen, und das Programm ist fertig. Drücken Sie **▶ Start**, und der Roboter führt es aus.
+Das Steuerboard hat **zwei Reihen mit Zellenpaaren**. Legen Sie Tokens in die Zellen der oberen Reihe, und das Programm ist fertig. Drücken Sie **▶ Start**, und der Roboter führt es aus.
 
 <Frame caption="Steuerboard. Die Buchstaben A–F werden unten erklärt">
   <img src="../images/book-1/control-labels.svg" alt="Steuerboard mit Beschriftung A bis F" />
@@ -55,12 +55,12 @@ Das Steuerboard hat **zwei Reihen gepaarter Zellen**. Legen Sie Tokens in die we
 | :---: | --- |
 | **A** | **Hauptprogramm**: 6 Zellenpaare, der Roboter führt sie von links nach rechts aus |
 | **B** | **▶ Start / Stopp**: Der erste Druck startet das Programm, ein Druck während der Bewegung stoppt es |
-| **C** | **Funktion**: 5 Zellenpaare, das „Funktion"-Token ruft sie auf |
+| **C** | **Funktion**: 5 Zellenpaare, der „Funktion“-Token ruft sie auf |
 | **D** | Eine **Zelle** des Paares |
 | **E** | **Ausführungslinie**, die zwei Zellen zu einem Paar verbindet |
-| **F** | **Mehrfarbige Anzeige** an jeder Zelle |
+| **F** | **Mehrfarbige Anzeige** des Paares |
 
-**Ein Paar besteht aus zwei verbundenen Zellen.** Oben und unten sind egal. Legen Sie den Befehl in eine der beiden Zellen und die Wiederholung, Zahl oder Arithmetik in die andere. Ist die zweite Zelle leer, nimmt der Befehl die letzte Zahl, die er seit dem Einschalten des Steuerboards bekommen hat. Solange keine Zahl gesetzt wurde, fährt der Roboter einen Schritt von 15 cm und dreht sich um 90°. Für kleine Kinder reicht das.
+**Ein Paar besteht aus zwei verbundenen Zellen.** Ob oben oder unten, ist egal. Legen Sie den Befehl in eine der beiden Zellen und die Wiederholung, Zahl oder Arithmetik in die andere. Ist die zweite Zelle leer, nimmt der Befehl die letzte Zahl, die er seit dem Einschalten des Steuerboards bekommen hat. Solange keine Zahl gesetzt wurde, fährt der Roboter einen Schritt von 15 cm und dreht sich um 90°. Für kleine Kinder reicht das.
 
 Farben der Anzeigen während der Ausführung:
 
@@ -68,7 +68,7 @@ Farben der Anzeigen während der Ausführung:
 | :---: | :---: | :---: | :---: |
 | Zelle frei | Im Paar steht ein Befehl | Befehl mit Zahl, Wiederholung oder Arithmetik | Fehler, das Paar wird übersprungen |
 
-Der Roboter überspringt leere Zellen und rote Paare. Die Anzeige blinkt an der Zelle, die der Roboter gerade ausführt.
+Der Roboter überspringt leere Zellen und rote Paare. Es blinkt die Anzeige des Paares, das der Roboter gerade ausführt.
 
 ## 4. Tokens nach Gruppen
 
@@ -77,14 +77,14 @@ Der Roboter überspringt leere Zellen und rote Paare. Die Anzeige blinkt an der 
 | **Bewegung** | Vorwärts, Rückwärts, Links, Rechts |
 | **Wiederholung** | Zwei Pfeile im Kreis, innen Punkte von 2 bis 6 (wie ein Würfel, für die Kleinen) oder Ziffern. Im Paar mit einem Befehl wiederholen sie ihn. |
 | **Zahlen** | Von `1` bis `999`. Sie setzen die Distanz in Millimetern oder den Drehwinkel in Grad. |
-| **Arithmetik** | `+N` `−N` `×N` `÷N` `√` `^N`. Ein Token trägt eine Operation und eine Zahl. Es ändert den gespeicherten Wert der Bewegung oder Drehung. Ist das Ergebnis negativ, fährt oder dreht der Roboter in die Gegenrichtung. Tokens für √ und ^ sind nicht im Set, Sie können sie [selbst beschreiben](/de/nfc). |
+| **Arithmetik** | `+N` `−N` `×N` `÷N` `√` `^N`. Ein Token trägt eine Operation und eine Zahl. Er ändert den gespeicherten Wert der Bewegung oder Drehung. Ist das Ergebnis negativ, fährt oder dreht der Roboter in die Gegenrichtung. Tokens für √ und ^ sind nicht im Set, Sie können sie [selbst anlegen](/de/nfc). |
 | **Funktion** | Ruft die untere Reihe als Unterprogramm auf. Mit einem Wiederholungs-Token läuft die untere Reihe entsprechend oft. |
-| **Standardschritt** | Service-Token. Zusammen mit einer Zahl ändert es den Standardschritt. Für Felder von 10 cm legen Sie zum Beispiel die Zahl 100 (in Millimetern) dazu. Der Schritt bleibt nach dem Ausschalten erhalten. |
+| **Standardschritt** | Service-Token. Zusammen mit einer Zahl ändert er den Standardschritt. Für Felder von 10 cm legen Sie ihn zum Beispiel in ein Paar mit der Zahl 100 (in Millimetern) und drücken Sie **▶ Start**. Der Schritt bleibt nach dem Ausschalten erhalten. |
 
 ## 5. Standardwerte und gespeicherter Wert
 
 <Note>
-**Vorwärts fährt 150 mm (15 cm), eine Drehung beträgt 90°.** Das **„Standardschritt"**-Token ändert die Standarddistanz, und sie bleibt nach dem Ausschalten erhalten. So passt das Steuerboard zu Karten anderer Roboter.
+**Vorwärts fährt 150 mm (15 cm), eine Drehung beträgt 90°.** Der **„Standardschritt“**-Token ändert die Standarddistanz, und sie bleibt nach dem Ausschalten erhalten. So passt das Steuerboard zu Karten anderer Roboter.
 
 Solange das Steuerboard eingeschaltet ist, behält jeder Bewegungsbefehl seinen **eigenen** Wert:
 
@@ -100,7 +100,7 @@ Wenn Sie das Steuerboard ausschalten, werden die gespeicherten Werte zurückgese
 | --- | --- | --- |
 | `Vorwärts` ohne Zahl | 150 mm (15 cm) | Standardwert |
 | `Vorwärts` und `100` | 100 mm | die Zahl hat den Wert ersetzt |
-| `Vorwärts` und `+50` | 150 mm (vorher 100, plus 50) | die Arithmetik hat den Wert geändert |
+| `Vorwärts` und `+20` | 120 mm (vorher 100, plus 20) | die Arithmetik hat den Wert geändert |
 | `Links` ohne Zahl | 90° | Standardwert |
 | `Links` und `45` | 45° | die Zahl hat den Wert ersetzt |
 | `Links` und `−10` | 35° (vorher 45°, minus 10°) | die Arithmetik hat den Wert geändert |
@@ -140,8 +140,8 @@ Weitere Beispiele finden Sie auf der Seite [Zeichnungsbeispiele](/de/mathdrawing
 
 1. Vorwärts
 2. Drehungen
-3. Wiederholungen
-4. Funktion
+3. Funktion
+4. Wiederholungen
 5. Zahlen
 6. Arithmetik
 
@@ -149,9 +149,9 @@ Gehen Sie zum nächsten Token über, wenn das Kind das vorige sicher beherrscht.
 
 **Gruppenarbeit.** Wir empfehlen ein Set pro **2–4 Kinder**.
 
-**Karten.** Jede Karte, die für andere Lernroboter gemacht ist, passt. Die Feldgröße setzt das **„Standardschritt"**-Token mit einer Zahl, zum Beispiel 100, 120 oder 150 mm.
+**Karten.** Jede Karte, die für andere Lernroboter gemacht ist, passt. Die Feldgröße setzt der **„Standardschritt“**-Token mit einer Zahl, zum Beispiel 100, 120 oder 150 mm.
 
-**So bekommen Sie 10 Schritte statt 6.** Legen Sie das **Funktion [ ]**-Token in das letzte (6.) Paar der oberen Reihe und befestigen Sie es mit Malerkrepp. Jetzt läuft das Programm als eine Kette: 5 Schritte oben und 5 unten, **10 Schritte am Stück**. Das ist praktisch für kleine Kinder, die ein längeres Programm brauchen, für die das Funktionskonzept aber noch zu früh ist.
+**So bekommen Sie 10 Schritte statt 6.** Legen Sie den **Funktion [ ]**-Token in das letzte (6.) Paar der oberen Reihe und befestigen Sie es mit Malerkrepp. Jetzt läuft das Programm als eine Kette: 5 Schritte oben und 5 unten, **10 Schritte am Stück**. Das ist praktisch für kleine Kinder, die ein längeres Programm brauchen, für die das Funktionskonzept aber noch zu früh ist.
 </Tip>
 
 ## 8. Weitere Möglichkeiten
@@ -161,13 +161,13 @@ Gehen Sie zum nächsten Token über, wenn das Kind das vorige sicher beherrscht.
     Stecken Sie einen Marker in den Roboter, und er **zeichnet** seinen Weg auf Papier. So entstehen einfache Linien, Polygone, Sterne, Spiralen und Fraktale.
   </Card>
   <Card title="Sprachausgabe" icon="volume-2">
-    Das Steuerboard spricht jedes Token aus. Die Stimme spricht **22 Sprachen**, darunter Arabisch, Finnisch, Kroatisch, Litauisch und Koreanisch. Eine weitere Sprache fügen wir auf Anfrage hinzu. Die Sprachausgabe hilft kleinen Kindern, die noch nicht lesen. Es gibt Alphabet-Buchstaben und Orte: Haus, Schule, Laden, Wald und andere.
+    Das Steuerboard spricht jeden Token aus. Die Stimme spricht **22 Sprachen**, darunter Arabisch, Finnisch, Kroatisch, Litauisch und Koreanisch. Eine weitere Sprache fügen wir auf Anfrage hinzu. Die Sprachausgabe hilft kleinen Kindern, die noch nicht lesen. Angesagt werden auch Buchstaben und Orte: Haus, Schule, Laden, Wald und andere.
   </Card>
   <Card title="Klang-NFC-Sticker und Karten" icon="map">
-    Kleben Sie NFC-Tags auf Ihre Karte und schreiben Sie vom Handy aus einen beliebigen verfügbaren Klang darauf. Der Roboter hat unten eine Antenne. Wenn der Roboter auf einem Tag hält, spielt er den aufgenommenen Klang ab.
+    Kleben Sie NFC-Tags auf Ihre Karte und schreiben Sie vom Handy aus einen Klangcode aus der [Audio-Datei-Referenz](/de/sounds_reference) darauf. Der Roboter hat unten eine Antenne. Wenn der Roboter auf einem Tag hält, spielt er diesen Klang ab.
   </Card>
   <Card title="Offene NFC-Plattform" icon="nfc">
-    Schreiben Sie eigene Tokens. Sie brauchen einen beliebigen NFC-Tag mit 13,56 MHz (günstige Tags aller Art gibt es überall im Handel) und einen Text-Code aus unserer Dokumentation. Das Schreiben dauert 10 Sekunden in der kostenlosen Handy-App NFC Tools.
+    Erstellen Sie eigene Tokens. Geeignet ist ein Tag mit 13,56 MHz vom Typ NTAG213, NTAG215 oder NTAG216. Den Textcode finden Sie in unserer Dokumentation. Das Schreiben dauert 10 Sekunden in der kostenlosen Handy-App NFC Tools.
   </Card>
 </CardGroup>
 
@@ -184,12 +184,12 @@ Gehen Sie zum nächsten Token über, wenn das Kind das vorige sicher beherrscht.
     12 fertige Aktivitäten für kleine Kinder, mit Alter, Dauer und druckbaren Materialien.
   </Card>
   <Card title="Befehls-Tokens" icon="nfc" href="/de/nfc">
-    Alle NFC-Codes, um eigene Tokens mit dem Handy zu schreiben.
+    Alle NFC-Codes, um eigene Tokens mit dem Handy zu erstellen.
   </Card>
   <Card title="Zeichnungsbeispiele" icon="pen-line" href="/de/mathdrawings">
     Geometrische Figuren, Fraktale, Spiralen: Programme und Ergebnisse.
   </Card>
   <Card title="Audio-Datei-Referenz" icon="volume-2" href="/de/sounds_reference">
-    Wörter (Orte und Begriffe), Alphabet, Musiknoten, Systemklänge. Sie brauchen sie, um eigene Tokens und Klänge zu schreiben.
+    Wörter (Orte und Begriffe), Alphabet, Musiknoten, Systemklänge. Sie brauchen sie, um eigene Tokens mit Klängen zu erstellen.
   </Card>
 </CardGroup>

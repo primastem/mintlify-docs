@@ -13,7 +13,7 @@ L'ordre est toujours le même. Il est écrit sur la fiche [« Comment trouver l'
 
 1. Dessine au crayon ce que tu veux obtenir.
 2. Lance le programme.
-3. Compare le trait du robot avec le dessin au crayon.
+3. Compare le trait du robot avec le dessin au crayon. Ça ne coïncide pas ? Vérifie que le robot était bien placé et qu'on a bien éteint le tableau de contrôle.
 4. Trouve la première commande après laquelle le robot est parti du mauvais côté.
 5. Change un jeton et relance.
 
@@ -29,14 +29,14 @@ Le groupe devient un atelier de réparation. Le « client » voulait le chiffre 
 
 - Apprendre à chercher la première commande fausse, et non la dernière.
 - Découvrir qu'une erreur de rotation ne se voit que sur le trait suivant.
-- Apprendre à nommer l'erreur : mauvais nombre, mauvaise rotation, mauvais côté.
+- Apprendre à nommer l'erreur : mauvaise longueur, mauvais angle de rotation, mauvais côté de rotation.
 
 ### Matériel
 
 Pour chaque groupe :
 
 - un robot, un tableau de contrôle et un feutre ;
-- des jetons : 3 « Avancer », 1 « Reculer », 2 « Gauche », 1 « Droite », « Fonction », le jeton « Répéter × 3 » ;
+- des jetons : 3 « Avancer », 1 « Reculer », 2 « Gauche », 1 « Droite », « Fonction », le jeton « Répéter × 3 » ; pour le défi supplémentaire, les jetons de la lettre que l'enfant choisira ;
 - les nombres : 15, 40, 50, 90, 100 (deux jetons), 120, 135 et 150 ;
 - la fiche « Comment trouver l'erreur » ;
 - un crayon, une règle, du ruban de masquage et la fiche des rôles.
@@ -81,7 +81,7 @@ Tableau de contrôle : rangée supérieure Avancer 100, Reculer 50, Gauche 90, A
 
 Les enfants diront « stop » au dernier trait : le bec est parti vers la droite. Demandez : « Le trait est faux. Qu'a fait le robot juste avant ? » Il a tourné à droite, alors qu'il fallait tourner à gauche. La première commande fausse est donc la cinquième, et non la sixième.
 
-Demandez de changer un seul jeton : « Droite » par « Gauche ». Le nombre 135 est juste, on n'y touche pas. Lancez le programme sur la feuille avec le dessin au crayon. Cette fois, les traits coïncident.
+Demandez de changer un seul jeton : « Droite » par « Gauche ». Le nombre 135 est juste, on n'y touche pas. Lancez le programme sur les feuilles des enfants, à tour de rôle. Cette fois, les traits coïncident.
 
 Tableau de contrôle : rangée supérieure Avancer 100, Reculer 50, Gauche 90, Avancer 100, Gauche 135, Avancer 40.
 
@@ -98,7 +98,7 @@ Tableau de contrôle : rangée supérieure Avancer 100, Reculer 50, Gauche 90, A
 
 ### Étape 3 : la deuxième et la troisième réparation, un petit drapeau, 15 minutes
 
-Le client voulait un petit drapeau : un mât de 15 cm surmonté d'un petit triangle. Le côté gauche du triangle mesure 5 cm et prolonge le mât vers le haut, et sa pointe regarde vers la droite. Le drapeau entier mesure 20 cm de haut. Un enfant dessine ce drapeau au crayon sur une feuille sans cadre, les autres composent le programme écrit sur leur petite feuille.
+Le client voulait un petit drapeau : un mât de 15 cm surmonté d'un triangle dont tous les côtés mesurent 5 cm. Le côté gauche prolonge le mât vers le haut. La pointe est à droite, en face du milieu de ce côté, à un peu plus de 4 carreaux de lui. Le drapeau entier mesure 20 cm de haut. Un enfant dessine ce drapeau au crayon sur une feuille sans cadre, les autres composent le programme écrit sur leur petite feuille.
 
 Sur les deux feuilles sans cadre, le départ est sur la ligne du bas du quadrillage, à 8 carreaux à droite de son coin gauche. Le robot regarde vers le haut. À partir du point, tracez un trait de 15 carreaux vers le haut et un trait de 8 carreaux vers la droite. Dessinez une flèche au bout du trait du haut.
 
@@ -159,8 +159,8 @@ Si un groupe ne trouve pas l'erreur, donnez un indice : « Le trait est parti du
 
 Posez côte à côte les drapeaux de la deuxième et de la troisième réparation. Les enfants voulaient la même chose, mais les erreurs sont différentes. Demandez-leur de nommer les trois :
 
-- dans le chiffre un, le mauvais côté : à droite au lieu d'à gauche ;
-- dans la deuxième réparation, le mauvais nombre : 15 au lieu de 150 ;
+- dans le chiffre un, le mauvais côté de rotation : à droite au lieu d'à gauche ;
+- dans la deuxième réparation, la mauvaise longueur : 15 au lieu de 150 ;
 - dans la troisième réparation, le mauvais angle de rotation : 90 au lieu de 120.
 
 Les enfants notent dans leur cahier : « Je cherche la première commande fausse. Je change un jeton. »
@@ -168,8 +168,6 @@ Les enfants notent dans leur cahier : « Je cherche la première commande fausse
 ### Trouve l'erreur
 
 Racontez aux enfants : « Louis réparait le chiffre un. Il a vu que le bec partait du mauvais côté et il a changé la dernière commande : à la place de “Avancer 40”, il a mis “Reculer 40”. Est-ce que cela a marché ? »
-
-**Réponse.** Non. Le bec est bien à gauche, mais il pointe vers le haut et sort du cadre. Louis a changé la commande sur laquelle l'erreur est devenue visible. Or la commande fausse était celle d'avant, la rotation.
 
 Tableau de contrôle : rangée supérieure Avancer 100, Reculer 50, Gauche 90, Avancer 100, Droite 135, Reculer 40.
 
@@ -183,6 +181,8 @@ Tableau de contrôle : rangée supérieure Avancer 100, Reculer 50, Gauche 90, A
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Réponse.** Non. Le bec est bien à gauche, mais il pointe vers le haut et sort du cadre. Louis a changé la commande sur laquelle l'erreur est devenue visible. Or la commande fausse était celle d'avant, la rotation.
 
 ### Pour les enfants qui ont fini plus tôt
 

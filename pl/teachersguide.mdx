@@ -28,7 +28,7 @@ PrimaSTEM sprawdza się w takich zajęciach:
 
 ### Co trzeba wiedzieć na start
 
-Przed pracą z zestawem prosimy przeczytać stronę [Urządzenie i konfiguracja](/pl/usermanual) i ten przewodnik. Umiejętności programistyczne nie są potrzebne: materiały zawierają wszystko, czego trzeba na start.
+Przed pracą z zestawem prosimy przeczytać stronę [Urządzenie i konfiguracja](/pl/usermanual) i ten przewodnik. Umiejętności programistyczne nie są potrzebne. Gotowe zajęcia są w książkach: [Książka 1](/pl/book-1/book-1) dla dzieci od 4 lat, [Książka 2](/pl/book-2/book-2) dla 7–9 lat, [Książka 3](/pl/book-3/book-3) dla 9–12 lat. Jeden zestaw wystarcza dla 2–4 dzieci.
 
 ## Badania i wartość zestawu
 
@@ -100,11 +100,11 @@ Prosimy wyjaśnić, że pilot przekazuje polecenia robotowi. Prosimy pokazać, j
 
 ![control](../images/teachersguide/control-board.svg)
 
-> Program główny układa się w górnym rzędzie pilota (6 par). Dolny rząd (5 par) jest na podprogram, który wywołuje polecenie „**Funkcja**”.
+> Program główny układa się w górnym rzędzie pilota (6 par). Dolny rząd (5 par) jest na podprogram wywoływany poleceniem „**Funkcja**”.
 
 ### Żetony poleceń
 
-Żetony to polecenia dla robota, które kładzie się na pilocie. Po naciśnięciu **▶ Start** robot wykonuje program. Każdy żeton to jedno polecenie. Tak dzieci uczą się myślenia obliczeniowego i układania programów. Ważne, żeby dzieci rozumiały, co zrobi robot po każdym poleceniu. Wtedy potrafią zaplanować program i przewidzieć działania robota. Prosimy powiedzieć dzieciom, że żetonów nie wolno gubić ani niszczyć: bez nich robot nie ruszy.
+Żetony to polecenia dla robota, które kładzie się na pilocie. Po naciśnięciu **▶ Start** robot wykonuje program. Każdy żeton to jedno polecenie. Tak dzieci uczą się myślenia obliczeniowego i układania programów. Ważne, żeby dzieci rozumiały, co zrobi robot po każdym poleceniu. Wtedy potrafią zaplanować program i przewidzieć działania robota. Prosimy powiedzieć dzieciom, że żetonów nie wolno gubić ani niszczyć: bez nich nie da się ułożyć programu.
 
 ## 1. Pierwszy program
 
@@ -120,11 +120,11 @@ Prosimy powtórzyć to dla każdego kierunku (**naprzód**, skręt w **lewo**, s
 
 ### Pierwsze zadanie
 
-Prosimy rozłożyć planszę do gry albo zrobić siatkę z polami 15 × 15 cm z taśmy lub markerem. Postawić robota na polu startowym. Poprosić dziecko, żeby ułożyło program, po którym robot przejedzie jedno pole naprzód. Jeśli dziecko wybrało zły żeton, cofnąć robota i zachęcić je do zastanowienia się nad innym rozwiązaniem.
+Potrzebna jest mapa z polami 15 × 15 cm. Jeśli jej nie ma, prosimy zrobić na podłodze siatkę z taśmy malarskiej (jak to opisano w [Książce 1, część „Mapa”](/pl/book-1/book-1#mapa)). Postawić robota na polu startowym. Poprosić dziecko, żeby ułożyło program, po którym robot przejedzie jedno pole naprzód. Jeśli dziecko wybrało zły żeton, cofnąć robota i zachęcić je do zastanowienia się nad innym rozwiązaniem.
 
 ## 2. Program i debugowanie
 
-### Kolejność zdarzeń
+### Dwa polecenia pod rząd
 
 Cel należy postawić dwa pola przed robotem.
 
@@ -174,7 +174,7 @@ Prosimy pokazać przykład. Najpierw włożyć dwa żetony „Naprzód” do gó
 
 ![forvard\*2](../images/teachersguide/guide3a-board.svg)
 
-Teraz położyć te same dwa żetony „Naprzód” w funkcji (dolny rząd), a w programie głównym położyć „Funkcję”. Wynik jest ten sam, ale część programu jest teraz ukryta w podprogramie.
+Teraz je zabrać i położyć w górnym rzędzie „Funkcję”: dolny rząd się zaświeci. Włożyć do niego te same dwa żetony „Naprzód” i uruchomić program. Wynik jest ten sam, ale część programu jest teraz ukryta w podprogramie.
 
 ![function-forvard\*2](../images/teachersguide/guide3b-board.svg)
 
@@ -194,7 +194,7 @@ Prosimy dać dziecku 3 żetony „**Naprzód**” i 2 żetony „**Funkcja**”.
 
 ![chip-forwards-functions](../images/teachersguide/guide3e-tiles.svg)
 
-Zadanie: przesunąć robota o 5 pól naprzód.
+Zadanie: robot ma przejechać 5 pól naprzód.
 
 ![goal-5step](../images/teachersguide/guide3f-field.svg)
 
@@ -214,7 +214,7 @@ Jeśli program jest błędny, ustawić robota z powrotem na starcie. Poprosić d
 
 Następnie pokazać dzieciom żeton „**Losowy ruch**”.
 
-Należy wyjaśnić, że ten żeton robi prawie to samo, co dzieci robiły z workiem. Losowo wybiera kierunek i przesuwa robota o jeden krok, czyli o jedno pole. Robot może przejechać 1 pole naprzód, w prawo, w lewo albo wstecz.
+Należy wyjaśnić, że ten żeton robi prawie to samo, co dzieci robiły z workiem. Losowo wybiera kierunek i przesuwa robota o jeden krok, czyli o jedno pole. Robot może przejechać jedno pole naprzód, w prawo, w lewo albo wstecz. Przed krokiem w prawo lub w lewo obraca się w tę stronę i dalej patrzy w tym kierunku.
 
 Włożyć żeton „**Losowy ruch**” do górnego gniazda i uruchomić program kilka razy. Za każdym razem robot ruszy inaczej.
 
@@ -254,17 +254,17 @@ Zadanie można rozwiązać na różne sposoby. Prosty wariant: „**Naprzód**�
 
 ### Powtórzenie funkcji
 
-Prosimy spróbować z dziećmi dodać powtórzenie do polecenia „Funkcja”. Na przykład robot może jechać zygzakiem: w górnym rzędzie „Funkcja” z „Powtórzeniem 5”, w dolnym rzędzie „**Naprzód**”, „**Prawo**”, „**Naprzód**”, „**Lewo**”.
+Prosimy spróbować z dziećmi dodać powtórzenie do polecenia „Funkcja”. Potrzebna jest mapa 6 × 6 pól. Postawić robota w lewym dolnym rogu.
 
-Najpierw ułożyć w funkcji program „schodek”: „Naprzód”, „Prawo”, „Naprzód”, „Lewo”. Uruchomić go.
+Położyć w górnym rzędzie „Funkcję”, a w dolnym „**Naprzód**”, „**Prawo**”, „**Naprzód**”, „**Lewo**”. Nacisnąć **▶ Start**: robot zrobi jeden schodek.
 
-Potem dodać do funkcji „Powtórzenie 5”. Funkcja powtórzy się 5 razy, a robot pojedzie schodkami w prawo i do góry.
+Postawić robota znowu na starcie i dodać do „Funkcji” „Powtórzenie 5”.
 
 ![step-task](../images/teachersguide/guide5e-board.svg)
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun.r005&fn=cfor,crig,cfor,clef&s=l1144602&r=75-825-0&run)
 
-Robot pojedzie schodkami po przekątnej w prawo i do góry i zrobi 5 stopni.
+Funkcja powtórzy się 5 razy, a robot zrobi 5 schodków w prawo i do góry.
 
 ![step-task-result](../images/teachersguide/guide5f-field.svg)
 
@@ -294,7 +294,7 @@ Prosimy zwrócić uwagę dzieci, że robot przejeżdża losową liczbę pól, od
 
 ### Poznajemy liczby
 
-Jeśli w drugim gnieździe pary nie ma liczby, robot używa wartości domyślnych: jedzie 15 cm naprzód i obraca się o 90°. Te wartości zmieniają żetony liczb.
+Jeśli w drugim gnieździe pary nie ma liczby, robot używa wartości domyślnych: jedzie 15 cm naprzód i obraca się o 90°. Te wartości można zmienić żetonami liczb.
 
 Przykład. Dodać liczbę **100** do polecenia „**Naprzód**” i zobaczyć, jak daleko pojedzie robot. Dodać liczbę **180** do obrotu i zobaczyć, co się zmieni.
 
@@ -302,7 +302,7 @@ Przykład. Dodać liczbę **100** do polecenia „**Naprzód**” i zobaczyć, j
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig.n180&s=l1047402&r=300-350-0&run)
 
-> **Ważne.** Pilot zapamiętuje ostatnią liczbę dla poleceń ruchu i obrotu. Jeśli polecenie stoi bez nowej liczby, bierze zapamiętaną, aż do wyłączenia pilota. Nowa liczba zastępuje zapamiętaną. Długość kroku ustawioną żetonem „Domyślny krok” pilot pamięta także po ponownym uruchomieniu. Aby wrócić do 15 cm, należy użyć żetonu „Domyślny krok” z liczbą 150. Obrót o 90° wraca sam po ponownym uruchomieniu.
+> **Ważne.** Pilot zapamiętuje ostatnią liczbę dla poleceń ruchu i obrotu. Jeśli polecenie stoi bez nowej liczby, bierze zapamiętaną, aż do wyłączenia pilota. Nowa liczba zastępuje zapamiętaną. Długość kroku ustawioną żetonem „Domyślny krok” pilot pamięta także po wyłączeniu. Aby wrócić do 15 cm, należy użyć żetonu „Domyślny krok” bez liczby. Obrót o 90° wraca sam po wyłączeniu i włączeniu pilota.
 
 Z różnymi liczbami robot pokonuje bardziej złożone trasy. Przykłady znajdą Państwo na stronie [Przykłady rysunków](/pl/mathdrawings).
 
@@ -322,11 +322,11 @@ Przykład:
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig,cfor.a100&s=l1047402&r=200-350-0&run)
 
-„Naprzód 100”: robot jedzie 10 cm. „Naprzód \+100”: robot jedzie jeszcze 20 cm. Razem 30 cm.
+„Naprzód 100”: robot jedzie 10 cm. „Prawo”: obraca się. „Naprzód \+100”: jedzie 20 cm (100 + 100 = 200 mm).
 
 ### Zadanie: rosnąca spirala
 
-Działania arytmetyczne zmieniają zapamiętaną liczbę, czyli zmienną. Należy ułożyć program: w górnym rzędzie Naprzód 20 i Funkcja × 18, w dolnym Prawo i Naprzód +20. Przy każdym wywołaniu funkcji bok wydłuża się o 2 cm.
+Działania arytmetyczne zmieniają zapamiętaną liczbę, czyli zmienną. Należy ułożyć program: w górnym rzędzie Naprzód 20, potem Funkcja i Powtórzenie 18, w dolnym Prawo i Naprzód +20. Przy każdym wywołaniu funkcji bok wydłuża się o 2 cm. Rysunek zajmuje 36 × 38 cm, potrzebna jest kartka A2.
 
 Poprosić dzieci, żeby najpierw przewidziały: jak długi będzie piąty bok? Potem uruchomić program i sprawdzić. Odpowiedź: 10 cm (2 + 2 + 2 + 2 + 2).
 

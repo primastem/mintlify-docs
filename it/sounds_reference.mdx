@@ -11,9 +11,9 @@ import Movement from "/snippets/sounds/movement.mdx";
 import MathOperations from "/snippets/sounds/math.mdx";
 import LatinAlphabet from "/snippets/sounds/latin-alphabet.mdx";
 
-Languages: EN, DE, FR, ES, IT, JA, NB, NL, PL, SV, UK, PT-BR, TR, DA, CA, FI, HR, LT, KO, HE, AR, RU
+Lingue delle voci: EN, DE, FR, ES, IT, JA, NB, NL, PL, SV, UK, PT-BR, TR, DA, CA, FI, HR, LT, KO, HE, AR, RU
 
-## Come si relazionano i codici NFC e i file audio
+## Come i codici NFC corrispondono ai file audio
 
 Ogni file audio nel firmware ha un codice che corrisponde al nome del file. Ad esempio, al codice `cfor` corrisponde il file `cfor.mp3`.
 Quando la pulsantiera o il robot legge una tessera NFC, cerca questo codice e riproduce il file corrispondente.
@@ -30,7 +30,7 @@ Il dispositivo li compone con più file esistenti per risparmiare spazio nel fir
 | `d003` (÷3) | `xdiv.mp3` + `n003.mp3` |
 | `e002` (X²) | `xpow.mp3` + `n002.mp3` |
 
-L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano in [Tessere di comando](/it/nfc).
+L'elenco completo dei codici delle tessere NFC si trova nella pagina [Tessere di comando](/it/nfc).
 
 ## 🤖 Frasi del robot, reazioni e messaggi di servizio  (x001–x019)
 
@@ -58,7 +58,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ## 🔢 Numeri
 
-| Code | Range |
+| Codice | Intervallo |
 |---|---|
 | n001–n999 | 1–999 |
 
@@ -72,7 +72,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Lettere speciali finlandesi  (Ä Ö Å)
 
-| Code | FI |
+| Codice | FI |
 |---|---|
 | x730 | ää |
 | x731 | öö |
@@ -80,7 +80,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Lettere speciali tedesche
 
-| Code | DE | SV | TR |
+| Codice | DE | SV | TR |
 |---|---|---|---|
 | x730 | Ä | Ä |  |
 | x731 | Ö | Ö | Ö |
@@ -89,13 +89,13 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Lettera speciale spagnola
 
-| Code | ES |
+| Codice | ES |
 |---|---|
 | x734 | Eñe |
 
 ### Lettere speciali nordiche
 
-| Code | NB | SV | DA |
+| Codice | NB | SV | DA |
 |---|---|---|---|
 | x735 | Æ |  | Æ |
 | x736 | Ø |  | Ø |
@@ -103,7 +103,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Lettere speciali polacche
 
-| Code | PL |
+| Codice | PL |
 |---|---|
 | x738 | Ą |
 | x739 | Cie |
@@ -117,13 +117,13 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Lettera Ç  (portoghese · turco · catalano)
 
-| Code | PT-BR | TR | CA |
+| Codice | PT-BR | TR | CA |
 |---|---|---|---|
 | x747 | Cê cedilha | Çe | ce trencada |
 
 ### Lettere speciali turche
 
-| Code | TR |
+| Codice | TR |
 |---|---|
 | x748 | İ |
 | x749 | Yumuşak ge |
@@ -131,7 +131,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Alfabeto cirillico А–Я  (russo e ucraino)
 
-| Code | UK | RU |
+| Codice | UK | RU |
 |---|---|---|
 | x750 | А | А |
 | x751 | Бе | Бэ |
@@ -169,7 +169,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Lettere solo ucraine
 
-| Code | UK |
+| Codice | UK |
 |---|---|
 | x846 | І |
 | x847 | Ї |
@@ -178,7 +178,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Hiragana giapponese  (あ–ん)
 
-| Code | JA |
+| Codice | JA |
 |---|---|
 | x800 | あ |
 | x801 | い |
@@ -229,7 +229,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Alfabeto ebraico  (Alef–Tav)
 
-| Code | HE |
+| Codice | HE |
 |---|---|
 | x851 | אלף |
 | x852 | בית |
@@ -256,7 +256,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 ### Alfabeto arabo  (Alif–Ya)
 
-| Code | AR |
+| Codice | AR |
 |---|---|
 | x873 | ألف |
 | x874 | باء |
@@ -291,7 +291,7 @@ L'elenco completo dei codici delle tessere NFC e il contenuto del kit si trovano
 
 Il croato usa x700–x725 senza Q, W, X, Y. Ć condivide x739 con il polacco.
 
-| Code | HR |
+| Codice | HR |
 |---|---|
 | x739 | će |
 | x901 | če |
@@ -306,7 +306,7 @@ Il croato usa x700–x725 senza Q, W, X, Y. Ć condivide x739 con il polacco.
 
 Il lituano usa x700–x725 senza Q, W, X. La Y si legge «i ilgoji» (x724). Ą ed Ę condividono i file con il polacco, Č, Š e Ž con il croato.
 
-| Code | LT |
+| Codice | LT |
 |---|---|
 | x738 | a nosinė |
 | x740 | e nosinė |
@@ -322,7 +322,7 @@ Il lituano usa x700–x725 senza Q, W, X. La Y si legge «i ilgoji» (x724). Ą 
 
 Solo coreano. 14 consonanti semplici, 10 vocali semplici, 5 consonanti doppie, 11 vocali composte. Nomi delle lettere secondo l'ortografia coreana (한글 맞춤법, articolo 4).
 
-| Code | KO |
+| Codice | KO |
 |---|---|
 | x912 | 기역 |
 | x913 | 니은 |
@@ -367,13 +367,13 @@ Solo coreano. 14 consonanti semplici, 10 vocali semplici, 5 consonanti doppie, 1
 
 ---
 
-## 🎵 Effetti sonori  (addition/)
+## 🎵 Effetti sonori
 
 > Questi suoni non sono creati con la sintesi vocale. Sono uguali in tutte le cartelle di lingua.
 
 ### Note musicali  (C3–B5, 3 ottave)
 
-| Code | Note | Frequency (Hz) |
+| Codice | Nota | Frequenza (Hz) |
 |---|---|---|
 | x600 | C3 | 130.81 |
 | x601 | C#3 | 138.59 |
@@ -414,7 +414,7 @@ Solo coreano. 14 consonanti semplici, 10 vocali semplici, 5 consonanti doppie, 1
 
 ### Effetti sonori di sistema
 
-| Code | Descrizione |
+| Codice | Descrizione |
 |---|---|
 | x990 | Suono alla fine di un programma (dopo qualsiasi programma eseguito fino in fondo) |
 | x991 | Suono di accensione |

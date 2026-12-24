@@ -1,6 +1,6 @@
 ---
 title: "Popis zvučnih datoteka"
-description: "Zvukovi PrimaSTEM firmvera i njihovi kodovi."
+description: "Zvukovi PrimaSTEM firmwarea i njihovi kodovi."
 icon: "volume-2"
 mode: "default"
 ---
@@ -11,15 +11,15 @@ import Movement from "/snippets/sounds/movement.mdx";
 import MathOperations from "/snippets/sounds/math.mdx";
 import LatinAlphabet from "/snippets/sounds/latin-alphabet.mdx";
 
-Languages: EN, DE, FR, ES, IT, JA, NB, NL, PL, SV, UK, PT-BR, TR, DA, CA, FI, HR, LT, KO, HE, AR, RU
+Jezici glasova: EN, DE, FR, ES, IT, JA, NB, NL, PL, SV, UK, PT-BR, TR, DA, CA, FI, HR, LT, KO, HE, AR, RU
 
 ## Kako se NFC kodovi odnose na zvučne datoteke
 
-Svaka zvučna datoteka u firmveru ima kod koji je jednak njezinu nazivu. Na primjer, kodu `cfor` odgovara datoteka `cfor.mp3`.
+Svaka zvučna datoteka u firmwareu ima kod koji je jednak njezinu nazivu. Na primjer, kodu `cfor` odgovara datoteka `cfor.mp3`.
 Kad upravljačka ploča ili robot očita NFC žeton, pronalazi taj kod i reproducira odgovarajuću datoteku.
 
 Neki su kodovi žetona **složeni**: nemaju vlastitu zvučnu datoteku.
-Uređaj ih slaže od nekoliko postojećih datoteka kako bi uštedio prostor u firmveru.
+Uređaj ih slaže od nekoliko postojećih datoteka kako bi uštedio prostor u firmwareu.
 
 | Kod NFC žetona | Reproducira se kao |
 |---|---|
@@ -30,7 +30,7 @@ Uređaj ih slaže od nekoliko postojećih datoteka kako bi uštedio prostor u fi
 | `d003` (÷3) | `xdiv.mp3` + `n003.mp3` |
 | `e002` (X²) | `xpow.mp3` + `n002.mp3` |
 
-Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Žetoni naredbi](/en-hr/nfc).
+Cjelovit popis kodova NFC žetona nalazi se na stranici [Žetoni naredbi](/en-hr/nfc).
 
 ## 🤖 Fraze robota, reakcije i servisne poruke  (x001–x019)
 
@@ -58,7 +58,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ## 🔢 Brojevi
 
-| Code | Range |
+| Kod | Raspon |
 |---|---|
 | n001–n999 | 1–999 |
 
@@ -72,7 +72,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Finska posebna slova  (Ä Ö Å)
 
-| Code | FI |
+| Kod | FI |
 |---|---|
 | x730 | ää |
 | x731 | öö |
@@ -80,7 +80,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Njemačka posebna slova
 
-| Code | DE | SV | TR |
+| Kod | DE | SV | TR |
 |---|---|---|---|
 | x730 | Ä | Ä |  |
 | x731 | Ö | Ö | Ö |
@@ -89,13 +89,13 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Španjolsko posebno slovo
 
-| Code | ES |
+| Kod | ES |
 |---|---|
 | x734 | Eñe |
 
 ### Nordijska posebna slova
 
-| Code | NB | SV | DA |
+| Kod | NB | SV | DA |
 |---|---|---|---|
 | x735 | Æ |  | Æ |
 | x736 | Ø |  | Ø |
@@ -103,7 +103,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Poljska posebna slova
 
-| Code | PL |
+| Kod | PL |
 |---|---|
 | x738 | Ą |
 | x739 | Cie |
@@ -117,13 +117,13 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Slovo Ç  (portugalski · turski · katalonski)
 
-| Code | PT-BR | TR | CA |
+| Kod | PT-BR | TR | CA |
 |---|---|---|---|
 | x747 | Cê cedilha | Çe | ce trencada |
 
 ### Turska posebna slova
 
-| Code | TR |
+| Kod | TR |
 |---|---|
 | x748 | İ |
 | x749 | Yumuşak ge |
@@ -131,7 +131,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Ćirilica А–Я  (ruski i ukrajinski)
 
-| Code | UK | RU |
+| Kod | UK | RU |
 |---|---|---|
 | x750 | А | А |
 | x751 | Бе | Бэ |
@@ -169,7 +169,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Slova samo u ukrajinskom
 
-| Code | UK |
+| Kod | UK |
 |---|---|
 | x846 | І |
 | x847 | Ї |
@@ -178,7 +178,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Japanska hiragana  (あ–ん)
 
-| Code | JA |
+| Kod | JA |
 |---|---|
 | x800 | あ |
 | x801 | い |
@@ -229,7 +229,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Hebrejsko pismo  (Alef–Tav)
 
-| Code | HE |
+| Kod | HE |
 |---|---|
 | x851 | אלף |
 | x852 | בית |
@@ -256,7 +256,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 ### Arapsko pismo  (Alif–Ya)
 
-| Code | AR |
+| Kod | AR |
 |---|---|
 | x873 | ألف |
 | x874 | باء |
@@ -291,7 +291,7 @@ Cjelovit popis kodova NFC žetona i sadržaj kompleta nalaze se u poglavlju [Že
 
 Hrvatski koristi x700–x725 bez Q, W, X, Y. Ć dijeli x739 s poljskim.
 
-| Code | HR |
+| Kod | HR |
 |---|---|
 | x739 | će |
 | x901 | če |
@@ -306,7 +306,7 @@ Hrvatski koristi x700–x725 bez Q, W, X, Y. Ć dijeli x739 s poljskim.
 
 Litavski koristi x700–x725 bez Q, W, X. Y se čita „i ilgoji” (x724). Ą i Ę dijele datoteke s poljskim, a Č, Š i Ž s hrvatskim.
 
-| Code | LT |
+| Kod | LT |
 |---|---|
 | x738 | a nosinė |
 | x740 | e nosinė |
@@ -322,7 +322,7 @@ Litavski koristi x700–x725 bez Q, W, X. Y se čita „i ilgoji” (x724). Ą i
 
 Samo korejski. 14 osnovnih suglasnika, 10 osnovnih samoglasnika, 5 dvostrukih suglasnika, 11 složenih samoglasnika. Nazivi slova prema korejskom pravopisu (한글 맞춤법, članak 4).
 
-| Code | KO |
+| Kod | KO |
 |---|---|
 | x912 | 기역 |
 | x913 | 니은 |
@@ -367,13 +367,13 @@ Samo korejski. 14 osnovnih suglasnika, 10 osnovnih samoglasnika, 5 dvostrukih su
 
 ---
 
-## 🎵 Zvučni efekti  (addition/)
+## 🎵 Zvučni efekti
 
 > Ovi zvukovi nisu nastali sintezom govora. Isti su u svim jezičnim mapama.
 
 ### Glazbene note  (C3–B5, 3 oktave)
 
-| Code | Nota | Frekvencija (Hz) |
+| Kod | Nota | Frekvencija (Hz) |
 |---|---|---|
 | x600 | C3 | 130.81 |
 | x601 | C#3 | 138.59 |
@@ -414,13 +414,13 @@ Samo korejski. 14 osnovnih suglasnika, 10 osnovnih samoglasnika, 5 dvostrukih su
 
 ### Sustavni zvukovi
 
-| Code | Opis |
+| Kod | Opis |
 |---|---|
 | x990 | Zvuk na kraju programa (nakon svakog programa koji je izvršen do kraja) |
 | x991 | Zvuk uključivanja |
-| x992 | Zvučni signal u 5. sekundi držanja gumba na upravljačkoj ploči ili robotu; ploča ga svira i pri svakom koraku kad robotom upravljate naginjanjem |
-| x993 | Bluetooth povezan; oglašava se i kad se zvuk uključi držanjem gumba 5 s |
-| x994 | Bluetooth signal izgubljen; oglašava se i kad se zvuk isključi držanjem gumba 5 s |
+| x992 | Zvučni signal u 5. sekundi držanja tipke na upravljačkoj ploči ili robotu; ploča ga svira i pri svakom koraku kad robotom upravljate naginjanjem |
+| x993 | Bluetooth povezan; oglašava se i kad se zvuk uključi držanjem tipke 5 s |
+| x994 | Bluetooth signal izgubljen; oglašava se i kad se zvuk isključi držanjem tipke 5 s |
 | x995 | Zvuk za žeton zvuka. Uređaj ga sam ne reproducira |
 | x998 | Marseljeza (francuska himna) |
 | x999 | Zvuk treptanja robotova oka |

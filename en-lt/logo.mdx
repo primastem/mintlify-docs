@@ -5,7 +5,7 @@ icon: "turtle"
 mode: "default"
 ---
 
-PrimaSTEM sukurtas pagal [LOGO](https://en.wikipedia.org/wiki/Logo_(programming_language)) idėją. Šią kalbą vaikams 1967 metais sukūrė Seymour Papert ir jo kolegos. LOGO kalboje vaikas įveda komandas, o vėžlys piešia ekrane. PrimaSTEM vaikas deda žetonus į valdymo pultą, o medinis robotas su flomasteriu piešia ant popieriaus. Klaviatūros, ekrano ir teksto nereikia.
+PrimaSTEM sukurtas pagal [LOGO](https://en.wikipedia.org/wiki/Logo_(programming_language)) idėją. Šią kalbą vaikams 1967 metais sukūrė Seymour Papert ir jo kolegos. LOGO kalboje vaikas įveda komandas, o vėžlys piešia ekrane. Su PrimaSTEM vaikas deda žetonus į valdymo pultą, o medinis robotas su flomasteriu piešia ant popieriaus. Klaviatūros, ekrano ir teksto nereikia.
 
 Šis puslapis skirtas mokytojams, kurie žino LOGO ar Scratch, ir visiems, kas nori suprasti, ką iš tikrųjų daro žetonai.
 
@@ -32,15 +32,13 @@ PrimaSTEM sukurtas pagal [LOGO](https://en.wikipedia.org/wiki/Logo_(programming_
 
 Kiekviena komanda turi savo išsaugotą reikšmę: pakeitus Pirmyn, Kairėn nesikeičia. Išjungus valdymo pultą, visos reikšmės grįžta į numatytąsias: 150 mm, 90°, 1 s Pauzei. Numatytąjį žingsnį visam laikui galima pakeisti tarnybiniu žetonu „Numatytasis žingsnis“ (žr. [Įrenginys ir nustatymai](/en-lt/usermanual)).
 
-Skaičiuoja vaikas. Robotas tiksliai įvykdo programą.
-
 ## Pavyzdžiai: ta pati programa valdymo pulte ir LOGO kalba
 
-Kiekvienas pavyzdys turi nuorodą. Ji atidaro [simuliatorių](https://simulator.primastem.com) su šia programa valdymo pulte ir ją paleidžia. Prieš kiekvieną pavyzdį išjunkite ir vėl įjunkite valdymo pultą: jis įsimena paskutinį skaičių.
+Kiekvienas pavyzdys turi nuorodą. Ji atidaro [simuliatorių](https://simulator.primastem.com) su šia programa valdymo pulte ir ją paleidžia. Tikrame pulte prieš kiekvieną pavyzdį išjunkite ir vėl įjunkite valdymo pultą: jis įsimena paskutinį skaičių.
 
 ### Kvadratas
 
-Pultas: viršutinė eilė Funkcija × 4. Apatinė eilė: Pirmyn 100, Dešinėn.
+Pultas: viršutinė eilė Funkcija ir Kartojimas 4. Apatinė eilė: Pirmyn 100, Dešinėn.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ repeat 4 [forward 100 right 90]
 
 ### Lygiakraštis trikampis
 
-Pultas: viršutinė eilė Funkcija × 3. Apatinė eilė: Pirmyn 150, Dešinėn 120.
+Pultas: viršutinė eilė Funkcija ir Kartojimas 3. Apatinė eilė: Pirmyn 150, Dešinėn 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Kodėl 120, o ne 60? Robotas pasisuka išoriniu kampu. Trys posūkiai kartu turi
 
 ### Penkiakampė žvaigždė
 
-Pultas: viršutinė eilė Funkcija × 5. Apatinė eilė: Pirmyn 150, Dešinėn 144.
+Pultas: viršutinė eilė Funkcija ir Kartojimas 5. Apatinė eilė: Pirmyn 150, Dešinėn 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Apskritimas
 
-Pultas: viršutinė eilė Funkcija × 36. Apatinė eilė: Pirmyn 20, Dešinėn 10.
+Pultas: viršutinė eilė Funkcija ir Kartojimas 36. Apatinė eilė: Pirmyn 20, Dešinėn 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ repeat 36 [forward 20 right 10]
 
 ### Kvadratinė spiralė (kintamasis ir aritmetika)
 
-Pultas: viršutinė eilė Pirmyn 20, Funkcija × 18. Apatinė eilė: Dešinėn, Pirmyn +20.
+Pultas: viršutinė eilė Pirmyn 20, Funkcija ir Kartojimas 18. Apatinė eilė: Dešinėn, Pirmyn +20. Piešinys užima 36 × 38 cm, reikia A2 lapo.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Pirmyn 20 nustato išsaugotą reikšmę. Kiekvieną kartą paleidus funkciją, �
 
 ### Šešiakampis (kampas dalybos būdu)
 
-Pultas: viršutinė eilė Dešinėn 360, Dešinėn ÷2, Dešinėn ÷3, Funkcija × 6. Apatinė eilė: Pirmyn 100, Dešinėn.
+Pultas: viršutinė eilė Dešinėn 360, Dešinėn ÷2, Dešinėn ÷3, Funkcija ir Kartojimas 6. Apatinė eilė: Pirmyn 100, Dešinėn.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,7 +178,7 @@ Daugiau piešinių: [Piešinių pavyzdžiai](/en-lt/mathdrawings).
 PrimaSTEM apima LOGO vėžlio grafikos pagrindus. Kai kurie dalykai veikia kitaip, ir tai sąmoningas sprendimas:
 
 - **Poroje yra viena komanda ir viena reikšmė.** Lizdų poroje telpa komanda ir ne daugiau kaip viena reikšmė: skaičius, kartojimas arba veiksmas. Todėl programą gali perskaityti net ketverių metų vaikas.
-- **Nėra sąlygų (`if`).** Programa kiekvieną kartą vykdoma vienodai. Atsitiktinumo suteikia tik kauliukas ir Atsitiktinis judesys.
+- **Nėra sąlygų (`if`).** Robotas nesirenka, ką daryti toliau. Atsitiktinumo suteikia tik kauliukas ir Atsitiktinis judesys.
 - **Funkcija neturi pavadintų parametrų.** Ji iškviečiama su kartojimu ir naudoja reikšmes, nustatytas prieš iškvietimą (žr. lentelę aukščiau).
 - **Programos ilgis:** 6 poros pagrindinėje eilėje, 5 Funkcijoje.
 - **Flomasterį įstatote ranka**, kai vaikas nori, kad robotas pieštų.

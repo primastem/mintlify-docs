@@ -7,7 +7,7 @@ mode: "default"
 
 Za ispis: [PDF cijele knjige, A4](https://github.com/primastem/mintlify-docs/raw/main/en-hr/book-3/files/book-3.pdf)
 
-U posljednjem poglavlju nema novih žetona. Djeca crtaju ulicu s kućicama, lijepe kocku i zapisuju svoje programe na pravom programskom jeziku.
+U posljednjem poglavlju nema novih žetona. Djeca crtaju ulicu s kućicama i mrežu kocke te zapisuju svoje programe na pravom programskom jeziku.
 
 ## Aktivnost 7.1. Ulica s kućicama
 
@@ -61,7 +61,7 @@ Prođite kroz program zajedno s djecom:
 1. Naprijed 100: robot crta lijevu kosinu krova.
 2. Desno 120, Naprijed: desna kosina.
 3. Desno, Naprijed: donji rub krova. Brojeva nema, ploča pamti 120 i 100.
-4. Funkcija tri puta: četvrtina okreta ulijevo i još jedan zid.
+4. Funkcija tri puta: četvrtina okreta ulijevo i još jedna stranica kvadrata.
 
 Pitajte: „Gdje je broj koji određuje veličinu cijele kuće?” Ispod prve naredbe.
 
@@ -71,7 +71,7 @@ List A3 stavite kraćom stranicom prema sebi.
 
 1. Ravnalom povucite liniju tla 7 cm od donjeg ruba.
 2. Start: 7 cm od lijevog ruba i 10 cm iznad linije tla. To je gornji lijevi kut zidova.
-3. Od točke starta olovkom povucite prema gore crtu od 10 cm. Prislonite uz nju kutić: šiljasti vrh na točku starta, a dugi rub bez strelice uz crtu.
+3. Od točke starta olovkom povucite prema gore crtu od 10 cm. Prislonite uz nju kutić: zelenu točku na start, lijevi rub uz crtu.
 4. Povucite crtu uz rub sa strelicom. Robot gleda u smjeru te strelice: prema gore i malo udesno.
 
 Maknite kutić i pokrenite robota. Kuća je široka 10 cm, a visoka gotovo 19 cm.
@@ -107,8 +107,6 @@ Recite djeci: „Donji rub krova otišao je ukoso, a zidovi su ispali krivi. Koj
 
 Zapis: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Odgovor.** Četvrta: Desno 90. Tu treba žeton Desno bez broja, on ponovi 120.
-
 Ploča: gornji red Naprijed 100, Desno 120, Naprijed, Desno 90, Naprijed, Funkcija × 3. Donji red: Lijevo, Naprijed.
 
 [Pokrenite u simulatoru](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Ploča: gornji red Naprijed 100, Desno 120, Naprijed, Desno 90, Naprijed, Funkci
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Odgovor.** Četvrta: Desno 90. Tu treba žeton Desno bez broja, on ponovi 120.
 
 ### Za one koji brže završe
 
@@ -139,7 +139,7 @@ Robot crta šest kvadrata složenih u križ. Ako taj crtež izrežete i presavij
 ### Ciljevi
 
 - Izračunati mjesta za šest startova na listu.
-- Od ravnog crteža dobiti tijelo.
+- Vidjeti kako se kocka otvara u ravni crtež.
 
 ### Što vam treba
 
@@ -152,7 +152,7 @@ Za svaku skupinu:
 - za dodatni zadatak list A4;
 - [List s mrežom i okvirima](/en-hr/book-3/sheet-blank-1cm), stranica bez okvira;
 - [Plan startova](/en-hr/book-3/sheet-plan);
-- olovka, ravnalo, škare, papirnata ljepljiva traka i kartica uloga.
+- olovka, ravnalo, papirnata ljepljiva traka i kartica uloga.
 
 Unaprijed od papira zalijepite kocku sa stranicom od 10 cm. Zalijepite je tako da je možete ponovno rastvoriti.
 
@@ -252,11 +252,6 @@ Za svaku skupinu:
 - bilježnica;
 - računalo ili tablet s web-stranicom [calormen.com/jslogo](https://www.calormen.com/jslogo/). Program se upiše u redak na dnu i pritisne se Run.
 
-Ako nemate računala, trebat će vam:
-
-- robot, upravljačka ploča, flomaster i list A3;
-- žetoni: Funkcija, 2 žetona Naprijed, Desno, Ponovi × 18, broj 10 i +10.
-
 Primjeri programa za odrasle nalaze se na stranici [PrimaSTEM i LOGO](/en-hr/logo).
 
 ### 1. dio: jedan program, tri zapisa, 6 minuta
@@ -287,9 +282,9 @@ Djeca prevode puža `F10 FN ×18 [F+10 R]`.
 
 **Odgovor:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Skupine na web-stranici pokreću sva četiri programa.
+Skupine na web-stranici pokreću sva četiri programa. Prije svakog novog upišite `cs`: zaslon će se očistiti.
 
-Ako nemate računala, skupine zamijene bilježnice. Druga skupina pročita tekst puža, složi ga na upravljačkoj ploči i pokrene robota. Start je na sredini lista A3, robot gleda udesno.
+Ako nemate računala, skupine usporede svoj tekst s rješenjem.
 
 ### Zaključak, 7 minuta
 
@@ -303,7 +298,7 @@ Recite djeci: „Kvadrat su preveli ovako: `repeat 4 [fd 100 rt]`. Kornjača je 
 
 ### Za one koji brže završe
 
-Ovo je težak zadatak. Evo spirale iz aktivnosti 6.2 u Logu. Funkcija se zove `spiral` i pokreće samu sebe:
+Ovo je težak zadatak. Evo spirale iz aktivnosti 6.2 u Logu. Funkcija se zove `spiral` i pokreće samu sebe. Da biste je upisali red po red, raširite polje za unos strelicom u njegovu desnom kutu:
 
 ```
 to spiral :a

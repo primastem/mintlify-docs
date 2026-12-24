@@ -7,7 +7,7 @@ mode: "default"
 
 Do wydruku: [PDF całej książki, A4](https://github.com/primastem/mintlify-docs/raw/main/pl/book-3/files/book-3.pdf)
 
-W ostatnim rozdziale nie ma nowych żetonów. Dzieci rysują ulicę z domkami, sklejają sześcian i zapisują swoje programy w prawdziwym języku programowania.
+W ostatnim rozdziale nie ma nowych żetonów. Dzieci rysują ulicę z domkami i siatkę sześcianu oraz zapisują swoje programy w prawdziwym języku programowania.
 
 ## Zajęcia 7.1. Ulica z domkami
 
@@ -61,7 +61,7 @@ Przejść przez program razem z dziećmi:
 1. Naprzód 100: robot rysuje lewą połać dachu.
 2. Prawo 120, Naprzód: prawa połać.
 3. Prawo, Naprzód: spód dachu. Liczb nie ma, pilot pamięta 120 i 100.
-4. Funkcja trzy razy: ćwierć obrotu w lewo i jeszcze jedna ściana.
+4. Funkcja trzy razy: ćwierć obrotu w lewo i jeszcze jeden bok kwadratu.
 
 Zapytać: „Gdzie leży liczba, od której zależy wielkość całego domu?” Pod pierwszym poleceniem.
 
@@ -71,7 +71,7 @@ Kartkę A3 położyć krótkim bokiem do siebie.
 
 1. Przy linijce narysować linię ziemi 7 cm od dolnego brzegu.
 2. Start: 7 cm od lewego brzegu i 10 cm nad linią ziemi. To lewy górny róg ścian.
-3. Od punktu startu narysować ołówkiem linię w górę, 10 cm. Przyłożyć do niej narożnik: ostry róg do punktu startu, długi brzeg bez strzałki wzdłuż linii.
+3. Od punktu startu narysować ołówkiem linię w górę, 10 cm. Przyłożyć do niej narożnik: zielona kropka na start, lewy brzeg wzdłuż linii.
 4. Obrysować brzeg ze strzałką. Robot patrzy tak jak ta strzałka: w górę i trochę w prawo.
 
 Zabrać narożnik i uruchomić robota. Dom ma 10 cm szerokości i prawie 19 cm wysokości.
@@ -107,8 +107,6 @@ Powiedzieć dzieciom: „Spód dachu poszedł na ukos i ściany wyszły krzywo. 
 
 Zapis: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Odpowiedź.** Czwarte: Prawo 90. Potrzebne jest tam „Prawo” bez liczby, które powtórzy 120.
-
 Pilot: górny rząd Naprzód 100, Prawo 120, Naprzód, Prawo 90, Naprzód, Funkcja × 3. Dolny rząd: Lewo, Naprzód.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Pilot: górny rząd Naprzód 100, Prawo 120, Naprzód, Prawo 90, Naprzód, Funkc
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Odpowiedź.** Czwarte: Prawo 90. Potrzebne jest tam „Prawo” bez liczby, które powtórzy 120.
 
 ### Dla tych, którzy skończą wcześniej
 
@@ -139,7 +139,7 @@ Robot rysuje sześć kwadratów ułożonych w krzyż. Jeśli ten rysunek wycią�
 ### Cele
 
 - Wyznaczyć na kartce miejsca na sześć startów.
-- Zrobić z płaskiego rysunku bryłę.
+- Zobaczyć, jak sześcian rozkłada się w płaski rysunek.
 
 ### Co będzie potrzebne
 
@@ -152,7 +152,7 @@ Dla każdej grupy:
 - do zadania dodatkowego kartka A4;
 - arkusz [Kartka w kratkę](/pl/book-3/sheet-blank-1cm), strona bez ramek;
 - [Plan startów](/pl/book-3/sheet-plan);
-- ołówek, linijka, nożyczki, taśma malarska i karta ról.
+- ołówek, linijka, taśma malarska i karta ról.
 
 Wcześniej skleić z papieru sześcian o boku 10 cm. Skleić go tak, żeby można było go znowu rozłożyć.
 
@@ -252,11 +252,6 @@ Dla każdej grupy:
 - zeszyt;
 - komputer albo tablet ze stroną [calormen.com/jslogo](https://www.calormen.com/jslogo/). Program wpisuje się w wierszu na dole i naciska Run.
 
-Jeśli nie ma komputerów, potrzebne będą:
-
-- robot, pilot, pisak i kartka A3;
-- żetony: „Funkcja”, 2 „Naprzód”, „Prawo”, żeton powtórzenia × 18, liczba 10 i +10.
-
 Przykładowe programy dla dorosłego są na stronie [PrimaSTEM i LOGO](/pl/logo).
 
 ### Etap 1: jeden program, trzy zapisy, 6 minut
@@ -287,9 +282,9 @@ Dzieci przekładają ślimaka `F10 FN ×18 [F+10 R]`.
 
 **Odpowiedź:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Grupy uruchamiają wszystkie cztery programy na stronie.
+Grupy uruchamiają wszystkie cztery programy na stronie. Przed każdym nowym programem wpisać `cs`: ekran się wyczyści.
 
-Jeśli nie ma komputerów, grupy wymieniają się zeszytami. Druga grupa czyta tekst ślimaka, układa go na pilocie i uruchamia robota. Start jest na środku kartki A3, robot patrzy w prawo.
+Jeśli nie ma komputerów, grupy porównują swój tekst z odpowiedzią.
 
 ### Podsumowanie, 7 minut
 
@@ -303,7 +298,7 @@ Powiedzieć dzieciom: „Kwadrat przełożono tak: `repeat 4 [fd 100 rt]`. Żó�
 
 ### Dla tych, którzy skończą wcześniej
 
-To trudne zadanie. Oto spirala z zajęć 6.2 w Logo. Funkcja nazywa się `spiral` i uruchamia samą siebie:
+To trudne zadanie. Oto spirala z zajęć 6.2 w Logo. Funkcja nazywa się `spiral` i uruchamia samą siebie. Aby wpisać ją linijka po linijce, należy rozwinąć pole wpisywania strzałką w jego prawym rogu:
 
 ```
 to spiral :a

@@ -15,7 +15,7 @@ PrimaSTEM apprend aux enfants de 4 à 10+ ans la programmation, la logique et le
 
 <CardGroup cols={3}>
   <Card title="Robot" icon="bug">
-    Robot en bois en forme de coccinelle, sur deux roues. Logement pour marqueur sur le dessus. Il a un haut-parleur, un port USB-C et le Bluetooth.
+    Robot en bois en forme de coccinelle, sur deux roues. Logement pour feutre sur le dessus. Il a un haut-parleur, un port USB-C et le Bluetooth.
   </Card>
   <Card title="Tableau de contrôle" icon="grid-3x3">
     Le tableau de contrôle a des cellules appariées pour le programme et des indicateurs multicolores. Il a un bouton ▶ Démarrer / Arrêter, un haut-parleur, un port USB-C et le Bluetooth.
@@ -31,21 +31,21 @@ PrimaSTEM apprend aux enfants de 4 à 10+ ans la programmation, la logique et le
 
 <Steps>
   <Step title="Allumez le robot, puis le tableau de contrôle" icon="power">
-    Chaque appareil émet un court son. Le voyant vert d'alimentation indique que l'appareil est allumé.
+    Le bouton d'alimentation du robot est sur le dessus, entouré d'un anneau avec un trait. Le bouton du tableau de contrôle est à l'avant, à gauche. Pour éteindre un appareil, appuyez de nouveau sur le même bouton. Chaque appareil émet un court son. Le voyant vert d'alimentation indique que l'appareil est allumé. À l'allumage, les autres voyants montrent la charge : vert, jaune ou rouge. Le rouge signifie qu'il faut recharger (USB-C, 5 V).
   </Step>
   <Step title="Blanc : connecté" icon="check">
-    Les cellules libres du tableau de contrôle s'allument en **blanc**, les yeux du robot clignotent en **blanc**. Vous pouvez commencer.
+    La rangée supérieure du tableau de contrôle s'allume en **blanc**, les yeux du robot clignotent en **blanc**. Vous pouvez commencer. La rangée inférieure s'allume quand vous posez un jeton « Fonction » dans la rangée supérieure.
   </Step>
   <Step title="Bleu clair : pas de connexion" icon="bluetooth">
-    Le robot et le tableau de contrôle s'allument en bleu clair. Si la connexion ne s'établit pas, éteignez les autres robots à proximité : le tableau de contrôle peut se connecter au mauvais robot. Maintenez ensuite **▶ Démarrer** sur le tableau de contrôle pendant **plus de 10 secondes**. À la 5ᵉ seconde, un bip retentit. Ne relâchez pas le bouton. Les appareils s'appairent, et le robot redémarre.
+    Le robot et le tableau de contrôle s'allument en bleu clair. Si la connexion ne s'établit pas, éteignez les autres robots à proximité : le tableau de contrôle peut se connecter au mauvais robot. Maintenez ensuite **▶ Démarrer** sur le tableau de contrôle pendant **plus de 10 secondes**. À la 5ᵉ seconde, un bip retentit. Ne relâchez pas le bouton. Les appareils s'appairent, le robot tourne un peu et redémarre.
   </Step>
 </Steps>
 
-**Essayez tout de suite.** Placez un jeton **Avancer** dans la première paire, dans l'une des deux cellules. Appuyez sur **▶ Démarrer**. Le robot avance de 15 cm et s'arrête. *Vous avez écrit votre premier programme, avec une seule commande.*
+**Essayez tout de suite.** Posez le robot par terre. Tenez le tableau de contrôle bien à plat : tant qu'il n'y a pas de jetons dessus, le robot roule du côté où vous le penchez. Placez un jeton **Avancer** dans la première paire, dans l'une des deux cellules. Appuyez sur **▶ Démarrer**. Le robot avance de 15 cm et s'arrête. *Vous avez écrit votre premier programme, avec une seule commande.*
 
 ## 3. Comment fonctionne un programme
 
-Le tableau de contrôle a **deux rangées de cellules appariées**. Placez les jetons dans les cellules qui s'allument en blanc, et le programme est prêt. Appuyez sur **▶ Démarrer**, et le robot l'exécute.
+Le tableau de contrôle a **deux rangées de cellules appariées**. Placez les jetons dans les cellules de la rangée supérieure, et le programme est prêt. Appuyez sur **▶ Démarrer**, et le robot l'exécute.
 
 <Frame caption="Schéma du tableau de contrôle. Les lettres A–F sont expliquées ci-dessous">
   <img src="../images/book-1/control-labels.svg" alt="Schéma du tableau de contrôle avec les lettres A à F" />
@@ -58,7 +58,7 @@ Le tableau de contrôle a **deux rangées de cellules appariées**. Placez les j
 | **C** | **Fonction** : 5 paires de cellules, le jeton « Fonction » les appelle |
 | **D** | Une **cellule** d'une paire |
 | **E** | **Ligne d'exécution** qui relie deux cellules en une paire |
-| **F** | **Indicateur multicolore** sur chaque cellule |
+| **F** | **Indicateur multicolore** de la paire |
 
 **Une paire est faite de deux cellules liées.** Le haut et le bas n'ont pas d'importance. Placez la commande dans l'une des deux cellules, et le jeton de répétition, de nombre ou d'arithmétique dans l'autre. Si la deuxième cellule est vide, la commande prend le dernier nombre qu'elle a reçu depuis l'allumage du tableau de contrôle. Tant qu'aucun nombre n'a été donné, le robot fait un pas de 15 cm et une rotation de 90°. Cela suffit pour les petits enfants.
 
@@ -68,18 +68,18 @@ Couleurs des indicateurs pendant l'exécution :
 | :---: | :---: | :---: | :---: |
 | Cellule libre | La paire contient une commande | Commande avec nombre, répétition ou arithmétique | Erreur, la paire est ignorée |
 
-Le robot ignore les cellules vides et les paires rouges. L'indicateur clignote sur la cellule que le robot exécute en ce moment.
+Le robot ignore les cellules vides et les paires rouges. L'indicateur de la paire que le robot exécute en ce moment clignote.
 
 ## 4. Jetons par groupe
 
 | Groupe | Ce que font les jetons |
 | --- | --- |
 | **Mouvement** | Avancer, Reculer, Gauche, Droite |
-| **Répétition** | Deux flèches en boucle, à l'intérieur des points de 2 à 6 (comme un dé, pour les petits) ou des chiffres. En paire avec une commande, ils la répètent. |
+| **Répétition** | Deux flèches en boucle avec, au centre, des points de 2 à 6 (comme sur un dé, pour les petits) ou des chiffres. Dans la même paire qu'une commande, ils la répètent. |
 | **Nombres** | De `1` à `999`. Ils définissent la distance en millimètres ou l'angle de rotation en degrés. |
 | **Arithmétique** | `+N` `−N` `×N` `÷N` `√` `^N`. Un jeton porte une opération et un nombre. Il modifie la valeur enregistrée du mouvement ou de la rotation. Si le résultat est négatif, le robot avance ou tourne dans le sens inverse. Le kit ne contient pas de jetons √ et ^, mais vous pouvez [les créer vous-même](/fr/nfc). |
 | **Fonction** | Appelle la rangée inférieure comme un sous-programme. Avec un jeton de répétition, la rangée inférieure s'exécute autant de fois que demandé. |
-| **Pas par défaut** | Jeton de service. Avec un nombre, il change le pas par défaut. Par exemple, pour des cases de 10 cm, placez le nombre 100 (en millimètres). Le pas est conservé après extinction. |
+| **Pas par défaut** | Jeton de service. Avec un nombre, il change le pas par défaut. Par exemple, pour des cases de 10 cm, placez-le dans une paire avec le nombre 100 (en millimètres) et appuyez sur **▶ Démarrer**. Le pas est conservé après extinction. |
 
 ## 5. Valeurs par défaut et valeur enregistrée
 
@@ -100,15 +100,15 @@ Quand vous éteignez le tableau de contrôle, les valeurs enregistrées se réin
 | --- | --- | --- |
 | `Avancer` sans nombre | 150 mm (15 cm) | valeur par défaut |
 | `Avancer` et `100` | 100 mm | le nombre a remplacé la valeur |
-| `Avancer` et `+50` | 150 mm (avant 100, plus 50) | l'arithmétique a modifié la valeur |
+| `Avancer` et `+20` | 120 mm (100 auparavant, plus 20) | l'arithmétique a modifié la valeur |
 | `Gauche` sans nombre | 90° | valeur par défaut |
 | `Gauche` et `45` | 45° | le nombre a remplacé la valeur |
-| `Gauche` et `−10` | 35° (avant 45°, moins 10°) | l'arithmétique a modifié la valeur |
+| `Gauche` et `−10` | 35° (45° auparavant, moins 10°) | l'arithmétique a modifié la valeur |
 </Note>
 
 ## 6. Le robot dessine ce que vous programmez
 
-Essayez ces exemples, et vous verrez ce que l'appareil sait faire. Insérez un marqueur au centre du robot, et il **dessine** en se déplaçant.
+Essayez ces exemples, et vous verrez ce que l'appareil sait faire. Insérez un feutre au centre du robot, et il **dessine** en se déplaçant.
 
 <CardGroup cols={2}>
   <Card title="Étoile : nombres et répétition">
@@ -140,8 +140,8 @@ D'autres exemples se trouvent sur la page [Exemples de dessins](/fr/mathdrawings
 
 1. Avancer
 2. Rotations
-3. Répétitions
-4. Fonction
+3. Fonction
+4. Répétitions
 5. Nombres
 6. Arithmétique
 
@@ -157,17 +157,17 @@ Passez au jeton suivant quand l'enfant maîtrise bien le précédent. Le plan co
 ## 8. Fonctionnalités supplémentaires
 
 <CardGroup cols={2}>
-  <Card title="Marqueur et dessin" icon="pen-line">
-    Insérez un marqueur dans le robot, et il **dessine** son chemin sur le papier. On obtient des lignes simples, des polygones, des étoiles, des spirales et des fractales.
+  <Card title="Feutre et dessin" icon="pen-line">
+    Insérez un feutre dans le robot, et il **dessine** son chemin sur le papier. On obtient des lignes simples, des polygones, des étoiles, des spirales et des fractales.
   </Card>
   <Card title="Voix" icon="volume-2">
-    Le tableau de contrôle énonce chaque jeton à voix haute. La voix fonctionne en **22 langues**, dont l'arabe, le finnois, le croate, le lituanien et le coréen. Nous ajoutons une autre langue sur demande. La voix aide les jeunes enfants qui ne lisent pas encore. Elle inclut les lettres de l'alphabet et des lieux : Maison, École, Magasin, Forêt et d'autres.
+    Le tableau de contrôle énonce chaque jeton à voix haute. La voix fonctionne en **22 langues**, dont l'arabe, le finnois, le croate, le lituanien et le coréen. Nous ajoutons une autre langue sur demande. La voix aide les jeunes enfants qui ne lisent pas encore. Il y a aussi les sons des lettres de l'alphabet et des noms de lieux : Maison, École, Magasin, Forêt et d'autres.
   </Card>
   <Card title="Étiquettes NFC sonores et cartes" icon="map">
-    Collez des étiquettes NFC sur votre carte et enregistrez-y n'importe quel son disponible depuis votre téléphone. Le robot a une antenne en dessous. Quand le robot s'arrête sur une étiquette, il joue le son enregistré.
+    Collez des étiquettes NFC sur votre carte et, depuis votre téléphone, enregistrez-y le code d'un son de la [Référence des fichiers audio](/fr/sounds_reference). Le robot a une antenne en dessous. Quand le robot s'arrête sur une étiquette, il joue ce son.
   </Card>
   <Card title="Plateforme NFC ouverte" icon="nfc">
-    Créez vos propres jetons. Il vous faut n'importe quelle étiquette NFC 13,56 MHz (des étiquettes bon marché de tous types sont vendues sur toutes les places de marché) et un code texte de notre documentation. L'écriture prend 10 secondes dans l'application gratuite NFC Tools sur votre téléphone.
+    Créez vos propres jetons. Une étiquette 13,56 MHz de type NTAG213, NTAG215 ou NTAG216 convient. Prenez le code texte dans notre documentation. L'écriture prend 10 secondes dans l'application gratuite NFC Tools sur votre téléphone.
   </Card>
 </CardGroup>
 

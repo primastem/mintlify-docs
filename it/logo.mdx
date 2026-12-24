@@ -21,7 +21,7 @@ Questa pagina è per gli insegnanti che conoscono LOGO o Scratch e per chi vuole
 | Procedura | La riga in basso (5 coppie) è la Funzione. La richiama la tessera «Funzione» | `to shape ... end`, poi `shape` |
 | Procedura in un ciclo | La tessera «Funzione» e una tessera di ripetizione nella stessa coppia: Funzione e Ripeti 5 | `repeat 5 [shape]` |
 | Passare un valore alla procedura | Avanti 100 percorre 100 mm e memorizza 100. Se subito dopo si richiama una Funzione che contiene Avanti senza numero, anche lei percorre 100. Cambi Avanti prima della chiamata successiva e la stessa Funzione disegna una figura di un'altra misura | simile a `shape 100`, `shape 50` |
-| Ricorsione | La tessera «Funzione» dentro la riga in basso: la funzione richiama sé stessa finché non preme di nuovo ▶ Start | una procedura che richiama sé stessa |
+| Ricorsione | La tessera «Funzione» dentro la riga in basso: la funzione richiama sé stessa finché non si preme di nuovo ▶ Start | una procedura che richiama sé stessa |
 | Variabili | Ogni comando ricorda il suo ultimo valore: Avanti, Indietro, Sinistra, Destra e Pausa sono cinque variabili indipendenti. Avanti senza numero percorre quanto l'ultimo Avanti | `make "step 100`, poi `forward :step` |
 | Aritmetica su una variabile | Avanti e «+20»: la pulsantiera aggiunge 20 al valore memorizzato e il robot si muove | `make "step :step + 20 forward :step` |
 | Operazioni | + − × ÷ √ ^ sul valore memorizzato, da −5000 a 5000, numeri interi. Nel kit non ci sono tessere √ e ^, ma può [crearle da solo](/it/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
@@ -32,15 +32,13 @@ Questa pagina è per gli insegnanti che conoscono LOGO o Scratch e per chi vuole
 
 Ogni comando ha il suo valore memorizzato: se cambia Avanti, Sinistra non cambia. Quando la pulsantiera si spegne, tutti i valori tornano a quelli standard: 150 mm, 90°, 1 s per la Pausa. Il passo predefinito si può cambiare in modo permanente con la tessera di servizio «Passo predefinito» (vedi [Dispositivo e configurazione](/it/usermanual)).
 
-I calcoli li fa il bambino. Il robot esegue il programma con precisione.
-
 ## Esempi: lo stesso programma sulla pulsantiera e in LOGO
 
-Ogni esempio ha un link. Il link apre il [simulatore](https://simulator.primastem.com) con questo programma sulla pulsantiera e lo avvia. Prima di ogni esempio spenga e riaccenda la pulsantiera: ricorda l'ultimo numero.
+Ogni esempio ha un link. Il link apre il [simulatore](https://simulator.primastem.com) con questo programma sulla pulsantiera e lo avvia. Sulla pulsantiera vera, prima di ogni esempio spenga e riaccenda la pulsantiera: ricorda l'ultimo numero.
 
 ### Quadrato
 
-Pulsantiera: riga in alto Funzione × 4. Riga in basso: Avanti 100, Destra.
+Pulsantiera: riga in alto Funzione e Ripeti 4. Riga in basso: Avanti 100, Destra.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Con i bambini di 4–6 anni i numeri si possono omettere: Avanti e Destra senza 
 
 ### Triangolo equilatero
 
-Pulsantiera: riga in alto Funzione × 3. Riga in basso: Avanti 150, Destra 120.
+Pulsantiera: riga in alto Funzione e Ripeti 3. Riga in basso: Avanti 150, Destra 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Perché 120 e non 60? Il robot gira dell'angolo esterno. Le tre rotazioni insiem
 
 ### Stella a cinque punte
 
-Pulsantiera: riga in alto Funzione × 5. Riga in basso: Avanti 150, Destra 144.
+Pulsantiera: riga in alto Funzione e Ripeti 5. Riga in basso: Avanti 150, Destra 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Cerchio
 
-Pulsantiera: riga in alto Funzione × 36. Riga in basso: Avanti 20, Destra 10.
+Pulsantiera: riga in alto Funzione e Ripeti 36. Riga in basso: Avanti 20, Destra 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Qui il robot disegna il cerchio come un poligono con tanti lati corti: 36 × 10�
 
 ### Spirale quadrata (variabile e aritmetica)
 
-Pulsantiera: riga in alto Avanti 20, Funzione × 18. Riga in basso: Destra, Avanti +20.
+Pulsantiera: riga in alto Avanti 20, Funzione e Ripeti 18. Riga in basso: Destra, Avanti +20. Il disegno occupa 36 × 38 cm, serve un foglio A2.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Avanti 20 imposta il valore memorizzato. A ogni esecuzione della funzione «+20�
 
 ### Esagono (angolo con la divisione)
 
-Pulsantiera: riga in alto Destra 360, Destra ÷2, Destra ÷3, Funzione × 6. Riga in basso: Avanti 100, Destra.
+Pulsantiera: riga in alto Destra 360, Destra ÷2, Destra ÷3, Funzione e Ripeti 6. Riga in basso: Avanti 100, Destra.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,12 +178,12 @@ Altri disegni: [Esempi di disegni](/it/mathdrawings).
 PrimaSTEM copre la base della grafica della tartaruga di LOGO. Alcune cose funzionano in modo diverso, ed è una scelta voluta:
 
 - **In una coppia, un comando e un valore.** In una coppia di celle ci sono un comando e al massimo un valore: un numero, una ripetizione o un'operazione. Così il programma lo legge anche un bambino di quattro anni.
-- **Niente condizioni (`if`).** Il programma si esegue ogni volta nello stesso modo. La casualità viene solo dal dado e dal Movimento casuale.
+- **Niente condizioni (`if`).** Il robot non sceglie che cosa fare dopo. La casualità viene solo dal dado e dal Movimento casuale.
 - **La Funzione non ha parametri con nome.** Si richiama con una ripetizione e usa i valori impostati prima della chiamata (vedi la tabella sopra).
 - **Lunghezza del programma:** 6 coppie nella riga principale, 5 nella Funzione.
 - **Il pennarello si inserisce a mano**, quando il bambino vuole che il robot disegni.
 
-Quando il bambino supera la pulsantiera, lo stesso robot funziona con [Scratch](https://scratch.primastem.com).
+Quando la pulsantiera non basta più al bambino, lo stesso robot funziona con [Scratch](https://scratch.primastem.com).
 
 ## Letture consigliate
 

@@ -7,7 +7,7 @@ mode: "default"
 
 Om te printen: [PDF van het hele boek, A4](https://github.com/primastem/mintlify-docs/raw/main/nl/book-3/files/book-3.pdf)
 
-In het laatste hoofdstuk komen er geen nieuwe kaartjes bij. De kinderen tekenen een straat met huisjes, plakken een kubus in elkaar en schrijven hun programma's in een echte programmeertaal.
+In het laatste hoofdstuk komen er geen nieuwe kaartjes bij. De kinderen tekenen een straat met huisjes en de uitslag van een kubus, en schrijven hun programma's in een echte programmeertaal.
 
 ## Activiteit 7.1. Een straat met huisjes
 
@@ -61,7 +61,7 @@ Loop samen met de kinderen het programma door:
 1. Vooruit 100: de robot tekent de linkerkant van het dak.
 2. Rechts 120, Vooruit: de rechterkant van het dak.
 3. Rechts, Vooruit: de onderkant van het dak. Er staan geen getallen bij, de bediening onthoudt 120 en 100.
-4. Functie drie keer: een kwartdraai naar links en nog een muur.
+4. Functie drie keer: een kwartdraai naar links en nog een zijde van het vierkant.
 
 Vraag: "Waar ligt het getal dat de grootte van het hele huis bepaalt?" Onder het eerste commando.
 
@@ -71,7 +71,7 @@ Leg het A3-blad met de korte kant naar u toe.
 
 1. Trek met een liniaal de grondlijn op 7 cm van de onderrand.
 2. Start: 7 cm van de linkerrand en 10 cm boven de grondlijn. Dit is de linkerbovenhoek van de muren.
-3. Trek vanaf het startpunt met potlood een lijn van 10 cm naar boven. Leg het hoekstuk ertegen: de scherpe punt op het startpunt, de lange rand zonder pijl langs de lijn.
+3. Trek vanaf het startpunt met potlood een lijn van 10 cm naar boven. Leg het hoekstuk ertegen: de groene stip op de start, de linkerrand langs de lijn.
 4. Trek de rand met de pijl over. De robot kijkt langs deze pijl: naar boven en een beetje naar rechts.
 
 Haal het hoekstuk weg en start de robot. Het huis is 10 cm breed en bijna 19 cm hoog.
@@ -107,8 +107,6 @@ Vertel de kinderen: "De onderkant van het dak liep schuin en de muren kwamen sch
 
 Korte notatie: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Antwoord.** Het vierde: Rechts 90. Daar hoort Rechts zonder getal, dat 120 herhaalt.
-
 Bediening: bovenste rij Vooruit 100, Rechts 120, Vooruit, Rechts 90, Vooruit, Functie × 3. Onderste rij: Links, Vooruit.
 
 [Start in de simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Bediening: bovenste rij Vooruit 100, Rechts 120, Vooruit, Rechts 90, Vooruit, Fu
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Antwoord.** Het vierde: Rechts 90. Daar hoort Rechts zonder getal, dat 120 herhaalt.
 
 ### Voor wie eerder klaar is
 
@@ -139,7 +139,7 @@ De robot tekent zes vierkanten in de vorm van een kruis. Knip je die tekening ui
 ### Doelen
 
 - De plaatsen van zes startpunten op een blad uitrekenen.
-- Van een platte tekening een ruimtelijke figuur maken.
+- Zien hoe een kubus openklapt tot een platte tekening.
 
 ### Wat u nodig hebt
 
@@ -152,7 +152,7 @@ Voor elke groep:
 - voor de extra opdracht een A4-blad;
 - het [ruitjesblad](/nl/book-3/sheet-blank-1cm), de bladzijde zonder kaders;
 - het [startplan](/nl/book-3/sheet-plan);
-- een potlood, een liniaal, een schaar, schilderstape en de rollenkaart.
+- een potlood, een liniaal, schilderstape en de rollenkaart.
 
 Plak vooraf een kubus van papier met zijden van 10 cm. Plak hem zo dat u hem weer open kunt vouwen.
 
@@ -252,11 +252,6 @@ Voor elke groep:
 - een schrift;
 - een computer of tablet met de website [calormen.com/jslogo](https://www.calormen.com/jslogo/). Typ het programma in de regel onderaan en druk op Run.
 
-Hebt u geen computers, dan hebt u dit nodig:
-
-- de robot, de bediening, een stift en een A3-blad;
-- kaartjes: Functie, 2 Vooruit, Rechts, het kaartje Herhaal × 18, het getal 10 en +10.
-
 Voorbeelden van programma's voor de volwassene staan op de pagina [PrimaSTEM en LOGO](/nl/logo).
 
 ### Deel 1: we schrijven één programma op drie manieren, 6 minuten
@@ -287,9 +282,9 @@ De kinderen zetten de slak `F10 FN ×18 [F+10 R]` om.
 
 **Antwoord:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-De groepen starten alle vier de programma's op de website.
+De groepen starten alle vier de programma's op de website. Typ voor elk nieuw programma `cs`: het scherm wordt leeg.
 
-Hebt u geen computers, dan ruilen de groepen hun schriften. De andere groep leest de tekst van de slak, legt het programma op de bediening en start de robot. De start is in het midden van een A3-blad, de robot kijkt naar rechts.
+Hebt u geen computers, dan vergelijken de groepen hun tekst met het antwoord.
 
 ### Afsluiting, 7 minuten
 
@@ -303,7 +298,7 @@ Vertel de kinderen: "Een vierkant is zo omgezet: `repeat 4 [fd 100 rt]`. De schi
 
 ### Voor wie eerder klaar is
 
-Dit is een moeilijke opdracht. Hier is de spiraal uit activiteit 6.2 in Logo. De functie heet `spiral` en start zichzelf:
+Dit is een moeilijke opdracht. Hier is de spiraal uit activiteit 6.2 in Logo. De functie heet `spiral` en start zichzelf. Om de regels een voor een te typen, klapt u het invoerveld open met de pijl in de rechterhoek ervan:
 
 ```
 to spiral :a

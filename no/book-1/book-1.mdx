@@ -89,7 +89,7 @@ Innholdet varierer mellom de ulike utgavene av settet.
 ### Slik slår du på roboten og kontrollpanelet
 
 1. Slå på roboten: Knappen sitter på oversiden, og rundt den er av/på-symbolet, en ring med en strek. Slå så på kontrollpanelet med knappen foran til venstre.
-2. Så lenge de ikke har kontakt, lyser begge lyseblått. Når de får kontakt, lyser de ledige cellene på kontrollpanelet hvitt.
+2. Så lenge de ikke har kontakt, lyser begge lyseblått. Når de får kontakt, lyser øverste rad på kontrollpanelet hvitt.
 3. Roboten er klar når den blunker med øynene.
 
 Så lenge det ikke ligger noen brikker på kontrollpanelet, må du holde det vannrett: Roboten kjører dit kontrollpanelet vippes. Legg på den første brikken, så slutter det.
@@ -138,7 +138,7 @@ Trykk på **▶ Start** en gang til for å stoppe roboten. Sjekk så dette:
 
 1. Sto roboten på riktig rute, og så den i riktig retning?
 2. Ligger alle brikkene i riktig rekkefølge, fra venstre mot høyre?
-3. Er det et rødt lys på kontrollpanelet? En celle lyser rødt når brikkene i den ligger feil. Roboten hopper over den.
+3. Er det et rødt lys på kontrollpanelet? Et par celler lyser rødt når brikkene i det ligger feil. Roboten hopper over det.
 
 ## Roboten og kontrollpanelet
 
@@ -167,7 +167,7 @@ I aktivitetene i denne boken trenger dere «Fremover», «Venstre», «Høyre» 
 
 - **A** er øverste rad: 6 par celler. Her legger du programmet.
 - **B** er knappen **▶ Start**. Den starter programmet, og mens roboten kjører, stopper den roboten.
-- **C** er nederste rad: 5 par celler. Her legger du kommandoene til brikken «Funksjon».
+- **C** er nederste rad: 5 par celler. Her legger du kommandoene til brikken «Funksjon». Denne raden lyser bare når «Funksjon» ligger i øverste rad.
 - **D** er de to cellene i ett par. Vanligvis legger du kommandoen i den øverste cellen, og en gjentakelsesbrikke eller et tall i den nederste.
 - **E** er en linje med piler. Den viser rekkefølgen roboten utfører kommandoene i.
 - **F** er et lys. Hvert par har ett.
@@ -208,11 +208,16 @@ Her ligger «Fremover» og «Høyre» i nederste rad. Når roboten kommer til «
 
 Du kan legge flere «Funksjon»-brikker. Det neste programmet har tre slike brikker, og under den siste ligger Gjenta 2. Til sammen utfører roboten nederste rad fire ganger og kjører rundt et kvadrat.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelet">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Robotens vei">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Strøm
 
@@ -226,7 +231,7 @@ Roboten og kontrollpanelet kobler seg sammen av seg selv med Bluetooth, på oppt
 
 Hvis roboten er ny, eller enhetene ikke får kontakt, kobler du dem sammen på nytt:
 
-1. Slå på roboten og så kontrollpanelet.
+1. Hvis det er andre roboter i nærheten, slå dem av. Slå på roboten din og så kontrollpanelet.
 2. Trykk på **▶ Start** og hold knappen inne i mer enn 10 sekunder. Etter 5 sekunder hører du et kort pip. Ikke slipp knappen.
 3. Etter 10 sekunder begynner roboten og kontrollpanelet å koble seg sammen.
 
@@ -252,7 +257,7 @@ Et tomt kart:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Det samme kartet med bilder:
+Eksempel på et kart med bilder:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Gjør barna oppmerksomme på dette: «En sving flytter ikke roboten til en annen
 
 ### Del 4: vi prøver selv, 6 minutter
 
-Barna bytter på å legge et program med tre brikker i valgfri rekkefølge og starte det. Før kjøringen sier hvert barn hva roboten skal gjøre først, og hva den skal gjøre etterpå.
-
 Vis to regler:
 
 - legg bare én kommando i hvert par celler;
 - roboten utfører kommandoene fra venstre mot høyre.
+
+Barna bytter på å legge et program med tre brikker i valgfri rekkefølge og starte det. Før kjøringen sier hvert barn hva roboten skal gjøre først, og hva den skal gjøre etterpå.
 
 Hvis roboten nærmer seg kanten av bordet, stopper du den: trykk på **▶ Start** en gang til.
 
@@ -380,7 +385,7 @@ I aktivitet 2 kjørte roboten selv. Nå flytter barna den med hånden etter komm
 
 - kartet, roboten og kontrollpanelet;
 - brikker: 3 «Fremover», 1 «Venstre» og 1 «Høyre»;
-- [oppdragskort](/no/book-1/attachment-2), ett sett per gruppe. Behold det siste arket med løsningene selv;
+- [oppdragskort](/no/book-1/attachment-2), ett sett per gruppe. Behold det siste arket med fasiten selv;
 - lapper til kartet: en sirkel for start og et flagg for mål. I stedet for lapper kan du bruke klistremerker, klosser eller små figurer. Sett klossen i hjørnet av ruten, så roboten ikke kjører på den.
 
 Legg startsirkelen på den tredje ruten fra venstre i den fjerde raden ovenfra. Den blir liggende der hele aktiviteten.
@@ -477,7 +482,7 @@ Kontrollpanel: øverste rad Fremover, Fremover, Høyre, Fremover.
 
 Barna legger programmet fra kortet på kontrollpanelet. Legg flagget og sett roboten slik som i ett av oppdragene, og trykk på **▶ Start**. Roboten kjører selv den veien den ble flyttet med hånden.
 
-Velg så et annet oppdrag. La brikkene ligge, og snu bare roboten.
+Velg så et annet oppdrag: flytt flagget, sett roboten tilbake på start og snu den slik oppdraget krever. La brikkene ligge.
 
 ### Oppsummering, 5 minutter
 
@@ -501,7 +506,7 @@ Barna ser et program og tegner på rutene hvordan roboten kommer til å kjøre. 
 ### Dette trenger du
 
 - arkene «[Vedlegg 3. Tegn veien etter programmet](/no/book-1/attachment-3)» til hvert barn;
-- blyanter;
+- blyanter, og et stort ark til eksempelet;
 - til å sjekke: kartet, roboten, kontrollpanelet og brikker: 4 «Fremover», 1 «Venstre», 1 «Høyre».
 
 ### Del 1: et eksempel sammen, 8 minutter
@@ -510,7 +515,7 @@ Tegn ruter på et stort ark, og en robot i hjørnet nede til venstre som ser opp
 
 ### Del 2: vi tegner, 17 minutter
 
-Arkene har fire kart. Program A er ett program for to kart, der roboten ser i hver sin retning. På arket med Program B har hvert kart sitt eget program. Barna tegner veien og merker ruten der roboten stopper.
+Arkene har fire kart. Program A er ett program for to kart, der roboten ser i hver sin retning. Program B og C har ett kart hver. Barna tegner veien og merker ruten der roboten stopper.
 
 Synes barnet det er vanskelig, kan du gi det en liten leke i stedet for roboten. La barnet flytte den over kartet på arket og snu den ved hver kommando.
 
@@ -554,7 +559,7 @@ Kontrollpanel: øverste rad Fremover, Fremover, Fremover.
   </Frame>
 </Columns>
 
-**Program B, første kart.** Roboten ser oppover, svinger til høyre og kjører to ruter.
+**Program B.** Roboten ser oppover, svinger til høyre og kjører to ruter.
 
 Kontrollpanel: øverste rad Høyre, Fremover, Fremover.
 
@@ -569,7 +574,7 @@ Kontrollpanel: øverste rad Høyre, Fremover, Fremover.
   </Frame>
 </Columns>
 
-**Program B, andre kart.** Roboten kjører én rute opp, svinger til høyre og kjører én rute til. Så svinger den til venstre og kjører to ruter opp.
+**Program C.** Roboten kjører én rute opp, svinger til høyre og kjører én rute til. Så svinger den til venstre og kjører to ruter opp.
 
 Kontrollpanel: øverste rad Fremover, Høyre, Fremover, Venstre, Fremover, Fremover.
 
@@ -692,7 +697,7 @@ Kontrollpanel: øverste rad Fremover, Fremover, Venstre, Fremover.
 ### Del 2: vi spiller, 32 minutter
 
 1. Det første barnet kaster terningen to ganger. Det første tallet er kolonnen, tell fra venstre. Det andre er raden, tell ovenfra. De andre legger flagget på den ruten.
-2. Det andre barnet velger hvilken vei roboten skal se på start, og legger programmet.
+2. Det andre barnet velger hvilken vei roboten skal se på start, og legger programmet. Holder det ikke med seks par celler? Sett roboten slik at den ser mot flagget, og velg en vei med én sving.
 3. Det tredje barnet flytter roboten med hånden etter kommandoene og sjekker at den kommer frem til flagget.
 4. Sett roboten tilbake på start, snu den slik dere bestemte, og trykk på **▶ Start**.
 5. Kom ikke roboten frem? Finn feilen sammen, rett den og kjør på nytt.
@@ -740,7 +745,7 @@ Et barn legger to «Fremover» i øverste rad og starter roboten. Roboten kjøre
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Nå flytter barnet begge «Fremover» ned i nederste rad og legger én «Funksjon» i øverste rad. Spør: «Hva kommer roboten til å gjøre?»
+Nå tar barnet bort begge «Fremover» og legger én «Funksjon» i øverste rad. Nederste rad begynner å lyse. Barnet legger begge «Fremover» der. Spør: «Hva kommer roboten til å gjøre?»
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ Roboten kjører to ruter og svinger til høyre.
 
 ### Del 3: fire «Funksjon»-brikker, 7 minutter
 
-Ta bort alt i øverste rad. La én «Fremover» bli liggende i nederste rad, og legg «Høyre» i neste par til høyre. Legg fire «Funksjon» i øverste rad.
+La «Funksjon» bli liggende i øverste rad, ta bort «Høyre» og legg inn tre «Funksjon» til. Nå er det fire. La én «Fremover» bli liggende i nederste rad, og legg «Høyre» i neste par til høyre.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ Veien er lang, og det finnes bare fire «Fremover». Barna finner selv ut hvorfo
 
 Start er i hjørnet nede til høyre på kartet. Legg nattbildet 4 ruter over og 4 ruter til venstre for start: det er den andre ruten fra venstre i den andre raden ovenfra. Bildet av veien nedenfor har også andre tegninger. Dem trenger dere ikke å legge ut.
 
-Har du flere grupper, lager hver gruppe programmet på bordet med brikker eller med papirlapper der gruppen selv har tegnet kommandoene, 4 av hver sort. Roboten og kontrollpanelet trengs bare når dere skal sjekke.
+Har du flere grupper, men bare ett sett, jobber én gruppe med kontrollpanelet. De andre lager programmet på bordet med papirlapper der de selv har tegnet kommandoene, 4 av hver sort. Lappene legges i to rader, som på kontrollpanelet: programmet øverst og kommandoene til «Funksjon» nederst. Disse gruppene trenger roboten og kontrollpanelet bare når de skal sjekke.
 
 ### Del 1: vi velger en vei, 10 minutter
 
@@ -807,11 +812,11 @@ Barna viser veier. Ett barn flytter roboten med hånden, og de andre teller hvor
 
 ### Del 2: det er for få brikker, 18 minutter
 
-Be barna legge programmet. Snart er det slutt på «Fremover»: det finnes fire, men de trenger åtte.
+Be barna legge programmet: gruppen med kontrollpanelet legger brikker på det, og gruppene uten legger papirlapper på bordet. Snart er det slutt på «Fremover»: det finnes fire, men de trenger åtte.
 
-Spør: «Hvilken brikke kan erstatte flere andre?» Gi barna tid til å tenke. Legg to rader på bordet, slik som på kontrollpanelet: programmet øverst og kommandoene til «Funksjon» nederst.
+Spør: «Hvilken brikke kan erstatte flere andre?» Gi barna tid til å tenke. På kontrollpanelet legger dere først «Funksjon» i øverste rad: da lyser nederste rad, og dere kan legge kommandoer i den.
 
-Får de det ikke til, kan du gi et hint: «La oss legge alle fire ‘Fremover’ i nederste rad. Hvor mange ruter kjører roboten når den ser ‘Funksjon’?» Går det ikke med den veien dere har valgt, kan du foreslå en vei med to rette strekk: fire ruter opp og fire til venstre.
+Får de det ikke til, kan du gi et hint: «La oss legge ‘Funksjon’ i øverste rad og alle fire ‘Fremover’ i nederste. Hvor mange ruter kjører roboten når den ser ‘Funksjon’?» Går det ikke med den veien dere har valgt, kan du foreslå en vei med to rette strekk: fire ruter opp og fire til venstre.
 
 **Første løsning.** Roboten kjører fire ruter opp, svinger til venstre og kjører fire til.
 
@@ -828,7 +833,7 @@ Kontrollpanel: øverste rad Funksjon, Venstre, Funksjon. Nederste rad: Fremover,
   </Frame>
 </Columns>
 
-**Andre løsning.** Roboten kjører i trappetrinn: én rute opp, én rute til venstre, og slik fire ganger.
+**Andre løsning, trappen.** Den er vanskeligere. Foreslå den i del 3 for barn som allerede har fått til den første, hvis det er tid igjen. Roboten kjører slik: én rute opp, én rute til venstre, og slik fire ganger.
 
 Kontrollpanel: øverste rad Funksjon, Funksjon, Funksjon, Funksjon. Nederste rad: Fremover, Venstre, Fremover, Høyre.
 
@@ -838,13 +843,13 @@ Kontrollpanel: øverste rad Funksjon, Funksjon, Funksjon, Funksjon. Nederste rad
 
 ### Del 3: vi kjører, 12 minutter
 
-Barna legger programmet på kontrollpanelet. Sett roboten i hjørnet nede til høyre, så den ser oppover, og trykk på **▶ Start**.
+Sett roboten i hjørnet nede til høyre, så den ser oppover. Gruppen med kontrollpanelet trykker på **▶ Start**. Så legger gruppene uten kontrollpanel programmet sitt med brikker på det, én gruppe om gangen, og starter roboten de også.
 
 Kom ikke roboten frem? Finn ut etter hvilken brikke den kjørte feil vei. Rett programmet og kjør på nytt.
 
 ### Oppsummering, 5 minutter
 
-Spør: «Hvorfor holdt det med fire ‘Fremover’?» De lå i nederste rad, og roboten gikk gjennom dem to ganger. I trappeløsningen var det til og med nok med to.
+Spør: «Hvorfor holdt det med fire ‘Fremover’?» De lå i nederste rad, og roboten gikk gjennom dem to ganger. Hvis barna har prøvd trappen, kan du si at det holdt med to der.
 
 ---
 
@@ -905,7 +910,7 @@ Kontrollpanel: øverste rad Fremover, Venstre, Fremover, Høyre, Fremover.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-Roboten stoppet én rute under fjellet. Spør: «Hva mangler?»
+Roboten stoppet én rute under fjellet. Spør: «Hva er feil i programmet?»
 
 **Svar.** Én «Fremover» etter «Venstre». Det riktige programmet er det samme som i den første delen.
 
@@ -931,8 +936,8 @@ Det er feil i programmene igjen, men roboten står ikke på bordet ennå. Barna 
 ### Dette trenger du
 
 - arkene «[Vedlegg 4. Finn og rett feilen i programmet](/no/book-1/attachment-4)» til hvert barn;
-- blyanter i to farger;
-- til å sjekke: kartet, roboten, kontrollpanelet og brikker: 4 «Fremover», 1 «Venstre» og 2 «Høyre».
+- blyanter, bare ikke blå: det er blå piler på arket;
+- til å sjekke: kartet, roboten, kontrollpanelet og brikker: 4 «Fremover», 3 «Venstre» og 2 «Høyre».
 
 ### Del 1: slik er arket bygd opp, 5 minutter
 
@@ -949,10 +954,10 @@ Forklar hva slags feil det kan være:
 Barna arbeider slik med hvert program:
 
 1. De tegner med blyant hvordan roboten kjører med programmet som har feil.
-2. De finner stedet der denne veien viker av fra de blå pilene.
+2. De finner stedet der denne veien viker av fra de blå pilene eller stopper før flagget.
 3. De tegner eller skriver det riktige programmet på det tomme kontrollpanelet. De kan tegne piler i stedet for ord.
 
-I Program 3 ser roboten til venstre på start. Si fra til barna om det. På grunn av feilen kjører den utenfor kanten av kartet, og streken skal tegnes helt dit.
+Gå gjennom Program 3 sammen, det er det vanskeligste. Roboten ser til venstre på start, vis barna det. På grunn av feilen kjører den utenfor kanten av kartet, og streken skal tegnes helt dit.
 
 Synes barnet det er vanskelig, kan det flytte en liten leke over kartet og snu den ved hver kommando.
 
@@ -996,7 +1001,7 @@ Det første bildet viser feilen med rødt, og det andre viser det rettede progra
   </Frame>
 </Columns>
 
-**Program 3.** Den andre «Høyre» i begynnelsen er glemt. Roboten ser til venstre, og for å kjøre til høyre må den svinge to ganger.
+**Program 3.** Den andre «Høyre» i begynnelsen er glemt. Roboten ser til venstre, og for å kjøre til høyre må den svinge to ganger. Man kan også legge to «Venstre», det er også riktig.
 
 <Columns cols={3}>
   <Frame caption="Program med feil">
@@ -1088,7 +1093,7 @@ Roboten kommer til ruten som ligger én rute opp og én til høyre for start. P�
 
 ### Del 2: vi spiller, 32 minutter
 
-1. **Program.** Et barn setter roboten i et hjørne av kartet. Barnet legger to kommandoer i nederste rad og fra én til tre brikker i øverste rad, og minst én av dem skal være «Funksjon».
+1. **Program.** Et barn setter roboten i et hjørne av kartet. Barnet legger fra én til tre brikker i øverste rad, og minst én av dem skal være «Funksjon». I nederste rad legger barnet to kommandoer.
 2. **Vi gjetter.** De andre legger lappene sine i hjørnene av rutene. Minn dem på: «Ser du ‘Funksjon’, så les nederste rad.»
 3. **Vi sjekker.** Ett barn flytter roboten med hånden etter programmet. Så setter barna roboten tilbake i hjørnet og trykker på **▶ Start**.
 
@@ -1118,7 +1123,7 @@ Kretskortet i roboten styrer to motorer på 5 V, to fargede lys og lyden. Kretsk
 
 ### Egne brikker
 
-Du kan lage ekstra brikker, for eksempel Gjenta 15 eller noen flere «Fremover». Til det trenger du tomme brikker med NFC-klistremerker og en telefon med NFC. De fleste klistremerker med frekvensen 13,56 MHz virker.
+Du kan lage ekstra brikker, for eksempel Gjenta 15 eller noen flere «Fremover». Til det trenger du tomme brikker med NFC-klistremerker og en telefon med NFC. Klistremerker på 13,56 MHz av typen NTAG213, NTAG215 eller NTAG216 passer.
 
 Du finner en videoveiledning på YouTube-kanalen vår: https://www.youtube.com/@primastem
 

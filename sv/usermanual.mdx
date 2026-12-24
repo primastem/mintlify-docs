@@ -21,7 +21,7 @@ Dimensioner: D=120 mm, H=44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-Roboten har en strömknapp, LED-lampor, en högtalare, en funktionsknapp och en USB-C-port för laddning av batteriet.
+Roboten har två knappar ovanpå. Strömknappen är märkt med en ring med ett streck. Den andra knappen sitter i en hel ring och kallas härefter ”robotknappen”. Dessutom finns LED-lampor, en högtalare och en USB-C-port för laddning av batteriet.
 
 I mitten av roboten kan du sätta en tuschpenna med diameter upp till 10 mm. Då ritar roboten enkla former medan den kör.
 
@@ -33,7 +33,7 @@ Dimensioner: L=317 mm, W=217 mm, H=62 mm.
 
 ![control](../images/usermanual/control.png)
 
-Kontrollpanelen har 11 par celler för kommando- och värdebrickor. 6 par upptill är för huvudprogrammet, 5 par nedtill för underprogrammet.
+Kontrollpanelen har 11 par celler för kommando- och värdebrickor: 6 par upptill för huvudprogrammet och 5 par nedtill för underprogrammet.
 
 Kontrollpanelen har två knappar. Den vänstra slår på kontrollpanelen. Den högra, **▶ Start / Stopp**, startar och stoppar programmet.
 
@@ -62,15 +62,13 @@ Med de här brickorna bygger du programmet:
 - **Vänster**: roboten svänger 90° moturs.
 - **Bakåt**: roboten kör bakåt (15 cm som standard).
 - **Funktion**: roboten kör underprogrammet från den nedre raden på kontrollpanelen.
-- **Slumpmässig Rörelse**: roboten tar ett steg framåt eller bakåt, eller svänger 90° åt vänster eller höger och tar direkt ett steg framåt. Steget har standardstegets längd. Det finns ingen sväng på stället utan steg.
+- **Slumpmässig rörelse**: roboten tar ett steg framåt eller bakåt, eller svänger 90° åt vänster eller höger och tar direkt ett steg framåt. Steget har standardstegets längd. Det finns ingen sväng på stället utan steg.
 - **Paus**: roboten står stilla i N sekunder (1–999 s). Utan tal används pausens senaste tal, först 1 s.
 - **Upprepningsbrickor (Loopar)**: de har prickar från 2 till 6 eller en upprepningssymbol med siffran inuti. Brickan med en tärning ger ett slumpmässigt antal upprepningar från 1 till 6.
 
-> Tal- och aritmetikbrickor utökar programmet. Med dem kan du upprepa ett kommando eller ändra vinkel och distans.
-
 #### Värdebrickor
 
-Det finns vinkel- och distansbrickor: 30°, 36°, 45° och multipler av dem (60°, 72° och andra). Vinklar anges i grader, distanser i millimeter. Som standard svänger roboten 90° och kör 150 mm (15 cm).
+På brickan står ett tal från 1 till 999. Tillsammans med ”Framåt” eller ”Bakåt” är det millimeter, med en sväng grader och med ”Paus” sekunder. Som standard svänger roboten 90° och kör 150 mm (15 cm).
 
 #### Aritmetiska operationsbrickor
 
@@ -98,15 +96,22 @@ Division och kvadratrot avrundas till närmaste heltal. Till exempel: 150 ÷ 4 g
 
 Slå först på roboten, sedan kontrollpanelen.
 
-Placera roboten på en plan yta före anslutning. Medan anslutning saknas lyser roboten och kontrollpanelen ljusblått. När anslutningen finns blir LED-lamporna vita.
+Placera roboten på en plan yta före anslutning. Medan anslutning saknas lyser roboten och kontrollpanelen ljusblått. När anslutningen finns blir den övre raden på kontrollpanelen och robotens ögon vita. Den nedre raden tänds när ”Funktion” ligger i den övre.
 
 Kontrollera anslutningen: lägg i brickan «Framåt» och tryck **▶ Start**.
 
-Kontrollpanelen kommer ihåg sin robot och ansluter bara till den. Har du flera set, märk vilken kontrollpanel som hör till vilken robot. Vill du byta robot, parkoppla på nytt.
+Kontrollpanelen kommer ihåg sin robot och ansluter bara till den. Har du flera set, märk vilken kontrollpanel som hör till vilken robot. Vill du byta robot, parkoppla på nytt enligt beskrivningen nedan.
 
-Om det inte finns någon anslutning, dra ut laddkabeln ur roboten: under laddning kan det hända att den inte ansluter och inte kör. Stäng sedan av och slå på båda enheterna. Om ljuset är rött när du slår på, ladda enheten först. Nära källor till starka elektromagnetiska fält (mobiltelefon, Wi-Fi-punkt) kan anslutningen försvinna en kort stund.
+Om det inte finns någon anslutning, dra ut laddkabeln ur roboten: under laddning kan det hända att den inte ansluter och inte kör. Stäng sedan av och slå på båda enheterna. Om de fortfarande lyser ljusblått, parkoppla dem på nytt. Om ljuset är rött när du slår på, ladda enheten först. Nära källor till starka elektromagnetiska fält (mobiltelefon, Wi-Fi-punkt) kan anslutningen försvinna en kort stund.
 
-> **Efter en firmwareuppdatering** kan du behöva parkoppla enheterna igen. Om andra robotar i närheten är på, stäng av dem. Slå på roboten, sedan kontrollpanelen. Om kontrollpanelen är vit är den redan ansluten till en robot och parkopplingen startar inte: stäng av den roboten först. När båda lyser ljusblått, håll **▶ Start** på kontrollpanelen i mer än 10 sekunder. Vid 5:e sekunden hörs en kort signal: släpp inte knappen. Vid 10:e sekunden startar parkopplingen.
+### Parkoppla på nytt
+
+Du kan behöva parkoppla på nytt efter en firmwareuppdatering, när du byter robot eller när anslutningen inte kommer. Om kontrollpanelen är vit och din robot kör på kommando behöver du inte göra något.
+
+1. Stäng av andra robotar i närheten. Om kontrollpanelen är vit men din robot inte kör är kontrollpanelen ansluten till en annan robot, och parkopplingen startar inte så länge den roboten är på.
+2. Ställ din robot på golvet. Slå på den och sedan kontrollpanelen.
+3. När båda lyser ljusblått, håll **▶ Start** på kontrollpanelen i mer än 10 sekunder. Vid 5:e sekunden hörs en kort signal: släpp inte knappen.
+4. Vid 10:e sekunden startar parkopplingen. Roboten vrider sig lite och startar om, det är normalt. När lamporna blir vita är enheterna anslutna.
 
 ### Styr roboten genom att luta kontrollpanelen
 
@@ -121,7 +126,7 @@ Så snart kontrollpanelen har anslutit till roboten kan du styra roboten utan br
 
 Lutningsstyrningen stängs av så snart du lägger en bricka i en cell eller trycker på **▶ Start**. Den sätts på igen när kontrollpanelen ansluter till roboten på nytt, till exempel efter att du har stängt av och slagit på roboten.
 
-## Hur fungerar det
+## Så fungerar det
 
 För att programmera rörelse lägger du kommandobrickor i kontrollpanelens celler, till exempel «Framåt», «Vänster», «Funktion». Till kommandona kan du lägga antal upprepningar, vinklar, distanser och aritmetiska operationer.
 
@@ -140,7 +145,7 @@ Cellerna är kopplade i par med «broar» med indikatorer. I den ena cellen i pa
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor,crig,cfun.r003&fn=cfor,crig&s=l1144402&r=225-525-0&run)
 
-Lägg först kommandona i den övre raden på kontrollpanelen (6 par). Roboten kör dem från vänster till höger. Tomma celler och fel hoppar roboten över. Ett fel är till exempel två kommandon i ett par eller ett värde utan kommando.
+Lägg först kommandona i den övre raden på kontrollpanelen (6 par). Roboten kör dem från vänster till höger. Roboten hoppar över tomma celler och fel. Ett fel är till exempel två kommandon i ett par eller ett värde utan kommando.
 
 Ordningen på brickorna bestämmer hur roboten kör.
 
@@ -159,38 +164,37 @@ Som standard:
 - Om du trycker **▶ Start** utan brickor i övre raden kastar kontrollpanelen en tärning: 1 till 6 lila lampor tänds i 2 sekunder.
 - Kontrollpanelen kommer ihåg det senaste **inställda värdet** (distans eller vinkel) för varje rörelsekommando tills den stängs av. Till exempel: om «Framåt» fick 100, kör alla följande «Framåt» också 100 mm.
 - Värden efter aritmetik sparas också, så varje ny start räknar vidare: «Framåt» och «+50» kör 200 mm, sedan 250, sedan 300. För att börja om stänger du av och slår på kontrollpanelen.
-- **Standardsteget** ändrar du med servicebrickan «Standardsteg». Den ändrar steget för «Framåt» och «Bakåt». Till exempel, för 12 cm lägger du den med talet 120. Värdet sparas efter avstängning. Tal från 1 till 999 fungerar. Utan tal återställer brickan 150 mm. Med aritmetik eller noll blinkar cellen rött och steget ändras inte.
-- Kontrollpanelen och roboten **stängs av av sig själva** om ingenting händer på 15 minuter.
+- **Standardsteget** ändrar du med servicebrickan ”Standardsteg”. Den ändrar steget för ”Framåt” och ”Bakåt”. Till exempel, för 12 cm lägger du den i en dubbelcell med talet 120 och trycker på **▶ Start**. Värdet sparas efter avstängning. Tal från 1 till 999 fungerar. Utan tal återställer brickan 150 mm. Med aritmetik eller noll blinkar cellen rött och steget ändras inte.
+- För att **stänga av** roboten eller kontrollpanelen trycker du på strömknappen en gång till: enheten stängs av direkt. Om ingenting händer på 15 minuter stängs de av av sig själva.
 - Medan roboten väntar på ett kommando blinkar den med ögonen. Så syns det att den är på och redo.
-- **Tryck kort på robotknappen**, så läser roboten brickan under sig och säger vad den är.
-- **Alla robotens ljud** slås av och på när du håller robotknappen i 5 sekunder. Vänta på den korta signalen och släpp. Roboten blinkar rött om ljudet stängdes av och grönt om det slogs på.
+- **Roboten läser brickan under sig** efter varje rörelsekommando och säger vad den är. Vill du läsa en bricka utan program trycker du kort på robotknappen.
+- **Alla robotens ljud** slås av och på när du håller robotknappen i 5 sekunder. Vänta på den korta signalen och släpp. Håll inte längre: vid 10:e sekunden återställs robotens inställningar. Roboten blinkar rött om ljudet stängdes av och grönt om det slogs på.
 - **Kontrollpanelens ljud** slås av och på när du håller **▶ Start** i 5 sekunder. Vänta på den korta signalen och släpp. Medan ett program körs fungerar det inte.
 - **Efter en firmwareuppdatering** kan roboten behöva kalibrering av rörelsen.
 - **Återställning av robotens inställningar**: håll robotknappen i 10 sekunder (mer i avsnittet «Robotkalibrering»).
-- **Parkoppling av kontrollpanel och robot** kan behövas efter en firmwareuppdatering. När kontrollpanelen lyser ljusblått, håll **▶ Start** i mer än 10 sekunder. Signalen vid 5:e sekunden betyder att du ska fortsätta hålla.
 
 ### Robotkalibrering
 
 - Uppdatera roboten och kontrollpanelen till den senaste stabila firmwaren på [update.primastem.com](https://update.primastem.com) ([så uppdaterar du](/sv/update)) innan du kalibrerar. Med gammal firmware kan kalibreringen bli inexakt.
-- Kör först brickan «Kalibrering» utan siffra. Roboten mäter motorpolariteten, tar bort glappet och ställer in rörelse rakt fram. Det tar upp till 2 minuter. Den första halvminuten måste roboten stå stilla, rör den inte. Robotknappen fungerar inte under tiden.
+- Ställ roboten på en plan yta. Lägg den röda brickan med kugghjulet (”Kalibrering”) utan tal på kontrollpanelen och tryck på **▶ Start**. Roboten kontrollerar motorpolariteten, tar bort glappet och ställer in rörelsen rakt fram. Det tar upp till 2 minuter. Den första halvminuten måste roboten stå stilla, rör den inte. Robotknappen fungerar inte under tiden.
 - Grönt ljus och «Sparat»: kalibreringen är sparad. Rött ljus och «Fel!»: kör den igen. Om roboten lägger till «Kolla motorn» och det upprepas, skriv till [supporten](/sv/contacts).
 - Om roboten säger «Kalibrering behövs» när du slår på den, kör brickan «Kalibrering» utan tal.
 - Kalibrera sedan svängvinklarna. Markera robotens exakta riktning på bordet. Det behövs 32 svängar på 90° medurs: bygg programmet «Upprepa 8» och «Höger» och kör det fyra gånger. Roboten ska göra åtta hela varv (90 × 32 = 2880°) och återgå till sin ursprungliga riktning.
-- Se hur mycket roboten avviker från markeringen och korrigera med brickan «Kalibrering» och ett tal. Om roboten stannar före markeringen, lägg till «+», till exempel «Kalibrering» och «+5». Om den går förbi, lägg till «−», till exempel «Kalibrering» och «−5». Tryck sedan **▶ Start**. Talet anger hur många grader roboten missade under alla 32 svängar tillsammans. Roboten tar emot tal upp till 180. Om talet är större eller roboten inte kan spara korrigeringen blinkar roboten rött tre gånger och säger «Fel!», och alla lampor på kontrollpanelen blinkar rött. Ett vanligt tal utan «+» eller «−» tillsammans med «Kalibrering» fungerar inte: cellen lyser rött direkt, innan du trycker **▶ Start**.
+- Se hur mycket roboten avviker från markeringen och korrigera med brickan ”Kalibrering” och ett tal. Om roboten stannar före markeringen, lägg till ”+”, till exempel ”Kalibrering” och ”+5”. Om den går förbi, lägg till ”−”, till exempel ”Kalibrering” och ”−5”. Tryck sedan på **▶ Start**. Talet anger hur många grader roboten missade under alla 32 svängar tillsammans. En förskjutning på 1 cm vid robotens kant är cirka 10°. Korrigeringarna läggs ihop: om talet du behöver inte finns, ta närmaste mindre och gör om kontrollen. Roboten tar emot tal upp till 180. Om talet är större eller roboten inte kan spara korrigeringen blinkar roboten rött tre gånger och säger ”Fel!”, och alla lampor på kontrollpanelen blinkar rött. Ett vanligt tal utan ”+” eller ”−” tillsammans med ”Kalibrering” fungerar inte: cellen lyser rött direkt, innan du trycker på **▶ Start**.
 - Upprepa tills roboten återgår exakt till sin ursprungliga riktning.
 - Kalibreringen sparas efter avstängning.
-- Observera! Återställning av kalibreringen: håll robotknappen i 10 sekunder, lamporna blinkar rött, grönt, blått och vitt. Återställningen raderar kalibreringen av körning och svängar, volymen och avstängt ljud. Parkopplingen med kontrollpanelen finns kvar. Stäng sedan av och slå på roboten och gör om kalibreringen från början.
+- Observera! Återställning av robotens inställningar: håll robotknappen i 10 sekunder, lamporna blinkar rött, grönt, blått och vitt. Återställningen raderar kalibreringen av körning och svängar, volymen och avstängt ljud. Parkopplingen med kontrollpanelen finns kvar. Stäng sedan av och slå på roboten och gör om kalibreringen från början.
 
 <Accordion icon="rectangle-terminal" title="Kalibrering av första enhetsversionen (MVP) med robot på 10 cm i diameter">
-Det här sättet gäller bara den första versionen (MVP). På nya firmwareversioner fungerar «Kalibrering» med ett vanligt tal inte, cellen blinkar rött.
+Det här sättet gäller bara den första versionen (MVP). På nya firmwareversioner fungerar ”Kalibrering” med ett vanligt tal inte, cellen lyser rött.
 
 1. För att kalibrera gyroskopet, placera roboten på en horisontell yta, lägg brickan «Kalibrering» i kontrollpanelen och tryck **▶ Start**.
-2. För att kalibrera distansen, mät hur långt roboten faktiskt kör med kommandot «Framåt». Lägg «Kalibrering» och brickan med önskat värde och tryck sedan **▶ Start**. Du kan skriva värdet på vilken NFC-bricka som helst med en mobiltelefon med NFC: som text i formen nXXX (till exempel n095 för 95 mm). Efter detta kör roboten exakt distans.
+2. För att kalibrera distansen, mät hur långt roboten faktiskt kör med kommandot «Framåt». Lägg «Kalibrering» och brickan med önskat värde och tryck sedan **▶ Start**. Du kan skriva värdet på vilken NFC-bricka som helst med en mobiltelefon med NFC: som text i formen nXXX (till exempel n095 för 95 mm). Sedan kör roboten exakt rätt sträcka.
 </Accordion>
 
 ### Programmering av NFC-brickor
 
-Du kan ändra brickor eller **skapa dina egna**: kommandon, tal eller aritmetiska operationer. Du behöver en telefon med NFC och en app för att läsa och skriva taggar, till exempel «NFC Tools». Koden skriver du på en tom NFC-tagg som enkel text med 4 tecken.
+Du kan ändra brickor eller **skapa dina egna**: kommandon, tal eller aritmetiska operationer. Du behöver en telefon med NFC och en app för att läsa och skriva taggar, till exempel ”NFC Tools”. Koden skriver du på en tom NFC-tagg som enkel text med 4 tecken. Koder och video finns på sidan [Kommandobrickor](/sv/nfc).
 
 ## Viktigt
 
@@ -200,11 +204,11 @@ Alla säkerhetsvarningar och regelverksinformation finns på sidan [Bruksanvisni
 
 Enheten innehåller Li-ion-batterier. **Ladda dem endast under uppsikt** av vuxna, med standard USB 5 V och USB-C-kabel.
 
-En timmes laddning av kontrollpanel och robot räcker för 1–2 lektioner. Full laddning (2–3 timmar) räcker för 3 lektioner på 30–45 minuter. Med tiden kan batterikapaciteten minska. Försäljaren eller en verkstad kan byta batterierna mot nya (16340 Li-ion).
+En timmes laddning av kontrollpanel och robot räcker för 1–2 lektioner. Full laddning (2–3 timmar) räcker för 3 lektioner på 30–45 minuter. Med tiden kan batterikapaciteten minska. Säljaren eller en verkstad kan byta batterierna mot nya (16340 Li-ion).
 
 När du slår på visar lamporna batterinivån: grönt, gult eller rött. Rött när du slår på betyder att du snart behöver ladda. När batteriet är tomt säger enheten (robot eller kontrollpanel) «Ladda mig» och stängs av.
 
-Om setet inte används på länge, ladda batterierna **var 2–3 månad**. Efter djup urladdning kan batterierna skadas och behöva bytas ut.
+Om setet inte används på länge, ladda batterierna **med 2–3 månaders mellanrum**. Efter djup urladdning kan batterierna skadas och behöva bytas ut.
 
 **Öppna inte enheten** själv. Vid fel eller behov av batteribyte, kontakta säljaren eller en verkstad för elektronikreparation.
 

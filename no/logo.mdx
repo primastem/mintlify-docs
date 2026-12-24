@@ -28,19 +28,17 @@ Denne siden er for lærere som kjenner LOGO eller Scratch, og for alle som vil f
 | Negative verdier | Et negativt resultat snur bevegelsen: Fremover −50 kjører 50 mm bakover, Venstre −30 svinger 30° til høyre | `forward -50` |
 | Tilfeldighet | Gjentakelsesbrikken med terning (fra 1 til 6 ganger) og «Tilfeldig bevegelse»-brikken | `random 6` |
 | Penn | Tusjen midt i roboten | `pendown` |
-| Feilsøking | Vi ser på roboten, finner feil brikke og bytter den | rette linjen |
+| Feilsøking | Vi ser på roboten, finner feil brikke og bytter den | rette feilen i programmet |
 
 Hver kommando har sin egen lagrede verdi: endrer du Fremover, endres ikke Venstre. Når kontrollpanelet slås av, går alle verdiene tilbake til standard: 150 mm, 90°, 1 s for Pause. Standardsteget kan endres permanent med servicebrikken «Standardsteg» (se [Enhet og oppsett](/no/usermanual)).
 
-Barnet regner. Roboten utfører programmet nøyaktig.
-
 ## Eksempler: samme program på kontrollpanelet og i LOGO
 
-Hvert eksempel har en lenke. Den åpner [simulatoren](https://simulator.primastem.com) med dette programmet på kontrollpanelet og kjører det. Slå kontrollpanelet av og på før hvert eksempel: det husker det siste tallet.
+Hvert eksempel har en lenke. Den åpner [simulatoren](https://simulator.primastem.com) med dette programmet på kontrollpanelet og kjører det. På det ekte kontrollpanelet må du slå det av og på før hvert eksempel: det husker det siste tallet.
 
 ### Kvadrat
 
-Kontrollpanel: øverste rad Funksjon × 4. Nederste rad: Fremover 100, Høyre.
+Kontrollpanel: øverste rad Funksjon og Gjenta 4. Nederste rad: Fremover 100, Høyre.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ For barn på 4–6 år kan du sløyfe tallene: Fremover og Høyre uten tall tegn
 
 ### Likesidet trekant
 
-Kontrollpanel: øverste rad Funksjon × 3. Nederste rad: Fremover 150, Høyre 120.
+Kontrollpanel: øverste rad Funksjon og Gjenta 3. Nederste rad: Fremover 150, Høyre 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Hvorfor 120 og ikke 60? Roboten svinger med den ytre vinkelen. Tre svinger til s
 
 ### Femtakket stjerne
 
-Kontrollpanel: øverste rad Funksjon × 5. Nederste rad: Fremover 150, Høyre 144.
+Kontrollpanel: øverste rad Funksjon og Gjenta 5. Nederste rad: Fremover 150, Høyre 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Sirkel
 
-Kontrollpanel: øverste rad Funksjon × 36. Nederste rad: Fremover 20, Høyre 10.
+Kontrollpanel: øverste rad Funksjon og Gjenta 36. Nederste rad: Fremover 20, Høyre 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Her blir sirkelen en mangekant med mange korte sider: 36 × 10° = 360°.
 
 ### Kvadratisk spiral (variabel og regning)
 
-Kontrollpanel: øverste rad Fremover 20, Funksjon × 18. Nederste rad: Høyre, Fremover +20.
+Kontrollpanel: øverste rad Fremover 20, Funksjon og Gjenta 18. Nederste rad: Høyre, Fremover +20. Tegningen er 36 × 38 cm, du trenger et A2-ark.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Fremover 20 setter den lagrede verdien. Hver gang funksjonen kjøres, gjør «+2
 
 ### Sekskant (vinkel ved deling)
 
-Kontrollpanel: øverste rad Høyre 360, Høyre ÷2, Høyre ÷3, Funksjon × 6. Nederste rad: Fremover 100, Høyre.
+Kontrollpanel: øverste rad Høyre 360, Høyre ÷2, Høyre ÷3, Funksjon og Gjenta 6. Nederste rad: Fremover 100, Høyre.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,7 +178,7 @@ Flere tegninger: [Tegneeksempler](/no/mathdrawings).
 PrimaSTEM dekker grunnlaget i skilpaddegrafikken fra LOGO. Noen ting fungerer annerledes, og det er med vilje:
 
 - **I et par er det én kommando og én verdi.** Et par celler har én kommando og høyst én verdi: et tall, en gjentakelse eller en operasjon. Derfor kan selv en fireåring lese programmet.
-- **Ingen betingelser (`if`).** Programmet kjøres likt hver gang. Bare terningen og Tilfeldig bevegelse gir tilfeldighet.
+- **Ingen betingelser (`if`).** Roboten velger ikke selv hva den skal gjøre videre. Bare terningen og Tilfeldig bevegelse gir tilfeldighet.
 - **Funksjon har ingen navngitte parametere.** Den kalles med en gjentakelse og bruker verdiene som ble satt før kallet (se tabellen over).
 - **Programlengde:** 6 par i hovedraden, 5 i Funksjon.
 - **Tusjen settes inn for hånd** når barnet vil at roboten skal tegne.
@@ -190,5 +188,5 @@ Når barnet vokser fra kontrollpanelet, fungerer den samme roboten med [Scratch]
 ## Videre lesning
 
 - [Seymour Papert](https://en.wikipedia.org/wiki/Seymour_Papert), *Mindstorms: Children, Computers, and Powerful Ideas*, 1980.
-- [Lærerveiledning](/no/teachersguide): leksjoner fra det første programmet til regning.
+- [Lærerveiledning](/no/teachersguide): økter fra det første programmet til regning.
 - [Læringsveiledning. Bok 1](/no/book-1/book-1): 12 aktiviteter for barn fra 4 år.

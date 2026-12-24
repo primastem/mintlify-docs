@@ -7,7 +7,7 @@ mode: "default"
 
 Para imprimir: [PDF de todo el libro, A4](https://github.com/primastem/mintlify-docs/raw/main/es/book-3/files/book-3.pdf)
 
-En el último capítulo no hay fichas nuevas. Los niños dibujan una calle de casitas, pegan un cubo y escriben sus programas en un lenguaje de programación de verdad.
+En el último capítulo no hay fichas nuevas. Los niños dibujan una calle de casitas y el desarrollo de un cubo, y escriben sus programas en un lenguaje de programación de verdad.
 
 ## Actividad 7.1. Una calle de casitas
 
@@ -61,7 +61,7 @@ Recorra el programa con los niños:
 1. Adelante 100: el robot dibuja la vertiente izquierda del tejado.
 2. Derecha 120, Adelante: la vertiente derecha.
 3. Derecha, Adelante: la base del tejado. No hay números, el tablero recuerda 120 y 100.
-4. Función tres veces: un cuarto de vuelta a la izquierda y otra pared.
+4. Función tres veces: un cuarto de vuelta a la izquierda y otro lado del cuadrado.
 
 Pregunte: «¿Dónde está el número que marca el tamaño de toda la casa?». Debajo del primer comando.
 
@@ -71,7 +71,7 @@ Coloque la hoja A3 con un lado corto hacia usted.
 
 1. Trace con la regla la línea del suelo a 7 cm del borde inferior.
 2. Salida: a 7 cm del borde izquierdo y 10 cm por encima de la línea del suelo. Es la esquina superior izquierda de las paredes.
-3. Trace a lápiz una línea de 10 cm hacia arriba desde el punto de salida. Ponga la escuadra junto a ella: la punta aguda en el punto de salida y el lado largo sin flecha a lo largo de la línea.
+3. Trace a lápiz una línea de 10 cm hacia arriba desde el punto de salida. Ponga la escuadra junto a ella: el punto verde en la salida y el borde izquierdo a lo largo de la línea.
 4. Repase el borde que tiene la flecha. El robot mira en la dirección de esa flecha: hacia arriba y un poco a la derecha.
 
 Quite la escuadra y ponga en marcha el robot. La casa mide 10 cm de ancho y casi 19 cm de alto.
@@ -107,8 +107,6 @@ Cuente a los niños: «La base del tejado ha salido torcida, y las paredes han q
 
 Notación: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Respuesta.** El cuarto comando: Derecha 90. Ahí tiene que ir Derecha sin número, que repite 120.
-
 Tablero: fila superior Adelante 100, Derecha 120, Adelante, Derecha 90, Adelante, Función × 3. Fila inferior: Izquierda, Adelante.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Tablero: fila superior Adelante 100, Derecha 120, Adelante, Derecha 90, Adelante
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Respuesta.** El cuarto comando: Derecha 90. Ahí tiene que ir Derecha sin número, que repite 120.
 
 ### Para los que terminan antes
 
@@ -139,7 +139,7 @@ El robot dibuja seis cuadrados colocados en forma de cruz. Si se recorta este di
 ### Objetivos
 
 - Calcular en una hoja los sitios de seis salidas.
-- Convertir un dibujo plano en un cuerpo con volumen.
+- Ver cómo un cubo se abre en un dibujo plano.
 
 ### Qué se necesita
 
@@ -152,7 +152,7 @@ Para cada grupo:
 - una hoja A4 para la tarea extra;
 - la [hoja cuadriculada](/es/book-3/sheet-blank-1cm), la página sin marcos;
 - el [plan de salidas](/es/book-3/sheet-plan);
-- un lápiz, una regla, tijeras, cinta de carrocero y la tarjeta de roles.
+- un lápiz, una regla, cinta de carrocero y la tarjeta de roles.
 
 Pegue antes un cubo de papel con lados de 10 cm. Péguelo de forma que se pueda volver a abrir.
 
@@ -252,11 +252,6 @@ Para cada grupo:
 - un cuaderno;
 - un ordenador o una tableta con la web [calormen.com/jslogo](https://www.calormen.com/jslogo/). El programa se escribe en la línea de abajo y se pulsa Run.
 
-Si no hay ordenadores, se necesitan:
-
-- el robot, el tablero, un rotulador y una hoja A3;
-- fichas: Función, 2 Adelante, Derecha, la ficha de repetición × 18, el número 10 y +10.
-
 Hay ejemplos de programas para el adulto en la página [PrimaSTEM y LOGO](/es/logo).
 
 ### 1.ª etapa: un programa, tres formas de escribirlo, 6 minutos
@@ -287,9 +282,9 @@ Los niños pasan a texto el caracol `F10 FN ×18 [F+10 R]`.
 
 **Respuesta:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Los grupos ejecutan los cuatro programas en la web.
+Los grupos ejecutan los cuatro programas en la web. Antes de cada programa nuevo escriba `cs`: la pantalla se borra.
 
-Si no hay ordenadores, los grupos intercambian los cuadernos. El otro grupo lee el texto del caracol, lo coloca en el tablero de control y pone en marcha el robot. La salida está en el centro de una hoja A3 y el robot mira a la derecha.
+Si no hay ordenadores, los grupos comparan su texto con la respuesta.
 
 ### Cierre, 7 minutos
 
@@ -303,7 +298,7 @@ Cuente a los niños: «Un cuadrado se tradujo así: `repeat 4 [fd 100 rt]`. La t
 
 ### Para los que terminan antes
 
-Esta es una tarea difícil. Aquí está la espiral de la actividad 6.2 en Logo. La función se llama `spiral` y se ejecuta a sí misma:
+Esta es una tarea difícil. Aquí está la espiral de la actividad 6.2 en Logo. La función se llama `spiral` y se ejecuta a sí misma. Para escribirla línea a línea, despliegue el campo de entrada con la flecha de su esquina derecha:
 
 ```
 to spiral :a

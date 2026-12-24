@@ -7,7 +7,7 @@ mode: "default"
 
 À imprimer : [PDF du livre entier, A4](https://github.com/primastem/mintlify-docs/raw/main/fr/book-3/files/book-3.pdf)
 
-Le dernier chapitre n'a pas de nouveaux jetons. Les enfants dessinent une rue de maisons, collent un cube et écrivent leurs programmes dans un vrai langage de programmation.
+Le dernier chapitre n'a pas de nouveaux jetons. Les enfants dessinent une rue de maisons et le patron d'un cube, et écrivent leurs programmes dans un vrai langage de programmation.
 
 ## Activité 7.1. Une rue de maisons
 
@@ -61,7 +61,7 @@ Suivez le programme avec les enfants :
 1. Avancer 100 : le robot dessine la pente gauche du toit.
 2. Droite 120, Avancer : la pente droite.
 3. Droite, Avancer : le bas du toit. Il n'y a pas de nombres, le tableau de contrôle retient 120 et 100.
-4. Fonction trois fois : un quart de tour à gauche et un mur de plus.
+4. Fonction trois fois : un quart de tour à gauche et un côté de plus du carré.
 
 Demandez : « Où est le nombre qui fixe la taille de toute la maison ? » Sous la première commande.
 
@@ -71,7 +71,7 @@ Posez la feuille A3 avec un petit côté vers vous.
 
 1. Avec une règle, tracez la ligne du sol à 7 cm du bord inférieur.
 2. Départ : à 7 cm du bord gauche et à 10 cm au-dessus de la ligne du sol. C'est le coin supérieur gauche des murs.
-3. Depuis le point de départ, tracez au crayon une ligne de 10 cm vers le haut. Placez le gabarit contre elle : l'angle aigu sur le point de départ, le grand côté sans flèche le long de la ligne.
+3. Depuis le point de départ, tracez au crayon une ligne de 10 cm vers le haut. Placez le gabarit contre elle : le point vert sur le départ, le bord gauche le long de la ligne.
 4. Tracez un trait le long du côté qui porte la flèche. Le robot regarde dans le sens de cette flèche : vers le haut et un peu vers la droite.
 
 Enlevez le gabarit et lancez le robot. La maison mesure 10 cm de large et presque 19 cm de haut.
@@ -107,8 +107,6 @@ Racontez aux enfants : « Le bas du toit est parti en biais, et les murs sont so
 
 Écriture abrégée : `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Réponse.** La quatrième : Droite 90. Il faut « Droite » sans nombre, qui répète 120.
-
 Tableau de contrôle : rangée supérieure Avancer 100, Droite 120, Avancer, Droite 90, Avancer, Fonction × 3. Rangée inférieure : Gauche, Avancer.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Tableau de contrôle : rangée supérieure Avancer 100, Droite 120, Avancer, Dro
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Réponse.** La quatrième : Droite 90. Il faut « Droite » sans nombre, qui répète 120.
 
 ### Pour les enfants qui ont fini plus tôt
 
@@ -139,7 +139,7 @@ Le robot dessine six carrés disposés en croix. Si on découpe ce dessin et qu'
 ### Objectifs
 
 - Calculer sur la feuille la place de six départs.
-- Obtenir un solide à partir d'un dessin à plat.
+- Voir comment un cube s'ouvre en un dessin à plat.
 
 ### Matériel
 
@@ -152,7 +152,7 @@ Pour chaque groupe :
 - une feuille A4 pour l'exercice en plus ;
 - la [feuille à carreaux](/fr/book-3/sheet-blank-1cm), la page sans cadres ;
 - le [plan des départs](/fr/book-3/sheet-plan) ;
-- un crayon, une règle, des ciseaux, du ruban de masquage et la fiche des rôles.
+- un crayon, une règle, du ruban de masquage et la fiche des rôles.
 
 Collez à l'avance un cube en papier de 10 cm de côté. Collez-le de façon à pouvoir le rouvrir.
 
@@ -252,11 +252,6 @@ Pour chaque groupe :
 - un cahier ;
 - un ordinateur ou une tablette avec le site [calormen.com/jslogo](https://www.calormen.com/jslogo/). On tape le programme dans la ligne du bas et on appuie sur Run.
 
-Si vous n'avez pas d'ordinateurs, il vous faut :
-
-- le robot, le tableau de contrôle, un feutre et une feuille A3 ;
-- jetons : « Fonction », 2 « Avancer », « Droite », le jeton de répétition × 18, le nombre 10 et +10.
-
 Des exemples de programmes pour l'adulte se trouvent sur la page [PrimaSTEM et LOGO](/fr/logo).
 
 ### Étape 1 : un programme, trois écritures, 6 minutes
@@ -287,9 +282,9 @@ Les enfants traduisent l'escargot `F10 FN ×18 [F+10 R]`.
 
 **Réponse :** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Les groupes lancent les quatre programmes sur le site.
+Les groupes lancent les quatre programmes sur le site. Avant chaque nouveau programme, tapez `cs` : l'écran s'efface.
 
-S'il n'y a pas d'ordinateurs, les groupes échangent leurs cahiers. L'autre groupe lit le texte de l'escargot, compose le programme sur le tableau de contrôle et lance le robot. Le départ est au milieu d'une feuille A3, le robot regarde vers la droite.
+S'il n'y a pas d'ordinateurs, les groupes comparent leur texte avec la réponse.
 
 ### Bilan, 7 minutes
 
@@ -303,7 +298,7 @@ Racontez aux enfants : « Un carré a été traduit ainsi : `repeat 4 [fd 100 rt
 
 ### Pour les enfants qui ont fini plus tôt
 
-C'est un exercice difficile. Voici la spirale de l'activité 6.2 en Logo. La fonction s'appelle `spiral` et elle se lance elle-même :
+C'est un exercice difficile. Voici la spirale de l'activité 6.2 en Logo. La fonction s'appelle `spiral` et elle se lance elle-même. Pour la taper ligne par ligne, agrandissez la zone de saisie avec la flèche située dans son coin droit :
 
 ```
 to spiral :a

@@ -11,33 +11,33 @@ mode: "default"
 
 - Robot ludique
 - Tableau de contrôle pour robot
-- Jetons de commandes, de valeurs et d'opérations arithmétiques, avec lesquels on compose des programmes
+- Jetons de commande, de valeurs et d'opérations arithmétiques, avec lesquels on compose des programmes
 
 > Le contenu et l'apparence peuvent varier légèrement. Veuillez vérifier lors de l'achat.
 
 ### Robot ludique
 
-Dimensions : D=120 mm, H=44 mm.
+Dimensions : Ø 120 mm, hauteur 44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-Le robot a un bouton d'alimentation, des LED, un haut-parleur, un bouton de fonction et un port USB-C pour charger la batterie.
+Le robot a deux boutons sur le dessus. Le bouton d'alimentation est marqué d'un anneau avec un trait. Le second bouton est entouré d'un anneau continu ; il est appelé plus loin « le bouton du robot ». Il y a aussi des LED, un haut-parleur et un port USB-C pour charger la batterie.
 
-Au centre du robot, vous pouvez placer un marqueur d'un diamètre maximal de 10 mm. Le robot dessine alors des formes simples pendant ses déplacements.
+Au centre du robot, vous pouvez placer un feutre d'un diamètre maximal de 10 mm. Le robot dessine alors des formes simples pendant ses déplacements.
 
 L'apparence peut varier légèrement selon la configuration. Les fonctions restent les mêmes.
 
 ### Tableau de contrôle
 
-Dimensions : L=317 mm, W=217 mm, H=62 mm.
+Dimensions : 317 × 217 × 62 mm (longueur × largeur × hauteur).
 
 ![control](../images/usermanual/control.png)
 
-Le tableau de contrôle a 11 paires de cellules pour les jetons de commandes et de valeurs. Les 6 paires du haut servent au programme principal, les 5 paires du bas au sous-programme.
+Le tableau de contrôle a 11 paires de cellules pour les jetons de commande et de valeurs : 6 paires en haut pour le programme principal, 5 paires en bas pour le sous-programme.
 
 Le tableau de contrôle a deux boutons. Le bouton de gauche allume le tableau de contrôle. Le bouton de droite, **▶ Démarrer / Arrêter**, lance et arrête le programme.
 
-Placez les jetons de commandes et de valeurs dans les cellules et appuyez sur **▶ Démarrer**. Le robot exécute le programme. Les LED entre les cellules montrent quelle commande s'exécute.
+Placez les jetons de commande et de valeurs dans les cellules et appuyez sur **▶ Démarrer**. Le robot exécute le programme. Les LED entre les cellules montrent quelle commande s'exécute.
 
 Si un jeton est mal placé, par exemple un jeton de valeur sans commande, la LED de la cellule s'allume en rouge. Le programme continue quand même.
 
@@ -53,7 +53,7 @@ Le kit comprend des jetons avec lesquels on compose des programmes. Chaque jeton
 
 Il y a trois sortes de jetons : **commandes**, **valeurs** et **arithmétique**.
 
-#### Jetons de commandes
+#### Jetons de commande
 
 Avec ces jetons, on compose le programme :
 
@@ -63,14 +63,12 @@ Avec ces jetons, on compose le programme :
 - **Reculer** : le robot recule (15 cm par défaut).
 - **Fonction** : le robot exécute le sous-programme de la rangée du bas du tableau de contrôle.
 - **Mouvement aléatoire** : le robot fait un pas en avant ou en arrière, ou tourne de 90° à gauche ou à droite et fait aussitôt un pas en avant. La longueur du pas est celle du pas par défaut. Il n'y a pas de virage sur place sans pas.
-- **Pause** : le robot reste immobile N secondes (1–999 s). Sans nombre, la commande reprend le dernier nombre de la pause, 1 s au début.
+- **Pause** : le robot reste immobile N secondes (1–999 s). Sans nombre, la pause reprend le dernier nombre donné, ou dure 1 s si aucun n'a été donné.
 - **Jetons de répétition (boucles)** : ils portent des points de 2 à 6 ou un pictogramme de répétition avec un nombre à l'intérieur. Le jeton avec un dé donne un nombre aléatoire de répétitions de 1 à 6.
-
-> Les jetons de nombres et d'arithmétique enrichissent le programme. Avec eux, on peut répéter une commande ou modifier l'angle et la distance.
 
 #### Jetons de valeurs
 
-Il existe des jetons d'angles et de distances : 30°, 36°, 45° et leurs multiples (60°, 72°, etc.). Les angles sont en degrés, les distances en millimètres. Par défaut, le robot tourne de 90° et avance de 150 mm (15 cm).
+Le jeton porte un nombre de 1 à 999. Avec « Avancer » ou « Reculer », ce sont des millimètres, avec une rotation des degrés, avec « Pause » des secondes. Par défaut, le robot tourne de 90° et avance de 150 mm (15 cm).
 
 #### Jetons d'opérations arithmétiques
 
@@ -86,7 +84,7 @@ Ils modifient les valeurs des commandes de déplacement :
 
 Le kit ne contient pas de jetons √, ^ et !, mais vous pouvez [les créer vous-même](/fr/nfc).
 
-L'arithmétique calcule entre −5000 et 5000. Dans ces cas, la cellule clignote en rouge et le nombre ne change pas :
+Les calculs se font entre −5000 et 5000. La cellule clignote en rouge et le nombre ne change pas dans les cas suivants :
 - le résultat dépasse 5000 ou descend sous −5000 ;
 - division par 0 ;
 - racine d'un nombre négatif ;
@@ -98,15 +96,22 @@ La division et la racine sont arrondies à l'entier le plus proche. Par exemple,
 
 Allumez d'abord le robot, puis le tableau de contrôle.
 
-Placez le robot sur une surface plane avant la connexion. Tant qu'il n'y a pas de connexion, le robot et le tableau de contrôle s'allument en bleu clair. Une fois la connexion établie, les LED deviennent blanches.
+Placez le robot sur une surface plane avant la connexion. Tant qu'il n'y a pas de connexion, le robot et le tableau de contrôle s'allument en bleu clair. Une fois la connexion établie, la rangée supérieure du tableau de contrôle et les yeux du robot deviennent blancs. La rangée inférieure s'allume quand « Fonction » est dans la rangée supérieure.
 
-Vérifiez la connexion : placez le jeton "Avancer" et appuyez sur **▶ Démarrer**.
+Vérifiez la connexion : placez le jeton « Avancer » et appuyez sur **▶ Démarrer**.
 
-Le tableau de contrôle mémorise son robot et ne se connecte qu'à lui. Si vous avez plusieurs kits, marquez quel tableau de contrôle va avec quel robot. Pour changer de robot, refaites l'appairage.
+Le tableau de contrôle mémorise son robot et ne se connecte qu'à lui. Si vous avez plusieurs kits, marquez quel tableau de contrôle va avec quel robot. Pour changer de robot, refaites l'appairage comme décrit ci-dessous.
 
-Si aucune connexion n'est établie, débranchez le câble de charge du robot : pendant la charge, il peut ne pas se connecter et ne pas rouler. Éteignez et rallumez ensuite les deux appareils. Si la lumière est rouge à l'allumage, rechargez d'abord l'appareil. Près des sources de champ électromagnétique intense (téléphone mobile, point Wi-Fi), la connexion peut se couper un court moment.
+Si aucune connexion n'est établie, débranchez le câble de charge du robot : pendant la charge, il peut ne pas se connecter et ne pas rouler. Éteignez et rallumez ensuite les deux appareils. S'ils s'allument toujours en bleu clair, refaites l'appairage. Si la lumière est rouge à l'allumage, rechargez d'abord l'appareil. Près des sources de champ électromagnétique intense (téléphone mobile, point Wi-Fi), la connexion peut se couper un court moment.
 
-> **Après une mise à jour du firmware**, il faut parfois appairer à nouveau les appareils. Si d'autres robots sont allumés à proximité, éteignez-les. Allumez le robot, puis le tableau de contrôle. Si le tableau de contrôle est blanc, il est déjà connecté à un robot et l'appairage ne commencera pas : éteignez d'abord ce robot. Quand les deux sont allumés en bleu clair, maintenez **▶ Démarrer** sur le tableau de contrôle plus de 10 secondes. À la 5ᵉ seconde, un bip court retentit : ne relâchez pas le bouton. L'appairage commence à la 10ᵉ seconde.
+### Refaire l'appairage
+
+Il faut parfois refaire l'appairage après une mise à jour du firmware, quand on change de robot ou quand la connexion ne s'établit pas. Si les cellules du tableau de contrôle sont blanches et que votre robot roule sur commande, il n'y a rien à faire.
+
+1. Éteignez les autres robots à proximité. Si les cellules du tableau de contrôle sont blanches mais que votre robot ne roule pas, le tableau de contrôle est connecté à un autre robot, et l'appairage ne commencera pas tant que celui-ci est allumé.
+2. Posez votre robot par terre. Allumez-le, puis allumez le tableau de contrôle.
+3. Quand les deux sont allumés en bleu clair, maintenez **▶ Démarrer** sur le tableau de contrôle plus de 10 secondes. À la 5ᵉ seconde, un bip court retentit : ne relâchez pas le bouton.
+4. L'appairage commence à la 10ᵉ seconde. Le robot tourne un peu et redémarre, c'est normal. Quand les voyants deviennent blancs, les appareils sont connectés.
 
 ### Piloter le robot en inclinant le tableau de contrôle
 
@@ -123,7 +128,7 @@ Le pilotage par inclinaison se désactive dès que vous placez un jeton dans une
 
 ## Comment ça marche
 
-Pour programmer les déplacements, placez des jetons de commandes dans les cellules du tableau de contrôle, par exemple « Avancer », « Gauche », « Fonction ». Aux commandes, vous pouvez ajouter un nombre de répétitions, des angles, des distances et des opérations arithmétiques.
+Pour programmer les déplacements, placez des jetons de commande dans les cellules du tableau de contrôle, par exemple « Avancer », « Gauche », « Fonction ». Aux commandes, vous pouvez ajouter un nombre de répétitions, des angles, des distances et des opérations arithmétiques.
 
 Des « ponts » avec indicateurs relient les cellules par paires. Une cellule de la paire reçoit la commande, l'autre la valeur ou la répétition.
 
@@ -159,30 +164,29 @@ Par défaut :
 - Si vous appuyez sur **▶ Démarrer** sans jeton dans la rangée supérieure, le tableau de contrôle lance un dé : 1 à 6 lumières lilas s'allument pendant 2 secondes.
 - Le tableau de contrôle mémorise la dernière **valeur définie** (distance ou angle) pour chaque commande de déplacement, jusqu'à l'extinction. Par exemple, si « Avancer » a reçu 100, toutes les commandes « Avancer » suivantes parcourent aussi 100 mm.
 - Les valeurs après une opération arithmétique sont également conservées, donc chaque nouveau lancement continue le calcul : « Avancer » et « +50 » parcourt 200 mm, puis 250, puis 300. Pour recommencer à zéro, éteignez et rallumez le tableau de contrôle.
-- Le jeton de service « Pas par défaut » modifie le **pas par défaut**. Il change le pas pour « Avancer » et « Reculer ». Par exemple, pour 12 cm, placez-le avec le nombre 120. La valeur est conservée après l'extinction. Les nombres de 1 à 999 sont acceptés. Sans nombre, le jeton ramène le pas à 150 mm. Avec une opération arithmétique ou zéro, la cellule clignote en rouge et le pas ne change pas.
-- Le tableau de contrôle et le robot **s'éteignent tout seuls** si rien ne se passe pendant 15 minutes.
+- Le jeton de service « Pas par défaut » modifie le **pas par défaut**. Il change le pas pour « Avancer » et « Reculer ». Par exemple, pour 12 cm, placez-le dans une paire avec le nombre 120 et appuyez sur **▶ Démarrer**. La valeur est conservée après l'extinction. Les nombres de 1 à 999 sont acceptés. Sans nombre, le jeton ramène le pas à 150 mm. Avec une opération arithmétique ou zéro, la cellule clignote en rouge et le pas ne change pas.
+- Pour **éteindre** le robot ou le tableau de contrôle, appuyez de nouveau sur le bouton d'alimentation : l'appareil s'éteint aussitôt. Si rien ne se passe pendant 15 minutes, ils s'éteignent tout seuls.
 - Tant que le robot attend une commande, il cligne des yeux. On voit ainsi qu'il est allumé et prêt.
-- **Appuyez brièvement sur le bouton du robot**, et le robot lit le jeton placé sous lui et l'énonce.
-- **Tous les sons du robot** se coupent et se rétablissent si vous maintenez le bouton du robot pendant 5 secondes. Attendez le bip court, puis relâchez. Le robot clignote en rouge si le son est coupé, en vert s'il est rétabli.
-- Le **son du tableau de contrôle** se coupe et se rétablit si vous maintenez **▶ Démarrer** pendant 5 secondes. Attendez le bip court, puis relâchez. Pendant l'exécution d'un programme, le maintien ne fonctionne pas.
+- **Le robot lit le jeton placé sous lui** après chaque commande de mouvement et l'énonce. Pour lire un jeton sans programme, appuyez brièvement sur le bouton du robot.
+- **Tous les sons du robot** se coupent et se rétablissent si vous maintenez le bouton du robot pendant 5 secondes. Attendez le bip court, puis relâchez. Ne maintenez pas plus longtemps : à la 10ᵉ seconde, les réglages du robot sont réinitialisés. Le robot clignote en rouge si le son est coupé, en vert s'il est rétabli.
+- Le **son du tableau de contrôle** se coupe et se rétablit si vous maintenez **▶ Démarrer** pendant 5 secondes. Attendez le bip court, puis relâchez. Pendant l'exécution d'un programme, l'appui long n'a pas d'effet.
 - **Après une mise à jour du firmware**, le robot peut avoir besoin d'un calibrage des déplacements.
 - **Réinitialisation des réglages du robot** : maintenez le bouton du robot pendant 10 secondes (détails dans la section « Calibrage du robot »).
-- **L'appairage du tableau de contrôle et du robot** peut être nécessaire après une mise à jour du firmware. Quand le tableau de contrôle est allumé en bleu clair, maintenez **▶ Démarrer** plus de 10 secondes. Le bip à la 5ᵉ seconde signifie qu'il faut continuer à maintenir.
 
 ### Calibrage du robot
 
 - Avant le calibrage, mettez à jour le robot et le tableau de contrôle avec le dernier firmware stable sur [update.primastem.com](https://update.primastem.com) ([comment faire](/fr/update)). Avec un ancien firmware, le calibrage peut être imprécis.
-- Exécutez d'abord le jeton « Calibration » sans nombre. Le robot vérifie la polarité des moteurs, supprime les jeux et règle le déplacement en ligne droite. Cela prend jusqu'à 2 minutes. Pendant la première demi-minute, le robot doit rester immobile, ne le touchez pas. Le bouton du robot ne fonctionne pas pendant ce temps.
+- Posez le robot sur une surface plane. Placez sur le tableau de contrôle le jeton rouge avec une roue dentée (« Calibration ») sans nombre et appuyez sur **▶ Démarrer**. Le robot vérifie la polarité des moteurs, supprime les jeux et règle le déplacement en ligne droite. Cela prend jusqu'à 2 minutes. Pendant la première demi-minute, le robot doit rester immobile, ne le touchez pas. Le bouton du robot ne fonctionne pas pendant ce temps.
 - Lumière verte et « Enregistré » : le calibrage est enregistré. Lumière rouge et « Erreur ! » : relancez-le. Si le robot ajoute « Vérifie le moteur » et que cela se répète, écrivez au [support](/fr/contacts).
 - Si le robot dit « Calibration nécessaire » à l'allumage, exécutez le jeton « Calibration » sans nombre.
 - Calibrez ensuite les angles de rotation. Marquez sur la table l'orientation précise du robot. Il faut 32 rotations de 90° dans le sens horaire : composez le programme « Répéter 8 » et « Droite » et exécutez-le quatre fois. Le robot doit effectuer huit tours complets (90 × 32 = 2880°) et revenir à son orientation initiale.
-- Regardez de combien le robot s'écarte de la marque et corrigez avec le jeton « Calibration » et un nombre. Si le robot s'arrête avant la marque, ajoutez « + », par exemple « Calibration » et « +5 ». S'il dépasse la marque, ajoutez « − », par exemple « Calibration » et « −5 ». Appuyez ensuite sur **▶ Démarrer**. Le nombre indique de combien de degrés le robot s'est trompé sur les 32 rotations au total. Le robot accepte les nombres jusqu'à 180. Si le nombre est plus grand ou si le robot ne peut pas enregistrer la correction, le robot clignote trois fois en rouge et dit « Erreur ! », et toutes les lumières du tableau de contrôle clignotent en rouge. Un nombre simple sans « + » ou « − » à côté de « Calibration » ne fonctionne pas : la cellule devient rouge tout de suite, avant même d'appuyer sur **▶ Démarrer**.
+- Regardez de combien le robot s'écarte de la marque et corrigez avec le jeton « Calibration » et un nombre. Si le robot s'arrête avant la marque, ajoutez « + », par exemple « Calibration » et « +5 ». S'il dépasse la marque, ajoutez « − », par exemple « Calibration » et « −5 ». Appuyez ensuite sur **▶ Démarrer**. Le nombre indique de combien de degrés le robot s'est trompé sur les 32 rotations au total. Un décalage de 1 cm au bord du robot correspond à environ 10°. Les corrections s'additionnent : si le nombre voulu n'existe pas, prenez le nombre inférieur le plus proche et refaites le test. Le robot accepte les nombres jusqu'à 180. Si le nombre est plus grand ou si le robot ne peut pas enregistrer la correction, le robot clignote trois fois en rouge et dit « Erreur ! », et toutes les lumières du tableau de contrôle clignotent en rouge. Un nombre simple sans « + » ou « − » à côté de « Calibration » ne fonctionne pas : la cellule devient rouge tout de suite, avant même que vous appuyiez sur **▶ Démarrer**.
 - Répétez jusqu'à ce que le robot revienne exactement à son orientation initiale.
 - Le calibrage est conservé après l'extinction.
-- Attention ! Réinitialisation du calibrage : maintenez le bouton du robot pendant 10 secondes, les lumières clignotent en rouge, vert, bleu et blanc. La réinitialisation efface le calibrage du déplacement et des rotations, le volume et le son coupé. L'appairage avec le tableau de contrôle reste. Ensuite, éteignez et rallumez le robot, puis refaites le calibrage depuis le début.
+- Attention ! Réinitialisation des réglages du robot : maintenez le bouton du robot pendant 10 secondes, les lumières clignotent en rouge, vert, bleu et blanc. La réinitialisation efface le calibrage du déplacement et des rotations, ainsi que les réglages du volume et de la coupure du son. L'appairage avec le tableau de contrôle reste. Ensuite, éteignez et rallumez le robot, puis refaites le calibrage depuis le début.
 
-<Accordion icon="rectangle-terminal" title="Calibrage de la première version de l'appareil (MVP) avec robot de 10 cm de diamètre">
-Cette méthode ne concerne que la première version (MVP). Avec le nouveau firmware, « Calibration » avec un nombre simple ne fonctionne pas : la cellule clignote en rouge.
+<Accordion icon="rectangle-terminal" title="Calibrage de la première version de l'appareil (MVP) avec un robot de 10 cm de diamètre">
+Cette méthode ne concerne que la première version (MVP). Avec le nouveau firmware, « Calibration » avec un nombre simple ne fonctionne pas : la cellule reste rouge.
 
 1. Pour calibrer le gyroscope, placez le robot sur une surface horizontale, placez le jeton « Calibration » sur le tableau de contrôle et appuyez sur **▶ Démarrer**.
 2. Pour calibrer la distance, mesurez la distance que le robot parcourt réellement avec la commande « Avancer ». Placez « Calibration » et le jeton avec la valeur nécessaire, puis appuyez sur **▶ Démarrer**. Vous pouvez écrire la valeur sur n'importe quel jeton NFC avec un téléphone NFC : sous forme de texte nXXX (par exemple, n095 pour 95 mm). Après cela, le robot parcourt la distance exacte.
@@ -190,7 +194,7 @@ Cette méthode ne concerne que la première version (MVP). Avec le nouveau firmw
 
 ### Programmation des jetons NFC
 
-Vous pouvez modifier des jetons ou **créer les vôtres** : commandes, nombres ou opérations arithmétiques. Il faut un téléphone avec NFC et une application de lecture et d'écriture de tags, par exemple "NFC Tools". Écrivez le code sur un tag NFC vierge, en texte simple de 4 caractères.
+Vous pouvez modifier des jetons ou **créer les vôtres** : commandes, nombres ou opérations arithmétiques. Il faut un téléphone avec NFC et une application de lecture et d'écriture d'étiquettes, par exemple « NFC Tools ». Écrivez le code sur une étiquette NFC vierge, en texte simple de 4 caractères. Les codes et la vidéo sont sur la page [Jetons de commande](/fr/nfc).
 
 ## Important
 
@@ -200,7 +204,7 @@ Tous les avertissements de sécurité et les informations réglementaires se tro
 
 Les appareils contiennent des batteries Li-ion. **Rechargez-les uniquement sous la surveillance** d'un adulte, avec un chargeur USB 5 V standard et un câble USB-C.
 
-Charger le tableau de contrôle et le robot pendant 1 heure suffit pour 1–2 leçons. Une charge complète (2–3 heures) suffit pour 3 leçons de 30–45 minutes. Avec le temps, la capacité des batteries peut diminuer. Le vendeur ou un atelier de réparation peut les remplacer par des batteries neuves (16340 Li-ion).
+Une heure de charge du tableau de contrôle et du robot suffit pour 1–2 séances. Une charge complète (2–3 heures) suffit pour 3 séances de 30–45 minutes. Avec le temps, la capacité des batteries peut diminuer. Le vendeur ou un atelier de réparation peut les remplacer par des batteries neuves (16340 Li-ion).
 
 À l'allumage, les lumières indiquent le niveau de charge : vert, jaune ou rouge. Rouge à l'allumage : il faut bientôt recharger. Quand la batterie est vide, l'appareil (robot ou tableau de contrôle) dit « Recharge-moi » et s'éteint.
 

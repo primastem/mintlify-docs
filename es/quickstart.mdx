@@ -31,21 +31,21 @@ PrimaSTEM enseña a niños de 4 a 10+ años programación, lógica y matemática
 
 <Steps>
   <Step title="Encienda el robot, luego el tablero" icon="power">
-    Cada dispositivo emite un sonido breve. El indicador verde de encendido significa que el dispositivo está encendido.
+    El botón de encendido del robot está arriba, con un anillo con una rayita alrededor. El del tablero está delante, a la izquierda. Para apagar un dispositivo, pulse otra vez el mismo botón. Cada dispositivo emite un sonido breve. El indicador verde de encendido significa que el dispositivo está encendido. Al encender, las demás luces muestran la carga: verde, amarillo o rojo. El rojo indica que hay que cargar (USB-C, 5 V).
   </Step>
   <Step title="Blanco: conectado" icon="check">
-    Las celdas libres del tablero se iluminan en **blanco**, los ojos del robot parpadean en **blanco**. Ya puede empezar.
+    La fila superior del tablero se ilumina en **blanco**, los ojos del robot parpadean en **blanco**. Ya puede empezar. La fila inferior se ilumina cuando ponga una ficha «Función» en la superior.
   </Step>
   <Step title="Azul claro: sin conexión" icon="bluetooth">
-    El robot y el tablero se iluminan en azul claro. Si la conexión no llega, apague los demás robots cercanos: el tablero puede conectarse a otro robot. Después mantenga pulsado **▶ Inicio** en el tablero durante **más de 10 segundos**. En el segundo 5 sonará un pitido. No suelte el botón. Los dispositivos se emparejan, y el robot se reinicia.
+    El robot y el tablero se iluminan en azul claro. Si no se conectan, apague los demás robots cercanos: el tablero puede conectarse a otro robot. Después mantenga pulsado **▶ Inicio** en el tablero durante **más de 10 segundos**. En el segundo 5 sonará un pitido. No suelte el botón. Los dispositivos se emparejan, el robot gira un poco y se reinicia.
   </Step>
 </Steps>
 
-**Pruébelo ya.** Coloque una ficha **Adelante** en la primera pareja, en cualquiera de sus dos celdas. Pulse **▶ Inicio**. El robot avanza 15 cm y se detiene. *Ha escrito su primer programa, con un solo comando.*
+**Pruébelo ya.** Ponga el robot en el suelo. Mantenga el tablero horizontal: mientras no tiene fichas, el robot va hacia donde usted incline el tablero. Coloque una ficha **Adelante** en la primera pareja, en cualquiera de sus dos celdas. Pulse **▶ Inicio**. El robot avanza 15 cm y se detiene. *Ha escrito su primer programa, con un solo comando.*
 
 ## 3. Cómo funciona un programa
 
-El tablero tiene **dos filas de celdas emparejadas**. Coloque las fichas en las celdas que se iluminan en blanco, y el programa está listo. Pulse **▶ Inicio**, y el robot lo ejecuta.
+El tablero tiene **dos filas de celdas emparejadas**. Coloque las fichas en las celdas de la fila superior y el programa está listo. Pulse **▶ Inicio**, y el robot lo ejecuta.
 
 <Frame caption="Diagrama del tablero. Las letras A–F se explican abajo">
   <img src="../images/book-1/control-labels.svg" alt="Tablero con etiquetas A a F" />
@@ -58,9 +58,9 @@ El tablero tiene **dos filas de celdas emparejadas**. Coloque las fichas en las 
 | **C** | **Función**: 5 parejas de celdas, la ficha «Función» las llama |
 | **D** | Una **celda** de la pareja |
 | **E** | **Línea de ejecución** que une dos celdas en una pareja |
-| **F** | **Indicador multicolor** en cada celda |
+| **F** | **Indicador multicolor** de la pareja |
 
-**Una pareja son dos celdas unidas.** Arriba y abajo no importan. Coloque el comando en cualquiera de las dos celdas, y la repetición, el número o la aritmética en la otra. Si la segunda celda está vacía, el comando toma el último número que recibió desde que se encendió el tablero. Mientras no se fije un número, el robot da un paso de 15 cm y un giro de 90°. Para los más pequeños es suficiente.
+**Una pareja son dos celdas unidas.** Da igual cuál esté arriba y cuál abajo. Coloque el comando en cualquiera de las dos celdas, y la repetición, el número o la aritmética en la otra. Si la segunda celda está vacía, el comando toma el último número que recibió desde que se encendió el tablero. Mientras no se fije un número, el robot da un paso de 15 cm y un giro de 90°. Para los más pequeños es suficiente.
 
 Colores de los indicadores durante la ejecución:
 
@@ -68,7 +68,7 @@ Colores de los indicadores durante la ejecución:
 | :---: | :---: | :---: | :---: |
 | Celda libre | La pareja tiene un comando | Comando con número, repetición o aritmética | Error, la pareja se omite |
 
-El robot omite las celdas vacías y las parejas rojas. El indicador parpadea en la celda que el robot ejecuta en ese instante.
+El robot omite las celdas vacías y las parejas rojas. Parpadea el indicador de la pareja que el robot ejecuta en ese instante.
 
 ## 4. Fichas por grupos
 
@@ -79,7 +79,7 @@ El robot omite las celdas vacías y las parejas rojas. El indicador parpadea en 
 | **Números** | De `1` a `999`. Definen la distancia en milímetros o el ángulo de giro en grados. |
 | **Aritmética** | `+N` `−N` `×N` `÷N` `√` `^N`. Una ficha lleva una operación y un número. Modifica el valor guardado de movimiento o giro. Si el resultado es negativo, el robot avanza o gira en sentido contrario. El kit no incluye fichas √ y ^, pero puede [crearlas usted mismo](/es/nfc). |
 | **Función** | Llama a la fila inferior como subprograma. Con una ficha de repetición, la fila inferior se ejecuta el número indicado de veces. |
-| **Paso predeterminado** | Ficha de servicio. Junto con un número, cambia el paso por defecto. Por ejemplo, para casillas de 10 cm, coloque el número 100 (en milímetros). El paso se conserva al apagar. |
+| **Paso predeterminado** | Ficha de servicio. Junto con un número, cambia el paso predeterminado. Por ejemplo, para casillas de 10 cm, colóquela en una pareja con el número 100 (en milímetros) y pulse **▶ Inicio**. El paso se conserva al apagar. |
 
 ## 5. Valores por defecto y valor guardado
 
@@ -100,7 +100,7 @@ Cuando apaga el tablero, los valores guardados se reinician. El paso por defecto
 | --- | --- | --- |
 | `Adelante` sin número | 150 mm (15 cm) | valor por defecto |
 | `Adelante` y `100` | 100 mm | el número reemplazó el valor |
-| `Adelante` y `+50` | 150 mm (antes 100, más 50) | la aritmética modificó el valor |
+| `Adelante` y `+20` | 120 mm (antes 100, más 20) | la aritmética modificó el valor |
 | `Izquierda` sin número | 90° | valor por defecto |
 | `Izquierda` y `45` | 45° | el número reemplazó el valor |
 | `Izquierda` y `−10` | 35° (antes 45°, menos 10°) | la aritmética modificó el valor |
@@ -140,8 +140,8 @@ Encontrará más ejemplos en la página [Ejemplos de dibujos](/es/mathdrawings).
 
 1. Adelante
 2. Giros
-3. Repeticiones
-4. Función
+3. Función
+4. Repeticiones
 5. Números
 6. Aritmética
 
@@ -151,7 +151,7 @@ Pase a la ficha siguiente cuando el niño domine bien la anterior. El plan compl
 
 **Mapas.** Sirve cualquier mapa hecho para otro robot educativo. La ficha **«Paso predeterminado»** con un número establece el tamaño de la casilla, por ejemplo 100, 120 o 150 mm.
 
-**Cómo conseguir 10 pasos en lugar de 6.** Coloque la ficha **Función [ ]** en la última (6ª) pareja de la fila superior y fíjela con cinta de pintor. Ahora el programa funciona como una sola cadena: 5 pasos arriba y 5 abajo, **10 pasos seguidos**. Es útil para los pequeños que necesitan un programa más largo, pero para quienes aún es pronto para introducir la función como concepto.
+**Cómo conseguir 10 pasos en lugar de 6.** Coloque la ficha **Función [ ]** en la última (6ª) pareja de la fila superior y fíjela con cinta de pintor. Ahora el programa funciona como una sola cadena: 5 pasos arriba y 5 abajo, **10 pasos seguidos**. Es útil para los pequeños que necesitan un programa más largo, cuando aún es pronto para explicarles qué es una función.
 </Tip>
 
 ## 8. Funciones adicionales
@@ -164,10 +164,10 @@ Pase a la ficha siguiente cuando el niño domine bien la anterior. El plan compl
     El tablero dice en voz alta cada ficha. La voz funciona en **22 idiomas**, entre ellos el árabe, el finés, el croata, el lituano y el coreano. Añadimos otro idioma a petición. La voz ayuda a los pequeños que aún no leen. Incluye letras del alfabeto y lugares: Casa, Escuela, Tienda, Bosque y otros.
   </Card>
   <Card title="Pegatinas NFC sonoras y mapas" icon="map">
-    Pegue etiquetas NFC en su mapa y grabe en ellas desde el móvil cualquier sonido disponible. El robot tiene una antena debajo. Cuando el robot se para sobre una etiqueta, reproduce el sonido grabado.
+    Pegue etiquetas NFC en su mapa y grabe en ellas desde el móvil un código de sonido de la [referencia](/es/sounds_reference). El robot tiene una antena debajo. Cuando el robot se para sobre una etiqueta, reproduce ese sonido.
   </Card>
   <Card title="Plataforma NFC abierta" icon="nfc">
-    Cree sus propias fichas. Necesita cualquier etiqueta NFC de 13,56 MHz (las etiquetas baratas de todo tipo se venden en cualquier marketplace) y un código de texto de nuestra documentación. La grabación lleva 10 segundos en la aplicación gratuita NFC Tools del móvil.
+    Cree sus propias fichas. Sirve una etiqueta NFC de 13,56 MHz de tipo NTAG213, NTAG215 o NTAG216. Tome el código de texto de nuestra documentación. La grabación lleva 10 segundos en la aplicación gratuita NFC Tools del móvil.
   </Card>
 </CardGroup>
 

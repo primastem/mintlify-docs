@@ -10,8 +10,8 @@ mode: "default"
 ![primastem](../images/usermanual/hello.png)
 
 - Spielroboter
-- Steuerboard für Roboter
-- Befehls-, Wert- und arithmetische Operations-Tokens, aus denen Sie Programme bauen
+- Steuerboard für den Roboter
+- Befehls-, Wert- und Arithmetik-Tokens, aus denen Sie Programme bauen
 
 > Lieferumfang und Aussehen können leicht variieren. Bitte beim Kauf überprüfen.
 
@@ -21,7 +21,7 @@ Abmessungen: D=120 mm, H=44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-Der Roboter hat einen Ein-/Ausschalter, LEDs, einen Lautsprecher, eine Funktionstaste und einen USB-C-Anschluss zum Aufladen des Akkus.
+Der Roboter hat oben zwei Tasten. Der Ein-/Ausschalter ist mit einem Ring mit kleinem Strich markiert. Die zweite Taste sitzt in einem geschlossenen Ring, im Folgenden heißt sie „Robotertaste“. Außerdem hat er LEDs, einen Lautsprecher und einen USB-C-Anschluss zum Aufladen des Akkus.
 
 In die Mitte des Roboters können Sie einen Marker mit bis zu 10 mm Durchmesser stecken. Dann zeichnet der Roboter während der Fahrt einfache Formen.
 
@@ -29,11 +29,11 @@ Das Aussehen kann je nach Ausstattung leicht variieren. Die Funktionen bleiben g
 
 ### Steuerboard
 
-Abmessungen: L=317 mm, W=217 mm, H=62 mm.
+Abmessungen: L=317 mm, B=217 mm, H=62 mm.
 
 ![control](../images/usermanual/control.png)
 
-Das Steuerboard hat 11 Zellenpaare für Befehls- und Wert-Tokens. 6 Paare oben sind für das Hauptprogramm, 5 Paare unten für das Unterprogramm.
+Das Steuerboard hat 11 Zellenpaare für Befehls- und Wert-Tokens: 6 Paare oben für das Hauptprogramm, 5 Paare unten für das Unterprogramm.
 
 Das Steuerboard hat zwei Tasten. Die linke schaltet das Steuerboard ein. Die rechte, **▶ Start / Stopp**, startet und stoppt das Programm.
 
@@ -66,13 +66,11 @@ Aus diesen Tokens bauen Sie das Programm:
 - **Pause**: Der Roboter bleibt N Sekunden stehen (1–999 s). Ohne Zahl gilt die letzte Zahl der Pause, anfangs 1 s.
 - **Wiederholungs-Tokens (Schleifen)**: Sie zeigen Punkte von 2 bis 6 oder ein Wiederholungssymbol mit einer Zahl darin. Der Token mit einem Würfel gibt eine zufällige Anzahl von Wiederholungen von 1 bis 6.
 
-> Zahlen- und Arithmetik-Tokens erweitern das Programm. Mit ihnen können Sie einen Befehl wiederholen oder Winkel und Distanz ändern.
-
 #### Wert-Tokens
 
-Es gibt Winkel- und Distanz-Tokens: 30°, 36°, 45° und ihre Vielfachen (60°, 72° und andere). Winkel werden in Grad angegeben, Distanzen in Millimetern. Standardmäßig dreht sich der Roboter um 90° und fährt 150 mm (15 cm).
+Auf dem Token steht eine Zahl von 1 bis 999. In einem Paar mit „Vorwärts“ oder „Rückwärts“ sind das Millimeter, mit einer Drehung Grad, mit „Pause“ Sekunden. Standardmäßig dreht sich der Roboter um 90° und fährt 150 mm (15 cm).
 
-#### Tokens für arithmetische Operationen
+#### Arithmetik-Tokens
 
 Sie ändern die Werte von Bewegungsbefehlen:
 
@@ -84,7 +82,7 @@ Sie ändern die Werte von Bewegungsbefehlen:
 - Potenz (^)
 - Fakultät (!)
 
-Tokens für √, ^ und ! sind nicht im Set, Sie können sie [selbst beschreiben](/de/nfc).
+Tokens für √, ^ und ! sind nicht im Set, Sie können sie [selbst anlegen](/de/nfc).
 
 Die Arithmetik rechnet im Bereich von −5000 bis 5000. In diesen Fällen blinkt die Zelle rot, und die Zahl bleibt unverändert:
 - das Ergebnis ist größer als 5000 oder kleiner als −5000;
@@ -98,15 +96,22 @@ Division und Wurzel werden auf die nächste ganze Zahl gerundet. Zum Beispiel er
 
 Schalten Sie zuerst den Roboter und dann das Steuerboard ein.
 
-Stellen Sie den Roboter vor dem Verbinden auf eine ebene Fläche. Solange keine Verbindung besteht, leuchten Roboter und Steuerboard hellblau. Sobald die Verbindung steht, werden die LEDs weiß.
+Stellen Sie den Roboter vor dem Verbinden auf eine ebene Fläche. Solange keine Verbindung besteht, leuchten Roboter und Steuerboard hellblau. Sobald die Verbindung steht, werden die obere Reihe des Steuerboards und die Augen des Roboters weiß. Die untere Reihe leuchtet, wenn „Funktion“ in der oberen liegt.
 
-Überprüfen Sie die Verbindung: Setzen Sie den Token "Vorwärts" ein und drücken Sie **▶ Start**.
+Überprüfen Sie die Verbindung: Legen Sie den Token „Vorwärts“ ein und drücken Sie **▶ Start**.
 
-Das Steuerboard merkt sich seinen Roboter und verbindet sich nur mit ihm. Wenn Sie mehrere Sets haben, markieren Sie, welches Steuerboard zu welchem Roboter gehört. Um den Roboter zu wechseln, koppeln Sie neu.
+Das Steuerboard merkt sich seinen Roboter und verbindet sich nur mit ihm. Wenn Sie mehrere Sets haben, markieren Sie, welches Steuerboard zu welchem Roboter gehört. Um den Roboter zu wechseln, koppeln Sie neu, wie unten beschrieben.
 
-Wenn keine Verbindung besteht, ziehen Sie das Ladekabel vom Roboter ab: Beim Laden kann es sein, dass er sich nicht verbindet und nicht fährt. Schalten Sie dann beide Geräte aus und wieder ein. Leuchtet beim Einschalten rotes Licht, laden Sie das Gerät zuerst auf. In der Nähe starker elektromagnetischer Felder (Mobiltelefon, WLAN-Hotspot) kann die Verbindung kurz abbrechen.
+Wenn keine Verbindung besteht, ziehen Sie das Ladekabel vom Roboter ab: Beim Laden kann es sein, dass er sich nicht verbindet und nicht fährt. Schalten Sie dann beide Geräte aus und wieder ein. Leuchten sie immer noch hellblau, koppeln Sie neu. Leuchtet beim Einschalten rotes Licht, laden Sie das Gerät zuerst auf. In der Nähe starker elektromagnetischer Felder (Mobiltelefon, WLAN-Hotspot) kann die Verbindung kurz abbrechen.
 
-> **Nach einem Firmware-Update** kann eine erneute Kopplung nötig sein. Sind andere Roboter in der Nähe eingeschaltet, schalten Sie sie aus. Schalten Sie den Roboter ein, dann das Steuerboard. Leuchtet das Steuerboard weiß, ist es schon mit einem Roboter verbunden und die Kopplung beginnt nicht: Schalten Sie zuerst diesen Roboter aus. Wenn beide hellblau leuchten, halten Sie **▶ Start** auf dem Steuerboard länger als 10 Sekunden gedrückt. In der 5. Sekunde ertönt ein kurzer Signalton: Lassen Sie die Taste nicht los. In der 10. Sekunde beginnt die Kopplung.
+### Neu koppeln
+
+Eine neue Kopplung ist nach einem Firmware-Update, beim Wechsel des Roboters oder bei fehlender Verbindung nötig. Leuchtet das Steuerboard weiß und Ihr Roboter fährt auf Befehl, müssen Sie nichts tun.
+
+1. Schalten Sie andere Roboter in der Nähe aus. Leuchtet das Steuerboard weiß, aber Ihr Roboter fährt nicht, ist das Steuerboard mit einem anderen Roboter verbunden. Die Kopplung beginnt nicht, solange dieser eingeschaltet ist.
+2. Stellen Sie Ihren Roboter auf den Boden. Schalten Sie ihn ein, dann das Steuerboard.
+3. Wenn beide hellblau leuchten, halten Sie **▶ Start** auf dem Steuerboard länger als 10 Sekunden gedrückt. In der 5. Sekunde ertönt ein kurzer Signalton: Lassen Sie die Taste nicht los.
+4. In der 10. Sekunde beginnt die Kopplung. Der Roboter dreht sich ein wenig und startet neu, das ist normal. Wenn die Lichter weiß werden, sind die Geräte verbunden.
 
 ### Steuern durch Neigen des Steuerboards
 
@@ -159,30 +164,29 @@ Standardmäßig:
 - Wenn Sie **▶ Start** drücken und in der oberen Reihe kein Token liegt, würfelt das Steuerboard: 1 bis 6 fliederfarbene Lichter leuchten 2 Sekunden lang.
 - Das Steuerboard merkt sich für jeden Bewegungsbefehl den letzten **eingestellten Wert** (Distanz oder Winkel), bis Sie es ausschalten. Ein Beispiel: Hat „Vorwärts“ den Wert 100 bekommen, fahren auch alle folgenden „Vorwärts“-Befehle 100 mm.
 - Werte nach arithmetischen Operationen bleiben ebenfalls gespeichert, deshalb rechnet jeder neue Start weiter: „Vorwärts“ und „+50“ fährt 200 mm, dann 250, dann 300. Um von vorn zu beginnen, schalten Sie das Steuerboard aus und wieder ein.
-- Den **Standardschritt** ändert der Service-Token „Standardschritt“. Er ändert den Schritt für „Vorwärts“ und „Rückwärts“. Für 12 cm legen Sie ihn zum Beispiel mit der Zahl 120 ein. Der Wert bleibt nach dem Ausschalten erhalten. Erlaubt sind Zahlen von 1 bis 999. Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. Mit Arithmetik oder Null blinkt die Zelle rot, und der Schritt bleibt unverändert.
-- Steuerboard und Roboter **schalten sich von selbst ab**, wenn 15 Minuten lang nichts passiert.
+- Den **Standardschritt** ändert der Service-Token „Standardschritt“. Er ändert den Schritt für „Vorwärts“ und „Rückwärts“. Für 12 cm legen Sie ihn zum Beispiel in ein Paar mit der Zahl 120 und drücken **▶ Start**. Der Wert bleibt nach dem Ausschalten erhalten. Erlaubt sind Zahlen von 1 bis 999. Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. Mit Arithmetik oder Null blinkt die Zelle rot, und der Schritt bleibt unverändert.
+- Zum **Ausschalten** von Roboter oder Steuerboard drücken Sie den Ein-/Ausschalter noch einmal: Das Gerät schaltet sich sofort aus. Wenn 15 Minuten lang nichts passiert, schalten sie sich von selbst ab.
 - Solange der Roboter auf einen Befehl wartet, blinzelt er mit den Augen. So sieht man, dass er eingeschaltet und bereit ist.
-- **Drücken Sie kurz die Robotertaste**, und der Roboter liest den Token unter sich und sagt ihn an.
-- **Alle Töne des Roboters** schalten sich aus und ein, wenn Sie die Robotertaste 5 Sekunden halten. Warten Sie auf den kurzen Signalton und lassen Sie los. Der Roboter blinkt rot, wenn der Ton aus ist, und grün, wenn er an ist.
+- **Der Roboter liest den Token unter sich** nach jedem Fahrbefehl und sagt ihn an. Um einen Token ohne Programm zu lesen, drücken Sie kurz die Robotertaste.
+- **Alle Töne des Roboters** schalten sich aus und ein, wenn Sie die Robotertaste 5 Sekunden halten. Warten Sie auf den kurzen Signalton und lassen Sie los. Halten Sie nicht länger: In der 10. Sekunde werden die Einstellungen des Roboters zurückgesetzt. Der Roboter blinkt rot, wenn der Ton aus ist, und grün, wenn er an ist.
 - Der **Ton des Steuerboards** schaltet sich aus und ein, wenn Sie **▶ Start** 5 Sekunden halten. Warten Sie auf den kurzen Signalton und lassen Sie los. Während ein Programm läuft, funktioniert das Halten nicht.
 - **Nach einem Firmware-Update** braucht der Roboter eventuell eine Kalibrierung der Bewegung.
 - **Zurücksetzen der Robotereinstellungen**: Halten Sie die Robotertaste 10 Sekunden (mehr dazu unter „Roboter-Kalibrierung“).
-- **Kopplung von Steuerboard und Roboter** kann nach einem Firmware-Update nötig sein. Wenn das Steuerboard hellblau leuchtet, halten Sie **▶ Start** länger als 10 Sekunden. Der Signalton in der 5. Sekunde bedeutet, dass Sie weiter halten müssen.
 
 ### Roboter-Kalibrierung
 
 - Aktualisieren Sie vor der Kalibrierung den Roboter und das Steuerboard auf die neueste stabile Firmware unter [update.primastem.com](https://update.primastem.com) ([so geht die Aktualisierung](/de/update)). Mit alter Firmware kann die Kalibrierung ungenau werden.
-- Führen Sie zuerst den Token „Kalibrierung“ ohne Zahl aus. Der Roboter prüft die Motorpolarität, beseitigt das Spiel und stellt die Geradeausfahrt ein. Das dauert bis zu 2 Minuten. In der ersten halben Minute muss der Roboter stillstehen, berühren Sie ihn nicht. Die Robotertaste funktioniert in dieser Zeit nicht.
-- Grünes Licht und „Gespeichert“: Die Kalibrierung ist gespeichert. Rotes Licht und „Fehler!“: Starten Sie sie noch einmal. Wenn der Roboter „Prüf den Motor“ hinzufügt und sich das wiederholt, schreiben Sie an den [Support](/de/contacts).
+- Stellen Sie den Roboter auf eine ebene Fläche. Legen Sie den roten Token mit dem Zahnrad („Kalibrierung“) ohne Zahl auf das Steuerboard und drücken Sie **▶ Start**. Der Roboter prüft die Motorpolarität, beseitigt das Getriebespiel und stellt die Geradeausfahrt ein. Das dauert bis zu 2 Minuten. In der ersten halben Minute muss der Roboter stillstehen, berühren Sie ihn nicht. Die Robotertaste funktioniert in dieser Zeit nicht.
+- Grünes Licht und „Gespeichert“: Die Kalibrierung ist gespeichert. Rotes Licht und „Fehler!“: Starten Sie sie noch einmal. Wenn der Roboter außerdem „Prüf den Motor“ sagt und sich das wiederholt, schreiben Sie an den [Support](/de/contacts).
 - Wenn der Roboter beim Einschalten „Kalibrierung nötig“ sagt, führen Sie den Token „Kalibrierung“ ohne Zahl aus.
 - Kalibrieren Sie dann die Drehwinkel. Markieren Sie auf dem Tisch die genaue Ausrichtung des Roboters. Nötig sind 32 Drehungen um 90° im Uhrzeigersinn: Bauen Sie das Programm aus „Wiederholen 8“ und „Rechts“ und führen Sie es viermal aus. Der Roboter sollte acht volle Umdrehungen (90 × 32 = 2880°) machen und in die ursprüngliche Ausrichtung zurückkehren.
-- Sehen Sie nach, wie weit der Roboter von der Marke abweicht, und korrigieren Sie mit dem Token „Kalibrierung“ und einer Zahl. Wenn der Roboter vor der Marke stoppt, fügen Sie „+“ hinzu, zum Beispiel „Kalibrierung“ und „+5“. Wenn er darüber hinausfährt, fügen Sie „−“ hinzu, zum Beispiel „Kalibrierung“ und „−5“. Drücken Sie dann **▶ Start**. Die Zahl gibt an, um wie viele Grad sich der Roboter über alle 32 Drehungen zusammen geirrt hat. Der Roboter nimmt Zahlen bis 180 an. Ist die Zahl größer oder kann der Roboter die Korrektur nicht speichern, blinkt der Roboter dreimal rot und sagt „Fehler!“, und alle Lichter des Steuerboards blinken rot. Eine einfache Zahl ohne „+“ oder „−“ neben der „Kalibrierung“ funktioniert nicht: Die Zelle leuchtet sofort rot, noch bevor Sie **▶ Start** drücken.
+- Sehen Sie nach, wie weit der Roboter von der Marke abweicht, und korrigieren Sie mit dem Token „Kalibrierung“ und einer Zahl. Wenn der Roboter vor der Marke stoppt, fügen Sie „+“ hinzu, zum Beispiel „Kalibrierung“ und „+5“. Wenn er darüber hinausfährt, fügen Sie „−“ hinzu, zum Beispiel „Kalibrierung“ und „−5“. Drücken Sie dann **▶ Start**. Die Zahl gibt an, um wie viele Grad sich der Roboter über alle 32 Drehungen zusammen geirrt hat. Eine Abweichung von 1 cm am Rand des Roboters sind etwa 10°. Die Korrekturen addieren sich: Gibt es die nötige Zahl nicht, nehmen Sie die nächstkleinere und wiederholen Sie die Prüfung. Der Roboter nimmt Zahlen bis 180 an. Ist die Zahl größer oder kann der Roboter die Korrektur nicht speichern, blinkt der Roboter dreimal rot und sagt „Fehler!“, und alle Lichter des Steuerboards blinken rot. Eine einfache Zahl ohne „+“ oder „−“ neben der „Kalibrierung“ funktioniert nicht: Die Zelle leuchtet sofort rot, noch bevor Sie **▶ Start** drücken.
 - Wiederholen Sie, bis der Roboter genau in die ursprüngliche Ausrichtung zurückkehrt.
 - Die Kalibrierung bleibt nach dem Ausschalten erhalten.
-- Achtung! Zurücksetzen der Kalibrierung: Halten Sie die Robotertaste 10 Sekunden, die Lichter blinken rot, grün, blau und weiß. Das Zurücksetzen löscht die Kalibrierung der Fahrt und der Drehungen, die Lautstärke und den ausgeschalteten Ton. Die Kopplung mit dem Steuerboard bleibt. Schalten Sie den Roboter danach aus und wieder ein und wiederholen Sie die Kalibrierung von vorn.
+- Achtung! Zurücksetzen der Robotereinstellungen: Halten Sie die Robotertaste 10 Sekunden, die Lichter blinken rot, grün, blau und weiß. Das Zurücksetzen löscht die Kalibrierung der Fahrt und der Drehungen, die Lautstärke und die Stummschaltung. Die Kopplung mit dem Steuerboard bleibt. Schalten Sie den Roboter danach aus und wieder ein und wiederholen Sie die Kalibrierung von vorn.
 
 <Accordion icon="rectangle-terminal" title="Kalibrierung der ersten Geräteversion (MVP) mit Roboter von 10 cm Durchmesser">
-Diese Methode gilt nur für die erste Version (MVP). Mit neuer Firmware funktioniert „Kalibrierung“ mit einer einfachen Zahl nicht: Die Zelle blinkt rot.
+Diese Methode gilt nur für die erste Version (MVP). Mit neuer Firmware funktioniert „Kalibrierung“ mit einer einfachen Zahl nicht: Die Zelle leuchtet rot.
 
 1. Um das Gyroskop zu kalibrieren, stellen Sie den Roboter auf eine horizontale Fläche, legen Sie den Token „Kalibrierung“ in das Steuerboard und drücken Sie **▶ Start**.
 2. Um die Distanz zu kalibrieren, messen Sie, wie weit der Roboter mit dem Befehl „Vorwärts“ tatsächlich fährt. Legen Sie „Kalibrierung“ und den Token mit dem nötigen Wert ein und drücken Sie **▶ Start**. Den Wert können Sie mit einem NFC-Handy auf einen beliebigen NFC-Token schreiben: als Text in der Form nXXX (z. B. n095 für 95 mm). Danach fährt der Roboter die genaue Distanz.
@@ -190,7 +194,7 @@ Diese Methode gilt nur für die erste Version (MVP). Mit neuer Firmware funktion
 
 ### Programmierung von NFC-Tokens
 
-Sie können Tokens ändern oder **eigene erstellen**: Befehle, Zahlen oder arithmetische Operationen. Sie brauchen ein Telefon mit NFC und eine App zum Lesen und Schreiben von Tags, z. B. "NFC Tools". Schreiben Sie den Code als einfachen Text aus 4 Zeichen auf einen leeren NFC-Tag.
+Sie können Tokens ändern oder **eigene erstellen**: Befehle, Zahlen oder arithmetische Operationen. Sie brauchen ein Telefon mit NFC und eine App zum Lesen und Schreiben von Tags, z. B. „NFC Tools“. Schreiben Sie den Code als einfachen Text aus 4 Zeichen auf einen leeren NFC-Tag. Codes und Video finden Sie auf der Seite [Befehls-Tokens](/de/nfc).
 
 ## Wichtig
 

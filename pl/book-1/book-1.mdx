@@ -89,7 +89,7 @@ Zawartość zależy od wersji zestawu.
 ### Jak włączyć robota i pilota
 
 1. Włączyć robota: przycisk jest u góry, a wokół niego znak włączania, pierścień z kreską. Potem włączyć pilota przyciskiem z przodu po lewej stronie.
-2. Dopóki nie ma łączności, oba urządzenia świecą na jasnoniebiesko. Gdy się połączą, wolne gniazda pilota zaświecą się na biało.
+2. Dopóki nie ma łączności, oba urządzenia świecą na jasnoniebiesko. Gdy się połączą, górny rząd pilota zaświeci się na biało.
 3. Robot jest gotowy, gdy mrugnie oczami.
 
 Dopóki na pilocie nie ma żetonów, trzymać go poziomo: robot jedzie tam, gdzie przechylono pilota. Po położeniu pierwszego żetonu to się kończy.
@@ -138,7 +138,7 @@ Aby zatrzymać robota, nacisnąć **▶ Start** jeszcze raz. Potem sprawdzić:
 
 1. Czy robot stał na właściwym polu i patrzył we właściwą stronę?
 2. Czy wszystkie żetony leżą po kolei, od lewej do prawej?
-3. Czy na pilocie świeci czerwona lampka? Na czerwono świeci gniazdo, w którym żetony leżą nieprawidłowo. Robot je pominie.
+3. Czy na pilocie świeci czerwona lampka? Na czerwono świeci para gniazd, w której żetony leżą nieprawidłowo. Robot ją pominie.
 
 ## Robot i pilot
 
@@ -167,7 +167,7 @@ Na zajęciach z tej książki potrzebne są żetony „Naprzód”, „Lewo”, 
 
 - **A** to górny rząd: 6 par gniazd. Tutaj układa się program.
 - **B** to przycisk **▶ Start**. Uruchamia program, a podczas jazdy zatrzymuje robota.
-- **C** to dolny rząd: 5 par gniazd. Tutaj układa się polecenia dla żetonu „Funkcja”.
+- **C** to dolny rząd: 5 par gniazd. Tutaj układa się polecenia dla żetonu „Funkcja”. Ten rząd świeci tylko wtedy, gdy „Funkcja” leży w górnym rzędzie.
 - **D** to dwa gniazda jednej pary. Zwykle polecenie kładzie się w górnym gnieździe, a powtórzenie lub liczbę w dolnym.
 - **E** to linia ze strzałkami. Pokazuje, w jakiej kolejności robot wykonuje polecenia.
 - **F** to lampka. Ma ją każda para gniazd.
@@ -208,11 +208,16 @@ Tutaj w dolnym rzędzie leżą „Naprzód” i „Prawo”. Gdy robot trafia w 
 
 Żeton „Funkcja” można położyć kilka razy. W następnym programie są trzy takie żetony, a pod ostatnim leży powtórzenie 2. W sumie robot wykona dolny rząd cztery razy i objedzie kwadrat.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Program na pilocie">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Trasa robota">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Zasilanie
 
@@ -226,7 +231,7 @@ Robot i pilot same łączą się przez Bluetooth na odległość do 5 metrów. N
 
 Jeśli robot jest nowy albo łączność się nie pojawia, połączyć urządzenia od nowa:
 
-1. Włączyć robota, a potem pilota.
+1. Jeśli w pobliżu są inne roboty, wyłączyć je. Włączyć swojego robota, a potem pilota.
 2. Nacisnąć **▶ Start** i przytrzymać dłużej niż 10 sekund. W 5. sekundzie słychać krótki sygnał, nie puszczać wtedy przycisku.
 3. W 10. sekundzie robot i pilot zaczną się łączyć.
 
@@ -252,7 +257,7 @@ Pusta mapa:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Ta sama mapa z obrazkami:
+Przykład mapy z obrazkami:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Zwrócić dzieciom uwagę: „Obrót nie przesuwa robota na inne pole. Robot tyl
 
 ### Etap 4: próbujemy samodzielnie, 6 minut
 
-Dzieci po kolei układają program z trzech żetonów w dowolnej kolejności i go uruchamiają. Przed uruchomieniem każde dziecko mówi, co robot zrobi najpierw, a co potem.
-
 Pokazać dwie zasady:
 
 - w jednej parze gniazd kładzie się jedno polecenie;
 - robot wykonuje polecenia od lewej do prawej.
+
+Dzieci po kolei układają program z trzech żetonów w dowolnej kolejności i go uruchamiają. Przed uruchomieniem każde dziecko mówi, co robot zrobi najpierw, a co potem.
 
 Jeśli robot dojeżdża do brzegu stołu, zatrzymać go: nacisnąć **▶ Start** jeszcze raz.
 
@@ -380,7 +385,7 @@ Na zajęciach 2 robot jechał sam. Teraz dzieci przesuwają go ręką według po
 
 - mapa, robot i pilot;
 - żetony: 3 „Naprzód”, 1 „Lewo” i 1 „Prawo”;
-- [karty misji](/pl/book-1/attachment-2), jeden komplet na grupę. Ostatnią kartkę z rozwiązaniami zachować dla siebie;
+- [karty misji](/pl/book-1/attachment-2), jeden komplet na grupę. Ostatnią kartkę z odpowiedziami zachować dla siebie;
 - oznaczenia na mapę: kółko startu i karteczka z flagą. Zamiast karteczek można wziąć naklejki, klocki lub figurki. Klocek stawiać w rogu pola, żeby robot o niego nie zahaczył.
 
 Położyć kółko startu na trzecim polu od lewej w czwartym rzędzie od góry. Leży tam przez całe zajęcia.
@@ -477,7 +482,7 @@ Pilot: górny rząd Naprzód, Naprzód, Prawo, Naprzód.
 
 Dzieci układają na pilocie program z karty. Położyć flagę, postawić robota tak jak w jednej z misji i nacisnąć **▶ Start**. Robot sam przejedzie trasę, po której prowadzono go ręką.
 
-Potem wybrać inną misję. Żetonów nie ruszać, obrócić tylko robota.
+Potem wybrać inną misję: przełożyć flagę, postawić robota znowu na starcie i obrócić go tak, jak trzeba w tej misji. Żetonów nie ruszać.
 
 ### Podsumowanie, 5 minut
 
@@ -501,7 +506,7 @@ Dzieci widzą program i rysują na polach, jak pojedzie robot. Potem sprawdzają
 ### Co będzie potrzebne
 
 - kartki „[Załącznik 3. Narysuj trasę według programu](/pl/book-1/attachment-3)” dla każdego dziecka;
-- ołówki;
+- ołówki, a do przykładu duży arkusz papieru;
 - do sprawdzenia: mapa, robot, pilot i żetony: 4 „Naprzód”, 1 „Lewo”, 1 „Prawo”.
 
 ### Etap 1: wspólny przykład, 8 minut
@@ -510,7 +515,7 @@ Narysować na dużej kartce pola i robota w lewym dolnym rogu, z oczami w górę
 
 ### Etap 2: rysujemy, 17 minut
 
-Na kartkach są cztery mapy. Program A służy do dwóch map: robot patrzy na nich w różne strony. Na kartce z programem B każda mapa ma własny program. Dzieci rysują trasę i zaznaczają pole, na którym robot się zatrzyma.
+Na kartkach są cztery mapy. Program A służy do dwóch map: robot patrzy na nich w różne strony. Programy B i C mają po jednej mapie. Dzieci rysują trasę i zaznaczają pole, na którym robot się zatrzyma.
 
 Jeśli dziecku jest trudno, dać mu małą zabawkę zamiast robota. Niech przesuwa ją po mapie na kartce i obraca przy każdym poleceniu.
 
@@ -554,7 +559,7 @@ Pilot: górny rząd Naprzód, Naprzód, Naprzód.
   </Frame>
 </Columns>
 
-**Program B, pierwsza mapa.** Robot patrzy w górę, obraca się w prawo i przejeżdża dwa pola.
+**Program B.** Robot patrzy w górę, obraca się w prawo i przejeżdża dwa pola.
 
 Pilot: górny rząd Prawo, Naprzód, Naprzód.
 
@@ -569,7 +574,7 @@ Pilot: górny rząd Prawo, Naprzód, Naprzód.
   </Frame>
 </Columns>
 
-**Program B, druga mapa.** Robot przejeżdża jedno pole w górę, obraca się w prawo i przejeżdża jeszcze jedno. Potem obraca się w lewo i jedzie dwa pola w górę.
+**Program C.** Robot przejeżdża jedno pole w górę, obraca się w prawo i przejeżdża jeszcze jedno. Potem obraca się w lewo i jedzie dwa pola w górę.
 
 Pilot: górny rząd Naprzód, Prawo, Naprzód, Lewo, Naprzód, Naprzód.
 
@@ -692,7 +697,7 @@ Pilot: górny rząd Naprzód, Naprzód, Lewo, Naprzód.
 ### Etap 2: bawimy się, 32 minuty
 
 1. Pierwsze dziecko rzuca kostką dwa razy. Pierwsza liczba wskazuje kolumnę, liczyć od lewej. Druga wskazuje rząd, liczyć od góry. Pozostałe dzieci kładą flagę na tym polu.
-2. Drugie dziecko decyduje, w którą stronę robot patrzy na starcie, i układa program.
+2. Drugie dziecko decyduje, w którą stronę robot patrzy na starcie, i układa program. Zabrakło sześciu par gniazd? Postawić robota oczami w stronę flagi i wybrać drogę z jednym zakrętem.
 3. Trzecie przesuwa robota ręką według poleceń i sprawdza, czy dojdzie do flagi.
 4. Postawić robota z powrotem na starcie, obrócić go tak, jak ustalono, i nacisnąć **▶ Start**.
 5. Robot nie dojechał? Razem znaleźć błąd, poprawić go i uruchomić jeszcze raz.
@@ -740,7 +745,7 @@ Dziecko kładzie w górnym rzędzie dwa żetony „Naprzód” i uruchamia robot
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Teraz dziecko przekłada oba żetony „Naprzód” do dolnego rzędu, a w górnym kładzie jeden żeton „Funkcja”. Zapytać: „Co zrobi robot?”
+Teraz dziecko zabiera oba żetony „Naprzód” i kładzie w górnym rzędzie jeden żeton „Funkcja”. Dolny rząd się zaświeci. Dziecko kładzie tam oba żetony „Naprzód”. Zapytać: „Co zrobi robot?”
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ Robot przejedzie dwa pola i obróci się w prawo.
 
 ### Etap 3: cztery żetony „Funkcja”, 7 minut
 
-Zabrać wszystko z górnego rzędu. W dolnym rzędzie zostawić jeden żeton „Naprzód”, a w następnej parze po prawej położyć „Prawo”. W górnym rzędzie położyć cztery żetony „Funkcja”.
+W górnym rzędzie zostawić żeton „Funkcja”, zabrać „Prawo” i dołożyć jeszcze trzy żetony „Funkcja”. Teraz są cztery. W dolnym rzędzie zostawić jeden żeton „Naprzód”, a w następnej parze po prawej położyć „Prawo”.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ Droga jest długa, a żetony „Naprzód” są tylko cztery. Dzieci same odkryw
 
 Start jest w prawym dolnym rogu mapy. Karteczkę z nocą położyć o 4 pola wyżej i 4 pola w lewo od startu: to drugie pole od lewej w drugim rzędzie od góry. Na obrazku trasy poniżej są też inne rysunki, nie trzeba ich kłaść.
 
-Jeśli grup jest kilka, każda układa program na stole z żetonów albo z karteczek, na których dzieci same narysowały polecenia, po 4 każdego rodzaju. Robot i pilot będą potrzebne tylko do sprawdzenia.
+Jeśli grup jest kilka, a zestaw jeden, z pilotem pracuje jedna grupa. Pozostałe układają program na stole z karteczek, na których dzieci same narysowały polecenia, po 4 każdego rodzaju. Karteczki układa się w dwóch rzędach, tak jak na pilocie: na górze program, na dole polecenia dla żetonu „Funkcja”. Robot i pilot będą tym grupom potrzebne tylko do sprawdzenia.
 
 ### Etap 1: wybieramy drogę, 10 minut
 
@@ -807,11 +812,11 @@ Dzieci pokazują drogi. Jedno dziecko przesuwa robota ręką, a pozostałe licz�
 
 ### Etap 2: brakuje żetonów, 18 minut
 
-Poprosić dzieci o ułożenie programu. Wkrótce skończą się żetony „Naprzód”: są cztery, a potrzeba ośmiu.
+Poprosić dzieci o ułożenie programu: grupa z pilotem kładzie żetony na pilocie, a grupy bez pilota kładą karteczki na stole. Wkrótce skończą się żetony „Naprzód”: są cztery, a potrzeba ośmiu.
 
-Zapytać: „Który żeton zastępuje kilka innych?” Dać dzieciom czas do namysłu. Na stole układać dwa rzędy, tak jak na pilocie: na górze program, na dole polecenia dla żetonu „Funkcja”.
+Zapytać: „Który żeton zastępuje kilka innych?” Dać dzieciom czas do namysłu. Na pilocie najpierw położyć „Funkcję” w górnym rzędzie: dolny się zaświeci i będzie można kłaść w nim polecenia.
 
-Jeśli się nie udaje, podpowiedzieć: „Połóżmy wszystkie cztery «Naprzód» w dolnym rzędzie. Ile pól przejedzie robot, gdy zobaczy żeton «Funkcja»?” Jeśli wybrana droga nie wychodzi, zaproponować prostą: cztery pola w górę i cztery w lewo.
+Jeśli się nie udaje, podpowiedzieć: „Połóżmy «Funkcję» w górnym rzędzie, a wszystkie cztery «Naprzód» w dolnym. Ile pól przejedzie robot, gdy zobaczy «Funkcję»?” Jeśli wybrana droga nie wychodzi, zaproponować prostą: cztery pola w górę i cztery w lewo.
 
 **Pierwsze rozwiązanie.** Robot jedzie cztery pola w górę, obraca się w lewo i jedzie jeszcze cztery.
 
@@ -828,7 +833,7 @@ Pilot: górny rząd Funkcja, Lewo, Funkcja. Dolny rząd: Naprzód, Naprzód, Nap
   </Frame>
 </Columns>
 
-**Drugie rozwiązanie.** Robot jedzie schodkami: pole w górę, pole w lewo, i tak cztery razy.
+**Drugie rozwiązanie, schodki.** Jest trudniejsze. Zaproponować je w etapie 3 dzieciom, którym pierwsze już się udało, jeśli zostanie czas. Robot jedzie tak: pole w górę, pole w lewo, i tak cztery razy.
 
 Pilot: górny rząd Funkcja, Funkcja, Funkcja, Funkcja. Dolny rząd: Naprzód, Lewo, Naprzód, Prawo.
 
@@ -838,13 +843,13 @@ Pilot: górny rząd Funkcja, Funkcja, Funkcja, Funkcja. Dolny rząd: Naprzód, L
 
 ### Etap 3: uruchamiamy, 12 minut
 
-Dzieci układają program na pilocie. Postawić robota w prawym dolnym rogu, oczami w górę, i nacisnąć **▶ Start**.
+Postawić robota w prawym dolnym rogu, oczami w górę. Grupa z pilotem naciska **▶ Start**. Potem grupy bez pilota po kolei układają na nim swój program z żetonów i też uruchamiają robota.
 
 Robot nie dojechał? Znaleźć żeton, po którym skręcił w złą stronę. Poprawić program i uruchomić jeszcze raz.
 
 ### Podsumowanie, 5 minut
 
-Zapytać: „Dlaczego wystarczyły cztery żetony «Naprzód»?” Leżały w dolnym rzędzie i robot wykonał je dwa razy. W rozwiązaniu ze schodkami wystarczyły nawet dwa.
+Zapytać: „Dlaczego wystarczyły cztery żetony «Naprzód»?” Leżały w dolnym rzędzie i robot wykonał je dwa razy. Jeśli dzieci próbowały schodków, powiedzieć, że tam wystarczyły nawet dwa.
 
 ---
 
@@ -905,7 +910,7 @@ Pilot: górny rząd Naprzód, Lewo, Naprzód, Prawo, Naprzód.
 
 [Uruchom w symulatorze](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-Robot zatrzymał się o jedno pole poniżej góry. Zapytać: „Czego brakuje?”
+Robot zatrzymał się o jedno pole poniżej góry. Zapytać: „Co jest nie tak w programie?”
 
 **Odpowiedź.** Jednego żetonu „Naprzód” po żetonie „Lewo”. Prawidłowy program jest taki sam jak w pierwszym etapie.
 
@@ -931,8 +936,8 @@ W programach znowu są błędy, ale robota na razie nie ma na stole. Dzieci szuk
 ### Co będzie potrzebne
 
 - kartki „[Załącznik 4. Znajdź i popraw błąd w programie](/pl/book-1/attachment-4)” dla każdego dziecka;
-- ołówki w dwóch kolorach;
-- do sprawdzenia: mapa, robot, pilot i żetony: 4 „Naprzód”, 1 „Lewo” i 2 „Prawo”.
+- ołówki, byle nie niebieskie: na kartce są niebieskie strzałki;
+- do sprawdzenia: mapa, robot, pilot i żetony: 4 „Naprzód”, 3 „Lewo” i 2 „Prawo”.
 
 ### Etap 1: jak wygląda kartka, 5 minut
 
@@ -949,10 +954,10 @@ Powiedzieć dzieciom, jakie bywają błędy:
 Z każdym programem dzieci pracują tak:
 
 1. Rysują ołówkiem, jak robot pojedzie według programu z błędem.
-2. Znajdują miejsce, w którym trasa odchodzi od niebieskich strzałek.
+2. Znajdują miejsce, w którym trasa odchodzi od niebieskich strzałek albo urywa się przed flagą.
 3. Rysują lub wpisują na pustym pilocie prawidłowy program. Zamiast słów można rysować strzałki.
 
-W programie 3 robot na starcie patrzy w lewo, proszę uprzedzić o tym dzieci. Z powodu błędu robot wyjedzie za brzeg mapy, linię też prowadzi się za brzeg.
+Program 3 omówić razem, bo jest najtrudniejszy. Robot na starcie patrzy w lewo, pokazać to dzieciom. Z powodu błędu robot wyjedzie za brzeg mapy, linię też prowadzi się za brzeg.
 
 Jeśli dziecku jest trudno, niech przesuwa po mapie małą zabawkę i obraca ją przy każdym poleceniu.
 
@@ -996,7 +1001,7 @@ Na pierwszym obrazku błąd jest zaznaczony na czerwono, na drugim jest poprawio
   </Frame>
 </Columns>
 
-**Program 3.** Na początku zapomniano o drugim „Prawo”. Robot patrzy w lewo i żeby pojechać w prawo, musi obrócić się dwa razy.
+**Program 3.** Na początku zapomniano o drugim „Prawo”. Robot patrzy w lewo i żeby pojechać w prawo, musi obrócić się dwa razy. Można też położyć dwa żetony „Lewo”, to również jest dobrze.
 
 <Columns cols={3}>
   <Frame caption="Program z błędem">
@@ -1088,7 +1093,7 @@ Robot dojedzie na pole, które jest o jedno wyżej i o jedno w prawo od startu. 
 
 ### Etap 2: bawimy się, 32 minuty
 
-1. **Program.** Dziecko stawia robota w rogu mapy. W dolnym rzędzie kładzie dwa polecenia, a w górnym od jednego do trzech żetonów, w tym co najmniej jeden żeton „Funkcja”.
+1. **Program.** Dziecko stawia robota w rogu mapy. W górnym rzędzie kładzie od jednego do trzech żetonów, w tym co najmniej jeden żeton „Funkcja”. W dolnym kładzie dwa polecenia.
 2. **Zgadujemy.** Pozostałe dzieci kładą karteczki w rogach pól. Przypominać: „Widzisz żeton «Funkcja»? Przeczytaj dolny rząd”.
 3. **Sprawdzamy.** Jedno dziecko prowadzi robota ręką według programu. Potem dzieci stawiają robota z powrotem w rogu i naciskają **▶ Start**.
 
@@ -1118,7 +1123,7 @@ Płytka elektroniczna robota steruje dwoma silnikami na 5 V, dwiema kolorowymi l
 
 ### Własne żetony
 
-Można zrobić dodatkowe żetony, na przykład powtórzenie 15 albo jeszcze kilka „Naprzód”. Potrzebne są do tego puste żetony z naklejkami NFC i telefon z NFC. Nadaje się większość naklejek o częstotliwości 13,56 MHz.
+Można zrobić dodatkowe żetony, na przykład powtórzenie 15 albo jeszcze kilka „Naprzód”. Potrzebne są do tego puste żetony z naklejkami NFC i telefon z NFC. Nadają się naklejki 13,56 MHz typu NTAG213, NTAG215 lub NTAG216.
 
 Instrukcja wideo jest na naszym kanale YouTube: https://www.youtube.com/@primastem
 

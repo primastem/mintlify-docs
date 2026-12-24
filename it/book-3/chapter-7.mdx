@@ -7,7 +7,7 @@ mode: "default"
 
 Da stampare: [PDF di tutto il libro, A4](https://github.com/primastem/mintlify-docs/raw/main/it/book-3/files/book-3.pdf)
 
-Nell'ultimo capitolo non ci sono tessere nuove. I bambini disegnano una via di casette, incollano un cubo e scrivono i loro programmi in un vero linguaggio di programmazione.
+Nell'ultimo capitolo non ci sono tessere nuove. I bambini disegnano una via di casette e lo sviluppo del cubo e scrivono i loro programmi in un vero linguaggio di programmazione.
 
 ## Attività 7.1. Una via di casette
 
@@ -61,7 +61,7 @@ Segua il programma insieme ai bambini:
 1. Avanti 100: il robot disegna la falda sinistra del tetto.
 2. Destra 120, Avanti: la falda destra.
 3. Destra, Avanti: la base del tetto. Non ci sono numeri, la pulsantiera ricorda 120 e 100.
-4. Funzione tre volte: un quarto di giro a sinistra e un altro muro.
+4. Funzione tre volte: un quarto di giro a sinistra e un altro lato del quadrato.
 
 Chieda: "Dov'è il numero che decide la grandezza di tutta la casa?" Sotto il primo comando.
 
@@ -71,7 +71,7 @@ Metta il foglio A3 con un lato corto verso di sé.
 
 1. Con il righello tracci la linea del terreno a 7 cm dal bordo in basso.
 2. Partenza: a 7 cm dal bordo sinistro e 10 cm sopra la linea del terreno. È l'angolo in alto a sinistra dei muri.
-3. Dal punto di partenza tracci a matita una linea di 10 cm verso l'alto. Appoggi l'angolino a questa linea: la punta acuta sul punto di partenza, il lato lungo senza freccia appoggiato alla linea.
+3. Dal punto di partenza tracci a matita una linea di 10 cm verso l'alto. Appoggi l'angolino a questa linea: il punto verde sulla partenza, il bordo sinistro lungo la linea.
 4. Tracci una linea lungo il bordo dell'angolino che ha la freccia. Il robot guarda nella direzione della freccia: in alto e un po' a destra.
 
 Tolga l'angolino e avvii il robot. La casa è larga 10 cm e alta quasi 19.
@@ -107,8 +107,6 @@ Dica ai bambini: "La base del tetto è andata storta e anche i muri sono venuti 
 
 Scrittura breve: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Risposta.** Il quarto: Destra 90. Lì ci vuole "Destra" senza numero, che ripete 120.
-
 Pulsantiera: riga in alto Avanti 100, Destra 120, Avanti, Destra 90, Avanti, Funzione × 3. Riga in basso: Sinistra, Avanti.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Pulsantiera: riga in alto Avanti 100, Destra 120, Avanti, Destra 90, Avanti, Fun
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Risposta.** Il quarto: Destra 90. Lì ci vuole "Destra" senza numero, che ripete 120.
 
 ### Per chi finisce prima
 
@@ -139,7 +139,7 @@ Il robot disegna sei quadrati disposti a croce. Se si ritaglia il disegno e lo s
 ### Obiettivi
 
 - Calcolare dove mettere sul foglio le sei partenze.
-- Ottenere un solido da un disegno piatto.
+- Vedere come un cubo si apre in un disegno piatto.
 
 ### Che cosa serve
 
@@ -152,7 +152,7 @@ Per ogni gruppo:
 - per il compito in più un foglio A4;
 - il [foglio a quadretti](/it/book-3/sheet-blank-1cm), la pagina senza cornici;
 - il [piano delle partenze](/it/book-3/sheet-plan);
-- una matita, un righello, le forbici, il nastro di carta e la scheda dei ruoli.
+- una matita, un righello, nastro di carta e la scheda dei ruoli.
 
 Incolli prima un cubo di carta con il lato di 10 cm. Lo incolli in modo da poterlo riaprire.
 
@@ -252,11 +252,6 @@ Per ogni gruppo:
 - un quaderno;
 - un computer o un tablet con il sito [calormen.com/jslogo](https://www.calormen.com/jslogo/). Il programma si scrive nella riga in basso e si preme Run.
 
-Se non ci sono computer, servono:
-
-- il robot, la pulsantiera, un pennarello e un foglio A3;
-- tessere: Funzione, 2 Avanti, Destra, la tessera "Ripeti" × 18, il numero 10 e +10.
-
 Gli esempi di programmi per l'adulto sono nella pagina [PrimaSTEM e LOGO](/it/logo).
 
 ### Fase 1: un programma, tre modi di scriverlo, 6 minuti
@@ -287,9 +282,9 @@ I bambini traducono la chiocciola `F10 FN ×18 [F+10 R]`.
 
 **Risposta:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-I gruppi avviano tutti e quattro i programmi sul sito.
+I gruppi avviano tutti e quattro i programmi sul sito. Prima di ogni nuovo programma digiti `cs`: lo schermo si pulisce.
 
-Se non ci sono computer, i gruppi si scambiano i quaderni. Ogni gruppo legge il testo della chiocciola scritto dai compagni, lo compone sulla pulsantiera e avvia il robot. La partenza è al centro di un foglio A3, il robot guarda a destra.
+Se non ci sono computer, i gruppi confrontano il loro testo con la risposta.
 
 ### Conclusione, 7 minuti
 
@@ -303,7 +298,7 @@ Dica ai bambini: "Un quadrato è stato tradotto così: `repeat 4 [fd 100 rt]`. L
 
 ### Per chi finisce prima
 
-Questo è un compito difficile. Ecco in Logo la spirale dell'attività 6.2. La funzione si chiama `spiral` e avvia sé stessa:
+Questo è un compito difficile. Ecco in Logo la spirale dell'attività 6.2. La funzione si chiama `spiral` e avvia sé stessa. Per scriverla riga per riga, apra il campo di inserimento con la freccia nel suo angolo destro:
 
 ```
 to spiral :a

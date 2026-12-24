@@ -89,7 +89,7 @@ Il contenuto dipende dalla versione del kit.
 ### Come accendere il robot e la pulsantiera
 
 1. Accenda il robot: il pulsante è sopra, con intorno il simbolo di accensione, un anello con un trattino. Poi accenda la pulsantiera con il pulsante davanti a sinistra.
-2. Finché non sono collegati, tutti e due hanno le luci azzurre. Quando si collegano, le celle libere della pulsantiera si illuminano di bianco.
+2. Finché non sono collegati, tutti e due hanno le luci azzurre. Quando si collegano, la riga in alto della pulsantiera si illumina di bianco.
 3. Il robot è pronto quando sbatte gli occhi.
 
 Finché sulla pulsantiera non ci sono tessere, la tenga in piano: il robot va dalla parte in cui si inclina la pulsantiera. Metta la prima tessera e questo non succede più.
@@ -138,7 +138,7 @@ Per fermare il robot, prema di nuovo **▶ Start**. Poi controlli:
 
 1. Il robot era sulla casella giusta e guardava dalla parte giusta?
 2. Le tessere sono tutte in ordine, da sinistra a destra?
-3. Sulla pulsantiera c'è una lucina rossa? Diventa rossa la cella in cui le tessere sono messe in modo sbagliato. Il robot la salta.
+3. Sulla pulsantiera c'è una lucina rossa? Diventa rossa la coppia di celle in cui le tessere sono messe in modo sbagliato. Il robot la salta.
 
 ## Il robot e la pulsantiera
 
@@ -167,7 +167,7 @@ Nelle attività di questo libro servono "Avanti", "Sinistra", "Destra" e "Funzio
 
 - **A** è la riga in alto: 6 coppie di celle. Qui si mette il programma.
 - **B** è il pulsante **▶ Start**. Avvia il programma e, mentre il robot si muove, lo ferma.
-- **C** è la riga in basso: 5 coppie di celle. Qui si mettono i comandi per la tessera "Funzione".
+- **C** è la riga in basso: 5 coppie di celle. Qui si mettono i comandi per la tessera "Funzione". Questa riga si illumina solo quando la "Funzione" è nella riga in alto.
 - **D** sono le due celle di una coppia. Di solito il comando va nella cella in alto e la tessera "Ripeti" o un numero in quella in basso.
 - **E** è una linea con le frecce. Mostra in quale ordine il robot esegue i comandi.
 - **F** è una lucina. Ogni coppia ne ha una.
@@ -208,11 +208,16 @@ Qui nella riga in basso ci sono "Avanti" e "Destra". Quando il robot trova la "F
 
 La "Funzione" si può mettere più volte. Nel programma che segue ce ne sono tre, e sotto l'ultima c'è la tessera "Ripeti 2". In tutto il robot esegue la riga in basso quattro volte e percorre un quadrato.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Programma sulla pulsantiera">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Percorso del robot">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Alimentazione
 
@@ -226,7 +231,7 @@ Il robot e la pulsantiera si collegano da soli tramite Bluetooth, fino a 5 metri
 
 Se il robot è nuovo o il collegamento non avviene, colleghi di nuovo i dispositivi:
 
-1. Accenda il robot, poi la pulsantiera.
+1. Se vicino ci sono altri robot, li spenga. Accenda il Suo robot, poi la pulsantiera.
 2. Prema **▶ Start** e lo tenga premuto per più di 10 secondi. Al 5° secondo si sente un breve segnale: non lasci il pulsante.
 3. Al 10° secondo il robot e la pulsantiera iniziano a collegarsi.
 
@@ -252,7 +257,7 @@ Una mappa vuota:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-La stessa mappa con i disegni:
+Un esempio di mappa con i disegni:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Lo faccia notare ai bambini: "Quando gira, il robot non va in un'altra casella. 
 
 ### Fase 4: proviamo da soli, 6 minuti
 
-A turno i bambini compongono un programma di tre tessere in un ordine qualsiasi e lo avviano. Prima dell'avvio ognuno dice che cosa farà il robot prima e che cosa dopo.
-
 Mostri due regole:
 
 - in una coppia di celle si mette un solo comando;
 - il robot esegue i comandi da sinistra a destra.
+
+A turno i bambini compongono un programma di tre tessere in un ordine qualsiasi e lo avviano. Prima dell'avvio ognuno dice che cosa farà il robot prima e che cosa dopo.
 
 Se il robot si avvicina al bordo del tavolo, lo fermi: prema di nuovo **▶ Start**.
 
@@ -380,7 +385,7 @@ Nell'attività 2 il robot si muoveva da solo. Ora i bambini lo spostano con la m
 
 - la mappa, il robot e la pulsantiera;
 - tessere: 3 "Avanti", 1 "Sinistra" e 1 "Destra";
-- le [carte delle missioni](/it/book-1/attachment-2), una serie per gruppo. Tenga per sé l'ultimo foglio con le soluzioni;
+- le [carte delle missioni](/it/book-1/attachment-2), una serie per gruppo. Tenga per sé l'ultimo foglio con le risposte;
 - bigliettini per la mappa: un cerchio per la partenza e una bandierina per il traguardo. Al posto dei bigliettini può usare adesivi, cubetti o statuine. Metta il cubetto in un angolo della casella, così il robot non lo urta.
 
 Metta il cerchio della partenza sulla terza casella da sinistra nella quarta fila dall'alto. Resta lì per tutta l'attività.
@@ -477,7 +482,7 @@ Pulsantiera: riga in alto Avanti, Avanti, Destra, Avanti.
 
 I bambini mettono sulla pulsantiera il programma della carta. Metta la bandierina e il robot come in una delle missioni e prema **▶ Start**. Il robot fa da solo il percorso lungo il quale è stato spostato con la mano.
 
-Poi scelga un'altra missione. Non tocchi le tessere: giri soltanto il robot.
+Poi scelga un'altra missione: sposti la bandierina, rimetta il robot sulla partenza e lo giri come serve per questa missione. Non tocchi le tessere.
 
 ### Conclusione, 5 minuti
 
@@ -501,7 +506,7 @@ I bambini vedono un programma e disegnano sulle caselle come si muoverà il robo
 ### Che cosa serve
 
 - i fogli "[Appendice 3. Disegna il percorso seguendo il programma](/it/book-1/attachment-3)" per ogni bambino;
-- matite;
+- matite e, per l'esempio, un grande foglio di carta;
 - per il controllo: la mappa, il robot, la pulsantiera e le tessere: 4 "Avanti", 1 "Sinistra", 1 "Destra".
 
 ### Fase 1: un esempio insieme, 8 minuti
@@ -510,7 +515,7 @@ Su un foglio grande disegni delle caselle e il robot nell'angolo in basso a sini
 
 ### Fase 2: disegniamo, 17 minuti
 
-Sui fogli ci sono quattro mappe. Il programma A è uno solo per due mappe, sulle quali il robot guarda da parti diverse. Sul foglio con il programma B ogni mappa ha il suo programma. I bambini disegnano il percorso e segnano la casella in cui il robot si ferma.
+Sui fogli ci sono quattro mappe. Il programma A è uno solo per due mappe, sulle quali il robot guarda da parti diverse. I programmi B e C hanno una mappa ciascuno. I bambini disegnano il percorso e segnano la casella in cui il robot si ferma.
 
 Se un bambino fa fatica, gli dia un piccolo giocattolo al posto del robot. Lo faccia muovere sulla mappa del foglio e girare a ogni comando.
 
@@ -554,7 +559,7 @@ Pulsantiera: riga in alto Avanti, Avanti, Avanti.
   </Frame>
 </Columns>
 
-**Programma B, prima mappa.** Il robot guarda in alto, gira a destra e avanza di due caselle.
+**Programma B.** Il robot guarda in alto, gira a destra e avanza di due caselle.
 
 Pulsantiera: riga in alto Destra, Avanti, Avanti.
 
@@ -569,7 +574,7 @@ Pulsantiera: riga in alto Destra, Avanti, Avanti.
   </Frame>
 </Columns>
 
-**Programma B, seconda mappa.** Il robot va in alto di una casella, gira a destra e avanza di un'altra. Poi gira a sinistra e va in alto di due caselle.
+**Programma C.** Il robot va in alto di una casella, gira a destra e avanza di un'altra. Poi gira a sinistra e va in alto di due caselle.
 
 Pulsantiera: riga in alto Avanti, Destra, Avanti, Sinistra, Avanti, Avanti.
 
@@ -692,7 +697,7 @@ Pulsantiera: riga in alto Avanti, Avanti, Sinistra, Avanti.
 ### Fase 2: giochiamo, 32 minuti
 
 1. Il primo bambino lancia il dado due volte. Il primo numero indica la colonna, contando da sinistra. Il secondo indica la fila, contando dall'alto. Gli altri mettono la bandierina su quella casella.
-2. Il secondo bambino decide dove guarda il robot alla partenza e mette il programma sulla pulsantiera.
+2. Il secondo bambino decide dove guarda il robot alla partenza e mette il programma sulla pulsantiera. Non bastano sei coppie di celle? Metta il robot con gli occhi verso la bandierina e scelga un percorso con una sola rotazione.
 3. Il terzo sposta il robot con la mano seguendo i comandi e controlla che arrivi alla bandierina.
 4. Riporti il robot sulla partenza, lo giri come deciso e prema **▶ Start**.
 5. Il robot non è arrivato? Cerchi l'errore insieme ai bambini, lo corregga e avvii di nuovo il robot.
@@ -740,7 +745,7 @@ Un bambino mette due tessere "Avanti" nella riga in alto e avvia il robot. Il ro
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Ora il bambino sposta tutte e due le tessere "Avanti" nella riga in basso e mette una "Funzione" nella riga in alto. Chieda: "Che cosa farà il robot?"
+Ora il bambino toglie tutte e due le tessere "Avanti" e mette una "Funzione" nella riga in alto. La riga in basso si illumina. Il bambino ci mette tutte e due le tessere "Avanti". Chieda: "Che cosa farà il robot?"
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ Il robot va avanti di due caselle e gira a destra.
 
 ### Fase 3: quattro tessere "Funzione", 7 minuti
 
-Tolga tutto dalla riga in alto. Nella riga in basso lasci una tessera "Avanti" e metta "Destra" nella coppia successiva a destra. Nella riga in alto metta quattro tessere "Funzione".
+Nella riga in alto lasci la "Funzione", tolga "Destra" e metta altre tre tessere "Funzione". Adesso sono quattro. Nella riga in basso lasci una tessera "Avanti" e metta "Destra" nella coppia successiva a destra.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ Il percorso è lungo e le tessere "Avanti" sono solo quattro. I bambini scoprono
 
 La partenza è nell'angolo in basso a destra della mappa. Metta il bigliettino della notte 4 caselle più in alto e 4 caselle più a sinistra della partenza: è la seconda casella da sinistra nella seconda fila dall'alto. Nell'immagine del percorso, più sotto, ci sono anche altri disegni, ma non è necessario metterli.
 
-Se ci sono più gruppi, ognuno compone il programma sul tavolo con le tessere o con dei foglietti su cui ha disegnato i comandi, 4 per ogni tipo. Il robot e la pulsantiera servono solo per il controllo.
+Se ci sono più gruppi e un solo kit, con la pulsantiera lavora un gruppo. Gli altri compongono il programma sul tavolo con dei foglietti su cui hanno disegnato i comandi, 4 per ogni tipo. I foglietti si mettono in due righe, come sulla pulsantiera: in alto il programma, in basso i comandi per la "Funzione". A questi gruppi il robot e la pulsantiera servono solo per il controllo.
 
 ### Fase 1: scegliamo il percorso, 10 minuti
 
@@ -807,11 +812,11 @@ I bambini mostrano dei percorsi. Un bambino sposta il robot con la mano e gli al
 
 ### Fase 2: le tessere non bastano, 18 minuti
 
-Chieda ai bambini di comporre il programma. Presto le tessere "Avanti" finiscono: sono quattro, ma ne servono otto.
+Chieda ai bambini di comporre il programma: il gruppo con la pulsantiera mette le tessere sulla pulsantiera, i gruppi senza pulsantiera mettono i foglietti sul tavolo. Presto le tessere "Avanti" finiscono: sono quattro, ma ne servono otto.
 
-Chieda: "Quale tessera ne sostituisce tante altre?" Dia ai bambini il tempo di pensare. Sul tavolo formi due righe, come sulla pulsantiera: in alto il programma, in basso i comandi per la "Funzione".
+Chieda: "Quale tessera ne sostituisce tante altre?" Dia ai bambini il tempo di pensare. Sulla pulsantiera metta prima la "Funzione" nella riga in alto: la riga in basso si illumina e ci si possono mettere i comandi.
 
-Se non ci riescono, dia un suggerimento: "Mettiamo tutte e quattro le tessere 'Avanti' nella riga in basso. Quante caselle farà il robot quando vedrà la 'Funzione'?" Se con il percorso scelto non riescono, proponga quello diritto: quattro caselle in alto e quattro a sinistra.
+Se non ci riescono, dia un suggerimento: "Mettiamo la 'Funzione' nella riga in alto e tutte e quattro le tessere 'Avanti' in basso. Quante caselle farà il robot quando vedrà la 'Funzione'?" Se con il percorso scelto non riescono, proponga quello diritto: quattro caselle in alto e quattro a sinistra.
 
 **Prima soluzione.** Il robot va in alto di quattro caselle, gira a sinistra e avanza di altre quattro.
 
@@ -828,7 +833,7 @@ Pulsantiera: riga in alto Funzione, Sinistra, Funzione. Riga in basso: Avanti, A
   </Frame>
 </Columns>
 
-**Seconda soluzione.** Il robot si muove a scaletta: una casella in alto, una a sinistra, e così per quattro volte.
+**Seconda soluzione, la scaletta.** È più difficile. La proponga nella fase 3 ai bambini che sono già riusciti con la prima, se resta tempo. Il robot si muove così: una casella in alto, una a sinistra, e così per quattro volte.
 
 Pulsantiera: riga in alto Funzione, Funzione, Funzione, Funzione. Riga in basso: Avanti, Sinistra, Avanti, Destra.
 
@@ -838,13 +843,13 @@ Pulsantiera: riga in alto Funzione, Funzione, Funzione, Funzione. Riga in basso:
 
 ### Fase 3: avviamo il robot, 12 minuti
 
-I bambini mettono il programma sulla pulsantiera. Metta il robot nell'angolo in basso a destra, con gli occhi verso l'alto, e prema **▶ Start**.
+Metta il robot nell'angolo in basso a destra, con gli occhi verso l'alto. Il gruppo con la pulsantiera preme **▶ Start**. Poi i gruppi senza pulsantiera, a turno, compongono su di essa il loro programma con le tessere e avviano anche loro il robot.
 
 Il robot non è arrivato? Trovi la tessera dopo la quale ha girato dalla parte sbagliata. Corregga il programma e lo avvii di nuovo.
 
 ### Conclusione, 5 minuti
 
-Chieda: "Perché sono bastate quattro tessere 'Avanti'?" Erano nella riga in basso e il robot le ha eseguite due volte. Nella soluzione a scaletta ne sono bastate addirittura due.
+Chieda: "Perché sono bastate quattro tessere 'Avanti'?" Erano nella riga in basso e il robot le ha eseguite due volte. Se i bambini hanno provato la scaletta, dica che lì ne sono bastate anche due.
 
 ---
 
@@ -905,7 +910,7 @@ Pulsantiera: riga in alto Avanti, Sinistra, Avanti, Destra, Avanti.
 
 [Avvia nel simulatore](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-Il robot si è fermato una casella sotto la montagna. Chieda: "Che cosa manca?"
+Il robot si è fermato una casella sotto la montagna. Chieda: "Che cosa c'è di sbagliato nel programma?"
 
 **Risposta.** Una tessera "Avanti" dopo "Sinistra". Il programma corretto è lo stesso della prima fase.
 
@@ -931,8 +936,8 @@ Nei programmi ci sono di nuovo errori, ma per ora il robot non è sul tavolo. I 
 ### Che cosa serve
 
 - i fogli "[Appendice 4. Trova e correggi l'errore nel programma](/it/book-1/attachment-4)" per ogni bambino;
-- matite di due colori;
-- per il controllo: la mappa, il robot, la pulsantiera e le tessere: 4 "Avanti", 1 "Sinistra" e 2 "Destra".
+- matite, ma non blu: sul foglio ci sono frecce blu;
+- per il controllo: la mappa, il robot, la pulsantiera e le tessere: 4 "Avanti", 3 "Sinistra" e 2 "Destra".
 
 ### Fase 1: com'è fatto il foglio, 5 minuti
 
@@ -949,10 +954,10 @@ Spieghi quali tipi di errore ci sono:
 Per ogni programma i bambini fanno così:
 
 1. Disegnano con la matita come si muoverà il robot seguendo il programma con l'errore.
-2. Trovano il punto in cui questo percorso si stacca dalle frecce blu.
+2. Trovano il punto in cui il percorso si stacca dalle frecce blu o si interrompe prima della bandierina.
 3. Disegnano o scrivono il programma corretto sulla pulsantiera vuota. Al posto delle parole possono disegnare delle frecce.
 
-Nel programma 3 il robot alla partenza guarda a sinistra: lo dica ai bambini. Per colpa dell'errore il robot uscirà dal bordo della mappa: anche la linea va disegnata oltre il bordo.
+Il programma 3 va esaminato insieme: è il più difficile. Alla partenza il robot guarda a sinistra: lo faccia notare ai bambini. Per colpa dell'errore il robot uscirà dal bordo della mappa: anche la linea va disegnata oltre il bordo.
 
 Se un bambino fa fatica, gli faccia muovere sulla mappa un piccolo giocattolo e girarlo a ogni comando.
 
@@ -996,7 +1001,7 @@ Nella prima immagine l'errore è segnato in rosso, nella seconda c'è il program
   </Frame>
 </Columns>
 
-**Programma 3.** All'inizio è stato dimenticato il secondo comando "Destra". Il robot guarda a sinistra e per andare a destra deve girare due volte.
+**Programma 3.** All'inizio è stato dimenticato il secondo comando "Destra". Il robot guarda a sinistra e per andare a destra deve girare due volte. Si possono anche mettere due "Sinistra": è giusto anche così.
 
 <Columns cols={3}>
   <Frame caption="Programma con un errore">
@@ -1088,7 +1093,7 @@ Il robot si ferma una casella più in alto e una più a destra della partenza. N
 
 ### Fase 2: giochiamo, 32 minuti
 
-1. **Programma.** Un bambino mette il robot in un angolo della mappa. Mette due comandi nella riga in basso e da una a tre tessere nella riga in alto, e almeno una di queste è la "Funzione".
+1. **Programma.** Un bambino mette il robot in un angolo della mappa. Mette da una a tre tessere nella riga in alto, e almeno una di queste è la "Funzione". Nella riga in basso mette due comandi.
 2. **Indoviniamo.** Gli altri mettono i bigliettini negli angoli delle caselle. Ricordi loro: "Se vedi la 'Funzione', leggi la riga in basso".
 3. **Controlliamo.** Un bambino sposta il robot con la mano seguendo il programma. Poi i bambini riportano il robot nell'angolo e premono **▶ Start**.
 
@@ -1118,7 +1123,7 @@ La scheda elettronica del robot comanda due motori da 5 V, due luci colorate e i
 
 ### Tessere personalizzate
 
-Si possono creare altre tessere, per esempio "Ripeti 15" o qualche "Avanti" in più. Servono tessere vuote con etichette NFC e un telefono con NFC. Va bene la maggior parte delle etichette con frequenza di 13,56 MHz.
+Si possono creare altre tessere, per esempio "Ripeti 15" o qualche "Avanti" in più. Servono tessere vuote con etichette NFC e un telefono con NFC. Vanno bene le etichette da 13,56 MHz di tipo NTAG213, NTAG215 o NTAG216.
 
 Un video con le istruzioni è sul nostro canale YouTube: https://www.youtube.com/@primastem
 

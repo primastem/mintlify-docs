@@ -29,9 +29,9 @@ Para cada grupo:
 
 - el robot, el tablero y un rotulador;
 - fichas: 2 Adelante, 2 Derecha, Función;
-- repeticiones × 2, × 3 y × 4;
+- repeticiones × 2 y × 3;
 - números: 50, 100, 120 y 150, y 60 para la tarea extra;
-- tres hojas A4 en blanco;
+- dos hojas A4 en blanco;
 - un lápiz, una regla, cinta de carrocero y la tarjeta de roles.
 
 Para cada niño, una [hoja cuadriculada de 1 cm](/es/book-2/sheet-blank-1cm), la página sin marco. Dibuje antes los tres cuadrados con el robot.
@@ -67,7 +67,7 @@ Recorra el programa con los niños:
 
 Salen tres lados más, cuatro en total. Cada niño dibuja este cuadrado con lápiz en su hoja cuadriculada: 10 casillas por 10.
 
-### 3.ª etapa: tres cuadrados, 12 minutos
+### 3.ª etapa: tres cuadrados, 14 minutos
 
 Coloque una hoja A4 con el lado corto hacia usted. La salida está a 4 cm del borde izquierdo y a 7 cm del borde inferior, con el robot mirando hacia arriba. Desde el punto, trace líneas de 8 cm hacia arriba y hacia la derecha, y dibuje una flecha en el extremo de la línea de arriba.
 
@@ -107,26 +107,9 @@ Tablero: fila superior Adelante 50, Derecha, Función × 3. Fila inferior: Adela
 
 En la hoja hay tres cuadrados con una esquina común.
 
-### 4.ª etapa: dos experimentos, 11 minutos
+### 4.ª etapa: cada comando tiene su propia memoria, 9 minutos
 
-**Experimento 1.** No apague el tablero después del cuadrado de 5 cm. Quite todas las fichas y monte el programa de la ventanita de la actividad 0.1. Tome una hoja nueva, con la misma salida. Pregunte: «¿Cuánto medirá el lado, 15 cm o 5?».
-
-Tablero: fila superior Función × 4. Fila inferior: Adelante, Derecha.
-
-[Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programa en el tablero">
-    <img src="../../images/book-2/lessons/b2-0-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Lo que dibujará el robot">
-    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-Sale de 5 cm: el tablero recuerda el número 50 del programa anterior. Si se apaga y se vuelve a encender, el mismo programa dibuja otra vez 15 cm.
-
-**Experimento 2.** Apague el tablero y vuelva a encenderlo. Monte el programa del triángulo. Tome una hoja nueva, con la misma salida. Se diferencia del programa de los tres cuadrados en dos fichas. En la fila superior hay un 120 debajo de Derecha, y repetición × 2 en lugar de × 3. Pregunte: «¿Cuánto girará la ficha Derecha de la fila inferior?».
+Apague el tablero y vuelva a encenderlo. Monte el programa del triángulo en una hoja nueva, con la misma salida. Se diferencia del programa de los tres cuadrados en dos fichas. En la fila superior hay un 120 debajo de Derecha, y repetición × 2 en lugar de × 3. Pregunte: «¿Cuánto girará la ficha Derecha de la fila inferior?»
 
 Tablero: fila superior Adelante 100, Derecha 120, Función × 2. Fila inferior: Adelante, Derecha.
 
@@ -153,8 +136,6 @@ Los niños escriben en el cuaderno: «Pongo el número una sola vez. Después, e
 
 Esta tarea la puede resolver todo el grupo en el simulador. Cuente: «María estaba dibujando la letra M de la actividad 2.1. La mitad derecha no le salió. ¿Qué comando tiene la culpa?».
 
-**Respuesta.** La media vuelta: hay Derecha 180 y tiene que ser Izquierda 180. El comando Derecha ha recordado el número 180. Por eso las fichas Derecha sin número de la fila inferior también han dado media vuelta. Si la media vuelta se da con la ficha Izquierda, la memoria de Derecha no cambia.
-
 Tablero: fila superior Función, Derecha 180, Función. Fila inferior: Adelante 100, Derecha, Adelante 50, Derecha, Adelante 100.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,crig.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-375-0&run)
@@ -167,6 +148,8 @@ Tablero: fila superior Función, Derecha 180, Función. Fila inferior: Adelante 
     <img src="../../images/book-2/lessons/b2r-6-1-m180-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Respuesta.** La media vuelta: hay Derecha 180 y tiene que ser Izquierda 180. El comando Derecha ha recordado el número 180. Por eso las fichas Derecha sin número de la fila inferior también han dado media vuelta. Si la media vuelta se da con la ficha Izquierda, la memoria de Derecha no cambia.
 
 ### Para los que terminan antes
 
@@ -272,8 +255,6 @@ Los niños escriben en el cuaderno: «“Adelante” en la fila superior recuerd
 
 Esta tarea es fácil de enseñar en el simulador. Cuente: «Juan quería un cinco el doble de grande y puso el número 100. La parte de arriba se quedó pequeña y la de abajo creció. ¿Dónde tenía que haber puesto el 100?».
 
-**Respuesta.** En la fila inferior, en lugar del 50. Un número solo cambia los comandos que van después de él, y el robot ya había dibujado la parte de arriba de la cifra.
-
 Tablero: fila superior Función × 2, Adelante 100, Derecha, Adelante, Derecha, Adelante. Fila inferior: Adelante 50, Izquierda.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun.r002,cfor.n100,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=300-225-270&run)
@@ -286,6 +267,8 @@ Tablero: fila superior Función × 2, Adelante 100, Derecha, Adelante, Derecha, 
     <img src="../../images/book-2/lessons/b2r-6-2-big5-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Respuesta.** En la fila inferior, en lugar del 50. Un número solo cambia los comandos que van después de él, y el robot ya había dibujado la parte de arriba de la cifra.
 
 ### Para los que terminan antes
 

@@ -7,7 +7,7 @@ mode: "default"
 
 For printing: [PDF of the whole book, A4](https://github.com/primastem/mintlify-docs/raw/main/en/book-3/files/book-3.pdf)
 
-The last chapter has no new tokens. The children draw a street of houses, glue a cube together and write their programs in a real programming language.
+The last chapter has no new tokens. The children draw a street of houses and a cube net, and write their programs in a real programming language.
 
 ## Activity 7.1. A street of houses
 
@@ -61,7 +61,7 @@ Go through the program together with the children:
 1. Forward 100: the robot draws the left slope of the roof.
 2. Right 120, Forward: the right slope.
 3. Right, Forward: the bottom of the roof. There are no numbers, the board remembers 120 and 100.
-4. Function three times: a quarter turn to the left and one more wall.
+4. Function three times: a quarter turn to the left and one more side of the square.
 
 Ask: “Where is the number that sets the size of the whole house?” Under the first command.
 
@@ -71,7 +71,7 @@ Put the A3 sheet with a short side toward you.
 
 1. Use a ruler to draw the ground line 7 cm from the bottom edge.
 2. Start: 7 cm from the left edge and 10 cm above the ground line. This is the top left corner of the walls.
-3. Draw a 10 cm pencil line up from the start point. Put the corner against it: the sharp tip on the start point, the long edge without an arrow along the line.
+3. Draw a 10 cm pencil line up from the start point. Put the corner against it: the green dot on the start point, the left edge along the line.
 4. Trace the edge with the arrow. The robot faces along this arrow: up and a little to the right.
 
 Take the corner away and run the robot. The house is 10 cm wide and almost 19 cm high.
@@ -107,8 +107,6 @@ Tell the children: “The bottom of the roof went off at a slant, and the walls 
 
 Shorthand: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Answer.** The fourth: Right 90. It should be Right without a number, which repeats 120.
-
 Board: top row Forward 100, Right 120, Forward, Right 90, Forward, Function × 3. Bottom row: Left, Forward.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Board: top row Forward 100, Right 120, Forward, Right 90, Forward, Function × 3
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Answer.** The fourth: Right 90. It should be Right without a number, which repeats 120.
 
 ### For children who finish early
 
@@ -139,7 +139,7 @@ The robot draws six squares arranged in a cross. If you cut this drawing out and
 ### Goals
 
 - Work out the places for six starts on a sheet.
-- Make a solid shape from a flat drawing.
+- See how a cube opens out into a flat drawing.
 
 ### What you need
 
@@ -152,7 +152,7 @@ For each group:
 - an A4 sheet for the extra task;
 - the [grid sheet](/en/book-3/sheet-blank-1cm), the page without frames;
 - the [start plan](/en/book-3/sheet-plan);
-- a pencil, a ruler, scissors, masking tape and the roles card.
+- a pencil, a ruler, masking tape and the Roles card.
 
 Glue a paper cube with 10 cm sides in advance. Glue it so that you can open it out again.
 
@@ -252,11 +252,6 @@ For each group:
 - a notebook;
 - a computer or tablet with the website [calormen.com/jslogo](https://www.calormen.com/jslogo/). Type the program into the line at the bottom and press Run.
 
-If you have no computers, you need:
-
-- the robot, the board, a marker and an A3 sheet;
-- tokens: Function, 2 Forward, Right, the repeat token × 18, the number 10 and +10.
-
 Sample programs for the adult are on the page [PrimaSTEM and LOGO](/en/logo).
 
 ### Part 1: one program, three ways to write it, 6 minutes
@@ -287,9 +282,9 @@ The children translate the snail `F10 FN ×18 [F+10 R]`.
 
 **Answer:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-The groups run all four programs on the website.
+The groups run all four programs on the website. Before each new one, type `cs`: the screen clears.
 
-If you have no computers, the groups swap notebooks. The other group reads the text of the snail, lays it out on the control board and runs the robot. The start is in the middle of an A3 sheet, the robot faces right.
+If you have no computers, the groups check their text against the answer.
 
 ### Wrap-up, 7 minutes
 
@@ -303,7 +298,7 @@ Tell the children: “A square was translated like this: `repeat 4 [fd 100 rt]`.
 
 ### For children who finish early
 
-This is a hard task. Here is the spiral from activity 6.2 in Logo. The function is called `spiral` and runs itself:
+This is a hard task. Here is the spiral from activity 6.2 in Logo. The function is called `spiral` and runs itself. To type it line by line, open up the input box with the arrow in its right corner:
 
 ```
 to spiral :a

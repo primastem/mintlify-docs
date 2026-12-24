@@ -89,8 +89,8 @@ El contenido depende de la versión del kit.
 ### Cómo encender el robot y el tablero de control
 
 1. Encienda el robot: el botón está arriba, rodeado por el símbolo de encendido, un círculo con una rayita. Después encienda el tablero con el botón de delante, a la izquierda.
-2. Mientras no hay conexión, los dos se iluminan en azul claro. Cuando se conectan, las celdas libres del tablero se iluminan en blanco.
-3. El robot está listo cuando parpadea con los ojos.
+2. Mientras no hay conexión, los dos se iluminan en azul claro. Cuando se conectan, la fila superior del tablero se ilumina en blanco.
+3. El robot está listo cuando le parpadean los ojos.
 
 Mientras no haya fichas en el tablero, manténgalo horizontal: el robot va hacia donde se incline el tablero. Coloque la primera ficha y esto dejará de pasar.
 
@@ -138,7 +138,7 @@ Para parar el robot, pulse **▶ Inicio** otra vez. Después compruebe:
 
 1. ¿Estaba el robot en la casilla correcta y miraba hacia donde debía?
 2. ¿Están todas las fichas en orden, de izquierda a derecha?
-3. ¿Hay alguna luz roja en el tablero? Se ilumina en rojo la celda donde las fichas están mal colocadas. El robot la saltará.
+3. ¿Hay alguna luz roja en el tablero? Se ilumina en rojo la pareja de celdas donde las fichas están mal colocadas. El robot la saltará.
 
 ## El robot y el tablero de control
 
@@ -167,7 +167,7 @@ En las actividades de este libro se usan Adelante, Izquierda, Derecha y Función
 
 - **A** es la fila superior: 6 parejas de celdas. Aquí se coloca el programa.
 - **B** es el botón **▶ Inicio**. Ejecuta el programa y, mientras el robot se mueve, lo para.
-- **C** es la fila inferior: 5 parejas de celdas. Aquí se colocan los comandos para la ficha Función.
+- **C** es la fila inferior: 5 parejas de celdas. Aquí se colocan los comandos para la ficha Función. Esta fila solo se ilumina cuando hay una ficha Función en la fila superior.
 - **D** son las dos celdas de una pareja. Normalmente el comando va en la celda de arriba, y la ficha de repetición o el número, en la de abajo.
 - **E** es una línea con flechas. Muestra en qué orden ejecuta el robot los comandos.
 - **F** es una luz. Cada pareja tiene una.
@@ -208,11 +208,16 @@ Aquí en la fila inferior están Adelante y Derecha. Cuando el robot encuentra F
 
 Puede colocar Función varias veces. En el programa siguiente hay tres, y debajo de la última está la repetición 2. En total, el robot ejecuta la fila inferior cuatro veces y recorre un cuadrado.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Programa en el tablero">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Recorrido del robot">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Alimentación
 
@@ -226,7 +231,7 @@ El robot y el tablero se conectan solos por Bluetooth, a una distancia de hasta 
 
 Si el robot es nuevo o no hay conexión, emparéjelos de nuevo:
 
-1. Encienda el robot y después el tablero.
+1. Si hay otros robots cerca, apáguelos. Encienda su robot y después el tablero.
 2. Pulse **▶ Inicio** y manténgalo pulsado más de 10 segundos. En el segundo 5 suena un pitido corto; no suelte el botón.
 3. En el segundo 10, el robot y el tablero empiezan a conectarse.
 
@@ -252,7 +257,7 @@ Un mapa vacío:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-El mismo mapa con dibujos:
+Ejemplo de mapa con dibujos:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Hágales notar esto: «El giro no lleva al robot a otra casilla. Solo gira».
 
 ### 4.ª etapa: probamos solos, 6 minutos
 
-Los niños, por turnos, preparan un programa de tres fichas en cualquier orden y lo ejecutan. Antes de la ejecución, cada uno dice qué hará el robot primero y qué hará después.
-
 Explique dos reglas:
 
 - en una pareja de celdas va un solo comando;
 - el robot ejecuta los comandos de izquierda a derecha.
+
+Los niños, por turnos, preparan un programa de tres fichas en cualquier orden y lo ejecutan. Antes de la ejecución, cada uno dice qué hará el robot primero y qué hará después.
 
 Si el robot se acerca al borde de la mesa, párelo: pulse **▶ Inicio** otra vez.
 
@@ -380,7 +385,7 @@ En la actividad 2 el robot iba solo. Ahora los niños lo mueven con la mano sigu
 
 - el mapa, el robot y el tablero de control;
 - fichas: 3 Adelante, 1 Izquierda y 1 Derecha;
-- [tarjetas de misiones](/es/book-1/attachment-2), un juego por grupo. Quédese usted con la última hoja, la de las soluciones;
+- [tarjetas de misiones](/es/book-1/attachment-2), un juego por grupo. Quédese usted con la última hoja, la de las respuestas;
 - papelitos para el mapa: un círculo para la salida y una bandera para la meta. En lugar de papelitos puede usar pegatinas, cubos o figuritas. Ponga el cubo en una esquina de la casilla para que el robot no choque con él.
 
 Ponga el círculo de salida en la tercera casilla desde la izquierda de la cuarta fila desde arriba. Se queda ahí toda la actividad.
@@ -477,7 +482,7 @@ Tablero: fila superior Adelante, Adelante, Derecha, Adelante.
 
 Los niños colocan en el tablero el programa de la tarjeta. Ponga la bandera y el robot como en una de las misiones y pulse **▶ Inicio**. El robot recorre solo el camino por el que lo llevaron con la mano.
 
-Después elija otra misión. No toque las fichas, gire solo el robot.
+Después elija otra misión: cambie la bandera de sitio, vuelva a poner el robot en la salida y gírelo como pide esa misión. No toque las fichas.
 
 ### Cierre, 5 minutos
 
@@ -501,7 +506,7 @@ Los niños ven un programa y dibujan en las casillas cómo irá el robot. Despu�
 ### Qué se necesita
 
 - las hojas «[Anexo 3. Dibuja el recorrido según el programa](/es/book-1/attachment-3)» para cada niño;
-- lápices;
+- lápices y, para el ejemplo, una hoja grande de papel;
 - para comprobar: el mapa, el robot, el tablero de control y las fichas: 4 Adelante, 1 Izquierda, 1 Derecha.
 
 ### 1.ª etapa: un ejemplo juntos, 8 minutos
@@ -510,7 +515,7 @@ En una hoja grande, dibuje casillas y el robot en la esquina de abajo a la izqui
 
 ### 2.ª etapa: dibujamos, 17 minutos
 
-Las hojas tienen cuatro mapas. El programa A es un solo programa para dos mapas: en ellos el robot mira hacia lados distintos. En la hoja del programa B, cada mapa tiene su propio programa. Los niños dibujan el recorrido y marcan la casilla donde se para el robot.
+Las hojas tienen cuatro mapas. El programa A es un solo programa para dos mapas: en ellos el robot mira hacia lados distintos. Los programas B y C tienen un mapa cada uno. Los niños dibujan el recorrido y marcan la casilla donde se para el robot.
 
 Si a un niño le cuesta, dele un juguete pequeño en lugar del robot. Que lo mueva por el mapa de la hoja y lo gire con cada comando.
 
@@ -554,7 +559,7 @@ Tablero: fila superior Adelante, Adelante, Adelante.
   </Frame>
 </Columns>
 
-**Programa B, primer mapa.** El robot mira hacia arriba, gira a la derecha y avanza dos casillas.
+**Programa B.** El robot mira hacia arriba, gira a la derecha y avanza dos casillas.
 
 Tablero: fila superior Derecha, Adelante, Adelante.
 
@@ -569,7 +574,7 @@ Tablero: fila superior Derecha, Adelante, Adelante.
   </Frame>
 </Columns>
 
-**Programa B, segundo mapa.** El robot avanza una casilla hacia arriba, gira a la derecha y avanza una más. Después gira a la izquierda y avanza dos casillas hacia arriba.
+**Programa C.** El robot avanza una casilla hacia arriba, gira a la derecha y avanza una más. Después gira a la izquierda y avanza dos casillas hacia arriba.
 
 Tablero: fila superior Adelante, Derecha, Adelante, Izquierda, Adelante, Adelante.
 
@@ -692,7 +697,7 @@ Tablero: fila superior Adelante, Adelante, Izquierda, Adelante.
 ### 2.ª etapa: jugamos, 32 minutos
 
 1. El primer niño tira el dado dos veces. El primer número es la columna; cuente desde la izquierda. El segundo es la fila; cuente desde arriba. Los demás ponen la bandera en esa casilla.
-2. El segundo niño decide hacia dónde mira el robot en la salida y prepara el programa.
+2. El segundo niño decide hacia dónde mira el robot en la salida y prepara el programa. ¿No han bastado seis parejas de celdas? Ponga el robot con los ojos hacia la bandera y elija un recorrido con un solo giro.
 3. El tercero mueve el robot con la mano siguiendo los comandos y comprueba que llega a la bandera.
 4. Devuelva el robot a la salida, gírelo como han decidido y pulse **▶ Inicio**.
 5. ¿El robot no ha llegado? Busque el error con los niños, corríjalo y ejecute el programa otra vez.
@@ -740,7 +745,7 @@ Un niño pone dos fichas Adelante en la fila superior y pone en marcha el robot.
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Ahora el niño pasa las dos fichas Adelante a la fila inferior y pone una Función en la fila superior. Pregunte: «¿Qué hará el robot?»
+Ahora el niño quita las dos fichas Adelante y pone una Función en la fila superior. La fila inferior se ilumina. El niño coloca allí las dos fichas Adelante. Pregunte: «¿Qué hará el robot?»
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ El robot avanzará dos casillas y girará a la derecha.
 
 ### 3.ª etapa: probamos cuatro fichas Función, 7 minutos
 
-Quite todo de la fila superior. En la fila inferior deje una ficha Adelante y ponga Derecha en la pareja siguiente, a la derecha. Ponga cuatro fichas Función en la fila superior.
+En la fila superior deje la ficha Función, quite Derecha y añada otras tres fichas Función. Ahora hay cuatro. En la fila inferior deje una ficha Adelante y ponga Derecha en la pareja siguiente, a la derecha.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ El recorrido es largo y solo hay cuatro fichas Adelante. Los niños descubren po
 
 La salida está en la esquina de abajo a la derecha del mapa. Ponga el papel con el cielo de noche 4 casillas más arriba y 4 casillas a la izquierda de la salida: es la segunda casilla desde la izquierda de la segunda fila desde arriba. En la imagen del recorrido, más abajo, hay además otros dibujos; no es obligatorio ponerlos.
 
-Si hay varios grupos, cada uno prepara su programa en la mesa con fichas o con papelitos en los que el propio grupo ha dibujado los comandos, 4 de cada tipo. El robot y el tablero solo se necesitan para comprobar.
+Si hay varios grupos y un solo kit, un grupo trabaja con el tablero. Los demás preparan su programa en la mesa con papelitos en los que ellos mismos han dibujado los comandos, 4 de cada tipo. Colocan los papelitos en dos filas, como en el tablero: arriba el programa y abajo los comandos para Función. Estos grupos solo necesitan el robot y el tablero para comprobar.
 
 ### 1.ª etapa: elegimos el recorrido, 10 minutos
 
@@ -807,11 +812,11 @@ Los niños enseñan recorridos. Un niño mueve el robot con la mano y los demás
 
 ### 2.ª etapa: descubrimos que faltan fichas, 18 minutos
 
-Pida a los niños que preparen el programa. Pronto se quedan sin fichas Adelante: hay cuatro, pero necesitan ocho.
+Pida a los niños que preparen el programa: el grupo que tiene el tablero pone las fichas en él, y los grupos sin tablero ponen los papelitos en la mesa. Pronto se quedan sin fichas Adelante: hay cuatro, pero necesitan ocho.
 
-Pregunte: «¿Qué ficha sustituye a varias?» Dé tiempo a los niños para pensar. En la mesa, coloque dos filas como en el tablero: arriba el programa y abajo los comandos para Función.
+Pregunte: «¿Qué ficha sustituye a varias?» Dé tiempo a los niños para pensar. En el tablero, ponga primero Función en la fila superior: la fila inferior se ilumina y ya se pueden poner comandos en ella.
 
-Si no les sale, dé una pista: «Pongamos las cuatro fichas Adelante en la fila inferior. ¿Cuántas casillas avanzará el robot cuando vea Función?» Si no lo consiguen con el recorrido elegido, proponga el camino directo: cuatro casillas hacia arriba y cuatro a la izquierda.
+Si no les sale, dé una pista: «Pongamos Función en la fila superior y las cuatro fichas Adelante en la inferior. ¿Cuántas casillas avanzará el robot cuando vea Función?» Si no lo consiguen con el recorrido elegido, proponga el camino directo: cuatro casillas hacia arriba y cuatro a la izquierda.
 
 **Primera solución.** El robot avanza cuatro casillas hacia arriba, gira a la izquierda y avanza cuatro más.
 
@@ -828,7 +833,7 @@ Tablero: fila superior Función, Izquierda, Función. Fila inferior: Adelante, A
   </Frame>
 </Columns>
 
-**Segunda solución.** El robot avanza en escalera: una casilla hacia arriba, una casilla a la izquierda, y así cuatro veces.
+**Segunda solución, la escalera.** Es más difícil. Propóngala en la 3.ª etapa a los niños que ya han resuelto la primera, si queda tiempo. El robot avanza así: una casilla hacia arriba, una casilla a la izquierda, y así cuatro veces.
 
 Tablero: fila superior Función, Función, Función, Función. Fila inferior: Adelante, Izquierda, Adelante, Derecha.
 
@@ -838,13 +843,13 @@ Tablero: fila superior Función, Función, Función, Función. Fila inferior: Ad
 
 ### 3.ª etapa: lo ponemos en marcha, 12 minutos
 
-Los niños colocan el programa en el tablero. Ponga el robot en la esquina de abajo a la derecha, mirando hacia arriba, y pulse **▶ Inicio**.
+Ponga el robot en la esquina de abajo a la derecha, mirando hacia arriba. El grupo que tiene el tablero pulsa **▶ Inicio**. Después los grupos sin tablero colocan en él por turnos su programa con las fichas y también ponen en marcha el robot.
 
 ¿El robot no ha llegado? Busque con los niños la ficha después de la cual giró mal. Corrija el programa y ejecútelo otra vez.
 
 ### Cierre, 5 minutos
 
-Pregunte: «¿Por qué han bastado cuatro fichas Adelante?» Estaban en la fila inferior y el robot ha pasado por ellas dos veces. En la solución de la escalera han bastado incluso dos.
+Pregunte: «¿Por qué han bastado cuatro fichas Adelante?» Estaban en la fila inferior y el robot ha pasado por ellas dos veces. Si los niños han probado la escalera, cuénteles que allí han bastado incluso dos.
 
 ---
 
@@ -905,7 +910,7 @@ Tablero: fila superior Adelante, Izquierda, Adelante, Derecha, Adelante.
 
 [Ejecutar en el simulador](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-El robot se ha parado una casilla por debajo de la montaña. Pregunte: «¿Qué falta?»
+El robot se ha parado una casilla por debajo de la montaña. Pregunte: «¿Qué está mal en el programa?»
 
 **Respuesta.** Una ficha Adelante después de Izquierda. El programa correcto es el mismo que en la primera etapa.
 
@@ -931,8 +936,8 @@ Los programas vuelven a tener errores, pero el robot todavía no está en la mes
 ### Qué se necesita
 
 - las hojas «[Anexo 4. Encuentra y corrige el error del programa](/es/book-1/attachment-4)» para cada niño;
-- lápices de dos colores;
-- para comprobar: el mapa, el robot, el tablero de control y las fichas: 4 Adelante, 1 Izquierda y 2 Derecha.
+- lápices que no sean azules: la hoja ya tiene flechas azules;
+- para comprobar: el mapa, el robot, el tablero de control y las fichas: 4 Adelante, 3 Izquierda y 2 Derecha.
 
 ### 1.ª etapa: vemos cómo es la hoja, 5 minutos
 
@@ -949,10 +954,10 @@ Explique qué tipos de errores hay:
 Los niños trabajan así con cada programa:
 
 1. Dibujan con un lápiz cómo irá el robot con el programa que tiene el error.
-2. Encuentran el punto donde ese recorrido se separa de las flechas azules.
+2. Encuentran el punto donde ese recorrido se separa de las flechas azules o se corta antes de la bandera.
 3. Dibujan o escriben el programa correcto en el tablero vacío. En lugar de palabras pueden dibujar flechas.
 
-En el Programa 3, el robot mira a la izquierda en la salida; avise de ello a los niños. Por el error, el robot se saldrá del mapa; lleven la línea también hasta allí.
+Trabajen juntos el Programa 3, es el más difícil. El robot mira a la izquierda en la salida; enséñeselo a los niños. Por el error, el robot se saldrá del mapa; lleven la línea también hasta allí.
 
 Si a un niño le cuesta, que mueva un juguete pequeño por el mapa y lo gire con cada comando.
 
@@ -996,7 +1001,7 @@ En la primera imagen, el error está marcado en rojo; la segunda muestra el prog
   </Frame>
 </Columns>
 
-**Programa 3.** Al principio se olvidó la segunda ficha Derecha. El robot mira a la izquierda, y para ir hacia la derecha tiene que girar dos veces.
+**Programa 3.** Al principio se olvidó la segunda ficha Derecha. El robot mira a la izquierda, y para ir hacia la derecha tiene que girar dos veces. También se pueden poner dos fichas Izquierda, es igual de correcto.
 
 <Columns cols={3}>
   <Frame caption="Programa con un error">
@@ -1088,7 +1093,7 @@ El robot llegará a la casilla situada una fila más arriba y una columna más a
 
 ### 2.ª etapa: jugamos, 32 minutos
 
-1. **Programa.** Un niño pone el robot en una esquina del mapa. Coloca dos comandos en la fila inferior y de una a tres fichas en la fila superior, de las que al menos una es Función.
+1. **Programa.** Un niño pone el robot en una esquina del mapa. Coloca de una a tres fichas en la fila superior, de las que al menos una es Función. En la fila inferior coloca dos comandos.
 2. **Adivinamos.** Los demás ponen sus papelitos en las esquinas de las casillas. Recuérdeles: «Si ves Función, lee la fila inferior».
 3. **Comprobamos.** Un niño mueve el robot con la mano siguiendo el programa. Después devuelven el robot a la esquina y pulsan **▶ Inicio**.
 
@@ -1118,7 +1123,7 @@ La placa electrónica del robot controla dos motores de 5 V, dos luces de colore
 
 ### Sus propias fichas
 
-Puede crear fichas adicionales, por ejemplo una repetición 15 o más fichas Adelante. Para ello necesita fichas vacías con pegatinas NFC y un teléfono con NFC. Sirve la mayoría de las pegatinas con frecuencia de 13,56 MHz.
+Puede crear fichas adicionales, por ejemplo una repetición 15 o más fichas Adelante. Para ello necesita fichas vacías con pegatinas NFC y un teléfono con NFC. Sirven las pegatinas de 13,56 MHz de tipo NTAG213, NTAG215 o NTAG216.
 
 Hay un vídeo con instrucciones en nuestro canal de YouTube: https://www.youtube.com/@primastem
 

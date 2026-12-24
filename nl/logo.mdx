@@ -32,15 +32,13 @@ Deze pagina is voor leerkrachten die LOGO of Scratch kennen, en voor iedereen di
 
 Elk commando heeft zijn eigen opgeslagen waarde: als u Vooruit verandert, verandert Links niet. Als de bediening uitgaat, krijgen alle waarden weer hun standaardwaarde: 150 mm, 90°, 1 s voor Pauze. De standaardstap kunt u blijvend veranderen met het servicekaartje “Standaardstap” (zie [Apparaat en instellingen](/nl/usermanual)).
 
-Het kind rekent. De robot voert het programma precies uit.
-
 ## Voorbeelden: hetzelfde programma op de bediening en in LOGO
 
-Elk voorbeeld heeft een link. Die opent de [simulator](https://simulator.primastem.com) met dit programma op de bediening en start het. Zet de bediening voor elk voorbeeld uit en weer aan: ze onthoudt het laatste getal.
+Elk voorbeeld heeft een link. Die opent de [simulator](https://simulator.primastem.com) met dit programma op de bediening en start het. Zet op de echte bediening voor elk voorbeeld de bediening uit en weer aan: ze onthoudt het laatste getal.
 
 ### Vierkant
 
-Bediening: bovenste rij Functie × 4. Onderste rij: Vooruit 100, Rechts.
+Bediening: bovenste rij Functie en Herhaal 4. Onderste rij: Vooruit 100, Rechts.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Voor kinderen van 4–6 jaar kunt u de getallen weglaten: Vooruit en Rechts zond
 
 ### Gelijkzijdige driehoek
 
-Bediening: bovenste rij Functie × 3. Onderste rij: Vooruit 150, Rechts 120.
+Bediening: bovenste rij Functie en Herhaal 3. Onderste rij: Vooruit 150, Rechts 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Waarom 120 en niet 60? De robot draait over de buitenhoek. Drie draaien samen mo
 
 ### Vijfpuntige ster
 
-Bediening: bovenste rij Functie × 5. Onderste rij: Vooruit 150, Rechts 144.
+Bediening: bovenste rij Functie en Herhaal 5. Onderste rij: Vooruit 150, Rechts 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Cirkel
 
-Bediening: bovenste rij Functie × 36. Onderste rij: Vooruit 20, Rechts 10.
+Bediening: bovenste rij Functie en Herhaal 36. Onderste rij: Vooruit 20, Rechts 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Hier tekent de robot de cirkel als een veelhoek met heel veel korte zijden: 36 �
 
 ### Vierkante spiraal (variabele en rekenen)
 
-Bediening: bovenste rij Vooruit 20, Functie × 18. Onderste rij: Rechts, Vooruit +20.
+Bediening: bovenste rij Vooruit 20, Functie en Herhaal 18. Onderste rij: Rechts, Vooruit +20. De tekening is 36 × 38 cm, u hebt een A2-blad nodig.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Vooruit 20 zet de opgeslagen waarde. Elke keer dat de functie loopt, maakt “+2
 
 ### Zeshoek (hoek door te delen)
 
-Bediening: bovenste rij Rechts 360, Rechts ÷2, Rechts ÷3, Functie × 6. Onderste rij: Vooruit 100, Rechts.
+Bediening: bovenste rij Rechts 360, Rechts ÷2, Rechts ÷3, Functie en Herhaal 6. Onderste rij: Vooruit 100, Rechts.
 
 ```
 make "angle 360 / 2 / 3
@@ -171,7 +169,7 @@ repeat 6 [forward 100 right :angle]
 
 Rechts 360 maakt een volle draai en onthoudt 360. Rechts ÷2 deelt de opgeslagen waarde en krijgt 180. Rechts ÷3 deelt nog een keer en krijgt 60. In de functie neemt Rechts zonder getal opnieuw 60°. De drie draaien aan het begin veranderen alleen de kant waar de robot naartoe kijkt voordat hij tekent. De figuur blijft een zeshoek.
 
-De bediening deelt en rondt af op het dichtstbijzijnde hele getal. Wilt u dat de figuur sluit, deel 360 dan door een getal dat zonder rest past: 3, 4, 5, 6, 8, 9, 10, 12. Zo geeft 360 ÷ 7 = 51,4 een hoek van 51°, en de zevenhoek sluit niet: er blijft 3° over.
+De bediening deelt en rondt af op het dichtstbijzijnde hele getal. Wilt u dat de figuur sluit, deel 360 dan door een getal dat zonder rest past: 3, 4, 5, 6, 8, 9, 10, 12. Zo geeft 360 ÷ 7 = 51,4 een hoek van 51°, en de zevenhoek sluit niet: er ontbreekt 3°.
 
 Meer tekeningen: [Tekenvoorbeelden](/nl/mathdrawings).
 
@@ -180,7 +178,7 @@ Meer tekeningen: [Tekenvoorbeelden](/nl/mathdrawings).
 PrimaSTEM dekt de basis van de turtle graphics van LOGO. Sommige dingen werken anders, en dat is zo bedoeld:
 
 - **In een paar één commando en één waarde.** In een paar cellen ligt een commando en hooguit één waarde: een getal, een herhaling of een bewerking. Daardoor kan zelfs een kind van vier het programma lezen.
-- **Geen voorwaarden (`if`).** Het programma loopt elke keer op dezelfde manier. Alleen de dobbelsteen en Willekeurige beweging brengen toeval.
+- **Geen voorwaarden (`if`).** De robot kiest niet zelf wat hij daarna doet. Alleen de dobbelsteen en Willekeurige beweging brengen toeval.
 - **De Functie heeft geen benoemde parameters.** U roept haar aan met een herhaling, en ze gebruikt de waarden die vóór de aanroep zijn ingesteld (zie de tabel hierboven).
 - **Lengte van het programma:** 6 paren in de hoofdrij, 5 in de Functie.
 - **De stift zet u er met de hand in**, als het kind wil dat de robot tekent.
@@ -191,4 +189,4 @@ Als een kind de bediening ontgroeid is, werkt dezelfde robot met [Scratch](https
 
 - [Seymour Papert](https://en.wikipedia.org/wiki/Seymour_Papert), *Mindstorms: Children, Computers, and Powerful Ideas*, 1980.
 - [Leerkrachtengids](/nl/teachersguide): lessen van het eerste programma tot rekenen.
-- [Lesgids. Boek 1](/nl/book-1/book-1): 12 lessen voor kinderen vanaf 4 jaar.
+- [Lesgids. Boek 1](/nl/book-1/book-1): 12 activiteiten voor kinderen vanaf 4 jaar.

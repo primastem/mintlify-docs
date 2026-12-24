@@ -22,7 +22,7 @@ mode: "default"
 | Upprepa 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Upprepa ett slumpmässigt antal gånger (från 1 till 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Funktion | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Paus (1–999 s; utan tal används pausens senaste tal, först 1 s) |  | `cwat` |
+| Paus, brickan med klockan (1–999 s; utan tal används pausens senaste tal, först 1 s) |  | `cwat` |
 
 ## 🔢 Tal
 
@@ -48,22 +48,28 @@ Aritmetiken räknar från −5000 till 5000. Division och kvadratrot avrundas ti
 
 | Kommando | NFC-kod |
 | --- | --- |
-| Kalibrering. Utan tal ställer roboten in motorerna och gyroskopet, det tar cirka 2 minuter. Rör inte roboten den första halvminuten. Med brickan `+N` eller `−N` korrigerar roboten svängarna efter kontrollen med 32 svängar. Med ett vanligt tal fungerar brickan inte, cellen lyser rött. | `ccal` |
-| Standardsteg. Anger steglängden för «Framåt» och «Bakåt». «Slumpmässig rörelse» använder samma längd (1–999 mm). Utan tal återställer brickan steget till 150 mm. | `clen` |
+| Kalibrering, den röda brickan med kugghjulet. Utan tal ställer roboten in motorerna och gyroskopet, det tar cirka 2 minuter. Rör inte roboten den första halvminuten. Med brickan `+N` eller `−N` korrigerar roboten svängarna efter kontrollen med 32 svängar. Med ett vanligt tal fungerar brickan inte, cellen lyser rött. | `ccal` |
+| Standardsteg, den röda brickan med fotspåren. Anger steglängden för ”Framåt” och ”Bakåt”, från 1 till 999 mm. ”Slumpmässig rörelse” använder samma längd. Utan tal återställer brickan steget till 150 mm. | `clen` |
 
 ## 🔧 Avancerat
 
 | Kommando | NFC-kod |
 | --- | --- |
-| Ljud (se [Referens för ljudfiler](/sv/sounds_reference)) | `xNNN` |
-| Robotfras. Lägg `csou` och talet N, så säger roboten frasen xN från [ljudtabellen](/sv/sounds_reference#-robotfraser-reaktioner-och-servicemeddelanden-x001–x019) | `csou` |
+| Ljud med numret NNN (se [Referens för ljudfiler](/sv/sounds_reference)) | `xNNN` |
+| Ljud efter nummer. Lägg `csou` i en dubbelcell tillsammans med talet N och tryck på **▶ Start**: roboten spelar ljudet xN från [ljudtabellen](/sv/sounds_reference) | `csou` |
 | Volym för kontrollpanelen och roboten (0–100, ett tal över 100 ger max) | `clvl` |
+
+### Så använder du ljudbrickan
+
+- **På kontrollpanelen.** Lägg brickan `xNNN` i en ledig dubbelcell utan kommando. Kontrollpanelen spelar ljudet direkt. Efter **▶ Start** spelar roboten det när programmet kommer till den dubbelcellen. Du kan lägga en upprepningsbricka bredvid.
+- **På spelplanen.** Lägg brickan på en ruta eller klistra en NFC-tagg under spelplanen. Roboten läser taggen under sig efter varje rörelsekommando och spelar dess ljud.
+- **Utan program.** Ställ roboten på en tagg och tryck kort på robotknappen (inte strömknappen).
 
 ## Hur man skriver data till en NFC-tagg
 
-Du kan skapa en egen bricka: skriv en textkod på en NFC-tagg. Du kan använda alla tal från 1 till 999, alla upprepningar och alla tal för aritmetiska operationer.
+Du kan göra en egen bricka: skriv en textkod på en NFC-tagg. Taggar på 13,56 MHz av typen NTAG213, NTAG215 eller NTAG216 fungerar. Du kan skriva alla tal från 1 till 999, alla upprepningar och alla tal för aritmetiska operationer.
 
-Installera appen **RFID NFC Reader** eller **NFC Tools** från Google Play Store på telefonen för att skriva koden.
+Installera appen **NFC Tools** (Android eller iPhone) på telefonen för att skriva koden. Lägg till en textpost med en kod på 4 tecken, till exempel `x021`, och håll telefonen mot taggen. Kontrollera genom att lägga taggen på kontrollpanelen: den säger vad den är.
 
 Videon visar hur du skriver en NFC-tagg: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

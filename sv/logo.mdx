@@ -32,15 +32,13 @@ Den här sidan är för lärare som kan LOGO eller Scratch, och för alla som vi
 
 Varje kommando har sitt eget sparade värde: ändrar du Framåt ändras inte Vänster. När kontrollpanelen stängs av går alla värden tillbaka till standard: 150 mm, 90°, 1 s för Paus. Standardsteget kan ändras permanent med servicebrickan ”Standardsteg” (se [Enhet och inställningar](/sv/usermanual)).
 
-Barnet räknar. Roboten utför programmet exakt.
-
 ## Exempel: samma program på kontrollpanelen och i LOGO
 
-Varje exempel har en länk. Den öppnar [simulatorn](https://simulator.primastem.com) med programmet på kontrollpanelen och kör det. Stäng av och slå på kontrollpanelen före varje exempel: den minns det senaste talet.
+Varje exempel har en länk. Den öppnar [simulatorn](https://simulator.primastem.com) med programmet på kontrollpanelen och kör det. På den riktiga kontrollpanelen ska du stänga av och slå på den före varje exempel: den minns det senaste talet.
 
 ### Kvadrat
 
-Kontrollpanel: övre raden Funktion × 4. Nedre raden: Framåt 100, Höger.
+Kontrollpanel: övre raden Funktion och Upprepa 4. Nedre raden: Framåt 100, Höger.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ För barn i 4–6 års ålder kan du hoppa över talen: Framåt och Höger utan 
 
 ### Liksidig triangel
 
-Kontrollpanel: övre raden Funktion × 3. Nedre raden: Framåt 150, Höger 120.
+Kontrollpanel: övre raden Funktion och Upprepa 3. Nedre raden: Framåt 150, Höger 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Varför 120 och inte 60? Roboten svänger med yttervinkeln. Tre svängar tillsam
 
 ### Femuddig stjärna
 
-Kontrollpanel: övre raden Funktion × 5. Nedre raden: Framåt 150, Höger 144.
+Kontrollpanel: övre raden Funktion och Upprepa 5. Nedre raden: Framåt 150, Höger 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Cirkel
 
-Kontrollpanel: övre raden Funktion × 36. Nedre raden: Framåt 20, Höger 10.
+Kontrollpanel: övre raden Funktion och Upprepa 36. Nedre raden: Framåt 20, Höger 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Här blir cirkeln en månghörning med många korta sidor: 36 × 10° = 360°.
 
 ### Kvadratisk spiral (variabel och aritmetik)
 
-Kontrollpanel: övre raden Framåt 20, Funktion × 18. Nedre raden: Höger, Framåt +20.
+Kontrollpanel: övre raden Framåt 20, Funktion och Upprepa 18. Nedre raden: Höger, Framåt +20. Teckningen tar 36 × 38 cm, det behövs ett A2-blad.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Framåt 20 sätter det sparade värdet. Varje gång funktionen körs gör ”+20
 
 ### Sexhörning (vinkel genom division)
 
-Kontrollpanel: övre raden Höger 360, Höger ÷2, Höger ÷3, Funktion × 6. Nedre raden: Framåt 100, Höger.
+Kontrollpanel: övre raden Höger 360, Höger ÷2, Höger ÷3, Funktion och Upprepa 6. Nedre raden: Framåt 100, Höger.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,7 +178,7 @@ Fler teckningar: [Ritexempel](/sv/mathdrawings).
 PrimaSTEM täcker grunderna i sköldpaddsgrafiken från LOGO. En del fungerar annorlunda, och det är meningen:
 
 - **I ett par finns ett kommando och ett värde.** Ett par celler rymmer ett kommando och högst ett värde: ett tal, en upprepning eller en operation. Därför kan även en fyraåring läsa programmet.
-- **Inga villkor (`if`).** Programmet körs likadant varje gång. Bara tärningen och Slumpmässig rörelse ger slump.
+- **Inga villkor (`if`).** Roboten väljer inte vad den ska göra sedan. Bara tärningen och Slumpmässig rörelse ger slump.
 - **Funktion har inga namngivna parametrar.** Den anropas med en upprepning och använder värdena som sattes före anropet (se tabellen ovan).
 - **Programlängd:** 6 par i huvudraden, 5 i Funktion.
 - **Pennan sätts i för hand** när barnet vill att roboten ska rita.

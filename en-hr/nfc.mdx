@@ -22,7 +22,7 @@ mode: "default"
 | Ponovi 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Ponovi nasumičan broj puta (od 1 do 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Funkcija | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pauza (1–999 s; bez broja vrijedi zadnji broj pauze, na početku 1 s) |  | `cwat` |
+| Pauza, žeton sa satom (1–999 s; bez broja vrijedi zadnji broj pauze, na početku 1 s) |  | `cwat` |
 
 ## 🔢 Brojevi
 
@@ -37,7 +37,7 @@ mode: "default"
 | Plus: od +1 do +999 | `a001`–`a999` |
 | Minus: od −1 do −999 | `s001`–`s999` |
 | Puta: ×N | `m002`–`m999` |
-| Podijeljeno sa: ÷N | `d002`–`d999` |
+| Podijeljeno s: ÷N | `d002`–`d999` |
 | Na potenciju: X^N | `e002`–`e999` |
 | Kvadratni korijen od X | `sqrt` |
 | Faktorijel | `fact` |
@@ -48,22 +48,28 @@ Aritmetika računa u rasponu od −5000 do 5000. Dijeljenje i korijen zaokružuj
 
 | Naredba | NFC kod |
 | --- | --- |
-| Kalibracija. Bez broja robot podešava motore i žiroskop, to traje oko 2 minute. Prvih pola minute nemojte dirati robota. Sa žetonom `+N` ili `−N` robot ispravlja zakrete nakon provjere s 32 okreta. S običnim brojem žeton ne radi, utor svijetli crveno. | `ccal` |
-| Zadani korak. Postavlja duljinu koraka za "Naprijed" i "Natrag". Istu duljinu koristi i "Nasumično kretanje" (1–999 mm). Bez broja žeton vraća korak na 150 mm. | `clen` |
+| Kalibracija, crveni žeton sa zupčanikom. Bez broja robot podešava motore i žiroskop, to traje oko 2 minute. Prvih pola minute nemojte dirati robota. Sa žetonom `+N` ili `−N` robot ispravlja okrete nakon provjere s 32 okreta. S običnim brojem žeton ne radi, utor svijetli crveno. | `ccal` |
+| Zadani korak, crveni žeton s tragovima. Postavlja duljinu koraka od 1 do 999 mm za Naprijed i Natrag. Istu duljinu koristi i Nasumično kretanje. Bez broja žeton vraća korak na 150 mm. | `clen` |
 
 ## 🔧 Napredno
 
 | Naredba | NFC kod |
 | --- | --- |
-| Zvuk (vidi [Popis zvučnih datoteka](/en-hr/sounds_reference)) | `xNNN` |
-| Fraza robota. Stavite `csou` i broj N, a robot izgovara frazu xN iz [tablice zvukova](/en-hr/sounds_reference#-fraze-robota-reakcije-i-servisne-poruke-x001–x019) | `csou` |
+| Zvuk s brojem NNN (vidi [Popis zvučnih datoteka](/en-hr/sounds_reference)) | `xNNN` |
+| Zvuk po broju. Stavite `csou` u par s brojem N i pritisnite **▶ Start**: robot pušta zvuk xN iz [tablice zvukova](/en-hr/sounds_reference) | `csou` |
 | Glasnoća ploče i robota (0–100, broj iznad 100 daje maksimum) | `clvl` |
+
+### Kako koristiti zvučni žeton
+
+- **Na ploči.** Stavite žeton `xNNN` u slobodan par bez naredbe. Ploča odmah pusti zvuk. Nakon **▶ Start** pustit će ga robot kad program dođe do tog para. Pokraj njega može se staviti ponavljanje.
+- **Na karti.** Stavite žeton na polje ili zalijepite naljepnicu ispod karte. Robot nakon svake naredbe kretanja pročita naljepnicu ispod sebe i pusti njezin zvuk.
+- **Bez programa.** Stavite robota na naljepnicu i kratko pritisnite tipku robota (ne tipku za uključivanje).
 
 ## Kako zapisati podatke na NFC naljepnicu
 
-Možete izraditi vlastiti žeton: zapišite tekstualni kod na NFC naljepnicu. Možete koristiti bilo koje brojeve od 1 do 999, bilo koja ponavljanja i bilo koje brojeve za aritmetičke operacije.
+Možete izraditi vlastiti žeton: zapišite tekstualni kod na NFC naljepnicu. Odgovaraju naljepnice od 13,56 MHz tipa NTAG213, NTAG215 ili NTAG216. Možete zapisati bilo koje brojeve od 1 do 999, bilo koja ponavljanja i bilo koje brojeve za aritmetičke operacije.
 
-Za zapisivanje instalirajte na telefon aplikaciju **RFID NFC Reader** ili **NFC Tools** iz trgovine Google Play.
+Za zapisivanje instalirajte na telefon aplikaciju **NFC Tools** (Android ili iPhone). U njoj dodajte tekstualni zapis s kodom od 4 znaka, na primjer `x021`, i prislonite telefon uz naljepnicu. Za provjeru stavite naljepnicu na ploču: ona će je izgovoriti.
 
 Video pokazuje kako zapisati NFC naljepnicu: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

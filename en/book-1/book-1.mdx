@@ -89,7 +89,7 @@ The contents depend on the configuration.
 ### How to switch on the robot and the control board
 
 1. Switch on the robot: the button is on its top, with the power symbol around it, a ring with a small line. Then switch on the control board with the button on the front left.
-2. While there is no connection, both glow light blue. When they connect, the free slots on the board light up white.
+2. While there is no connection, both glow light blue. When they connect, the top row of the control board lights up white.
 3. The robot is ready when it blinks its eyes.
 
 While there are no tokens on the control board, hold it level: the robot drives the way the board is tilted. Put down the first token, and this stops.
@@ -138,7 +138,7 @@ To stop the robot, press **▶ Start** again. Then check:
 
 1. Was the robot on the right square and facing the right way?
 2. Are all the tokens in order, from left to right?
-3. Is there a red light on the control board? A slot lights up red when the tokens in it are placed wrong. The robot will skip it.
+3. Is there a red light on the control board? A pair of slots lights up red when the tokens in it are placed wrong. The robot will skip it.
 
 ## The robot and the control board
 
@@ -167,7 +167,7 @@ The activities in this book need Forward, Left, Right and Function. Put the othe
 
 - **A** is the top row: 6 pairs of slots. The program goes here.
 - **B** is the **▶ Start** button. It runs the program, and while the robot is moving it stops the robot.
-- **C** is the bottom row: 5 pairs of slots. The commands for the Function token go here.
+- **C** is the bottom row: 5 pairs of slots. The commands for the Function token go here. This row lights up only when Function is in the top row.
 - **D** is the two slots of one pair. Usually the command goes in the top slot, and a repeat token or a number goes in the bottom one.
 - **E** is a line with arrows. It shows the order in which the robot carries out the commands.
 - **F** is a light. Each pair has one.
@@ -208,11 +208,16 @@ Here the bottom row holds Forward and Right. When the robot meets Function in th
 
 You can place Function several times. The next program has three of them, with repeat token 2 under the last one. In total the robot carries out the bottom row four times and drives around a square.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Run in the simulator](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Program on the board">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Robot's path">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Power
 
@@ -226,7 +231,7 @@ The robot and the control board connect to each other on their own over Bluetoot
 
 If your robot is new or the devices do not connect, pair them again:
 
-1. Switch on the robot, then the control board.
+1. If there are other robots nearby, switch them off. Switch on your robot, then the control board.
 2. Press **▶ Start** and hold it for more than 10 seconds. At the 5th second you hear a short beep; do not let go of the button.
 3. At the 10th second the robot and the board start to connect.
 
@@ -252,7 +257,7 @@ An empty map:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-The same map with pictures:
+An example of a map with pictures:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Point this out to the children: “A turn does not move the robot to another squ
 
 ### Part 4: we try on our own, 6 minutes
 
-The children take turns laying out a program of three tokens in any order and running it. Before the run, each child says what the robot will do first and what it will do next.
-
 Show two rules:
 
 - put one command in one pair of slots;
 - the robot carries out the commands from left to right.
+
+The children take turns laying out a program of three tokens in any order and running it. Before the run, each child says what the robot will do first and what it will do next.
 
 If the robot gets close to the edge of the table, stop it: press **▶ Start** again.
 
@@ -380,7 +385,7 @@ In Activity 2 the robot drove by itself. Now the children move it by hand, follo
 
 - the map, the robot and the control board;
 - tokens: 3 Forward, 1 Left and 1 Right;
-- [mission cards](/en/book-1/attachment-2), one set per group. Keep the last sheet with the solutions for yourself;
+- [mission cards](/en/book-1/attachment-2), one set per group. Keep the last sheet with the answers for yourself;
 - slips for the map: a circle for the start and a flag for the goal. Instead of slips you can use stickers, blocks or small figures. Put a block in the corner of the square so that the robot does not hit it.
 
 Put the start circle on the third square from the left in the fourth row from the top. It stays there for the whole activity.
@@ -477,7 +482,7 @@ Board: top row Forward, Forward, Right, Forward.
 
 The children lay out the program from the card on the control board. Put down the flag and the robot as in one of the missions and press **▶ Start**. The robot drives by itself along the path it followed when moved by hand.
 
-Then choose another mission. Leave the tokens as they are and turn only the robot.
+Then choose another mission: move the flag, put the robot back on the start and turn it the way this mission needs. Do not touch the tokens.
 
 ### Wrap-up, 5 minutes
 
@@ -501,7 +506,7 @@ The children see a program and draw on the squares how the robot will drive. The
 ### What you need
 
 - the sheets “[Appendix 3. Draw the path from the program](/en/book-1/attachment-3)” for each child;
-- pencils;
+- pencils, and a large sheet of paper for the example;
 - for checking: the map, the robot, the control board and tokens: 4 Forward, 1 Left, 1 Right.
 
 ### Part 1: an example together, 8 minutes
@@ -510,7 +515,7 @@ On a large sheet, draw squares and the robot in the bottom left corner, facing u
 
 ### Part 2: we draw, 17 minutes
 
-The sheets have four maps. Program A is one program for two maps: the robot faces different ways on them. On the sheet with Program B, each map has its own program. The children draw the path and mark the square where the robot stops.
+The sheets have four maps. Program A is one program for two maps: the robot faces different ways on them. Programs B and C have one map each. The children draw the path and mark the square where the robot stops.
 
 If a child finds it hard, give them a small toy instead of the robot. Let the child move it across the map on the sheet and turn it at each command.
 
@@ -554,7 +559,7 @@ Board: top row Forward, Forward, Forward.
   </Frame>
 </Columns>
 
-**Program B, first map.** The robot faces up, turns right and drives two squares.
+**Program B.** The robot faces up, turns right and drives two squares.
 
 Board: top row Right, Forward, Forward.
 
@@ -569,7 +574,7 @@ Board: top row Right, Forward, Forward.
   </Frame>
 </Columns>
 
-**Program B, second map.** The robot drives one square up, turns right and drives one more. Then it turns left and drives two squares up.
+**Program C.** The robot drives one square up, turns right and drives one more. Then it turns left and drives two squares up.
 
 Board: top row Forward, Right, Forward, Left, Forward, Forward.
 
@@ -692,7 +697,7 @@ Board: top row Forward, Forward, Left, Forward.
 ### Part 2: we play, 32 minutes
 
 1. The first child rolls the die twice. The first number is the column; count from the left. The second is the row; count from the top. The others put the flag on that square.
-2. The second child decides which way the robot faces at the start and lays out the program.
+2. The second child decides which way the robot faces at the start and lays out the program. Are six pairs of slots not enough? Put the robot with its eyes toward the flag and choose a path with one turn.
 3. The third child moves the robot by hand, following the commands, and checks that it gets to the flag.
 4. Return the robot to the start, turn it the way you decided and press **▶ Start**.
 5. The robot did not get there? Find the error together, fix it and run again.
@@ -740,7 +745,7 @@ A child puts two Forward tokens in the top row and runs the robot. The robot dri
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Now the child moves both Forward tokens to the bottom row and puts one Function in the top row. Ask: “What will the robot do?”
+Now the child takes off both Forward tokens and puts one Function in the top row. The bottom row lights up. The child puts both Forward tokens there. Ask: “What will the robot do?”
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ The robot will drive two squares and turn right.
 
 ### Part 3: four Function tokens, 7 minutes
 
-Clear the top row. Leave one Forward in the bottom row and put Right in the next pair to the right. Put four Function tokens in the top row.
+Leave Function in the top row, take off Right and add three more Function tokens. Now there are four. Leave one Forward in the bottom row and put Right in the next pair to the right.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ The path is long, and there are only four Forward tokens. The children discover 
 
 The start is in the bottom right corner of the map. Put the night picture 4 squares up and 4 squares to the left of the start: this is the second square from the left in the second row from the top. The picture of the path below has other drawings too; you do not have to add them.
 
-If you have several groups, each one builds its program on the table from tokens or from slips of paper on which the group has drawn the commands itself, 4 of each kind. You need the robot and the control board only for checking.
+If you have several groups and one kit, one group works with the control board. The others build their program on the table from slips of paper on which they have drawn the commands themselves, 4 of each kind. They lay the slips in two rows, as on the control board: the program on top and the commands for Function below. These groups need the robot and the control board only for checking.
 
 ### Part 1: we choose a path, 10 minutes
 
@@ -807,11 +812,11 @@ The children show paths. One child moves the robot by hand, and the others count
 
 ### Part 2: not enough tokens, 18 minutes
 
-Ask the children to lay out the program. Soon they run out of Forward tokens: there are four, but they need eight.
+Ask the children to lay out the program: the group with the control board puts tokens on the board, and the groups without it put slips of paper on the table. Soon they run out of Forward tokens: there are four, but they need eight.
 
-Ask: “Which token replaces several others?” Give the children time to think. On the table, lay out two rows as on the control board: the program on top and the commands for Function below.
+Ask: “Which token replaces several others?” Give the children time to think. On the control board, always put Function in the top row first: the bottom row lights up, and you can put commands in it.
 
-If they cannot work it out, give a hint: “Let's put all four Forward tokens in the bottom row. How many squares will the robot drive when it sees Function?” If the chosen path does not work out, suggest a straight one: four squares up and four to the left.
+If they cannot work it out, give a hint: “Let's put Function in the top row and all four Forward tokens in the bottom row. How many squares will the robot drive when it sees Function?” If the chosen path does not work out, suggest a straight one: four squares up and four to the left.
 
 **First solution.** The robot drives four squares up, turns left and drives four more.
 
@@ -828,7 +833,7 @@ Board: top row Function, Left, Function. Bottom row: Forward, Forward, Forward, 
   </Frame>
 </Columns>
 
-**Second solution.** The robot drives in a staircase pattern: one square up, one square left, and so on four times.
+**Second solution, a staircase.** It is harder. In part 3, offer it to children who have already got the first one, if there is time left. The robot drives like this: one square up, one square left, and so on four times.
 
 Board: top row Function, Function, Function, Function. Bottom row: Forward, Left, Forward, Right.
 
@@ -838,13 +843,13 @@ Board: top row Function, Function, Function, Function. Bottom row: Forward, Left
 
 ### Part 3: we run it, 12 minutes
 
-The children lay out the program on the control board. Put the robot in the bottom right corner, facing up, and press **▶ Start**.
+Put the robot in the bottom right corner, facing up. The group with the control board presses **▶ Start**. Then the groups without it take turns to lay out their program on the board with tokens and run the robot too.
 
 The robot did not get there? Find the token after which it turned the wrong way. Fix the program and run it again.
 
 ### Wrap-up, 5 minutes
 
-Ask: “Why were four Forward tokens enough?” They were in the bottom row, and the robot went through them twice. In the staircase solution even two were enough.
+Ask: “Why were four Forward tokens enough?” They were in the bottom row, and the robot went through them twice. If the children tried the staircase, tell them that two were enough there.
 
 ---
 
@@ -905,7 +910,7 @@ Board: top row Forward, Left, Forward, Right, Forward.
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-The robot stopped one square below the mountain. Ask: “What is missing?”
+The robot stopped one square below the mountain. Ask: “What is wrong in the program?”
 
 **Answer.** One Forward token after Left. The correct program is the same as in the first part.
 
@@ -931,8 +936,8 @@ There are errors in the programs again, but the robot is not on the table yet. T
 ### What you need
 
 - the sheets “[Appendix 4. Find and fix the error in the program](/en/book-1/attachment-4)” for each child;
-- pencils in two colors;
-- for checking: the map, the robot, the control board and tokens: 4 Forward, 1 Left and 2 Right.
+- pencils, but not blue ones: the sheet has blue arrows;
+- for checking: the map, the robot, the control board and tokens: 4 Forward, 3 Left and 2 Right.
 
 ### Part 1: how the sheet works, 5 minutes
 
@@ -949,10 +954,10 @@ Explain what kinds of errors there are:
 The children work on each program like this:
 
 1. With a pencil, they draw how the robot will drive with the program that has the error.
-2. They find the place where this path leaves the blue arrows.
+2. They find the place where this path leaves the blue arrows or stops short of the flag.
 3. They draw or write the correct program on the empty control board. They can draw arrows instead of words.
 
-In Program 3 the robot faces left at the start; tell the children about this. Because of the error it will drive off the edge of the map, so the line should continue past the edge too.
+Work through Program 3 together, it is the hardest. The robot faces left at the start; show this to the children. Because of the error it will drive off the edge of the map, so the line should continue past the edge too.
 
 If a child finds it hard, let them move a small toy across the map and turn it at each command.
 
@@ -996,7 +1001,7 @@ The first picture marks the error in red, and the second shows the fixed program
   </Frame>
 </Columns>
 
-**Program 3.** The second Right at the beginning was forgotten. The robot faces left, and to drive to the right it has to turn two times.
+**Program 3.** The second Right at the beginning was forgotten. The robot faces left, and to drive to the right it has to turn two times. You can also put two Left tokens, that is correct too.
 
 <Columns cols={3}>
   <Frame caption="Program with an error">
@@ -1088,7 +1093,7 @@ The robot will arrive on the square that is one up and one to the right of the s
 
 ### Part 2: we play, 32 minutes
 
-1. **Program.** A child puts the robot in a corner of the map. The child puts two commands in the bottom row and one to three tokens in the top row, and at least one of them is Function.
+1. **Program.** A child puts the robot in a corner of the map. The child puts one to three tokens in the top row, and at least one of them is Function. The child puts two commands in the bottom row.
 2. **We guess.** The others put their slips in the corners of squares. Remind them: “If you see Function, read the bottom row.”
 3. **We check.** One child moves the robot by hand, following the program. Then the children return the robot to the corner and press **▶ Start**.
 
@@ -1118,7 +1123,7 @@ The robot's circuit board controls two 5 V motors, two color lights and sound. T
 
 ### Your own tokens
 
-You can make extra tokens, for example repeat 15 or a few more Forward tokens. For this you need blank tokens with NFC stickers and a phone with NFC. Most stickers with a frequency of 13.56 MHz work.
+You can make extra tokens, for example repeat 15 or a few more Forward tokens. For this you need blank tokens with NFC stickers and a phone with NFC. Use 13.56 MHz stickers of type NTAG213, NTAG215 or NTAG216.
 
 A video guide is on our YouTube channel: https://www.youtube.com/@primastem
 

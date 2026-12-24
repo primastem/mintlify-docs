@@ -18,7 +18,7 @@ PrimaSTEM lär barn från 4 till 10+ år programmering, logik och matematik utan
     Robot i trä i form av en nyckelpiga, på två hjul. Pennhållare ovanpå. Den har högtalare, USB-C och Bluetooth.
   </Card>
   <Card title="Kontrollpanel" icon="grid-3x3">
-    Kontrollpanelen har parade celler för programmet och flerfärgade indikatorer. Den har också en ▶ Start/Stopp-knapp, högtalare, USB-C och Bluetooth.
+    Kontrollpanelen har celler i par för programmet och flerfärgade indikatorer. Den har också en ▶ Start/Stopp-knapp, högtalare, USB-C och Bluetooth.
   </Card>
   <Card title="Kommandobrickor" icon="square-stack">
     Kartongkvadrater med NFC-klistermärken. En bricka ger ett kommando i programmet.
@@ -31,21 +31,21 @@ PrimaSTEM lär barn från 4 till 10+ år programmering, logik och matematik utan
 
 <Steps>
   <Step title="Sätt på roboten först, sedan kontrollpanelen" icon="power">
-    Varje enhet spelar ett kort ljud. Den gröna strömlampan betyder att enheten är på.
+    Robotens strömknapp sitter ovanpå, med en ring med ett streck runt. Kontrollpanelens knapp sitter framtill till vänster. Du stänger av en enhet genom att trycka på samma knapp en gång till. Varje enhet spelar ett kort ljud. Den gröna strömlampan betyder att enheten är på. De andra lamporna visar laddningen när du slår på: grön, gul eller röd. Röd betyder att det är dags att ladda (USB-C, 5 V).
   </Step>
   <Step title="Vitt ljus: anslutet" icon="check">
-    Lediga celler på kontrollpanelen lyser **vitt**, robotens ögon blinkar **vitt**. Du kan börja.
+    Den övre raden på kontrollpanelen lyser **vitt**, robotens ögon blinkar **vitt**. Du kan börja. Den nedre raden tänds när du lägger brickan ”Funktion” i den övre.
   </Step>
   <Step title="Ljusblått ljus: ingen anslutning" icon="bluetooth">
-    Roboten och kontrollpanelen lyser ljusblått. Om anslutningen inte kommer, stäng av andra robotar i närheten: kontrollpanelen kan ansluta till fel robot. Håll sedan **▶ Start** på kontrollpanelen i **mer än 10 sekunder**. Vid 5:e sekunden hörs en signal: släpp inte knappen. Enheterna paras och roboten startar om.
+    Roboten och kontrollpanelen lyser ljusblått. Om anslutningen inte kommer, stäng av andra robotar i närheten: kontrollpanelen kan ansluta till fel robot. Håll sedan **▶ Start** på kontrollpanelen i **mer än 10 sekunder**. Vid 5:e sekunden hörs en signal: släpp inte knappen. Enheterna parkopplas, roboten vrider sig lite och startar om.
   </Step>
 </Steps>
 
-**Prova detta först.** Lägg en **Framåt**-bricka i första paret, i någon av de två cellerna. Tryck **▶ Start**. Roboten kör 15 cm framåt och stannar. *Du har skrivit ditt första program, med ett enda kommando.*
+**Prova detta först.** Ställ roboten på golvet. Håll kontrollpanelen plant: så länge det inte ligger några brickor på den kör roboten åt det håll du lutar kontrollpanelen. Lägg en **Framåt**-bricka i första dubbelcellen, i någon av de två cellerna. Tryck på **▶ Start**. Roboten kör 15 cm framåt och stannar. *Du har skrivit ditt första program, med ett enda kommando.*
 
 ## 3. Hur ett program fungerar
 
-Kontrollpanelen har **två rader med parade celler**. Lägg brickor i de celler som lyser vitt, så är programmet klart. Tryck **▶ Start**, så utför roboten det.
+Kontrollpanelen har **två rader med celler i par**. Lägg brickor i cellerna i den övre raden, så är programmet klart. Tryck på **▶ Start**, så utför roboten det.
 
 <Frame caption="Kontrollpanelens layout. Bokstäverna A–F förklaras nedan">
   <img src="../images/book-1/control-labels.svg" alt="Kontrollpanel med beteckningar A till F" />
@@ -58,7 +58,7 @@ Kontrollpanelen har **två rader med parade celler**. Lägg brickor i de celler 
 | **C** | **Funktion**: 5 par celler, brickan «Funktion» anropar dem |
 | **D** | En **cell** i ett par |
 | **E** | **Utförandelinje** som kopplar ihop två celler till ett par |
-| **F** | **Flerfärgad indikator** på varje cell |
+| **F** | **Flerfärgad indikator** för dubbelcellen |
 
 **Ett par (en dubbelcell) består av två sammankopplade celler.** Topp och botten spelar ingen roll. Du lägger kommandot i någon av cellerna i paret och upprepning, tal eller aritmetik i den andra. Är den andra cellen tom, använder kommandot det senaste tal det har fått sedan kontrollpanelen slogs på. Så länge inget tal har angetts tar roboten ett steg på 15 cm och vänder 90°. Det räcker för små barn.
 
@@ -68,7 +68,7 @@ Indikatorernas färger under utförandet:
 | :---: | :---: | :---: | :---: |
 | Cellen är ledig | Kommando i paret | Kommando med tal, upprepning eller aritmetik | Fel, paret hoppas över |
 
-Roboten hoppar över tomma celler och röda par. Indikatorn blinkar vid den cell som roboten kör just nu.
+Roboten hoppar över tomma celler och röda dubbelceller. Indikatorn blinkar vid den dubbelcell som roboten kör just nu.
 
 ## 4. Brickor efter grupp
 
@@ -77,14 +77,14 @@ Roboten hoppar över tomma celler och röda par. Indikatorn blinkar vid den cell
 | **Rörelse** | Framåt, Bakåt, Vänster, Höger |
 | **Upprepning** | Två pilar i en cirkel, inuti punkter från 2 till 6 (som på en tärning, för de små) eller siffror. I par med ett kommando upprepar de det. |
 | **Tal** | Från `1` till `999`. Anger sträckan i millimeter eller vridningsvinkeln i grader. |
-| **Aritmetik** | `+N` `−N` `×N` `÷N` `√` `^N`. En bricka bär operationen och talet. Den ändrar det sparade värdet för rörelse eller vridning. Om resultatet är negativt kör eller vänder roboten åt motsatt håll. Setet har inga brickor för √ och ^, men du kan [göra dem själv](/sv/nfc). |
-| **Funktion** | Anropar nedre raden som subprogram. Med en upprepningsbricka körs nedre raden angivet antal gånger. |
-| **Standardsteg** | Servicebricka. Tillsammans med ett tal ändrar den standardsteget. För ett rutnät på 10 cm lägger du till exempel talet 100 (i millimeter). Steget behålls efter avstängning. |
+| **Aritmetik** | `+N` `−N` `×N` `÷N` `√` `^N`. En bricka bär operationen och talet. Den ändrar det sparade värdet för rörelse eller sväng. Om resultatet är negativt kör eller vänder roboten åt motsatt håll. Setet har inga brickor för √ och ^, men du kan [göra dem själv](/sv/nfc). |
+| **Funktion** | Anropar nedre raden som underprogram. Med en upprepningsbricka körs nedre raden angivet antal gånger. |
+| **Standardsteg** | Servicebricka. Tillsammans med ett tal ändrar den standardsteget. För ett rutnät på 10 cm lägger du den i en dubbelcell med talet 100 (i millimeter) och trycker på **▶ Start**. Steget behålls efter avstängning. |
 
 ## 5. Standardvärden och sparat värde
 
 <Note>
-**Framåt kör 150 mm (15 cm), en vändning är 90°.** **«Standardsteg»**-brickan ändrar standardsträckan och behåller den efter avstängning. Så anpassar sig kontrollpanelen till spelplaner från andra robotar.
+**Framåt kör 150 mm (15 cm), en sväng är 90°.** **Brickan ”Standardsteg”** ändrar standardsträckan och behåller den efter avstängning. Så anpassar sig kontrollpanelen till spelplaner från andra robotar.
 
 Medan kontrollpanelen är på behåller varje rörelsekommando **sitt eget** värde:
 
@@ -100,7 +100,7 @@ När kontrollpanelen stängs av nollställs de sparade värdena. Standardsteget 
 | --- | --- | --- |
 | `Framåt` ensam | 150 mm (15 cm) | standardvärde |
 | `Framåt` och `100` | 100 mm | talet ersatte värdet |
-| `Framåt` och `+50` | 150 mm (var 100, lade till 50) | aritmetiken ändrade värdet |
+| `Framåt` och `+20` | 120 mm (var 100, lade till 20) | aritmetiken ändrade värdet |
 | `Vänster` ensam | 90° | standardvärde |
 | `Vänster` och `45` | 45° | talet ersatte värdet |
 | `Vänster` och `−10` | 35° (var 45°, drog av 10°) | aritmetiken ändrade värdet |
@@ -139,17 +139,17 @@ Fler exempel finns på sidan [Ritexempel](/sv/mathdrawings).
 **Inför kommandobrickor en i taget, i denna ordning:**
 
 1. Framåt
-2. Vändningar
-3. Upprepningar
-4. Funktion
+2. Svängar
+3. Funktion
+4. Upprepningar
 5. Tal
 6. Aritmetik
 
-Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den fullständiga planen med 12 aktiviteter för de små, med ålder, längd och material, finns i [Bok 1](/sv/book-1/book-1). Upprepningsbrickor behövs inte i den.
+Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den fullständiga planen med 12 aktiviteter för de små, med ålder, tidsåtgång och material, finns i [Bok 1](/sv/book-1/book-1). Upprepningsbrickor behövs inte i den.
 
 **Grupparbete.** Vi rekommenderar ett set per **2–4 barn**.
 
-**Spelplaner.** Spelplanen från vilken annan utbildningsrobot som helst fungerar. **«Standardsteg»**-brickan med ett tal bestämmer rutstorleken, till exempel 100, 120 eller 150 mm.
+**Spelplaner.** Spelplanen från vilken annan utbildningsrobot som helst fungerar. **Brickan ”Standardsteg”** med ett tal bestämmer rutstorleken, till exempel 100, 120 eller 150 mm.
 
 **Så får du 10 steg i stället för 6.** Lägg brickan **Funktion [ ]** i sista (6:e) paret på övre raden och fäst den med målartejp. Nu körs programmet som en kedja: 5 steg upptill och 5 nedtill, **10 steg i rad**. Det är praktiskt för de små som behöver ett längre program men ännu inte är redo för funktionskonceptet.
 </Tip>
@@ -161,17 +161,17 @@ Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den ful
     Sätt en penna i roboten: den **ritar** sin bana på papper. Det blir enkla linjer, månghörningar, stjärnor, spiraler och fraktaler.
   </Card>
   <Card title="Röst" icon="volume-2">
-    Kontrollpanelen säger varje bricka högt. Rösten fungerar **på 22 språk**, bland dem arabiska, finska, kroatiska, litauiska och koreanska. Fler språk lägger vi till på begäran. Rösten hjälper små barn som ännu inte läser. Det finns alfabetsbokstäver och platser: Hus, Skola, Affär, Skog med flera.
+    Kontrollpanelen säger varje bricka högt. Rösten fungerar **på 22 språk**, bland dem arabiska, finska, kroatiska, litauiska och koreanska. Fler språk lägger vi till på begäran. Rösten hjälper små barn som ännu inte läser. Det finns ljud för alfabetets bokstäver och för platser: Hus, Skola, Affär, Skog med flera.
   </Card>
-  <Card title="Ljud-NFC-klistermärken och spelplaner" icon="map">
-    Klistra NFC-taggar på din spelplan och lägg in valfritt tillgängligt ljud från telefonen. Roboten har en antenn undertill. När roboten stannar på en tagg spelar den upp det inspelade ljudet.
+  <Card title="NFC-taggar med ljud och spelplaner" icon="map">
+    Klistra NFC-taggar på din spelplan och skriv en ljudkod från [referensen](/sv/sounds_reference) på dem med telefonen. Roboten har en antenn undertill. När roboten stannar på en tagg spelar den upp det ljudet.
   </Card>
   <Card title="Öppen NFC-plattform" icon="nfc">
-    Skapa egna brickor. Du behöver valfri NFC-tagg på 13,56 MHz (billiga, säljs på alla marknadsplatser) och en textkod från vår dokumentation. Skrivningen tar 10 sekunder i den gratis appen NFC Tools på telefonen.
+    Skapa egna brickor. En NFC-tagg på 13,56 MHz av typen NTAG213, NTAG215 eller NTAG216 fungerar. Textkoden hittar du i vår dokumentation. Skrivningen tar 10 sekunder i gratisappen NFC Tools på telefonen.
   </Card>
 </CardGroup>
 
-## Vad du läser härnäst
+## Läs vidare
 
 <CardGroup cols={2}>
   <Card title="Enhet och inställningar" icon="book-open" href="/sv/usermanual">
@@ -181,7 +181,7 @@ Gå vidare till nästa bricka när barnet säkert behärskar den förra. Den ful
     Pedagogik, användning i klassrummet, grunderna i programmering genom lek.
   </Card>
   <Card title="Bok 1. Lektioner" icon="graduation-cap" href="/sv/book-1/book-1">
-    12 färdiga aktiviteter för små barn, med ålder, längd och utskriftsmaterial.
+    12 färdiga aktiviteter för små barn, med ålder, tidsåtgång och utskriftsmaterial.
   </Card>
   <Card title="Kommandobrickor" icon="nfc" href="/sv/nfc">
     Alla NFC-koder, för att skapa egna brickor med telefonen.

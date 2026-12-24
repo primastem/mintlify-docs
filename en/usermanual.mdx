@@ -9,19 +9,19 @@ mode: "default"
 
 ![primastem](../images/usermanual/hello.png)
 
-- Play robot
+- Robot
 - Robot control board
 - Command, value, and arithmetic operation tokens to build programs with
 
-> Package contents and appearance may vary slightly. Check when you buy.
+> Package contents and appearance may vary slightly. Please check with the seller.
 
-### Play robot
+### Robot
 
 Dimensions: D=120 mm, H=44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-The robot has a power button, LEDs, a speaker, a function button, and a USB-C port for charging the battery.
+The robot has two buttons on top. The power button is marked with a ring and a short line. The other button sits in a solid ring; from here on it is called the robot button. The robot also has LEDs, a speaker, and a USB-C port for charging the battery.
 
 You can put a marker up to 10 mm in diameter in the center of the robot. The robot then draws simple shapes as it moves.
 
@@ -33,7 +33,7 @@ Dimensions: L=317 mm, W=217 mm, H=62 mm.
 
 ![control](../images/usermanual/control.png)
 
-The control board has 11 pairs of cells for command and value tokens. 6 pairs at the top are for the main program, 5 pairs at the bottom are for the subroutine.
+The control board has 11 pairs of cells for command and value tokens: 6 pairs at the top for the main program, 5 pairs at the bottom for the subroutine.
 
 The control board has two buttons. The left button turns the control board on. The right button, **▶ Start / Stop**, starts and stops the program.
 
@@ -47,7 +47,7 @@ The control board has a USB-C port for charging and a speaker.
 
 Dimensions: 33 × 33 mm.
 
-The set includes tokens to build programs with. Each token gives one command with a clear meaning. The order of the tokens decides what the robot does.
+The kit includes tokens to build programs with. Each token gives one command with a clear meaning. The order of the tokens decides what the robot does.
 
 ![coding tokens](../images/usermanual/tokens.png)
 
@@ -62,15 +62,13 @@ You build programs from these tokens:
 - **Left**: the robot turns 90° counterclockwise.
 - **Backward**: the robot moves backward (15 cm by default).
 - **Function**: the robot runs the subroutine from the bottom row of the control board.
-- **Pause**: the robot waits N seconds (1–999 s). Without a number it uses the last pause number, at first 1 s.
-- **Random Movement**: the robot makes one step forward or backward, or turns 90° left or right and at once makes a step forward. The step length is the default step. There is no turn in place without a step.
+- **Pause**: the robot waits N seconds (1–999 s). Without a number, it reuses the last pause length (1 s to start with).
+- **Random Movement**: the robot makes one step forward or backward, or turns 90° left or right and then immediately steps forward. The step length is the default step. It never turns without also stepping.
 - **Repeat tokens (loops)**: they show dots from 2 to 6 or a repeat icon with a number inside. The token with a die gives a random number of repeats from 1 to 6.
-
-> Number and arithmetic tokens extend the program. With them you can repeat a command or change the angle and the distance.
 
 #### Value tokens
 
-There are angle and distance tokens: 30°, 36°, 45°, and their multiples (60°, 72°, and others). Angles are in degrees, distances in millimeters. By default the robot turns 90° and moves 150 mm (15 cm).
+A value token has a number from 1 to 999. In a pair with "Forward" or "Backward" it means millimeters, with a turn degrees, with "Pause" seconds. By default the robot turns 90° and moves 150 mm (15 cm).
 
 #### Arithmetic operation tokens
 
@@ -86,11 +84,11 @@ They change the values of movement commands:
 
 The kit has no √, ^ and ! tokens, but you can [write them yourself](/en/nfc).
 
-Arithmetic works within the range from −5000 to 5000. In these cases the cell blinks red and the number stays the same:
+Arithmetic works within the range from −5000 to 5000. The cell blinks red and the number stays the same if:
 - the answer is above 5000 or below −5000;
-- division by 0;
-- the root of a negative number;
-- the factorial of a number above 6.
+- you divide by 0;
+- you take the root of a negative number;
+- you take the factorial of a number above 6.
 
 Division and square root round to the nearest whole number. For example, 150 ÷ 4 gives 37.5, and the robot takes 38. 20 ÷ 3 gives 6.67, and the robot takes 7. √50 gives 7.07, and the robot takes 7. An exact half rounds away from zero: 37.5 to 38, −2.5 to −3.
 
@@ -98,15 +96,22 @@ Division and square root round to the nearest whole number. For example, 150 ÷ 
 
 Turn on the robot first, then the control board.
 
-Place the robot on a flat surface before connecting. While there is no connection, the robot and the control board glow light blue. When the connection comes up, the LEDs turn white.
+Place the robot on a flat surface before connecting. While there is no connection, the robot and the control board glow light blue. Once they connect, the top row of the control board and the robot's eyes turn white. The bottom row lights up when "Function" is in the top row.
 
 Check the connection: place the "Forward" token and press **▶ Start**.
 
-The control board remembers its robot and connects only to that robot. If you have several kits, mark which control board belongs to which robot. To change the robot, pair again.
+The control board remembers its robot and connects only to that robot. If you have several kits, mark which control board belongs to which robot. To change the robot, pair again as described below.
 
-If there is no connection, unplug the charging cable from the robot: while charging, it may not connect and not drive. Then switch both devices off and on. If the light is red at switch-on, charge the device first. Near strong electromagnetic field sources (mobile phone, Wi-Fi hotspot), the connection can drop for a short time.
+If there is no connection, unplug the charging cable from the robot: it may not connect or drive while charging. Then switch both devices off and on. If they still glow light blue, pair them again. If the light is red at switch-on, charge the device first. Near strong electromagnetic field sources (mobile phone, Wi-Fi hotspot), the connection can drop for a short time.
 
-> **After a firmware update**, you may need to pair the devices again. If other robots nearby are on, switch them off. Turn on the robot, then the control board. If the control board is white, it is already connected to a robot and pairing will not start: switch that robot off first. When both glow light blue, hold **▶ Start** on the control board for more than 10 seconds. At the 5th second you will hear a short beep: do not release the button. Pairing starts at the 10th second.
+### Pairing again
+
+You may need to pair again after a firmware update, when you change the robot, or when the devices do not connect. If the control board is white and your robot drives on command, you do not need to do anything.
+
+1. Switch off the other robots nearby. If the control board is white but your robot does not drive, the board is connected to another robot, and pairing will not start while that robot is on.
+2. Put your robot on the floor. Switch it on, then the control board.
+3. When both glow light blue, hold **▶ Start** on the control board for more than 10 seconds. At the 5th second you will hear a short beep: do not release the button.
+4. Pairing starts at the 10th second. The robot turns a little and restarts, this is normal. When the lights turn white, the devices are paired.
 
 ### Driving by tilting the control board
 
@@ -125,7 +130,7 @@ Tilt driving switches off as soon as you put a token in a cell or press **▶ St
 
 To program movement, place command tokens in the cells of the control board, for example "Forward", "Left", "Function". You can add repeat counts, angles, distances, and arithmetic operations to the commands.
 
-"Bridges" with indicators link the cells into pairs. One cell of a pair holds the command, the other holds the value or the repeat.
+Lines with indicators link the cells into pairs. One cell of a pair holds the command, the other holds the value or the repeat.
 
 _Below is an example program with a loop: the loop repeats the same part of the program. The robot drives along a square:_
 
@@ -140,7 +145,7 @@ _Below is an example program with a loop: the loop repeats the same part of the 
 
 [Run in the simulator](https://simulator.primastem.com/#top=cfor,crig,cfun.r003&fn=cfor,crig&s=l1144402&r=225-525-0&run)
 
-Place commands in the top row of the control board first (6 pairs). The robot runs them from left to right. The robot skips empty cells and errors. An error is, for example, two commands in one pair or a value without a command.
+Place commands in the top row of the control board first (6 pairs). The robot runs them from left to right. The robot skips empty cells and faulty pairs, for example two commands in one pair or a value without a command.
 
 The order of the tokens decides how the robot moves.
 
@@ -150,40 +155,39 @@ By default:
 
 - "Forward" moves 15 cm.
 - "Left" and "Right" turn 90°.
-- Repeats (loops) repeat the command several times.
+- Repeat tokens (loops) run a command several times.
 - "Function" calls the subroutine from the bottom row of the control board (5 pairs).
 - You can call the subroutine several times: put a repeat token in the pair with "Function" (example above).
 
-### Important functions
+### Important features
 
 - **Stop** the program: press **▶ Start** again while the robot moves.
 - If you press **▶ Start** with no tokens in the top row, the control board rolls a die: 1 to 6 lilac lights come on for 2 seconds.
-- The control board remembers the last **set value** (distance or angle) for each movement command until you switch it off. For example, if "Forward" got 100, all following "Forward" commands also move 100 mm.
-- Values after arithmetic are also saved, so every new start keeps counting: "Forward" and "+50" moves 200 mm, then 250, then 300. To start over, switch the control board off and on.
-- The service token "Default Step" changes the **default step**. It changes the step for "Forward" and "Backward". For example, for 12 cm, place it with the number 120. The value is saved after power-off. Numbers from 1 to 999 work. Without a number, the token returns the step to 150 mm. With arithmetic or zero, the cell blinks red and the step stays the same.
-- The control board and robot **switch off by themselves** if nothing happens for 15 minutes.
+- The control board remembers the last **set value** (distance or angle) for each movement command until you switch it off. For example, if you give "Forward" 100, every later "Forward" also moves 100 mm.
+- Results of arithmetic are saved too, so each new run carries on from the last value: "Forward" and "+50" moves 200 mm, then 250, then 300. To start over, switch the control board off and on.
+- The "Default Step" settings token changes the **default step**. It sets the step length for "Forward" and "Backward". For example, for 12 cm, place it in a pair with the number 120 and press **▶ Start**. The value is saved after power-off. Numbers from 1 to 999 work. Without a number, the token returns the step to 150 mm. With arithmetic or zero, the cell blinks red and the step stays the same.
+- To **switch off** the robot or the control board, press the power button again: the device switches off at once. If nothing happens for 15 minutes, they switch off by themselves.
 - While the robot waits for a command, it blinks its eyes. This shows that it is on and ready.
-- **Short press the robot button**, and the robot reads the token under itself and says what it is.
-- **All robot sounds** turn off and on when you hold the robot button for 5 seconds. Wait for the short beep and release. The robot flashes red if the sound is now off and green if it is on.
-- **Control board sound** turns off and on when you hold **▶ Start** for 5 seconds. Wait for the short beep and release. This does not work while a program is running.
+- **The robot reads the token underneath it** after each movement command and says what it is. To read a token without a program, press the robot button briefly.
+- To turn **all robot sounds** off or on, hold the robot button for 5 seconds. Wait for the short beep and release. Do not hold it any longer: at the 10th second the robot settings are reset. The robot flashes red if the sound is now off and green if it is on.
+- To turn the **control board sound** off or on, hold **▶ Start** for 5 seconds. Wait for the short beep and release. This does not work while a program is running.
 - **After a firmware update**, the robot may need movement calibration.
 - **Robot settings reset**: hold the robot button for 10 seconds (details in "Robot calibration" below).
-- **Control board and robot pairing** may be needed after a firmware update. When the control board glows light blue, hold **▶ Start** for more than 10 seconds. The beep at the 5th second means keep holding.
 
 ### Robot calibration
 
 - Before calibrating, update the robot and the control board to the latest stable firmware at [update.primastem.com](https://update.primastem.com) ([how to update](/en/update)). On old firmware, calibration can be inaccurate.
-- First run the "Calibration" token without a number. The robot checks motor polarity, removes backlash and sets up straight-line movement. This takes up to 2 minutes. For the first half minute the robot must stand still, do not touch it. The robot button does not work during this time.
+- Place the robot on a flat surface. Put the red token with a gear ("Calibration") on the control board without a number and press **▶ Start**. The robot checks motor polarity, takes up backlash and tunes straight-line driving. This takes up to 2 minutes. For the first half minute the robot must stand still. Do not touch it. The robot button does not work during this time.
 - Green light and "Saved": the calibration is stored. Red light and "Error!": run it again. If the robot adds "Check the motor" and this repeats, write to [support](/en/contacts).
 - If the robot says "Calibration needed" when you switch it on, run the "Calibration" token without a number.
-- Then calibrate the turn angles. Mark the exact orientation of the robot on the table. You need 32 turns of 90° clockwise: build the program "Repeat 8" and "Right" and run it four times. The robot should make eight full rotations (90 × 32 = 2880°) and return to its original orientation.
-- Check how far the robot is off the mark, and correct it with the "Calibration" token plus a number. If the robot stops before the mark, add "+", for example "Calibration" and "+5". If it goes past, add "−", for example "Calibration" and "−5". Then press **▶ Start**. The number is how many degrees the robot was off over all 32 turns together. The robot accepts numbers up to 180. If the number is bigger, or the robot cannot save the correction, the robot flashes red three times and says "Error!", and all lights on the control board flash red. A plain number without "+" or "−" next to "Calibration" does not work: the cell turns red at once, before you press **▶ Start**.
-- Repeat until the robot returns exactly to its original orientation.
+- Then calibrate the turn angles. Mark on the table exactly which way the robot is facing. You need 32 turns of 90° clockwise: build the program "Repeat 8" and "Right" and run it four times. The robot should make eight full rotations (90 × 32 = 2880°) and face the same way as at the start.
+- Check how far the robot is off the mark, and correct it with the "Calibration" token plus a number. If the robot stops before the mark, add "+", for example "Calibration" and "+5". If it goes past, add "−", for example "Calibration" and "−5". Then press **▶ Start**. The number is how many degrees the robot was off over all 32 turns together. A shift of 1 cm at the edge of the robot is about 10°. Corrections add up: if you do not have the number you need, take the nearest smaller one and repeat the check. The robot accepts numbers up to 180. If the number is bigger, or the robot cannot save the correction, the robot flashes red three times and says "Error!", and all lights on the control board flash red. A plain number without "+" or "−" next to "Calibration" does not work: the cell turns red at once, before you press **▶ Start**.
+- Repeat until the robot faces exactly the same way as at the start.
 - The calibration is saved after power-off.
-- Attention! Calibration reset: hold the robot button for 10 seconds, the lights flash red, green, blue and white. The reset erases the movement and turn calibration, the volume and the muted sound. The pairing with the control board stays. After the reset, switch the robot off and on, then redo the calibration from the start.
+- **Resetting the robot settings:** hold the robot button for 10 seconds, the lights flash red, green, blue and white. The reset erases the movement and turn calibration, the volume and the muted sound. The pairing with the control board stays. After the reset, switch the robot off and on, then redo the calibration from the start.
 
 <Accordion title="Calibration of the first device version (MVP) with a 10 cm diameter robot" icon="rectangle-terminal">
-  This method is only for the first version (MVP). On new firmware, "Calibration" with a plain number does not work: the cell blinks red.
+This method is only for the first version (MVP). On new firmware, "Calibration" with a plain number does not work: the cell stays red.
 
   1. To calibrate the gyroscope, place the robot on a horizontal surface, place the "Calibration" token on the control board and press **▶ Start**.
   2. To calibrate the movement distance, measure how far the robot actually moves with the "Forward" command. Place the "Calibration" token and the token with the required value, then press **▶ Start**. You can write the value to any NFC token with an NFC phone: as text in the form nXXX (for example, n095 for 95 mm). After this, the robot moves the exact distance.
@@ -191,7 +195,7 @@ By default:
 
 ### Programming NFC tokens
 
-You can change tokens or **make your own**: commands, numbers, or arithmetic operations. You need a phone with NFC and an app that reads and writes tags, for example "NFC Tools". Write the code to a blank NFC tag as plain text of 4 characters.
+You can change tokens or **make your own**: commands, numbers, or arithmetic operations. You need a phone with NFC and an app that reads and writes tags, for example "NFC Tools". Write the code to a blank NFC tag as plain text of 4 characters. The codes and a video are on the [Command tokens](/en/nfc) page.
 
 ## Important
 
@@ -205,11 +209,11 @@ Charging the control board and robot for 1 hour is enough for 1–2 lessons. A f
 
 At switch-on the lights show the battery level: green, yellow or red. Red at switch-on means charge it soon. When the battery runs out, the device (robot or control board) says "Charge me" and switches off.
 
-If the set is not used for a long time, charge the batteries **once every 2–3 months**. After a deep discharge, the batteries may fail and need replacement.
+If the kit is not used for a long time, charge the batteries **once every 2–3 months**. After a deep discharge, the batteries may fail and need replacement.
 
 **Do not open the device** yourself. If it breaks or the batteries need replacement, contact the seller or an electronics repair shop.
 
-Store, use and charge the set in a dry room at a temperature from \+5 to \+35 °C. Keep it away from direct sunlight, liquids, dust, and sudden changes of temperature or humidity: they cause condensation.
+Store, use and charge the kit in a dry room at a temperature from \+5 to \+35 °C. Keep it away from direct sunlight, liquids, dust, and sudden changes of temperature or humidity: they cause condensation.
 
 Avoid shocks and vibration. Transport and store the device in its original packaging at a temperature from \+5 to \+35 °C, and protect it from damage and moisture.
 

@@ -13,7 +13,7 @@ The order is always the same. It is written on the [“How to find the error”]
 
 1. Draw in pencil what you expect to get.
 2. Run the program.
-3. Compare the robot's line with the pencil drawing.
+3. Compare the robot's line with the pencil drawing. No match? Check that the robot was placed correctly and whether the board was switched off.
 4. Find the first command after which the robot went the wrong way.
 5. Change one token and run again.
 
@@ -29,14 +29,14 @@ The group turns into a repair shop. The “customer” wanted the digit 1 and a 
 
 - Learn to look for the first wrong command, not the last one.
 - Learn that a wrong turn shows only on the next line.
-- Learn to name the error: wrong number, wrong turn, wrong direction.
+- Learn to name the error: wrong length, wrong turn angle, wrong turn direction.
 
 ### What you need
 
 For each group:
 
 - the robot, the board and a marker;
-- tokens: 3 Forward, 1 Backward, 2 Left, 1 Right, Function, repeat × 3;
+- tokens: 3 Forward, 1 Backward, 2 Left, 1 Right, Function, repeat × 3; for the extra task, also the tokens for a letter that the child chooses;
 - numbers: 15, 40, 50, 90, 100 (two tokens), 120, 135 and 150;
 - the “How to find the error” card;
 - a pencil, a ruler, masking tape and the roles card.
@@ -81,7 +81,7 @@ Board: top row Forward 100, Backward 50, Left 90, Forward 100, Right 135, Forwar
 
 The children will say “stop” at the last line: the beak went to the right. Ask: “The line is wrong. What did the robot do just before it?” It turned right, but it had to turn left. So the first wrong command is the fifth, not the sixth.
 
-Ask the children to change one token: Right to Left. The number 135 is correct, so leave it as it is. Run the program on the sheet with the pencil drawing. Now the lines match.
+Ask the children to change one token: Right to Left. The number 135 is correct, so leave it as it is. Run the program on the children's sheets, one at a time. Now the lines match.
 
 Board: top row Forward 100, Backward 50, Left 90, Forward 100, Left 135, Forward 40.
 
@@ -98,7 +98,7 @@ Board: top row Forward 100, Backward 50, Left 90, Forward 100, Left 135, Forward
 
 ### Part 3: the second and third orders, a little flag, 15 minutes
 
-The customer wanted a little flag: a pole 15 cm long with a small triangle above it. The left side of the triangle is 5 cm and continues the pole upward, and its tip points right. The whole flag is 20 cm high. One child draws this flag in pencil on a sheet without a frame, and the others build the program from their piece of paper.
+The customer wanted a little flag: a pole 15 cm long with a triangle above it, all of its sides 5 cm. The left side continues the pole upward. The tip is on the right, across from the middle of that side and a little more than 4 squares away from it. The whole flag is 20 cm high. One child draws this flag in pencil on a sheet without a frame, and the others build the program from their piece of paper.
 
 On both sheets without a frame, the start is on the bottom line of the grid, 8 squares to the right of its left corner. The robot faces up. From the dot, draw a line 15 squares up and a line 8 squares to the right. Draw an arrow at the end of the upper line.
 
@@ -159,8 +159,8 @@ If a group cannot find the error, give a hint: “Did the line go the wrong way?
 
 Put the flags from the second and third orders side by side. The children wanted the same thing, but the errors are different. Ask them to name all three:
 
-- in the digit one, the wrong direction: right instead of left;
-- in the second order, the wrong number: 15 instead of 150;
+- in the digit one, the wrong turn direction: right instead of left;
+- in the second order, the wrong length: 15 instead of 150;
 - in the third order, the wrong turn angle: 90 instead of 120.
 
 The children write in their notebooks: “I look for the first wrong command. I change one token.”
@@ -168,8 +168,6 @@ The children write in their notebooks: “I look for the first wrong command. I 
 ### Find the error
 
 Tell the children: “Chris was fixing the digit one. He saw that the beak went the wrong way and changed the last command: he put Backward 40 in place of Forward 40. Did it work?”
-
-**Answer.** No. The beak ended up on the left, but it points up and goes outside the frame. Chris changed the command where the error showed. But the wrong command was the one before it, the turn.
 
 Board: top row Forward 100, Backward 50, Left 90, Forward 100, Right 135, Backward 40.
 
@@ -183,6 +181,8 @@ Board: top row Forward 100, Backward 50, Left 90, Forward 100, Right 135, Backwa
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Answer.** No. The beak ended up on the left, but it points up and goes outside the frame. Chris changed the command where the error showed. But the wrong command was the one before it, the turn.
 
 ### For children who finish early
 

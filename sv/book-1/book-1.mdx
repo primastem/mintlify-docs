@@ -89,7 +89,7 @@ Innehållet beror på vilket set du har.
 ### Så slår du på roboten och kontrollpanelen
 
 1. Slå på roboten: knappen sitter ovanpå och runt den finns strömsymbolen, en ring med ett litet streck. Slå sedan på kontrollpanelen med knappen framtill till vänster.
-2. Så länge de inte har kontakt lyser båda ljusblått. När de får kontakt lyser de lediga cellerna på kontrollpanelen vitt.
+2. Så länge de inte har kontakt lyser båda ljusblått. När de får kontakt lyser den övre raden på kontrollpanelen vitt.
 3. Roboten är redo när den blinkar med ögonen.
 
 Så länge det inte ligger några brickor på kontrollpanelen ska du hålla den plant: roboten kör dit du lutar kontrollpanelen. Lägg den första brickan, så slutar det.
@@ -138,7 +138,7 @@ Du stoppar roboten genom att trycka på **▶ Start** en gång till. Kontrollera
 
 1. Stod roboten på rätt ruta och tittade den åt rätt håll?
 2. Ligger alla brickor i rätt ordning, från vänster till höger?
-3. Lyser någon lampa på kontrollpanelen rött? En cell lyser rött när brickorna i den ligger fel. Roboten hoppar över den.
+3. Lyser någon lampa på kontrollpanelen rött? En dubbelcell lyser rött när brickorna i den ligger fel. Roboten hoppar över den.
 
 ## Roboten och kontrollpanelen
 
@@ -167,7 +167,7 @@ Till aktiviteterna i den här boken behövs ”Framåt”, ”Vänster”, ”H�
 
 - **A** är övre raden: 6 dubbelceller. Här lägger man programmet.
 - **B** är knappen **▶ Start**. Den startar programmet, och medan roboten kör stoppar den roboten.
-- **C** är nedre raden: 5 dubbelceller. Här lägger man kommandona till brickan ”Funktion”.
+- **C** är nedre raden: 5 dubbelceller. Här lägger man kommandona till brickan ”Funktion”. Den här raden lyser bara när ”Funktion” ligger i övre raden.
 - **D** är de två cellerna i en dubbelcell. Oftast läggs kommandot i den övre cellen och en upprepningsbricka eller ett tal i den nedre.
 - **E** är en linje med pilar. Den visar i vilken ordning roboten utför kommandona.
 - **F** är en lampa. Varje dubbelcell har en.
@@ -208,11 +208,16 @@ Här ligger ”Framåt” och ”Höger” i nedre raden. När roboten kommer ti
 
 Du kan lägga ”Funktion” flera gånger. Nästa program har tre stycken, och under den sista ligger ”Upprepa 2”. Sammanlagt utför roboten nedre raden fyra gånger och kör runt en kvadrat.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Programmet på kontrollpanelen">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Robotens väg">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Ström
 
@@ -226,7 +231,7 @@ Roboten och kontrollpanelen kopplar upp sig mot varandra själva via Bluetooth, 
 
 Om roboten är ny eller om de inte får kontakt, koppla ihop dem på nytt:
 
-1. Slå på roboten och sedan kontrollpanelen.
+1. Om det finns andra robotar i närheten, stäng av dem. Slå på din robot och sedan kontrollpanelen.
 2. Tryck på **▶ Start** och håll in den i mer än 10 sekunder. Efter 5 sekunder hörs en kort signal, men släpp inte knappen.
 3. Efter 10 sekunder börjar roboten och kontrollpanelen koppla ihop sig.
 
@@ -252,7 +257,7 @@ En tom karta:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Samma karta med bilder:
+Ett exempel på en karta med bilder:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Gör barnen uppmärksamma på det här: ”En sväng flyttar inte roboten till e
 
 ### Del 4: vi provar själva, 6 minuter
 
-Barnen turas om att lägga ett program med tre brickor i valfri ordning och starta det. Före körningen säger varje barn vad roboten gör först och vad den gör sedan.
-
 Visa två regler:
 
 - man lägger bara ett kommando i varje dubbelcell;
 - roboten utför kommandona från vänster till höger.
+
+Barnen turas om att lägga ett program med tre brickor i valfri ordning och starta det. Före körningen säger varje barn vad roboten gör först och vad den gör sedan.
 
 Om roboten närmar sig bordskanten, stoppa den genom att trycka på **▶ Start** en gång till.
 
@@ -380,7 +385,7 @@ I aktivitet 2 körde roboten själv. Nu flyttar barnen den för hand efter komma
 
 - kartan, roboten och kontrollpanelen;
 - brickor: 3 ”Framåt”, 1 ”Vänster” och 1 ”Höger”;
-- [uppdragskort](/sv/book-1/attachment-2), en uppsättning per grupp. Behåll det sista bladet, det med lösningarna, för dig själv;
+- [uppdragskort](/sv/book-1/attachment-2), en uppsättning per grupp. Behåll det sista bladet, det med facit, för dig själv;
 - lappar till kartan: en ring för start och en flagga för mål. I stället för lappar kan du använda klistermärken, klossar eller små figurer. Ställ en kloss i hörnet av rutan så att roboten inte kör in i den.
 
 Lägg startringen på den tredje rutan från vänster i den fjärde raden uppifrån. Den ligger kvar där hela aktiviteten.
@@ -477,7 +482,7 @@ Kontrollpanel: övre raden Framåt, Framåt, Höger, Framåt.
 
 Barnen lägger programmet från kortet på kontrollpanelen. Lägg flaggan och ställ roboten som i ett av uppdragen och tryck på **▶ Start**. Nu kör roboten själv samma väg som när ni flyttade den för hand.
 
-Välj sedan ett annat uppdrag. Rör inte brickorna, vrid bara roboten.
+Välj sedan ett annat uppdrag: flytta flaggan, ställ tillbaka roboten på start och vrid den som uppdraget kräver. Rör inte brickorna.
 
 ### Avslutning, 5 minuter
 
@@ -501,7 +506,7 @@ Barnen får se ett program och ritar på rutor hur roboten ska köra. Sedan kont
 ### Det här behöver du
 
 - bladen ”[Bilaga 3. Rita vägen efter programmet](/sv/book-1/attachment-3)” till varje barn;
-- pennor;
+- pennor, och till exemplet ett stort pappersark;
 - för kontrollen: kartan, roboten, kontrollpanelen och brickor: 4 ”Framåt”, 1 ”Vänster”, 1 ”Höger”.
 
 ### Del 1: ett exempel tillsammans, 8 minuter
@@ -510,7 +515,7 @@ Rita rutor på ett stort blad, och rita roboten nere i vänstra hörnet så att 
 
 ### Del 2: vi ritar, 17 minuter
 
-På bladen finns fyra kartor. Program A är ett och samma program till två kartor, där roboten tittar åt olika håll. På bladet med Program B har varje karta ett eget program. Barnen ritar vägen och markerar rutan där roboten stannar.
+På bladen finns fyra kartor. Program A är ett och samma program till två kartor, där roboten tittar åt olika håll. Program B och C har en karta var. Barnen ritar vägen och markerar rutan där roboten stannar.
 
 Om det är svårt för ett barn, ge barnet en liten leksak i stället för roboten. Låt barnet flytta den över kartan på bladet och vrida den vid varje kommando.
 
@@ -554,7 +559,7 @@ Kontrollpanel: övre raden Framåt, Framåt, Framåt.
   </Frame>
 </Columns>
 
-**Program B, första kartan.** Roboten tittar uppåt, svänger åt höger och kör två rutor.
+**Program B.** Roboten tittar uppåt, svänger åt höger och kör två rutor.
 
 Kontrollpanel: övre raden Höger, Framåt, Framåt.
 
@@ -569,7 +574,7 @@ Kontrollpanel: övre raden Höger, Framåt, Framåt.
   </Frame>
 </Columns>
 
-**Program B, andra kartan.** Roboten kör en ruta uppåt, svänger åt höger och kör en ruta till. Sedan svänger den åt vänster och kör två rutor uppåt.
+**Program C.** Roboten kör en ruta uppåt, svänger åt höger och kör en ruta till. Sedan svänger den åt vänster och kör två rutor uppåt.
 
 Kontrollpanel: övre raden Framåt, Höger, Framåt, Vänster, Framåt, Framåt.
 
@@ -692,7 +697,7 @@ Kontrollpanel: övre raden Framåt, Framåt, Vänster, Framåt.
 ### Del 2: vi leker, 32 minuter
 
 1. Det första barnet slår tärningen två gånger. Det första talet är kolumnen, räkna från vänster. Det andra talet är raden, räkna uppifrån. De andra lägger flaggan på den rutan.
-2. Det andra barnet bestämmer åt vilket håll roboten tittar på start och lägger programmet.
+2. Det andra barnet bestämmer åt vilket håll roboten tittar på start och lägger programmet. Räcker inte sex dubbelceller? Ställ roboten med ögonen mot flaggan och välj en väg med en sväng.
 3. Det tredje barnet flyttar roboten för hand efter kommandona och kontrollerar att den kommer fram till flaggan.
 4. Ställ tillbaka roboten på start, vrid den så som ni bestämde och tryck på **▶ Start**.
 5. Kom roboten inte fram? Leta upp felet tillsammans, rätta det och starta igen.
@@ -740,7 +745,7 @@ Ett barn lägger två brickor ”Framåt” i övre raden och startar roboten. R
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Nu flyttar barnet båda ”Framåt” till nedre raden och lägger en ”Funktion” i övre raden. Fråga: ”Vad kommer roboten att göra?”
+Nu tar barnet bort båda ”Framåt” och lägger en ”Funktion” i övre raden. Nedre raden tänds. Barnet lägger båda ”Framåt” där. Fråga: ”Vad kommer roboten att göra?”
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ Roboten kör två rutor och svänger åt höger.
 
 ### Del 3: fyra brickor ”Funktion”, 7 minuter
 
-Ta bort allt i övre raden. Låt en ”Framåt” ligga kvar i nedre raden och lägg ”Höger” i nästa dubbelcell till höger. Lägg fyra brickor ”Funktion” i övre raden.
+Låt ”Funktion” ligga kvar i övre raden, ta bort ”Höger” och lägg dit tre ”Funktion” till. Nu finns det fyra. Låt en ”Framåt” ligga kvar i nedre raden och lägg ”Höger” i nästa dubbelcell till höger.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ Vägen är lång, och det finns bara fyra ”Framåt”. Barnen upptäcker själ
 
 Start är nere i kartans högra hörn. Lägg nattbilden 4 rutor upp och 4 rutor åt vänster från start. Det är den andra rutan från vänster i den andra raden uppifrån. På bilden av vägen här nedanför finns också andra teckningar, men dem behöver du inte lägga ut.
 
-Har ni flera grupper gör varje grupp sitt program på bordet med brickor eller med papperslappar där barnen själva har ritat kommandona, 4 av varje sort. Roboten och kontrollpanelen behövs bara för kontrollen.
+Har ni flera grupper och bara ett set arbetar en grupp med kontrollpanelen. De andra gör sina program på bordet med papperslappar där de själva har ritat kommandona, 4 av varje sort. Lapparna läggs i två rader, som på kontrollpanelen: programmet överst och kommandona till ”Funktion” under. De grupperna behöver roboten och kontrollpanelen bara för kontrollen.
 
 ### Del 1: vi väljer en väg, 10 minuter
 
@@ -807,11 +812,11 @@ Barnen visar vägar. Ett barn flyttar roboten för hand, och de andra räknar hu
 
 ### Del 2: brickorna räcker inte, 18 minuter
 
-Be barnen lägga ut programmet. Snart tar brickorna ”Framåt” slut: det finns fyra, men de behöver åtta.
+Be barnen lägga ut programmet: gruppen med kontrollpanelen lägger brickor på den, och grupperna utan kontrollpanel lägger lappar på bordet. Snart tar ”Framåt” slut: det finns fyra, men de behöver åtta.
 
-Fråga: ”Vilken bricka kan ersätta flera andra?” Ge barnen tid att tänka. Lägg ut två rader på bordet som på kontrollpanelen: programmet överst och kommandona till ”Funktion” under.
+Fråga: ”Vilken bricka kan ersätta flera andra?” Ge barnen tid att tänka. På kontrollpanelen ska ”Funktion” läggas i övre raden först: då tänds nedre raden, och där kan man lägga kommandon.
 
-Om de inte kommer på det, ge en ledtråd: ”Vi lägger alla fyra ’Framåt’ i nedre raden. Hur många rutor kör roboten när den ser ’Funktion’?” Går det inte med den valda vägen, föreslå en rak: fyra rutor uppåt och fyra åt vänster.
+Om de inte kommer på det, ge en ledtråd: ”Vi lägger ’Funktion’ i övre raden och alla fyra ’Framåt’ i nedre raden. Hur många rutor kör roboten när den ser ’Funktion’?” Går det inte med den valda vägen, föreslå en rak: fyra rutor uppåt och fyra åt vänster.
 
 **Första lösningen.** Roboten kör fyra rutor uppåt, svänger åt vänster och kör fyra till.
 
@@ -828,7 +833,7 @@ Kontrollpanel: övre raden Funktion, Vänster, Funktion. Nedre raden: Framåt, F
   </Frame>
 </Columns>
 
-**Andra lösningen.** Roboten kör som i en trappa: en ruta uppåt, en ruta åt vänster, och det fyra gånger.
+**Andra lösningen, en trappa.** Den är svårare. Föreslå den i del 3 för de barn som redan har klarat den första, om det finns tid över. Roboten kör så här: en ruta uppåt, en ruta åt vänster, och det fyra gånger.
 
 Kontrollpanel: övre raden Funktion, Funktion, Funktion, Funktion. Nedre raden: Framåt, Vänster, Framåt, Höger.
 
@@ -838,13 +843,13 @@ Kontrollpanel: övre raden Funktion, Funktion, Funktion, Funktion. Nedre raden: 
 
 ### Del 3: vi startar programmet, 12 minuter
 
-Barnen lägger programmet på kontrollpanelen. Ställ roboten nere i högra hörnet så att den tittar uppåt och tryck på **▶ Start**.
+Ställ roboten nere i högra hörnet så att den tittar uppåt. Gruppen med kontrollpanelen trycker på **▶ Start**. Sedan turas grupperna utan kontrollpanel om att lägga sitt program på den med brickor och starta roboten.
 
 Kom roboten inte fram? Leta upp brickan efter vilken den svängde fel. Rätta programmet och starta det igen.
 
 ### Avslutning, 5 minuter
 
-Fråga: ”Varför räckte det med fyra ’Framåt’?” De låg i nedre raden, och roboten gick igenom dem två gånger. I lösningen med trappan räckte det faktiskt med två.
+Fråga: ”Varför räckte det med fyra ’Framåt’?” De låg i nedre raden, och roboten gick igenom dem två gånger. Om barnen har provat trappan, berätta att där räckte det med två.
 
 ---
 
@@ -905,7 +910,7 @@ Kontrollpanel: övre raden Framåt, Vänster, Framåt, Höger, Framåt.
 
 [Kör i simulatorn](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-Roboten stannade en ruta nedanför berget. Fråga: ”Vad saknas?”
+Roboten stannade en ruta nedanför berget. Fråga: ”Vad är fel i programmet?”
 
 **Svar.** En bricka ”Framåt” efter ”Vänster”. Det rätta programmet är detsamma som i den första delen.
 
@@ -931,8 +936,8 @@ Programmen har fel igen, men roboten står inte på bordet än. Barnen letar eft
 ### Det här behöver du
 
 - bladen ”[Bilaga 4. Hitta och rätta felet i programmet](/sv/book-1/attachment-4)” till varje barn;
-- pennor i två färger;
-- för kontrollen: kartan, roboten, kontrollpanelen och brickor: 4 ”Framåt”, 1 ”Vänster” och 2 ”Höger”.
+- pennor, men inte blå: på bladet finns blå pilar;
+- för kontrollen: kartan, roboten, kontrollpanelen och brickor: 4 ”Framåt”, 3 ”Vänster” och 2 ”Höger”.
 
 ### Del 1: så fungerar bladet, 5 minuter
 
@@ -949,10 +954,10 @@ Berätta vilka sorters fel det finns:
 Barnen arbetar så här med varje program:
 
 1. De ritar med penna hur roboten kör med programmet som har ett fel.
-2. De letar upp stället där vägen lämnar de blå pilarna.
+2. De letar upp stället där vägen lämnar de blå pilarna eller tar slut före flaggan.
 3. De ritar eller skriver det rätta programmet på den tomma kontrollpanelen. De kan rita pilar i stället för ord.
 
-I Program 3 tittar roboten åt vänster på start, så säg det till barnen. På grund av felet kör den utanför kartans kant, och linjen dras dit också.
+Gå igenom Program 3 tillsammans, det är det svåraste. Roboten tittar åt vänster på start, visa barnen det. På grund av felet kör den utanför kartans kant, och linjen dras dit också.
 
 Om det är svårt för ett barn kan barnet flytta en liten leksak över kartan och vrida den vid varje kommando.
 
@@ -996,7 +1001,7 @@ På den första bilden är felet markerat med rött, och den andra visar det rä
   </Frame>
 </Columns>
 
-**Program 3.** Den andra ”Höger” i början har glömts bort. Roboten tittar åt vänster, och för att köra åt höger måste den svänga två gånger.
+**Program 3.** Den andra ”Höger” i början har glömts bort. Roboten tittar åt vänster, och för att köra åt höger måste den svänga två gånger. Man kan också lägga två ”Vänster”, det är också rätt.
 
 <Columns cols={3}>
   <Frame caption="Program med fel">
@@ -1088,7 +1093,7 @@ Roboten hamnar på rutan som ligger en ruta upp och en ruta åt höger från sta
 
 ### Del 2: vi leker, 32 minuter
 
-1. **Programmet.** Ett barn ställer roboten i ett hörn av kartan. I nedre raden lägger barnet två kommandon och i övre raden en till tre brickor, och minst en av dem är ”Funktion”.
+1. **Programmet.** Ett barn ställer roboten i ett hörn av kartan. I övre raden lägger barnet en till tre brickor, och minst en av dem är ”Funktion”. I nedre raden lägger barnet två kommandon.
 2. **Vi gissar.** De andra lägger sina lappar i rutornas hörn. Påminn dem: ”Ser du ’Funktion’, så läs nedre raden.”
 3. **Vi kontrollerar.** Ett barn flyttar roboten för hand efter programmet. Sedan ställer ni tillbaka roboten i hörnet och trycker på **▶ Start**.
 
@@ -1118,7 +1123,7 @@ Robotens kretskort styr två motorer på 5 V, två färgade lampor och ljud. Kon
 
 ### Egna brickor
 
-Du kan göra extra brickor, till exempel ”Upprepa 15” eller några fler ”Framåt”. Då behöver du tomma brickor med NFC-klistermärken och en telefon med NFC. De flesta klistermärken med frekvensen 13,56 MHz fungerar.
+Du kan göra extra brickor, till exempel ”Upprepa 15” eller några fler ”Framåt”. Då behöver du tomma brickor med NFC-klistermärken och en telefon med NFC. Klistermärken på 13,56 MHz av typen NTAG213, NTAG215 eller NTAG216 fungerar.
 
 En videoinstruktion finns på vår YouTube-kanal: https://www.youtube.com/@primastem
 

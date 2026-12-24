@@ -7,7 +7,7 @@ mode: "default"
 
 For utskrift: [PDF av hele boken, A4](https://github.com/primastem/mintlify-docs/raw/main/no/book-3/files/book-3.pdf)
 
-Det siste kapittelet har ingen nye brikker. Barna tegner en gate med hus, limer sammen en kube og skriver programmene sine i et ekte programmeringsspråk.
+Det siste kapittelet har ingen nye brikker. Barna tegner en gate med hus og kubens utbretting, og skriver programmene sine i et ekte programmeringsspråk.
 
 ## Aktivitet 7.1. En gate med hus
 
@@ -61,7 +61,7 @@ Gå gjennom programmet sammen med barna:
 1. Fremover 100: roboten tegner den venstre siden av taket.
 2. Høyre 120, Fremover: den høyre siden av taket.
 3. Høyre, Fremover: bunnen av taket. Det er ingen tall, kontrollpanelet husker 120 og 100.
-4. Funksjon tre ganger: en kvart omdreining til venstre og en vegg til.
+4. Funksjon tre ganger: en kvart omdreining til venstre og en side til i kvadratet.
 
 Spør: «Hvor ligger tallet som bestemmer størrelsen på hele huset?» Under den første kommandoen.
 
@@ -71,7 +71,7 @@ Legg A3-arket med kortsiden mot deg.
 
 1. Tegn bakkelinjen med linjal 7 cm fra nederste kant.
 2. Start: 7 cm fra venstre kant og 10 cm over bakkelinjen. Det er øverste venstre hjørne av veggene.
-3. Tegn en blyantstrek på 10 cm oppover fra startpunktet. Legg vinkelmalen inntil streken: den spisse tuppen på startpunktet, den lange kanten uten pil langs streken.
+3. Tegn en blyantstrek på 10 cm oppover fra startpunktet. Legg vinkelmalen inntil streken: det grønne punktet på start, den venstre kanten langs streken.
 4. Tegn langs kanten med pilen. Roboten ser langs denne pilen: oppover og litt til høyre.
 
 Ta bort vinkelmalen og start roboten. Huset er 10 cm bredt og nesten 19 cm høyt.
@@ -107,8 +107,6 @@ Fortell barna: «Bunnen av taket gikk på skrå, og veggene ble skjeve. Hvilken 
 
 Kortskrift: `F100 R120 F R90 F FN ×3 [L F]`.
 
-**Svar.** Den fjerde: Høyre 90. Der skal det ligge «Høyre» uten tall, den gjentar 120.
-
 Kontrollpanel: øverste rad Fremover 100, Høyre 120, Fremover, Høyre 90, Fremover, Funksjon × 3. Nederste rad: Venstre, Fremover.
 
 [Kjør i simulatoren](https://simulator.primastem.com/#top=cfor.n100,crig.n120,cfor,crig.n090,cfor,cfun.r003&fn=clef,cfor&s=l1047402&r=225-275-30&run)
@@ -121,6 +119,8 @@ Kontrollpanel: øverste rad Fremover 100, Høyre 120, Fremover, Høyre 90, Fremo
     <img src="../../images/book-3/lessons/b3-7-1-2-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Svar.** Den fjerde: Høyre 90. Der skal det ligge «Høyre» uten tall, den gjentar 120.
 
 ### For dem som blir raskt ferdige
 
@@ -139,7 +139,7 @@ Roboten tegner seks kvadrater som ligger i et kors. Klipper du ut tegningen og b
 ### Mål
 
 - Regne ut hvor på arket de seks startpunktene skal være.
-- Lage en romlig figur av en flat tegning.
+- Se hvordan en kube bretter seg ut til en flat tegning.
 
 ### Dette trenger du
 
@@ -152,7 +152,7 @@ Til hver gruppe:
 - et A4-ark til ekstraoppgaven;
 - [Rutenett med rammer](/no/book-3/sheet-blank-1cm), siden uten rammer;
 - [Startplan](/no/book-3/sheet-plan);
-- blyant, linjal, saks, malertape og rollekortet.
+- blyant, linjal, malertape og rollekortet.
 
 Lim sammen en papirkube med sider på 10 cm på forhånd. Lim den slik at den kan brettes ut igjen.
 
@@ -252,11 +252,6 @@ Til hver gruppe:
 - skrivebok;
 - en datamaskin eller et nettbrett med nettstedet [calormen.com/jslogo](https://www.calormen.com/jslogo/). Skriv programmet i linjen nederst og trykk på Run.
 
-Har dere ikke datamaskiner, trenger dere:
-
-- robot, kontrollpanel, tusj og et A3-ark;
-- brikker: «Funksjon», 2 «Fremover», «Høyre», gjentakelsesbrikken × 18, tallet 10 og +10.
-
 Eksempler på programmer for den voksne finner du på siden [PrimaSTEM og LOGO](/no/logo).
 
 ### Del 1: ett program, tre skrivemåter, 6 minutter
@@ -287,9 +282,9 @@ Barna oversetter sneglen `F10 FN ×18 [F+10 R]`.
 
 **Svar:** `make "a 10 fd :a repeat 18 [make "a :a + 10 fd :a rt 90]`
 
-Gruppene kjører alle de fire programmene på nettstedet.
+Gruppene kjører alle de fire programmene på nettstedet. Skriv `cs` før hvert nytt program: da blir skjermen tømt.
 
-Har dere ikke datamaskiner, bytter gruppene skrivebøker. Den andre gruppen leser teksten til sneglen, legger programmet på kontrollpanelet og kjører roboten. Start er midt på et A3-ark, roboten ser til høyre.
+Har dere ikke datamaskiner, sjekker gruppene teksten sin mot svaret.
 
 ### Oppsummering, 7 minutter
 
@@ -303,7 +298,7 @@ Fortell barna: «Et kvadrat ble oversatt slik: `repeat 4 [fd 100 rt]`. Skilpadde
 
 ### For dem som blir raskt ferdige
 
-Dette er en vanskelig oppgave. Her er spiralen fra aktivitet 6.2 i Logo. Funksjonen heter `spiral` og starter seg selv:
+Dette er en vanskelig oppgave. Her er spiralen fra aktivitet 6.2 i Logo. Funksjonen heter `spiral` og starter seg selv. For å skrive den inn linje for linje åpner du skrivefeltet med pilen i det høyre hjørnet:
 
 ```
 to spiral :a

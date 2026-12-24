@@ -32,15 +32,13 @@ Cette page s'adresse aux enseignants qui connaissent LOGO ou Scratch, et à tous
 
 Chaque commande a sa propre valeur mémorisée : si vous changez Avancer, Gauche ne change pas. Quand on éteint le tableau de contrôle, toutes les valeurs reviennent aux valeurs par défaut : 150 mm, 90°, 1 s pour la Pause. Pour changer le pas par défaut durablement, utilisez le jeton de service « Pas par défaut » (voir [Appareil et réglages](/fr/usermanual)).
 
-C'est l'enfant qui calcule. Le robot exécute le programme avec précision.
-
 ## Exemples : le même programme sur le tableau de contrôle et en LOGO
 
-Chaque exemple a un lien. Il ouvre le [simulateur](https://simulator.primastem.com) avec ce programme sur le tableau de contrôle et le lance. Éteignez et rallumez le tableau de contrôle avant chaque exemple : il retient le dernier nombre.
+Chaque exemple a un lien. Il ouvre le [simulateur](https://simulator.primastem.com) avec ce programme sur le tableau de contrôle et le lance. Sur un vrai tableau de contrôle, éteignez-le et rallumez-le avant chaque exemple : il retient le dernier nombre.
 
 ### Carré
 
-Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer 100, Droite.
+Tableau de contrôle : rangée supérieure Fonction et Répéter 4. Rangée inférieure : Avancer 100, Droite.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Pour les enfants de 4 à 6 ans, on peut se passer des nombres : Avancer et Droit
 
 ### Triangle équilatéral
 
-Tableau de contrôle : rangée supérieure Fonction × 3. Rangée inférieure : Avancer 150, Droite 120.
+Tableau de contrôle : rangée supérieure Fonction et Répéter 3. Rangée inférieure : Avancer 150, Droite 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ Pourquoi 120 et pas 60 ? Le robot tourne de l'angle extérieur. Les trois rotati
 
 ### Étoile à cinq branches
 
-Tableau de contrôle : rangée supérieure Fonction × 5. Rangée inférieure : Avancer 150, Droite 144.
+Tableau de contrôle : rangée supérieure Fonction et Répéter 5. Rangée inférieure : Avancer 150, Droite 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Cercle
 
-Tableau de contrôle : rangée supérieure Fonction × 36. Rangée inférieure : Avancer 20, Droite 10.
+Tableau de contrôle : rangée supérieure Fonction et Répéter 36. Rangée inférieure : Avancer 20, Droite 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Ici, le robot trace le cercle comme un polygone avec beaucoup de petits côtés 
 
 ### Spirale carrée (variable et arithmétique)
 
-Tableau de contrôle : rangée supérieure Avancer 20, Fonction × 18. Rangée inférieure : Droite, Avancer +20.
+Tableau de contrôle : rangée supérieure Avancer 20, Fonction et Répéter 18. Rangée inférieure : Droite, Avancer +20. Le dessin occupe 36 × 38 cm, il faut une feuille A2.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Avancer 20 fixe la valeur mémorisée. À chaque exécution de la fonction, « +
 
 ### Hexagone (angle par division)
 
-Tableau de contrôle : rangée supérieure Droite 360, Droite ÷2, Droite ÷3, Fonction × 6. Rangée inférieure : Avancer 100, Droite.
+Tableau de contrôle : rangée supérieure Droite 360, Droite ÷2, Droite ÷3, Fonction et Répéter 6. Rangée inférieure : Avancer 100, Droite.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,7 +178,7 @@ Plus de dessins : [Exemples de dessins](/fr/mathdrawings).
 PrimaSTEM couvre les bases de la géométrie tortue de LOGO. Certaines choses fonctionnent autrement, et c'est voulu :
 
 - **Dans une paire, une commande et une valeur.** Une paire de cellules contient une commande et au plus une valeur : un nombre, une répétition ou une opération. C'est pourquoi même un enfant de quatre ans peut lire le programme.
-- **Pas de conditions (`if`).** Le programme s'exécute chaque fois de la même façon. Seuls le dé et le Mouvement aléatoire apportent du hasard.
+- **Pas de conditions (`if`).** Le robot ne choisit pas quoi faire ensuite. Seuls le dé et le Mouvement aléatoire apportent du hasard.
 - **La Fonction n'a pas de paramètres nommés.** On l'appelle avec une répétition, et elle prend les valeurs définies avant l'appel (voir le tableau ci-dessus).
 - **Longueur du programme :** 6 paires dans la rangée principale, 5 dans la Fonction.
 - **On met le feutre à la main** quand l'enfant veut que le robot dessine.
@@ -190,5 +188,5 @@ Quand l'enfant a fait le tour du tableau de contrôle, le même robot fonctionne
 ## Pour aller plus loin
 
 - [Seymour Papert](https://en.wikipedia.org/wiki/Seymour_Papert), *Mindstorms: Children, Computers, and Powerful Ideas*, 1980.
-- [Guide de l'enseignant](/fr/teachersguide) : des leçons, du premier programme jusqu'à l'arithmétique.
-- [Guide pédagogique. Livre 1](/fr/book-1/book-1) : 12 leçons pour les enfants dès 4 ans.
+- [Guide de l'enseignant](/fr/teachersguide) : des activités, du premier programme jusqu'à l'arithmétique.
+- [Guide pédagogique. Livre 1](/fr/book-1/book-1) : 12 activités pour les enfants dès 4 ans.

@@ -5,7 +5,7 @@ icon: "turtle"
 mode: "default"
 ---
 
-PrimaSTEM beruht auf der Idee von [LOGO](https://de.wikipedia.org/wiki/Logo_(Programmiersprache)). Diese Sprache für Kinder entwickelten Seymour Papert und seine Kollegen 1967. In LOGO tippt das Kind Befehle ein, und eine Schildkröte zeichnet auf dem Bildschirm. In PrimaSTEM legt das Kind Tokens auf das Steuerboard, und ein Holzroboter mit einem Stift zeichnet auf Papier. Tastatur, Bildschirm und Text braucht das Kind nicht.
+PrimaSTEM beruht auf der Idee von [LOGO](https://de.wikipedia.org/wiki/Logo_(Programmiersprache)). Diese Sprache für Kinder entwickelten Seymour Papert und seine Kollegen 1967. In LOGO tippt das Kind Befehle ein, und eine Schildkröte zeichnet auf dem Bildschirm. In PrimaSTEM legt das Kind Tokens auf das Steuerboard, und ein Holzroboter mit einem Marker zeichnet auf Papier. Tastatur, Bildschirm und Text braucht das Kind nicht.
 
 Diese Seite ist für Lehrkräfte, die LOGO oder Scratch kennen, und für alle, die verstehen wollen, was die Tokens tatsächlich tun.
 
@@ -18,29 +18,27 @@ Diese Seite ist für Lehrkräfte, die LOGO oder Scratch kennen, und für alle, d
 | Parameter | Ein Zahlen-Token im selben Paar: Vorwärts und 100 | `forward 100` |
 | Standardwert | Vorwärts ohne Zahl fährt 150 mm, Links und Rechts ohne Zahl drehen um 90° | |
 | Schleife | Ein Wiederholungs-Token im Paar: Vorwärts und Wiederholen 4 | `repeat 4 [forward 150]` |
-| Prozedur | Die untere Reihe (5 Paare) ist die Funktion. Das Token „Funktion“ ruft sie auf | `to shape ... end`, dann `shape` |
-| Prozedur in einer Schleife | Das Token „Funktion“ und ein Wiederholungs-Token in einem Paar: Funktion und Wiederholen 5 | `repeat 5 [shape]` |
+| Prozedur | Die untere Reihe (5 Paare) ist die Funktion. Der Token „Funktion“ ruft sie auf | `to shape ... end`, dann `shape` |
+| Prozedur in einer Schleife | Der Token „Funktion“ und ein Wiederholungs-Token in einem Paar: Funktion und Wiederholen 5 | `repeat 5 [shape]` |
 | Einer Prozedur einen Wert übergeben | Vorwärts 100 fährt 100 mm und speichert 100. Rufen Sie danach eine Funktion auf, in der Vorwärts ohne Zahl steht, fährt sie ebenfalls 100. Ändern Sie Vorwärts vor dem nächsten Aufruf, und dieselbe Funktion zeichnet die Figur in einer anderen Größe | ähnlich wie `shape 100`, `shape 50` |
-| Rekursion | Das Token „Funktion“ in der unteren Reihe: Die Funktion ruft sich selbst auf, bis Sie wieder ▶ Start drücken | eine Prozedur ruft sich selbst auf |
+| Rekursion | Der Token „Funktion“ in der unteren Reihe: Die Funktion ruft sich selbst auf, bis Sie wieder ▶ Start drücken | eine Prozedur ruft sich selbst auf |
 | Variablen | Jeder Befehl merkt sich seinen letzten Wert: Vorwärts, Rückwärts, Links, Rechts und Pause sind fünf unabhängige Variablen. Vorwärts ohne Zahl fährt so weit wie das letzte Vorwärts | `make "step 100`, dann `forward :step` |
 | Arithmetik mit einer Variablen | Vorwärts und „+20“: Das Steuerboard addiert 20 zum gespeicherten Wert, und der Roboter fährt | `make "step :step + 20 forward :step` |
-| Operationen | + − × ÷ √ ^ mit dem gespeicherten Wert, von −5000 bis 5000, ganze Zahlen. Tokens für √ und ^ sind nicht im Set, Sie können sie [selbst beschreiben](/de/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
+| Operationen | + − × ÷ √ ^ mit dem gespeicherten Wert, von −5000 bis 5000, ganze Zahlen. Tokens für √ und ^ sind nicht im Set, Sie können sie [selbst anlegen](/de/nfc). | `sum`, `difference`, `product`, `quotient`, `sqrt`, `power` |
 | Negative Werte | Ein negatives Ergebnis kehrt die Bewegung um: Vorwärts −50 fährt 50 mm zurück, Links −30 dreht 30° nach rechts | `forward -50` |
-| Zufall | Das Wiederholungs-Token mit dem Würfel (1 bis 6 Mal) und das Token „Zufällige Bewegung“ | `random 6` |
-| Stift | Ein Stift in der Mitte des Roboters | `pendown` |
-| Fehlersuche | Den Roboter beobachten, das falsche Token finden, es austauschen | die Zeile korrigieren |
+| Zufall | Der Wiederholungs-Token mit dem Würfel (1 bis 6 Mal) und der Token „Zufällige Bewegung“ | `random 6` |
+| Stift | Ein Marker in der Mitte des Roboters | `pendown` |
+| Fehlersuche | Den Roboter beobachten, den falschen Token finden, es austauschen | die Zeile korrigieren |
 
 Jeder Befehl hat seinen eigenen gespeicherten Wert: Wenn Sie Vorwärts ändern, ändert sich Links nicht. Beim Ausschalten des Steuerboards kehren alle Werte zu den Standardwerten zurück: 150 mm, 90°, 1 s für Pause. Den Standardschritt ändern Sie dauerhaft mit dem Service-Token „Standardschritt“ (siehe [Gerät und Einrichtung](/de/usermanual)).
 
-Das Kind rechnet. Der Roboter führt das Programm genau aus.
-
 ## Beispiele: dasselbe Programm auf dem Steuerboard und in LOGO
 
-Jedes Beispiel hat einen Link. Er öffnet den [Simulator](https://simulator.primastem.com) mit diesem Programm auf dem Steuerboard und startet es. Schalten Sie das Steuerboard vor jedem Beispiel aus und wieder ein: Es merkt sich die letzte Zahl.
+Jedes Beispiel hat einen Link. Er öffnet den [Simulator](https://simulator.primastem.com) mit diesem Programm auf dem Steuerboard und startet es. Schalten Sie das echte Steuerboard vor jedem Beispiel aus und wieder ein: Es merkt sich die letzte Zahl.
 
 ### Quadrat
 
-Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts 100, Rechts.
+Steuerboard: obere Reihe Funktion und Wiederholen 4. Untere Reihe: Vorwärts 100, Rechts.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Für Kinder von 4–6 Jahren können Sie die Zahlen weglassen: Vorwärts und Rec
 
 ### Gleichseitiges Dreieck
 
-Steuerboard: obere Reihe Funktion × 3. Untere Reihe: Vorwärts 150, Rechts 120.
+Steuerboard: obere Reihe Funktion und Wiederholen 3. Untere Reihe: Vorwärts 150, Rechts 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -78,11 +76,11 @@ repeat 3 [forward 150 right 120]
   </Frame>
 </Columns>
 
-Warum 120 und nicht 60? Der Roboter dreht um den Außenwinkel. Die drei Drehungen zusammen müssen eine volle Umdrehung ergeben: 3 × 120 = 360.
+Warum 120 und nicht 60? Der Roboter dreht sich um den Außenwinkel. Die drei Drehungen zusammen müssen eine volle Umdrehung ergeben: 3 × 120 = 360.
 
 ### Fünfzackiger Stern
 
-Steuerboard: obere Reihe Funktion × 5. Untere Reihe: Vorwärts 150, Rechts 144.
+Steuerboard: obere Reihe Funktion und Wiederholen 5. Untere Reihe: Vorwärts 150, Rechts 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Kreis
 
-Steuerboard: obere Reihe Funktion × 36. Untere Reihe: Vorwärts 20, Rechts 10.
+Steuerboard: obere Reihe Funktion und Wiederholen 36. Untere Reihe: Vorwärts 20, Rechts 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Hier entsteht der Kreis als Vieleck mit vielen kurzen Seiten: 36 × 10° = 360°
 
 ### Quadratische Spirale (Variable und Arithmetik)
 
-Steuerboard: obere Reihe Vorwärts 20, Funktion × 18. Untere Reihe: Rechts, Vorwärts +20.
+Steuerboard: obere Reihe Vorwärts 20, Funktion und Wiederholen 18. Untere Reihe: Rechts, Vorwärts +20. Die Zeichnung ist 36 × 38 cm groß, Sie brauchen ein A2-Blatt.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Vorwärts 20 setzt den gespeicherten Wert. Bei jedem Durchlauf der Funktion verl
 
 ### Sechseck (Winkel durch Division)
 
-Steuerboard: obere Reihe Rechts 360, Rechts ÷2, Rechts ÷3, Funktion × 6. Untere Reihe: Vorwärts 100, Rechts.
+Steuerboard: obere Reihe Rechts 360, Rechts ÷2, Rechts ÷3, Funktion und Wiederholen 6. Untere Reihe: Vorwärts 100, Rechts.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,10 +178,10 @@ Weitere Zeichnungen: [Zeichnungsbeispiele](/de/mathdrawings).
 PrimaSTEM deckt die Grundlagen der LOGO-Turtle-Grafik ab. Manches funktioniert anders, und das ist Absicht:
 
 - **Ein Paar enthält einen Befehl und einen Wert.** In einem Zellenpaar liegt ein Befehl und höchstens ein Wert: eine Zahl, eine Wiederholung oder eine Operation. Deshalb kann auch ein vierjähriges Kind das Programm lesen.
-- **Keine Bedingungen (`if`).** Das Programm läuft jedes Mal gleich. Zufall bringen nur der Würfel und die Zufällige Bewegung.
+- **Keine Bedingungen (`if`).** Der Roboter entscheidet nicht selbst, was er als Nächstes tut. Zufall bringen nur der Würfel und die Zufällige Bewegung.
 - **Die Funktion hat keine benannten Parameter.** Sie wird mit einer Wiederholung aufgerufen und nimmt die Werte, die vor dem Aufruf gesetzt wurden (siehe Tabelle oben).
 - **Programmlänge:** 6 Paare in der Hauptreihe, 5 in der Funktion.
-- **Den Stift steckt man von Hand ein**, wenn das Kind möchte, dass der Roboter zeichnet.
+- **Den Marker steckt man von Hand ein**, wenn das Kind möchte, dass der Roboter zeichnet.
 
 Wenn ein Kind dem Steuerboard entwachsen ist, arbeitet derselbe Roboter mit [Scratch](https://scratch.primastem.com).
 

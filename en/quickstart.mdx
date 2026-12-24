@@ -18,7 +18,7 @@ PrimaSTEM teaches children ages 4–10+ programming, logic, and mathematics with
     Wooden robot in the shape of a ladybug, on two wheels. Marker slot on top. It has a speaker, USB-C, and Bluetooth.
   </Card>
   <Card title="Control board" icon="grid-3x3">
-    The control board has paired cells for the program and multi-colour indicators. It has a ▶ Start/Stop button, a speaker, USB-C, and Bluetooth.
+    The control board has paired cells for the program and multi-color indicators. It has a ▶ Start/Stop button, a speaker, USB-C, and Bluetooth.
   </Card>
   <Card title="Command tokens" icon="square-stack">
     Cardboard tokens with NFC stickers. One token gives one command of the program.
@@ -31,21 +31,21 @@ PrimaSTEM teaches children ages 4–10+ programming, logic, and mathematics with
 
 <Steps>
   <Step title="Switch on the robot, then the control board" icon="power">
-    Each device plays a short sound. The green power indicator means that the device is on.
+    The robot's power button is on top, with a ring and a short line around it. The control board's power button is at the front left. To switch a device off, press the same button again. Each device plays a short sound. The green power indicator means that the device is on. At switch-on, the other lights show the battery level: green, yellow or red. Red means it is time to charge (USB-C, 5 V).
   </Step>
   <Step title="White: connected" icon="check">
-    Free cells on the control board glow **white**, the robot's eyes blink **white**. You're ready.
+    The top row of the control board glows **white**, the robot's eyes blink **white**. You're ready. The bottom row lights up when you put the Function token in the top row.
   </Step>
   <Step title="Light blue: no connection" icon="bluetooth">
-    The robot and the control board glow light blue. If the connection does not come up, switch off the other robots nearby: the control board can connect to the wrong one. Then hold **▶ Start** on the control board for **more than 10 seconds**. You will hear a beep at the 5th second. Do not release the button. The devices will pair, and the robot will restart.
+    The robot and the control board glow light blue. If they don't connect, switch off the other robots nearby: the control board can connect to the wrong one. Then hold **▶ Start** on the control board for **more than 10 seconds**. You will hear a beep at the 5th second. Do not release the button. The devices will pair, and the robot will turn a little and restart.
   </Step>
 </Steps>
 
-**Try this first.** Place a **Forward** token in the first pair, in either of its two cells. Press **▶ Start**. The robot moves 15 cm forward and stops. *You wrote your first program, with one command.*
+**Try this first.** Put the robot on the floor. Hold the control board level: while there are no tokens on it, the robot drives the way you tilt the board. Place a **Forward** token in the first pair, in either of its two cells. Press **▶ Start**. The robot moves 15 cm forward and stops. *You've just written your first program. It has one command.*
 
 ## 3. How a program works
 
-The control board has **two rows of paired cells**. Place tokens in the cells that glow white, and your program is ready. Press **▶ Start**, and the robot runs it.
+The control board has **two rows of paired cells**. Place tokens in the cells of the top row, and your program is ready. Press **▶ Start**, and the robot runs it.
 
 <Frame caption="Control board layout. Labels A–F are explained below">
   <img src="../images/book-1/control-labels.svg" alt="Control board diagram with labels A through F" />
@@ -53,22 +53,22 @@ The control board has **two rows of paired cells**. Place tokens in the cells th
 
 | Label | What it is |
 | :---: | --- |
-| **A** | **Main program**: 6 pairs of cells, the robot runs them from left to right |
+| **A** | **Main program**: 6 pairs of cells; the robot runs them from left to right |
 | **B** | **▶ Start / Stop**: the first press starts the program, a press during movement stops it |
-| **C** | **Function**: 5 pairs of cells, the Function token calls them |
+| **C** | **Function**: 5 pairs of cells; the Function token calls them |
 | **D** | One **cell** of a pair |
 | **E** | **Execution line** that links two cells into a pair |
-| **F** | **Multi-colour indicator** on each cell |
+| **F** | **Multi-color indicator** of the pair |
 
-**A pair is two linked cells.** Top and bottom do not matter. Put the command in either cell of the pair, and put the repeat, number, or arithmetic token in the other. If the second cell is empty, the command uses the last number it received since the control board was switched on. Until you set a number, the robot makes a 15 cm step and a 90° turn. This is enough for young children.
+**A pair is two linked cells.** Either cell of the pair will do. Put the command in one and the repeat, number, or arithmetic token in the other. If the second cell is empty, the command uses the last number it received since the control board was switched on. Until you set a number, the robot makes a 15 cm step and a 90° turn. This is enough for young children.
 
-Indicator colours during the program:
+Indicator colors during the program:
 
 | ⚪ White | 🟢 Green | 🔵 Blue | 🔴 Red |
 | :---: | :---: | :---: | :---: |
 | Cell is free | Pair has a command | Command with a number, repeat, or arithmetic | Error, the pair is skipped |
 
-The robot skips empty cells and red pairs. The indicator flashes on the cell that the robot runs right now.
+The robot skips empty cells and red pairs. The indicator of the pair that the robot is running right now flashes.
 
 ## 4. Tokens by group
 
@@ -76,15 +76,15 @@ The robot skips empty cells and red pairs. The indicator flashes on the cell tha
 | --- | --- |
 | **Movement** | Forward, Backward, Left, Right |
 | **Repeat** | Two arrows in a loop, with dots from 2 to 6 inside (like a die, for young children) or numerals. In a pair with a command, they repeat it. |
-| **Numbers** | From `1` to `999`. They set the distance in millimetres or the turn angle in degrees. |
+| **Numbers** | From `1` to `999`. They set the distance in millimeters or the turn angle in degrees. |
 | **Arithmetic** | `+N` `−N` `×N` `÷N` `√` `^N`. One token holds an operation and a number. It changes the saved value of movement or turn. If the result is negative, the robot moves or turns in the opposite direction. The kit has no √ and ^ tokens, but you can [write them yourself](/en/nfc). |
 | **Function** | Calls the bottom row as a subroutine. With a repeat token, the bottom row runs that number of times. |
-| **Default Step** | Service token. With a number, it changes the default step. For example, for 10 cm cells, put the number 100 (in millimetres). The step is saved after power-off. |
+| **Default Step** | Service token. With a number, it changes the default step. For example, for 10 cm squares, put it in a pair with the number 100 (in millimeters) and press **▶ Start**. The step is saved after power-off. |
 
 ## 5. Defaults & saved value
 
 <Note>
-**Forward moves 150 mm (15 cm), a turn is 90°.** The **Default Step** token changes the default distance, and it stays after power-off. This way the control board fits maps from any robot.
+**Forward moves 150 mm (15 cm); a turn is 90°.** The **Default Step** token changes the default distance, and it stays after power-off. This way you can use maps made for any other robot.
 
 While the control board is on, each movement command keeps its **own** value:
 
@@ -100,7 +100,7 @@ When you switch off the control board, the saved values reset. The default step 
 | --- | --- | --- |
 | `Forward` without a number | 150 mm (15 cm) | default value |
 | `Forward` and `100` | 100 mm | the number replaced the value |
-| `Forward` and `+50` | 150 mm (was 100, added 50) | arithmetic changed the value |
+| `Forward` and `+20` | 120 mm (was 100, added 20) | arithmetic changed the value |
 | `Left` without a number | 90° | default value |
 | `Left` and `45` | 45° | the number replaced the value |
 | `Left` and `−10` | 35° (was 45°, subtracted 10°) | arithmetic changed the value |
@@ -108,7 +108,7 @@ When you switch off the control board, the saved values reset. The default step 
 
 ## 6. The robot draws what you program
 
-Try these examples, and you will see what the device can do. Insert a marker in the centre of the robot, and it will **draw** while it moves.
+Try these examples, and you will see what the device can do. Insert a marker in the center of the robot, and it will **draw** while it moves.
 
 <CardGroup cols={2}>
   <Card title="Star: numbers and repeat">
@@ -140,8 +140,8 @@ More examples are on the [Drawing examples](/en/mathdrawings) page.
 
 1. Forward
 2. Turns
-3. Repeat
-4. Function
+3. Function
+4. Repeat
 5. Numbers
 6. Arithmetic
 
@@ -149,7 +149,7 @@ Move to the next token when the child has confidently mastered the previous one.
 
 **Group work.** We recommend one kit per **2–4 children**.
 
-**Maps.** Any map made for any other educational robot will work. The **Default Step** token with a number sets the cell size, for example 100, 120, or 150 mm.
+**Maps.** Any map made for any other educational robot will work. The **Default Step** token with a number sets the square size, for example 100, 120, or 150 mm.
 
 **How to get 10 steps instead of 6.** Place the **Function [ ]** token in the last (6th) pair of the top row and secure it with masking tape. Now the program runs as one chain: 5 steps on top and 5 on the bottom, **10 steps in a row**. This is useful for young children who need a longer program, but are not yet ready for the function concept.
 </Tip>
@@ -161,13 +161,13 @@ Move to the next token when the child has confidently mastered the previous one.
     Insert a marker in the robot, and it will **draw** its path on paper. You get simple lines, polygons, stars, spirals, and fractals.
   </Card>
   <Card title="Voice feedback" icon="volume-2">
-    The control board says each token aloud. The voice works in **22 languages**, including Arabic, Finnish, Croatian, Lithuanian, and Korean. We will add another language on request. The voice helps young children who cannot read yet. It includes alphabet letters and places: Home, School, Shop, Forest, and others.
+    The control board says each token aloud. The voice works in **22 languages**, including Arabic, Finnish, Croatian, Lithuanian, and Korean. We can add more languages on request. The voice helps young children who cannot read yet. It includes alphabet letters and places: Home, School, Shop, Forest, and others.
   </Card>
   <Card title="NFC sound stickers and maps" icon="map">
-    Stick NFC tags on your map and write any available sound to them from your phone. The robot has an antenna underneath. When the robot stops on a tag, it plays the recorded sound.
+    Stick NFC tags on your map and use your phone to write a sound code from the [Audio files reference](/en/sounds_reference) to them. The robot has an antenna underneath. When the robot stops on a tag, it plays that sound.
   </Card>
   <Card title="Open NFC platform" icon="nfc">
-    Write your own tokens. You need any 13.56 MHz NFC tag (cheap tags of all kinds are sold on every marketplace) and a text code from our documentation. Writing takes 10 seconds in the free NFC Tools app on your phone.
+    Make your own tokens. Use a 13.56 MHz tag of type NTAG213, NTAG215 or NTAG216. Take the text code from our documentation. Writing takes 10 seconds in the free NFC Tools app on your phone.
   </Card>
 </CardGroup>
 
@@ -180,8 +180,8 @@ Move to the next token when the child has confidently mastered the previous one.
   <Card title="Teacher's guide" icon="book" href="/en/teachersguide">
     Pedagogy, classroom use, programming basics through play.
   </Card>
-  <Card title="Book 1. Lessons" icon="graduation-cap" href="/en/book-1/book-1">
-    12 ready-made lessons for young children, with age, duration, and printable materials.
+  <Card title="Book 1. Activities" icon="graduation-cap" href="/en/book-1/book-1">
+    12 ready-made activities for young children, with age, duration, and printable materials.
   </Card>
   <Card title="Command tokens" icon="nfc" href="/en/nfc">
     All NFC codes, to write your own tokens with a phone.

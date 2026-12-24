@@ -29,9 +29,9 @@ Für jede Gruppe:
 
 - Roboter, Steuerboard und ein Marker;
 - Tokens: 2 „Vorwärts“, 2 „Rechts“, „Funktion“;
-- Wiederholungs-Tokens × 2, × 3 und × 4;
+- Wiederholungs-Tokens × 2 und × 3;
 - die Zahlen 50, 100, 120 und 150, für die Zusatzaufgabe 60;
-- drei leere Blätter A4;
+- zwei leere Blätter A4;
 - Bleistift, Lineal, Malerkrepp und die Rollenkarte.
 
 Für jedes Kind ein [Karoblatt mit 1-cm-Kästchen](/de/book-2/sheet-blank-1cm), die Seite ohne Rahmen. Zeichnen Sie die drei Quadrate vorher mit dem Roboter.
@@ -67,7 +67,7 @@ Gehen Sie das Programm gemeinsam mit den Kindern durch:
 
 So entstehen noch drei Seiten, insgesamt vier. Jedes Kind zeichnet dieses Quadrat mit Bleistift auf sein Karoblatt: 10 Kästchen mal 10.
 
-### Teil 3: Wir zeichnen drei Quadrate, 12 Minuten
+### Teil 3: Wir zeichnen drei Quadrate, 14 Minuten
 
 Legen Sie ein Blatt A4 mit der kurzen Seite zu sich. Der Start liegt 4 cm vom linken Blattrand und 7 cm vom unteren, der Roboter schaut nach oben. Zeichnen Sie vom Punkt aus eine 8 cm lange Linie nach oben und eine nach rechts. Zeichnen Sie einen Pfeil ans Ende der oberen Linie.
 
@@ -107,26 +107,9 @@ Steuerboard: obere Reihe Vorwärts 50, Rechts, Funktion × 3. Untere Reihe: Vorw
 
 Auf dem Blatt sind drei Quadrate mit einer gemeinsamen Ecke.
 
-### Teil 4: Wir machen zwei Versuche, 11 Minuten
+### Teil 4: Jeder Befehl hat sein eigenes Gedächtnis, 9 Minuten
 
-**Versuch 1.** Schalten Sie das Steuerboard nach dem 5-cm-Quadrat nicht aus. Nehmen Sie alle Tokens weg und bauen Sie das Programm für das kleine Fenster aus Aktivität 0.1. Nehmen Sie ein neues Blatt mit demselben Start. Fragen Sie: „Wie lang wird die Seite, 15 cm oder 5?“
-
-Steuerboard: obere Reihe Funktion × 4. Untere Reihe: Vorwärts, Rechts.
-
-[Im Simulator starten](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programm auf dem Steuerboard">
-    <img src="../../images/book-2/lessons/b2-0-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Das zeichnet der Roboter">
-    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-Es werden 5 cm: Das Steuerboard merkt sich die Zahl 50 aus dem letzten Programm. Wenn Sie es aus- und wieder einschalten, zeichnet dasselbe Programm wieder 15 cm.
-
-**Versuch 2.** Schalten Sie das Steuerboard aus und wieder ein. Bauen Sie das Programm für ein Dreieck und nehmen Sie ein neues Blatt mit demselben Start. Vom Programm der drei Quadrate unterscheidet es sich in zwei Tokens. Unter „Rechts“ in der oberen Reihe liegt 120, und statt × 3 liegt × 2 da. Fragen Sie: „Wie weit dreht sich der Roboter bei ‚Rechts‘ in der unteren Reihe?“
+Schalten Sie das Steuerboard aus und wieder ein. Bauen Sie das Programm für ein Dreieck und nehmen Sie ein neues Blatt mit demselben Start. Vom Programm der drei Quadrate unterscheidet es sich in zwei Tokens. Unter „Rechts“ in der oberen Reihe liegt 120, und statt × 3 liegt × 2 da. Fragen Sie: „Wie weit dreht sich der Roboter bei ‚Rechts‘ in der unteren Reihe?“
 
 Steuerboard: obere Reihe Vorwärts 100, Rechts 120, Funktion × 2. Untere Reihe: Vorwärts, Rechts.
 
@@ -153,8 +136,6 @@ Die Kinder schreiben in ihr Heft: „Ich lege eine Zahl einmal. Danach nimmt der
 
 Diese Aufgabe kann die ganze Gruppe im Simulator lösen. Erzählen Sie: „Mia hat den Buchstaben M aus Aktivität 2.1 gezeichnet. Die rechte Hälfte ist nicht gelungen. Welcher Befehl ist schuld?“
 
-**Lösung.** Die halbe Drehung: Dort liegt Rechts 180, richtig ist Links 180. Der Befehl „Rechts“ hat sich die Zahl 180 gemerkt. Deshalb haben auch die Tokens „Rechts“ ohne Zahl in der unteren Reihe eine halbe Drehung gemacht. Dreht man den Roboter mit dem Token „Links“ um, ändert sich das Gedächtnis von „Rechts“ nicht.
-
 Steuerboard: obere Reihe Funktion, Rechts 180, Funktion. Untere Reihe: Vorwärts 100, Rechts, Vorwärts 50, Rechts, Vorwärts 100.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfun,crig.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-375-0&run)
@@ -167,6 +148,8 @@ Steuerboard: obere Reihe Funktion, Rechts 180, Funktion. Untere Reihe: Vorwärts
     <img src="../../images/book-2/lessons/b2r-6-1-m180-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Lösung.** Die halbe Drehung: Dort liegt Rechts 180, richtig ist Links 180. Der Befehl „Rechts“ hat sich die Zahl 180 gemerkt. Deshalb haben auch die Tokens „Rechts“ ohne Zahl in der unteren Reihe eine halbe Drehung gemacht. Dreht man den Roboter mit dem Token „Links“ um, ändert sich das Gedächtnis von „Rechts“ nicht.
 
 ### Für Kinder, die früher fertig sind
 
@@ -272,8 +255,6 @@ Die Kinder schreiben in ihr Heft: „‚Vorwärts‘ in der oberen Reihe merkt s
 
 Diese Aufgabe zeigt man gut im Simulator. Erzählen Sie: „Ben wollte eine doppelt so große Fünf und hat die Zahl 100 gelegt. Oben ist sie klein geblieben, unten ist sie gewachsen. Wohin hätte er die 100 legen sollen?“
 
-**Lösung.** In die untere Reihe, anstelle der 50. Eine Zahl ändert nur die Befehle, die nach ihr kommen, und den oberen Teil der Ziffer hatte der Roboter schon vorher gezeichnet.
-
 Steuerboard: obere Reihe Funktion × 2, Vorwärts 100, Rechts, Vorwärts, Rechts, Vorwärts. Untere Reihe: Vorwärts 50, Links.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfun.r002,cfor.n100,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=300-225-270&run)
@@ -286,6 +267,8 @@ Steuerboard: obere Reihe Funktion × 2, Vorwärts 100, Rechts, Vorwärts, Rechts
     <img src="../../images/book-2/lessons/b2r-6-2-big5-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Lösung.** In die untere Reihe, anstelle der 50. Eine Zahl ändert nur die Befehle, die nach ihr kommen, und den oberen Teil der Ziffer hatte der Roboter schon vorher gezeichnet.
 
 ### Für Kinder, die früher fertig sind
 

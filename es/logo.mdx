@@ -32,15 +32,13 @@ Esta página es para docentes que conocen LOGO o Scratch, y para cualquiera que 
 
 Cada comando tiene su propio valor guardado: si cambia Adelante, Izquierda no cambia. Al apagar el tablero, todos los valores vuelven a los de por defecto: 150 mm, 90°, 1 s para la Pausa. Para cambiar el paso por defecto de forma permanente, use la ficha de servicio «Paso predeterminado» (consulte [Dispositivo y configuración](/es/usermanual)).
 
-El niño hace las cuentas. El robot ejecuta el programa con exactitud.
-
 ## Ejemplos: el mismo programa en el tablero y en LOGO
 
-Cada ejemplo tiene un enlace. Abre el [simulador](https://simulator.primastem.com) con este programa en el tablero y lo ejecuta. Apague y encienda el tablero antes de cada ejemplo: recuerda el último número.
+Cada ejemplo tiene un enlace. Abre el [simulador](https://simulator.primastem.com) con este programa en el tablero y lo ejecuta. Con el tablero real, apáguelo y enciéndalo antes de cada ejemplo: recuerda el último número.
 
 ### Cuadrado
 
-Tablero: fila superior Función × 4. Fila inferior: Adelante 100, Derecha.
+Tablero: fila superior Función y repetición 4. Fila inferior: Adelante 100, Derecha.
 
 ```
 repeat 4 [forward 100 right 90]
@@ -61,7 +59,7 @@ Con niños de 4 a 6 años no hace falta poner números: Adelante y Derecha sin n
 
 ### Triángulo equilátero
 
-Tablero: fila superior Función × 3. Fila inferior: Adelante 150, Derecha 120.
+Tablero: fila superior Función y repetición 3. Fila inferior: Adelante 150, Derecha 120.
 
 ```
 repeat 3 [forward 150 right 120]
@@ -82,7 +80,7 @@ repeat 3 [forward 150 right 120]
 
 ### Estrella de cinco puntas
 
-Tablero: fila superior Función × 5. Fila inferior: Adelante 150, Derecha 144.
+Tablero: fila superior Función y repetición 5. Fila inferior: Adelante 150, Derecha 144.
 
 ```
 repeat 5 [forward 150 right 144]
@@ -103,7 +101,7 @@ repeat 5 [forward 150 right 144]
 
 ### Círculo
 
-Tablero: fila superior Función × 36. Fila inferior: Adelante 20, Derecha 10.
+Tablero: fila superior Función y repetición 36. Fila inferior: Adelante 20, Derecha 10.
 
 ```
 repeat 36 [forward 20 right 10]
@@ -124,7 +122,7 @@ Aquí el robot dibuja el círculo como un polígono con muchos lados cortos: 36 
 
 ### Espiral cuadrada (variable y aritmética)
 
-Tablero: fila superior Adelante 20, Función × 18. Fila inferior: Derecha, Adelante +20.
+Tablero: fila superior Adelante 20, Función y repetición 18. Fila inferior: Derecha, Adelante +20. El dibujo ocupa 36 × 38 cm, se necesita una hoja A2.
 
 ```
 make "side 20
@@ -151,7 +149,7 @@ Adelante 20 fija el valor guardado. Cada vez que se ejecuta la función, «+20»
 
 ### Hexágono (ángulo por división)
 
-Tablero: fila superior Derecha 360, Derecha ÷2, Derecha ÷3, Función × 6. Fila inferior: Adelante 100, Derecha.
+Tablero: fila superior Derecha 360, Derecha ÷2, Derecha ÷3, Función y repetición 6. Fila inferior: Adelante 100, Derecha.
 
 ```
 make "angle 360 / 2 / 3
@@ -180,12 +178,12 @@ Más dibujos: [Ejemplos de dibujos](/es/mathdrawings).
 PrimaSTEM cubre la base de la gráfica tortuga de LOGO. Algunas cosas funcionan de otra manera, y es a propósito:
 
 - **En una pareja, un comando y un valor.** En una pareja de celdas va un comando y como mucho un valor: un número, una repetición o una operación. Por eso hasta un niño de cuatro años puede leer el programa.
-- **No hay condiciones (`if`).** El programa se ejecuta siempre igual. Solo el dado y el Movimiento aleatorio añaden azar.
+- **No hay condiciones (`if`).** El robot no elige qué hacer después. Solo el dado y el Movimiento aleatorio añaden azar.
 - **La Función no tiene parámetros con nombre.** Se llama con una repetición y toma los valores fijados antes de la llamada (consulte la tabla de arriba).
 - **Longitud del programa:** 6 parejas en la fila principal, 5 en la Función.
 - **El rotulador se pone a mano** cuando el niño quiere que el robot dibuje.
 
-Cuando el niño se quede pequeño para el tablero, el mismo robot funciona con [Scratch](https://scratch.primastem.com).
+Cuando el tablero se le quede pequeño al niño, el mismo robot funciona con [Scratch](https://scratch.primastem.com).
 
 ## Para leer más
 

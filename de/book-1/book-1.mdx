@@ -89,7 +89,7 @@ Der Inhalt hängt von der Ausstattung ab.
 ### So schalten Sie Roboter und Steuerboard ein
 
 1. Schalten Sie den Roboter ein: Der Knopf ist oben, um ihn herum ist das Einschaltzeichen, ein Ring mit einem Strich. Schalten Sie dann das Steuerboard ein, der Knopf ist vorne links.
-2. Solange keine Verbindung besteht, leuchten beide hellblau. Steht die Verbindung, leuchten die freien Zellen auf dem Steuerboard weiß.
+2. Solange keine Verbindung besteht, leuchten beide hellblau. Steht die Verbindung, leuchtet die obere Reihe des Steuerboards weiß.
 3. Der Roboter ist bereit, wenn er mit den Augen blinkt.
 
 Solange keine Tokens auf dem Steuerboard liegen, halten Sie es waagerecht: Der Roboter fährt dorthin, wohin man das Steuerboard neigt. Legen Sie den ersten Token hin, dann hört das auf.
@@ -138,7 +138,7 @@ Um den Roboter anzuhalten, drücken Sie noch einmal **▶ Start**. Prüfen Sie d
 
 1. Stand der Roboter auf dem richtigen Feld und schaute er in die richtige Richtung?
 2. Liegen alle Tokens in der richtigen Reihenfolge von links nach rechts?
-3. Leuchtet auf dem Steuerboard ein rotes Lämpchen? Rot leuchtet eine Zelle, in der Tokens falsch liegen. Der Roboter lässt sie aus.
+3. Leuchtet auf dem Steuerboard ein rotes Lämpchen? Rot leuchtet ein Zellenpaar, in dem Tokens falsch liegen. Der Roboter lässt es aus.
 
 ## Der Roboter und das Steuerboard
 
@@ -167,7 +167,7 @@ Für die Aktivitäten in diesem Buch brauchen Sie „Vorwärts“, „Links“, 
 
 - **A** ist die obere Reihe: 6 Zellenpaare. Hierhin kommt das Programm.
 - **B** ist der Knopf **▶ Start**. Er startet das Programm und hält den fahrenden Roboter an.
-- **C** ist die untere Reihe: 5 Zellenpaare. Hierhin kommen die Befehle für den Token „Funktion“.
+- **C** ist die untere Reihe: 5 Zellenpaare. Hierhin kommen die Befehle für den Token „Funktion“. Diese Reihe leuchtet nur, wenn „Funktion“ in der oberen Reihe liegt.
 - **D** sind die zwei Zellen eines Paares. Meist liegt der Befehl in der oberen Zelle und ein Wiederholungs-Token oder eine Zahl in der unteren.
 - **E** ist eine Linie mit Pfeilen. Sie zeigt, in welcher Reihenfolge der Roboter die Befehle ausführt.
 - **F** ist ein Lämpchen. Jedes Paar hat eines.
@@ -208,11 +208,16 @@ Hier liegen in der unteren Reihe „Vorwärts“ und „Rechts“. Trifft der Ro
 
 Sie können „Funktion“ mehrmals legen. Im nächsten Programm gibt es drei davon, und unter dem letzten liegt „Wiederholen 2“. Insgesamt führt der Roboter die untere Reihe viermal aus und fährt ein Quadrat.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Im Simulator starten](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Programm auf dem Steuerboard">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Weg des Roboters">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Strom
 
@@ -226,7 +231,7 @@ Roboter und Steuerboard verbinden sich von selbst über Bluetooth, bis zu einem 
 
 Ist Ihr Roboter neu oder kommt keine Verbindung zustande, verbinden Sie die Geräte neu:
 
-1. Schalten Sie zuerst den Roboter und dann das Steuerboard ein.
+1. Sind andere Roboter in der Nähe, schalten Sie sie aus. Schalten Sie Ihren Roboter ein, dann das Steuerboard.
 2. Drücken Sie **▶ Start** und halten Sie den Knopf länger als 10 Sekunden gedrückt. In der 5. Sekunde ertönt ein kurzes Signal, lassen Sie den Knopf nicht los.
 3. In der 10. Sekunde beginnen Roboter und Steuerboard, sich zu verbinden.
 
@@ -242,7 +247,7 @@ Sie können die Karte selbst basteln:
 - oder zeichnen Sie es mit einem Marker auf festen Stoff;
 - oder kleben Sie mehrere große Bögen Zeichenpapier zusammen.
 
-Auch die Karte eines anderen Roboters eignet sich. Sind ihre Felder nicht 15 cm groß, ändern Sie die Schrittlänge des Roboters. Legen Sie den Einstellungs-Token „Standardschritt“ auf das Steuerboard und darunter eine Zahl: die Feldgröße in Millimetern, zum Beispiel 100 oder 120. Drücken Sie **▶ Start**.
+Auch die Karte eines anderen Roboters eignet sich. Sind ihre Felder nicht 15 cm groß, ändern Sie die Schrittlänge des Roboters. Legen Sie den Service-Token „Standardschritt“ auf das Steuerboard und darunter eine Zahl: die Feldgröße in Millimetern, zum Beispiel 100 oder 120. Drücken Sie **▶ Start**.
 
 ### Eine Karte mit Bildern
 
@@ -252,7 +257,7 @@ Eine leere Karte:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Dieselbe Karte mit Bildern:
+Beispiel für eine Karte mit Bildern:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Machen Sie die Kinder darauf aufmerksam: „Eine Drehung bringt den Roboter nich
 
 ### Teil 4: Wir probieren es selbst, 6 Minuten
 
-Die Kinder legen nacheinander ein Programm aus drei Tokens in beliebiger Reihenfolge und starten es. Vor dem Start sagt jedes Kind, was der Roboter zuerst tut und was danach.
-
 Zeigen Sie zwei Regeln:
 
 - in ein Zellenpaar kommt nur ein Befehl;
 - der Roboter führt die Befehle von links nach rechts aus.
+
+Die Kinder legen nacheinander ein Programm aus drei Tokens in beliebiger Reihenfolge und starten es. Vor dem Start sagt jedes Kind, was der Roboter zuerst tut und was danach.
 
 Fährt der Roboter auf die Tischkante zu, halten Sie ihn an: Drücken Sie noch einmal **▶ Start**.
 
@@ -477,7 +482,7 @@ Steuerboard: obere Reihe Vorwärts, Vorwärts, Rechts, Vorwärts.
 
 Die Kinder legen das Programm von der Missionskarte auf das Steuerboard. Legen Sie die Flagge hin, stellen Sie den Roboter so auf wie in einer der Missionen und drücken Sie **▶ Start**. Der Roboter fährt selbst den Weg, den die Kinder ihn vorher mit der Hand geführt haben.
 
-Wählen Sie dann eine andere Mission. Lassen Sie die Tokens liegen und drehen Sie nur den Roboter.
+Wählen Sie dann eine andere Mission: Legen Sie die Flagge um, stellen Sie den Roboter wieder an den Start und drehen Sie ihn so, wie es diese Mission verlangt. Lassen Sie die Tokens liegen.
 
 ### Abschluss, 5 Minuten
 
@@ -501,7 +506,7 @@ Die Kinder sehen ein Programm und zeichnen auf den Feldern ein, wie der Roboter 
 ### Das brauchen Sie
 
 - die Blätter „[Anhang 3. Zeichne den Weg zum Programm](/de/book-1/attachment-3)“ für jedes Kind;
-- Bleistifte;
+- Bleistifte und für das Beispiel ein großes Blatt Papier;
 - zum Prüfen: die Karte, den Roboter, das Steuerboard und Tokens: 4 „Vorwärts“, 1 „Links“, 1 „Rechts“.
 
 ### Teil 1: Ein Beispiel zusammen, 8 Minuten
@@ -510,7 +515,7 @@ Zeichnen Sie auf ein großes Blatt ein Raster und den Roboter in die linke unter
 
 ### Teil 2: Wir zeichnen, 17 Minuten
 
-Auf den Blättern sind vier Karten. Programm A gilt für zwei Karten: Der Roboter schaut darauf in verschiedene Richtungen. Auf dem Blatt mit Programm B hat jede Karte ihr eigenes Programm. Die Kinder zeichnen den Weg ein und markieren das Feld, auf dem der Roboter anhält.
+Auf den Blättern sind vier Karten. Programm A gilt für zwei Karten: Der Roboter schaut darauf in verschiedene Richtungen. Die Programme B und C haben je eine Karte. Die Kinder zeichnen den Weg ein und markieren das Feld, auf dem der Roboter anhält.
 
 Fällt es einem Kind schwer, geben Sie ihm statt des Roboters ein kleines Spielzeug. Das Kind bewegt es über die Karte auf dem Blatt und dreht es bei jedem Befehl.
 
@@ -554,7 +559,7 @@ Steuerboard: obere Reihe Vorwärts, Vorwärts, Vorwärts.
   </Frame>
 </Columns>
 
-**Programm B, erste Karte.** Der Roboter schaut nach oben, dreht sich nach rechts und fährt zwei Felder.
+**Programm B.** Der Roboter schaut nach oben, dreht sich nach rechts und fährt zwei Felder.
 
 Steuerboard: obere Reihe Rechts, Vorwärts, Vorwärts.
 
@@ -569,7 +574,7 @@ Steuerboard: obere Reihe Rechts, Vorwärts, Vorwärts.
   </Frame>
 </Columns>
 
-**Programm B, zweite Karte.** Der Roboter fährt ein Feld nach oben, dreht sich nach rechts und fährt noch eines. Dann dreht er sich nach links und fährt zwei Felder nach oben.
+**Programm C.** Der Roboter fährt ein Feld nach oben, dreht sich nach rechts und fährt noch eines. Dann dreht er sich nach links und fährt zwei Felder nach oben.
 
 Steuerboard: obere Reihe Vorwärts, Rechts, Vorwärts, Links, Vorwärts, Vorwärts.
 
@@ -692,7 +697,7 @@ Steuerboard: obere Reihe Vorwärts, Vorwärts, Links, Vorwärts.
 ### Teil 2: Wir spielen, 32 Minuten
 
 1. Das erste Kind würfelt zweimal. Die erste Zahl zeigt die Spalte, zählen Sie von links. Die zweite zeigt die Reihe, zählen Sie von oben. Die anderen Kinder legen die Flagge auf dieses Feld.
-2. Das zweite Kind entscheidet, wohin der Roboter am Start schaut, und legt das Programm.
+2. Das zweite Kind entscheidet, wohin der Roboter am Start schaut, und legt das Programm. Reichen sechs Zellenpaare nicht? Stellen Sie den Roboter so, dass er zur Flagge schaut, und wählen Sie einen Weg mit einer Drehung.
 3. Das dritte Kind führt den Roboter mit der Hand nach den Befehlen und prüft, ob er zur Flagge kommt.
 4. Stellen Sie den Roboter zurück auf den Start, drehen Sie ihn wie beschlossen und drücken Sie **▶ Start**.
 5. Der Roboter ist nicht angekommen? Suchen Sie gemeinsam den Fehler, verbessern Sie ihn und starten Sie noch einmal.
@@ -740,7 +745,7 @@ Ein Kind legt zwei „Vorwärts“-Tokens in die obere Reihe und startet den Rob
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Nun legt das Kind beide „Vorwärts“-Tokens in die untere Reihe und in die obere Reihe einen Token „Funktion“. Fragen Sie: „Was wird der Roboter tun?“
+Nun nimmt das Kind beide „Vorwärts“-Tokens weg und legt einen Token „Funktion“ in die obere Reihe. Die untere Reihe leuchtet auf. Das Kind legt beide „Vorwärts“-Tokens dorthin. Fragen Sie: „Was wird der Roboter tun?“
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ Der Roboter fährt zwei Felder und dreht sich nach rechts.
 
 ### Teil 3: Viermal „Funktion“, 7 Minuten
 
-Räumen Sie die obere Reihe leer. Lassen Sie in der unteren Reihe nur einen „Vorwärts“-Token liegen und legen Sie „Rechts“ in das nächste Paar rechts daneben. Legen Sie vier „Funktion“-Tokens in die obere Reihe.
+Lassen Sie in der oberen Reihe „Funktion“ liegen, nehmen Sie „Rechts“ weg und legen Sie noch drei „Funktion“-Tokens dazu. Jetzt sind es vier. Lassen Sie in der unteren Reihe einen „Vorwärts“-Token liegen und legen Sie „Rechts“ in das nächste Paar rechts daneben.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ Der Weg ist lang, und es gibt nur vier „Vorwärts“-Tokens. Die Kinder finden
 
 Der Start ist in der rechten unteren Ecke der Karte. Legen Sie das Nachtbild 4 Felder über und 4 Felder links vom Start: Das ist das zweite Feld von links in der zweiten Reihe von oben. Auf dem Bild vom Weg weiter unten sind noch andere Zeichnungen, die müssen Sie nicht hinlegen.
 
-Bei mehreren Gruppen legt jede Gruppe ihr Programm auf den Tisch. Sie nimmt dafür Tokens oder Zettel, auf die sie selbst Befehle gezeichnet hat, von jeder Art 4. Den Roboter und das Steuerboard braucht man nur zum Prüfen.
+Gibt es mehrere Gruppen und nur ein Set, arbeitet eine Gruppe mit dem Steuerboard. Die anderen legen ihr Programm auf dem Tisch aus Zetteln, auf die sie selbst Befehle gezeichnet haben, von jeder Art 4. Die Zettel liegen in zwei Reihen wie auf dem Steuerboard: oben das Programm, unten die Befehle für „Funktion“. Den Roboter und das Steuerboard brauchen diese Gruppen nur zum Prüfen.
 
 ### Teil 1: Wir wählen den Weg, 10 Minuten
 
@@ -807,11 +812,11 @@ Die Kinder zeigen Wege. Ein Kind führt den Roboter mit der Hand, die anderen z�
 
 ### Teil 2: Die Tokens reichen nicht, 18 Minuten
 
-Bitten Sie die Kinder, das Programm zu legen. Bald gehen die „Vorwärts“-Tokens aus: Es gibt vier, aber man braucht acht.
+Bitten Sie die Kinder, das Programm zu legen: Die Gruppe mit dem Steuerboard legt Tokens auf das Steuerboard, die Gruppen ohne Steuerboard legen Zettel auf den Tisch. Bald gehen die „Vorwärts“-Tokens aus: Es gibt vier, aber man braucht acht.
 
-Fragen Sie: „Welcher Token ersetzt mehrere andere?“ Geben Sie den Kindern Zeit zum Nachdenken. Legen Sie auf dem Tisch zwei Reihen wie auf dem Steuerboard: oben das Programm, unten die Befehle für „Funktion“.
+Fragen Sie: „Welcher Token ersetzt mehrere andere?“ Geben Sie den Kindern Zeit zum Nachdenken. Legen Sie auf dem Steuerboard zuerst „Funktion“ in die obere Reihe: Die untere leuchtet auf, und man kann Befehle hineinlegen.
 
-Kommen die Kinder nicht darauf, geben Sie einen Tipp: „Wir legen alle vier ‚Vorwärts‘ in die untere Reihe. Wie viele Felder fährt der Roboter, wenn er ‚Funktion‘ sieht?“ Klappt es mit dem gewählten Weg nicht, schlagen Sie einen geraden Weg vor: vier Felder nach oben und vier nach links.
+Kommen die Kinder nicht darauf, geben Sie einen Tipp: „Wir legen ‚Funktion‘ in die obere Reihe und alle vier ‚Vorwärts‘ in die untere. Wie viele Felder fährt der Roboter, wenn er ‚Funktion‘ sieht?“ Klappt es mit dem gewählten Weg nicht, schlagen Sie einen geraden Weg vor: vier Felder nach oben und vier nach links.
 
 **Erste Lösung.** Der Roboter fährt vier Felder nach oben, dreht sich nach links und fährt noch vier Felder.
 
@@ -828,7 +833,7 @@ Steuerboard: obere Reihe Funktion, Links, Funktion. Untere Reihe: Vorwärts, Vor
   </Frame>
 </Columns>
 
-**Zweite Lösung.** Der Roboter fährt wie auf einer Treppe: ein Feld nach oben, ein Feld nach links, und das viermal.
+**Zweite Lösung, die Treppe.** Sie ist schwieriger. Schlagen Sie sie in Teil 3 den Kindern vor, die die erste schon geschafft haben, wenn noch Zeit ist. Der Roboter fährt so: ein Feld nach oben, ein Feld nach links, und das viermal.
 
 Steuerboard: obere Reihe Funktion, Funktion, Funktion, Funktion. Untere Reihe: Vorwärts, Links, Vorwärts, Rechts.
 
@@ -838,13 +843,13 @@ Steuerboard: obere Reihe Funktion, Funktion, Funktion, Funktion. Untere Reihe: V
 
 ### Teil 3: Wir starten, 12 Minuten
 
-Die Kinder legen das Programm auf das Steuerboard. Stellen Sie den Roboter in die rechte untere Ecke, die Augen nach oben, und drücken Sie **▶ Start**.
+Stellen Sie den Roboter in die rechte untere Ecke, die Augen nach oben. Die Gruppe mit dem Steuerboard drückt **▶ Start**. Dann legen die Gruppen ohne Steuerboard nacheinander ihr Programm mit Tokens darauf und starten den Roboter ebenfalls.
 
 Der Roboter ist nicht angekommen? Suchen Sie den Token, nach dem er falsch abgebogen ist. Verbessern Sie das Programm und starten Sie es noch einmal.
 
 ### Abschluss, 5 Minuten
 
-Fragen Sie: „Warum haben vier ‚Vorwärts‘-Tokens gereicht?“ Sie lagen in der unteren Reihe, und der Roboter hat sie zweimal ausgeführt. Bei der Treppen-Lösung haben sogar zwei gereicht.
+Fragen Sie: „Warum haben vier ‚Vorwärts‘-Tokens gereicht?“ Sie lagen in der unteren Reihe, und der Roboter hat sie zweimal ausgeführt. Haben die Kinder die Treppe ausprobiert, sagen Sie, dass dort sogar zwei gereicht haben.
 
 ---
 
@@ -905,7 +910,7 @@ Steuerboard: obere Reihe Vorwärts, Links, Vorwärts, Rechts, Vorwärts.
 
 [Im Simulator starten](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-Der Roboter hat ein Feld unter dem Berg angehalten. Fragen Sie: „Was fehlt?“
+Der Roboter hat ein Feld unter dem Berg angehalten. Fragen Sie: „Was stimmt im Programm nicht?“
 
 **Lösung.** Ein „Vorwärts“-Token nach „Links“. Das richtige Programm ist dasselbe wie im ersten Teil.
 
@@ -931,8 +936,8 @@ In den Programmen sind wieder Fehler, aber der Roboter steht noch nicht auf dem 
 ### Das brauchen Sie
 
 - die Blätter „[Anhang 4. Finde und verbessere den Fehler im Programm](/de/book-1/attachment-4)“ für jedes Kind;
-- Stifte in zwei Farben;
-- zum Prüfen: die Karte, den Roboter, das Steuerboard und Tokens: 4 „Vorwärts“, 1 „Links“ und 2 „Rechts“.
+- Stifte, nur keine blauen: Auf dem Blatt sind blaue Pfeile;
+- zum Prüfen: die Karte, den Roboter, das Steuerboard und Tokens: 4 „Vorwärts“, 3 „Links“ und 2 „Rechts“.
 
 ### Teil 1: So ist das Blatt aufgebaut, 5 Minuten
 
@@ -949,10 +954,10 @@ Erklären Sie, welche Fehler es gibt:
 So arbeiten die Kinder an jedem Programm:
 
 1. Sie zeichnen mit Bleistift ein, wie der Roboter mit dem fehlerhaften Programm fahren würde.
-2. Sie suchen die Stelle, an der dieser Weg die blauen Pfeile verlässt.
+2. Sie suchen die Stelle, an der dieser Weg die blauen Pfeile verlässt oder vor der Flagge endet.
 3. Sie zeichnen oder schreiben das richtige Programm in das leere Steuerboard. Statt Wörtern dürfen sie Pfeile zeichnen.
 
-In Programm 3 schaut der Roboter am Start nach links. Sagen Sie das den Kindern vorher. Wegen des Fehlers fährt er über den Rand der Karte hinaus. Die Kinder zeichnen ihre Linie bis dorthin weiter.
+Gehen Sie Programm 3 gemeinsam durch, es ist das schwierigste. Der Roboter schaut am Start nach links, zeigen Sie das den Kindern. Wegen des Fehlers fährt er über den Rand der Karte hinaus. Die Kinder zeichnen ihre Linie bis dorthin weiter.
 
 Fällt es einem Kind schwer, bewegt es ein kleines Spielzeug über die Karte und dreht es bei jedem Befehl.
 
@@ -996,7 +1001,7 @@ Auf dem ersten Bild ist der Fehler rot markiert, das zweite zeigt das richtige P
   </Frame>
 </Columns>
 
-**Programm 3.** Am Anfang wurde das zweite „Rechts“ vergessen. Der Roboter schaut nach links. Um nach rechts zu fahren, muss er sich zweimal drehen.
+**Programm 3.** Am Anfang wurde das zweite „Rechts“ vergessen. Der Roboter schaut nach links. Um nach rechts zu fahren, muss er sich zweimal drehen. Man kann auch zwei „Links“ legen, das ist ebenfalls richtig.
 
 <Columns cols={3}>
   <Frame caption="Programm mit Fehler">
@@ -1088,7 +1093,7 @@ Der Roboter kommt auf dem Feld an, das ein Feld höher und ein Feld weiter recht
 
 ### Teil 2: Wir spielen, 32 Minuten
 
-1. **Programm.** Ein Kind stellt den Roboter in eine Ecke der Karte. Es legt zwei Befehle in die untere Reihe und ein bis drei Tokens in die obere. Mindestens einer davon ist „Funktion“.
+1. **Programm.** Ein Kind stellt den Roboter in eine Ecke der Karte. Es legt ein bis drei Tokens in die obere Reihe. Mindestens einer davon ist „Funktion“. In die untere Reihe legt es zwei Befehle.
 2. **Raten.** Die anderen legen ihre Zettel in die Ecken der Felder. Erinnern Sie sie: „Siehst du ‚Funktion‘, dann lies die untere Reihe.“
 3. **Prüfen.** Ein Kind führt den Roboter mit der Hand nach dem Programm. Dann stellen die Kinder den Roboter zurück in die Ecke und drücken **▶ Start**.
 
@@ -1118,7 +1123,7 @@ Die Platine des Roboters steuert zwei Motoren mit 5 V, zwei farbige Lämpchen un
 
 ### Eigene Tokens
 
-Sie können zusätzliche Tokens herstellen, zum Beispiel „Wiederholen 15“ oder weitere „Vorwärts“-Tokens. Dafür brauchen Sie leere Tokens mit NFC-Aufklebern und ein Telefon mit NFC. Die meisten Aufkleber mit einer Frequenz von 13,56 MHz funktionieren.
+Sie können zusätzliche Tokens herstellen, zum Beispiel „Wiederholen 15“ oder weitere „Vorwärts“-Tokens. Dafür brauchen Sie leere Tokens mit NFC-Aufklebern und ein Telefon mit NFC. Geeignet sind Aufkleber mit 13,56 MHz vom Typ NTAG213, NTAG215 oder NTAG216.
 
 Eine Videoanleitung finden Sie auf unserem YouTube-Kanal: https://www.youtube.com/@primastem
 

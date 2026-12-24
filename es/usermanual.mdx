@@ -21,7 +21,7 @@ Dimensiones: D=120 mm, H=44 mm.
 
 ![robot](../images/usermanual/robot.png)
 
-El robot tiene un botón de encendido, LEDs, un altavoz, un botón de función y un puerto USB-C para cargar la batería.
+El robot tiene dos botones arriba. El botón de encendido está marcado con un anillo con una rayita. El segundo botón está dentro de un anillo continuo; en adelante se llama «botón del robot». Además tiene LEDs, un altavoz y un puerto USB-C para cargar la batería.
 
 En el centro del robot puede colocar un rotulador de hasta 10 mm de diámetro. Así el robot dibuja figuras simples mientras se mueve.
 
@@ -33,7 +33,7 @@ Dimensiones: L=317 mm, W=217 mm, H=62 mm.
 
 ![control](../images/usermanual/control.png)
 
-El tablero tiene 11 parejas de celdas para fichas de comandos y valores. Las 6 parejas de arriba son para el programa principal, las 5 parejas de abajo para el subprograma.
+El tablero tiene 11 parejas de celdas para fichas de comandos y valores: las 6 parejas de arriba son para el programa principal y las 5 parejas de abajo para el subprograma.
 
 El tablero tiene dos botones. El botón izquierdo enciende el tablero. El botón derecho, **▶ Inicio / Parada**, inicia y detiene el programa.
 
@@ -62,15 +62,13 @@ Con estas fichas se arma el programa:
 - **Izquierda**: el robot gira 90° en sentido antihorario.
 - **Atrás**: el robot retrocede (15 cm por defecto).
 - **Función**: el robot ejecuta el subprograma de la fila de abajo del tablero.
-- **Movimiento Aleatorio**: el robot da un paso adelante o atrás, o gira 90° a la izquierda o a la derecha y enseguida da un paso adelante. La longitud del paso es la del paso por defecto. No hay giro en el sitio sin paso.
-- **Pausa**: el robot se queda quieto N segundos (1–999 s). Sin número usa el último número de la pausa, al principio 1 s.
-- **Fichas de Repetición (Bucles)**: llevan puntos del 2 al 6 o un pictograma de repetición con un número dentro. La ficha con un dado da un número aleatorio de repeticiones del 1 al 6.
-
-> Las fichas de números y de aritmética amplían el programa. Con ellas puede repetir un comando o cambiar el ángulo y la distancia.
+- **Movimiento aleatorio**: el robot da un paso adelante o atrás, o gira 90° a la izquierda o a la derecha y enseguida da un paso adelante. La longitud del paso es la del paso por defecto. No hay giro en el sitio sin paso.
+- **Pausa**: el robot se queda quieto N segundos (1–999 s). Sin número, repite la duración de la última pausa (al principio, 1 s).
+- **Fichas de repetición (bucles)**: llevan puntos del 2 al 6 o un pictograma de repetición con un número dentro. La ficha con un dado da un número aleatorio de repeticiones del 1 al 6.
 
 #### Fichas de valores
 
-Hay fichas de ángulos y distancias: 30°, 36°, 45° y sus múltiplos (60°, 72°, etc.). Los ángulos van en grados, las distancias en milímetros. Por defecto, el robot gira 90° y avanza 150 mm (15 cm).
+Cada ficha lleva un número del 1 al 999. Junto con «Adelante» o «Atrás» son milímetros, con un giro son grados y con «Pausa» son segundos. Por defecto, el robot gira 90° y avanza 150 mm (15 cm).
 
 #### Fichas de operaciones aritméticas
 
@@ -80,7 +78,7 @@ Cambian los valores de los comandos de movimiento:
 - Resta (−)
 - Multiplicación (*)
 - División (/)
-- Raíz Cuadrada (√)
+- Raíz cuadrada (√)
 - Potencia (^)
 - Factorial (!)
 
@@ -98,15 +96,22 @@ La división y la raíz se redondean al entero más cercano. Por ejemplo, 150 ÷
 
 Encienda primero el robot y luego el tablero.
 
-Coloque el robot sobre una superficie plana antes de conectar. Mientras no hay conexión, el robot y el tablero se iluminan en azul claro. Cuando se conectan, los LEDs se vuelven blancos.
+Coloque el robot sobre una superficie plana antes de conectar. Mientras no hay conexión, el robot y el tablero se iluminan en azul claro. Cuando se conectan, la fila superior del tablero y los ojos del robot se vuelven blancos. La fila inferior se ilumina cuando en la superior hay una ficha «Función».
 
 Verifique la conexión: coloque la ficha "Adelante" y pulse **▶ Inicio**.
 
-El tablero recuerda su robot y se conecta solo a él. Si tiene varios kits, marque qué tablero corresponde a cada robot. Para cambiar de robot, empareje de nuevo.
+El tablero recuerda su robot y se conecta únicamente con él. Si tiene varios kits, marque qué tablero corresponde a cada robot. Para cambiar de robot, empareje de nuevo como se explica más abajo.
 
-Si no hay conexión, desconecte el cable de carga del robot: mientras se carga, puede no conectarse ni moverse. Después apague y encienda ambos dispositivos. Si la luz es roja al encender, cargue primero el dispositivo. Cerca de fuentes de campo electromagnético fuerte (teléfono móvil, punto Wi-Fi), la conexión puede cortarse un momento.
+Si no hay conexión, desconecte el cable de carga del robot: mientras se carga, puede no conectarse ni moverse. Después apague y encienda ambos dispositivos. Si siguen iluminados en azul claro, emparéjelos de nuevo. Si la luz es roja al encender, cargue primero el dispositivo. Cerca de fuentes de campo electromagnético fuerte (teléfono móvil, punto Wi-Fi), la conexión puede cortarse un momento.
 
-> **Después de actualizar el firmware**, puede que tenga que emparejar los dispositivos de nuevo. Si hay otros robots encendidos cerca, apáguelos. Encienda el robot y luego el tablero. Si el tablero está en blanco, ya está conectado a un robot y el emparejamiento no empezará: apague primero ese robot. Cuando los dos se iluminen en azul claro, mantenga pulsado **▶ Inicio** en el tablero durante más de 10 segundos. En el segundo 5 sonará un pitido corto: no suelte el botón. En el segundo 10 empieza el emparejamiento.
+### Emparejar de nuevo
+
+Puede que haga falta emparejar después de actualizar el firmware, al cambiar de robot o cuando no aparece la conexión. Si el tablero se ilumina en blanco y su robot responde a los comandos, no hay que hacer nada.
+
+1. Apague los demás robots cercanos. Si el tablero se ilumina en blanco y su robot no se mueve, el tablero está conectado a otro robot, y el emparejamiento no empezará mientras ese robot esté encendido.
+2. Ponga su robot en el suelo. Enciéndalo y después encienda el tablero.
+3. Cuando los dos se iluminen en azul claro, mantenga pulsado **▶ Inicio** en el tablero durante más de 10 segundos. En el segundo 5 sonará un pitido corto: no suelte el botón.
+4. En el segundo 10 empieza el emparejamiento. El robot gira un poco y se reinicia, es normal. Cuando las luces se vuelven blancas, los dispositivos están conectados.
 
 ### Manejar el robot inclinando el tablero
 
@@ -159,30 +164,29 @@ Por defecto:
 - Si pulsa **▶ Inicio** sin fichas en la fila superior, el tablero lanza un dado: se encienden de 1 a 6 luces de color lila durante 2 segundos.
 - El tablero recuerda el último **valor establecido** (distancia o ángulo) para cada comando de movimiento hasta que se apaga. Por ejemplo, si «Adelante» recibió 100, todos los siguientes «Adelante» también avanzan 100 mm.
 - Los valores después de aritmética también se guardan, por eso cada nuevo inicio sigue contando: «Adelante» y «+50» avanza 200 mm, luego 250, luego 300. Para empezar de cero, apague y encienda el tablero.
-- El **paso por defecto** se cambia con la ficha de servicio «Paso predeterminado». Cambia el paso de «Adelante» y «Atrás». Por ejemplo, para 12 cm, colóquela con el número 120. El valor se guarda después del apagado. Sirven los números del 1 al 999. Sin número, la ficha devuelve el paso a 150 mm. Con aritmética o con cero, la celda parpadea en rojo y el paso no cambia.
-- El tablero y el robot **se apagan solos** si no pasa nada durante 15 minutos.
-- Mientras el robot espera una orden, parpadea con los ojos. Así se ve que está encendido y listo.
-- **Pulse brevemente el botón del robot**, y el robot lee la ficha que tiene debajo y la dice en voz alta.
-- **Todos los sonidos del robot** se desactivan y se activan si mantiene el botón del robot 5 segundos. Espere el pitido corto y suelte. El robot parpadea en rojo si el sonido se ha apagado y en verde si se ha encendido.
-- El **sonido del tablero** se desactiva y se activa si mantiene **▶ Inicio** 5 segundos. Espere el pitido corto y suelte. Mientras se ejecuta un programa, mantener el botón no funciona.
+- El **paso predeterminado** se cambia con la ficha de servicio «Paso predeterminado». Cambia el paso de «Adelante» y «Atrás». Por ejemplo, para 12 cm, colóquela en una pareja con el número 120 y pulse **▶ Inicio**. El valor se conserva al apagar. Sirven los números del 1 al 999. Sin número, la ficha devuelve el paso a 150 mm. Con aritmética o con cero, la celda parpadea en rojo y el paso no cambia.
+- Para **apagar** el robot o el tablero, pulse otra vez el botón de encendido: el dispositivo se apaga enseguida. Si no pasa nada durante 15 minutos, se apagan solos.
+- Mientras el robot espera una orden, le parpadean los ojos. Así se ve que está encendido y listo.
+- **El robot lee la ficha que tiene debajo** después de cada comando de movimiento y la dice en voz alta. Para leer una ficha sin programa, pulse brevemente el botón del robot.
+- **Todos los sonidos del robot** se desactivan y se activan si mantiene pulsado el botón del robot 5 segundos. Espere el pitido corto y suelte. No lo mantenga más tiempo: en el segundo 10 se restablecen los ajustes del robot. El robot parpadea en rojo si el sonido se ha apagado y en verde si se ha encendido.
+- El **sonido del tablero** se desactiva y se activa si mantiene pulsado **▶ Inicio** 5 segundos. Espere el pitido corto y suelte. Mientras se ejecuta un programa, mantener pulsado el botón no tiene efecto.
 - **Después de una actualización del firmware**, el robot puede necesitar una calibración del movimiento.
-- **Restablecimiento de los ajustes del robot**: mantenga el botón del robot 10 segundos (más detalles en «Calibración del Robot»).
-- **Emparejamiento del tablero y el robot** puede ser necesario después de actualizar el firmware. Cuando el tablero se ilumine en azul claro, mantenga **▶ Inicio** más de 10 segundos. El pitido en el segundo 5 significa que hay que seguir pulsando.
+- **Restablecimiento de los ajustes del robot**: mantenga pulsado el botón del robot 10 segundos (más detalles en «Calibración del robot»).
 
 ### Calibración del robot
 
 - Antes de calibrar, actualice el robot y el tablero al último firmware estable en [update.primastem.com](https://update.primastem.com) ([cómo actualizar](/es/update)). Con un firmware antiguo, la calibración puede salir imprecisa.
-- Primero ejecute la ficha «Calibración» sin número. El robot comprueba la polaridad de los motores, elimina las holguras y ajusta el movimiento en línea recta. Esto tarda hasta 2 minutos. Durante el primer medio minuto el robot debe estar quieto, no lo toque. El botón del robot no funciona durante ese tiempo.
+- Coloque el robot sobre una superficie plana. Ponga en el tablero la ficha roja con un engranaje («Calibración») sin número y pulse **▶ Inicio**. El robot comprueba la polaridad de los motores, elimina las holguras y ajusta el movimiento en línea recta. Esto tarda hasta 2 minutos. Durante el primer medio minuto el robot debe estar quieto, no lo toque. El botón del robot no funciona durante ese tiempo.
 - Luz verde y «Guardado»: la calibración está guardada. Luz roja y «¡Error!»: ejecútela otra vez. Si el robot añade «Revisa el motor» y esto se repite, escriba al [soporte](/es/contacts).
-- Si al encenderse el robot dice «Se necesita calibración», ejecute la ficha «Calibración» sin número.
+- Si al encenderse el robot dice «Se necesita calibración», coloque la ficha «Calibración» sin número y pulse **▶ Inicio**.
 - Luego calibre los ángulos de giro. Marque en la mesa la orientación exacta del robot. Se necesitan 32 giros de 90° en sentido horario: componga el programa «Repetir 8» y «Derecha» y ejecútelo cuatro veces. El robot debe dar ocho vueltas completas (90 × 32 = 2880°) y volver a su orientación inicial.
-- Mire cuánto se desvía el robot de la marca y corrija con la ficha «Calibración» y un número. Si el robot se detiene antes de la marca, añada «+», por ejemplo «Calibración» y «+5». Si se pasa, añada «−», por ejemplo «Calibración» y «−5». Luego pulse **▶ Inicio**. El número indica cuántos grados se equivocó el robot en los 32 giros juntos. El robot acepta números de hasta 180. Si el número es mayor o el robot no puede guardar la corrección, el robot parpadea tres veces en rojo y dice «¡Error!», y todas las luces del tablero parpadean en rojo. Un número simple sin «+» o «−» junto a «Calibración» no funciona: la celda se pone roja enseguida, antes de pulsar **▶ Inicio**.
+- Mire cuánto se desvía el robot de la marca y corrija con la ficha «Calibración» y un número. Si el robot se detiene antes de la marca, añada «+», por ejemplo «Calibración» y «+5». Si se pasa, añada «−», por ejemplo «Calibración» y «−5». Luego pulse **▶ Inicio**. El número indica en cuántos grados se equivocó el robot en los 32 giros juntos. Un desplazamiento de 1 cm en el borde del robot son unos 10°. Las correcciones se suman: si no tiene el número que necesita, tome el más cercano por debajo y repita la prueba. El robot acepta números de hasta 180. Si el número es mayor o el robot no puede guardar la corrección, el robot parpadea tres veces en rojo y dice «¡Error!», y todas las luces del tablero parpadean en rojo. Un número simple sin «+» o «−» junto a «Calibración» no funciona: la celda se pone roja enseguida, antes de pulsar **▶ Inicio**.
 - Repita hasta que el robot vuelva exactamente a su orientación inicial.
-- La calibración se guarda tras el apagado.
-- ¡Atención! Restablecer la calibración: mantenga el botón del robot 10 segundos, las luces parpadean en rojo, verde, azul y blanco. El restablecimiento borra la calibración del movimiento y de los giros, el volumen y el sonido desactivado. El emparejamiento con el tablero se conserva. Después, apague y encienda el robot y repita la calibración desde el principio.
+- La calibración se conserva al apagar.
+- ¡Atención! Restablecer los ajustes del robot: mantenga pulsado el botón del robot 10 segundos, las luces parpadean en rojo, verde, azul y blanco. El restablecimiento borra la calibración del movimiento y de los giros, el volumen y el sonido desactivado. El emparejamiento con el tablero se conserva. Después, apague y encienda el robot y repita la calibración desde el principio.
 
 <Accordion icon="rectangle-terminal" title="Calibración de la primera versión del dispositivo (MVP) con robot de 10 cm de diámetro">
-Este método sirve solo para la primera versión (MVP). Con el firmware nuevo, «Calibración» con un número simple no funciona: la celda parpadea en rojo.
+Este método sirve solo para la primera versión (MVP). Con el firmware nuevo, «Calibración» con un número simple no funciona: la celda se pone roja.
 
 1. Para calibrar el giroscopio, coloque el robot sobre una superficie horizontal, coloque la ficha «Calibración» en el tablero y pulse **▶ Inicio**.
 2. Para calibrar la distancia, mida cuánto avanza de verdad el robot con el comando «Adelante». Coloque «Calibración» y la ficha con el valor necesario, luego pulse **▶ Inicio**. Puede escribir el valor en cualquier ficha NFC con un teléfono con NFC: como texto con la forma nXXX (por ejemplo, n095 para 95 mm). Después, el robot recorre la distancia exacta.
@@ -190,7 +194,7 @@ Este método sirve solo para la primera versión (MVP). Con el firmware nuevo, �
 
 ### Programación de fichas NFC
 
-Puede modificar fichas o **crear las suyas**: comandos, números u operaciones aritméticas. Necesita un teléfono con NFC y una aplicación para leer y escribir etiquetas, por ejemplo "NFC Tools". Escriba el código en una etiqueta NFC en blanco como texto simple de 4 caracteres.
+Puede modificar fichas o **crear las suyas**: comandos, números u operaciones aritméticas. Necesita un teléfono con NFC y una aplicación para leer y escribir etiquetas, por ejemplo «NFC Tools». Escriba el código en una etiqueta NFC en blanco como texto simple de 4 caracteres. Los códigos y un vídeo están en la página [Fichas de comando](/es/nfc).
 
 ## Importante
 

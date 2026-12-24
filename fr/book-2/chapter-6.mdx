@@ -29,9 +29,9 @@ Pour chaque groupe :
 
 - un robot, un tableau de contrôle et un feutre ;
 - des jetons : 2 « Avancer », 2 « Droite », « Fonction » ;
-- les jetons « Répéter » × 2, × 3 et × 4 ;
+- les jetons « Répéter » × 2 et × 3 ;
 - les nombres : 50, 100, 120 et 150, et 60 pour l'exercice en plus ;
-- trois feuilles A4 vierges ;
+- deux feuilles A4 vierges ;
 - un crayon, une règle, du ruban de masquage et la fiche des rôles.
 
 Pour chaque enfant, une [feuille à carreaux de 1 cm](/fr/book-2/sheet-blank-1cm), la page sans cadre. Dessinez les trois carrés avec le robot à l'avance.
@@ -67,7 +67,7 @@ Suivez le programme avec les enfants :
 
 Cela donne encore trois côtés, soit quatre en tout. Chaque enfant dessine ce carré au crayon sur sa feuille à carreaux : 10 carreaux sur 10.
 
-### Étape 3 : trois carrés, 12 minutes
+### Étape 3 : trois carrés, 14 minutes
 
 Posez une feuille A4, petit côté vers vous. Le départ est à 4 cm du bord gauche et à 7 cm du bord inférieur, et le robot regarde vers le haut. À partir du point, tracez des traits de 8 cm vers le haut et vers la droite, puis dessinez une flèche au bout du trait du haut.
 
@@ -107,26 +107,9 @@ Tableau de contrôle : rangée supérieure Avancer 50, Droite, Fonction × 3. Ra
 
 Sur la feuille, il y a trois carrés avec un coin commun.
 
-### Étape 4 : deux expériences, 11 minutes
+### Étape 4 : chaque commande a sa mémoire, 9 minutes
 
-**Expérience 1.** Après le carré de 5 cm, n'éteignez pas le tableau de contrôle. Enlevez tous les jetons et composez le programme de la petite fenêtre de l'activité 0.1. Prenez une nouvelle feuille, avec le même départ. Demandez : « Quelle sera la longueur du côté, 15 cm ou 5 ? »
-
-Tableau de contrôle : rangée supérieure Fonction × 4. Rangée inférieure : Avancer, Droite.
-
-[Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r004&fn=cfor,crig&s=l1047402&r=225-375-0&run)
-
-<Columns cols={2}>
-  <Frame caption="Programme sur le tableau de contrôle">
-    <img src="../../images/book-2/lessons/b2-0-1-2-board.svg" alt="" />
-  </Frame>
-  <Frame caption="Ce que le robot va dessiner">
-    <img src="../../images/book-2/lessons/b2-6-1-2-field.svg" alt="" />
-  </Frame>
-</Columns>
-
-On obtient 5 cm : le tableau de contrôle retient le nombre 50 du programme précédent. Si on l'éteint et qu'on le rallume, le même programme dessine de nouveau 15 cm.
-
-**Expérience 2.** Éteignez le tableau de contrôle et rallumez-le. Composez le programme du triangle sur une nouvelle feuille, avec le même départ. Il diffère du programme des trois carrés par deux jetons. Sous « Droite », dans la rangée supérieure, il y a 120, et le jeton « Répéter × 2 » remplace « Répéter × 3 ». Demandez : « De combien va tourner “Droite” dans la rangée inférieure ? »
+Éteignez le tableau de contrôle et rallumez-le. Composez le programme du triangle sur une nouvelle feuille, avec le même départ. Il diffère du programme des trois carrés par deux jetons. Sous « Droite », dans la rangée supérieure, il y a 120, et le jeton « Répéter × 2 » remplace « Répéter × 3 ». Demandez : « De combien va tourner “Droite” dans la rangée inférieure ? »
 
 Tableau de contrôle : rangée supérieure Avancer 100, Droite 120, Fonction × 2. Rangée inférieure : Avancer, Droite.
 
@@ -153,8 +136,6 @@ Les enfants notent dans leur cahier : « Je pose le nombre une seule fois. Ensui
 
 Tout le groupe peut résoudre cet exercice dans le simulateur. Racontez : « Emma dessinait la lettre M de l'activité 2.1. La moitié droite est ratée. Quelle commande est responsable ? »
 
-**Réponse.** Le demi-tour : il y a « Droite 180 », alors qu'il faut « Gauche 180 ». La commande « Droite » a retenu le nombre 180. C'est pourquoi les jetons « Droite » sans nombre de la rangée inférieure ont aussi fait un demi-tour. Si l'on fait demi-tour avec le jeton « Gauche », la mémoire de « Droite » ne change pas.
-
 Tableau de contrôle : rangée supérieure Fonction, Droite 180, Fonction. Rangée inférieure : Avancer 100, Droite, Avancer 50, Droite, Avancer 100.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun,crig.n180,cfun&fn=cfor.n100,crig,cfor.n050,crig,cfor.n100&s=l1047402&r=275-375-0&run)
@@ -167,6 +148,8 @@ Tableau de contrôle : rangée supérieure Fonction, Droite 180, Fonction. Rang�
     <img src="../../images/book-2/lessons/b2r-6-1-m180-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Réponse.** Le demi-tour : il y a « Droite 180 », alors qu'il faut « Gauche 180 ». La commande « Droite » a retenu le nombre 180. C'est pourquoi les jetons « Droite » sans nombre de la rangée inférieure ont aussi fait un demi-tour. Si l'on fait demi-tour avec le jeton « Gauche », la mémoire de « Droite » ne change pas.
 
 ### Pour les enfants qui ont fini plus tôt
 
@@ -272,8 +255,6 @@ Les enfants notent dans leur cahier : « “Avancer” dans la rangée supérieu
 
 Cet exercice est facile à montrer dans le simulateur. Racontez : « Jules voulait un cinq deux fois plus grand et il a posé le nombre 100. Le haut est resté petit, et le bas a grandi. Où fallait-il poser 100 ? »
 
-**Réponse.** Dans la rangée inférieure, à la place de 50. Un nombre ne change que les commandes qui viennent après lui, et le robot avait déjà dessiné le haut du chiffre.
-
 Tableau de contrôle : rangée supérieure Fonction × 2, Avancer 100, Droite, Avancer, Droite, Avancer. Rangée inférieure : Avancer 50, Gauche.
 
 [Lancer dans le simulateur](https://simulator.primastem.com/#top=cfun.r002,cfor.n100,crig,cfor,crig,cfor&fn=cfor.n050,clef&s=l1047402&r=300-225-270&run)
@@ -286,6 +267,8 @@ Tableau de contrôle : rangée supérieure Fonction × 2, Avancer 100, Droite, A
     <img src="../../images/book-2/lessons/b2r-6-2-big5-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Réponse.** Dans la rangée inférieure, à la place de 50. Un nombre ne change que les commandes qui viennent après lui, et le robot avait déjà dessiné le haut du chiffre.
 
 ### Pour les enfants qui ont fini plus tôt
 

@@ -22,7 +22,7 @@ mode: "default"
 | Wiederholen 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Zufällig oft wiederholen (1 bis 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Funktion | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pause (1–999 s; ohne Zahl gilt die letzte Zahl der Pause, anfangs 1 s) |  | `cwat` |
+| Pause, der Token mit der Uhr (1–999 s; ohne Zahl gilt die letzte Zahl der Pause, anfangs 1 s) |  | `cwat` |
 
 ## 🔢 Zahlen
 
@@ -48,22 +48,28 @@ Die Arithmetik rechnet im Bereich von −5000 bis 5000. Division und Wurzel werd
 
 | Befehl | NFC-Code |
 | --- | --- |
-| Kalibrierung. Ohne Zahl stellt der Roboter Motoren und Gyroskop ein. Das dauert etwa 2 Minuten. Berühren Sie den Roboter in der ersten halben Minute nicht. Mit dem Token `+N` oder `−N` korrigiert der Roboter die Drehungen nach der Prüfung mit 32 Drehungen. Mit einer einfachen Zahl funktioniert der Token nicht, die Zelle wird rot. | `ccal` |
-| Standardschritt. Legt die Schrittlänge für „Vorwärts“ und „Rückwärts“ fest. Auch „Zufällige Bewegung“ verwendet sie (1–999 mm). Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. | `clen` |
+| Kalibrierung, der rote Token mit dem Zahnrad. Ohne Zahl stellt der Roboter Motoren und Gyroskop ein. Das dauert etwa 2 Minuten. Berühren Sie den Roboter in der ersten halben Minute nicht. Mit dem Token `+N` oder `−N` korrigiert der Roboter die Drehungen nach der Prüfung mit 32 Drehungen. Mit einer einfachen Zahl funktioniert der Token nicht, die Zelle wird rot. | `ccal` |
+| Standardschritt, der rote Token mit den Fußspuren. Legt die Schrittlänge von 1 bis 999 mm für „Vorwärts“ und „Rückwärts“ fest. Auch „Zufällige Bewegung“ verwendet sie. Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. | `clen` |
 
 ## 🔧 Erweitert
 
 | Befehl | NFC-Code |
 | --- | --- |
-| Klang (siehe [Audio-Datei-Referenz](/de/sounds_reference)) | `xNNN` |
-| Roboter-Satz. Legen Sie `csou` und eine Zahl N, dann spricht der Roboter den Satz xN aus den [Audiodateien](/de/sounds_reference#-roboter-sätze-reaktionen-und-servicemeldungen-x001–x019) | `csou` |
+| Klang mit der Nummer NNN (siehe [Audio-Datei-Referenz](/de/sounds_reference)) | `xNNN` |
+| Klang nach Nummer. Legen Sie `csou` in ein Paar mit der Zahl N und drücken Sie **▶ Start**: Der Roboter spielt den Klang xN aus der [Klangtabelle](/de/sounds_reference) | `csou` |
 | Lautstärke von Steuerboard und Roboter (0–100, eine Zahl über 100 ergibt das Maximum) | `clvl` |
+
+### So benutzen Sie den Klang-Token
+
+- **Auf dem Steuerboard.** Legen Sie den Token `xNNN` in ein freies Paar ohne Befehl. Das Steuerboard spielt den Klang sofort ab. Nach **▶ Start** spielt ihn der Roboter, wenn das Programm bei diesem Paar ankommt. Sie können einen Wiederholungs-Token daneben legen.
+- **Auf dem Spielfeld.** Legen Sie den Token auf ein Feld oder kleben Sie einen Tag unter das Spielfeld. Der Roboter liest nach jedem Fahrbefehl den Tag unter sich und spielt seinen Klang ab.
+- **Ohne Programm.** Stellen Sie den Roboter auf einen Tag und drücken Sie kurz die Robotertaste (nicht den Ein-/Ausschalter).
 
 ## So schreiben Sie Daten auf einen NFC-Tag
 
-Sie können Ihren eigenen Token erstellen: Schreiben Sie einen Textcode auf einen NFC-Tag. Es passen beliebige Zahlen von 1 bis 999, beliebige Wiederholungen und beliebige Zahlen für arithmetische Operationen.
+Sie können Ihren eigenen Token erstellen: Schreiben Sie einen Textcode auf einen NFC-Tag. Geeignet sind Tags mit 13,56 MHz vom Typ NTAG213, NTAG215 oder NTAG216. Sie können beliebige Zahlen von 1 bis 999, beliebige Wiederholungen und beliebige Zahlen für arithmetische Operationen speichern.
 
-Installieren Sie dazu die App **RFID NFC Reader** oder **NFC Tools** aus dem Google Play Store auf Ihrem Telefon.
+Installieren Sie dazu die App **NFC Tools** (Android oder iPhone) auf Ihrem Telefon. Legen Sie darin einen Texteintrag mit einem Code aus 4 Zeichen an, zum Beispiel `x021`, und halten Sie das Telefon an den Tag. Legen Sie den Tag zur Kontrolle auf das Steuerboard: Es sagt ihn an.
 
 Wie Sie einen NFC-Tag beschreiben, zeigt dieses Video: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

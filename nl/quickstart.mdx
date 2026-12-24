@@ -31,21 +31,21 @@ PrimaSTEM leert kinderen van 4 tot 10+ jaar programmeren, logica en wiskunde zon
 
 <Steps>
   <Step title="Zet eerst de robot aan, dan de bediening" icon="power">
-    Beide apparaten geven een korte toon. Het groene aan-lampje betekent dat het apparaat aan staat.
+    De aan/uit-knop van de robot zit bovenop, met daaromheen een ring met een streepje. De knop van de bediening zit links aan de voorkant. Druk nog een keer op dezelfde knop om het apparaat uit te zetten. Beide apparaten geven een korte toon. Het groene aan-lampje betekent dat het apparaat aan staat. De andere lampjes tonen bij het aanzetten de lading: groen, geel of rood. Rood betekent dat u moet opladen (USB-C, 5 V).
   </Step>
   <Step title="Wit licht: verbonden" icon="check">
-    De vrije cellen op de bediening lichten **wit** op, de ogen van de robot knipperen **wit**. U kunt beginnen.
+    De bovenste rij van de bediening licht **wit** op, de ogen van de robot knipperen **wit**. U kunt beginnen. De onderste rij gaat branden als u het kaartje “Functie” in de bovenste rij legt.
   </Step>
   <Step title="Lichtblauw licht: geen verbinding" icon="bluetooth">
-    De robot en de bediening lichten lichtblauw op. Komt er geen verbinding, zet dan andere robots in de buurt uit: de bediening kan met de verkeerde robot verbinding maken. Houd daarna **▶ Start** op de bediening **langer dan 10 seconden** ingedrukt. Na 5 seconden klinkt een signaal: laat de knop niet los. De apparaten koppelen en de robot start opnieuw.
+    De robot en de bediening lichten lichtblauw op. Komt er geen verbinding, zet dan andere robots in de buurt uit: de bediening kan met de verkeerde robot verbinding maken. Houd daarna **▶ Start** op de bediening **langer dan 10 seconden** ingedrukt. Na 5 seconden klinkt een signaal: laat de knop niet los. De apparaten koppelen, de robot draait een stukje en start opnieuw.
   </Step>
 </Steps>
 
-**Probeer dit eerst.** Leg een **Vooruit**-kaartje in het eerste paar, in een van de twee cellen. Druk op **▶ Start**. De robot rijdt 15 cm vooruit en stopt. *U hebt uw eerste programma geschreven, met één commando.*
+**Probeer dit eerst.** Zet de robot op de vloer. Houd de bediening recht: zolang er geen kaartjes op liggen, rijdt de robot naar de kant waarheen u de bediening kantelt. Leg een **Vooruit**-kaartje in het eerste paar, in een van de twee cellen. Druk op **▶ Start**. De robot rijdt 15 cm vooruit en stopt. *U hebt uw eerste programma geschreven, met één commando.*
 
 ## 3. Hoe een programma werkt
 
-De bediening heeft **twee rijen met gepaarde cellen**. Leg kaartjes in de cellen die wit oplichten: dan is het programma klaar. Druk op **▶ Start** en de robot voert het uit.
+De bediening heeft **twee rijen met gepaarde cellen**. Leg kaartjes in de cellen van de bovenste rij: dan is het programma klaar. Druk op **▶ Start** en de robot voert het uit.
 
 <Frame caption="Schema van de bediening. De letters A–F worden hieronder uitgelegd">
   <img src="../images/book-1/control-labels.svg" alt="Bediening met letters A tot F" />
@@ -55,10 +55,10 @@ De bediening heeft **twee rijen met gepaarde cellen**. Leg kaartjes in de cellen
 | :---: | --- |
 | **A** | **Hoofdprogramma**: 6 paren cellen, de robot voert ze van links naar rechts uit |
 | **B** | **▶ Start / Stop**: de eerste druk start het programma, een druk tijdens de beweging stopt het |
-| **C** | **Functie**: 5 paren cellen, het kaartje «Functie» roept ze aan |
+| **C** | **Functie**: 5 paren cellen, het kaartje “Functie” roept ze aan |
 | **D** | Eén **cel** van het paar |
 | **E** | **Uitvoeringslijn** die twee cellen tot een paar verbindt |
-| **F** | **Veelkleurige indicator** op elke cel |
+| **F** | **Veelkleurige indicator** van het paar |
 
 **Een paar bestaat uit twee gekoppelde cellen.** Boven en onder maakt niet uit. Het commando gaat in een van de twee cellen, in de andere cel gaat een herhaling, een getal of een rekenkundig kaartje. Is de tweede cel leeg, dan neemt het commando het laatste getal dat het kreeg sinds de bediening aan ging. Zolang er geen getal is ingesteld, maakt de robot een stap van 15 cm en een draai van 90°. Voor jonge kinderen is dat genoeg.
 
@@ -66,9 +66,9 @@ Kleuren van de indicatoren tijdens de uitvoering:
 
 | ⚪ Wit | 🟢 Groen | 🔵 Blauw | 🔴 Rood |
 | :---: | :---: | :---: | :---: |
-| Cel vrij | Commando in het paar | Commando met getal, herhaling of rekenkunde | Fout, het paar wordt overgeslagen |
+| Cel vrij | Commando in het paar | Commando met een getal, herhaling of rekenkaartje | Fout, het paar wordt overgeslagen |
 
-De robot slaat lege cellen en rode paren over. De indicator knippert bij de cel die de robot op dat moment uitvoert.
+De robot slaat lege cellen en rode paren over. De indicator knippert van het paar dat de robot op dat moment uitvoert.
 
 ## 4. Kaartjes per groep
 
@@ -79,18 +79,18 @@ De robot slaat lege cellen en rode paren over. De indicator knippert bij de cel 
 | **Getallen** | Van `1` tot `999`. Bepalen de afstand in millimeters of de draaihoek in graden. |
 | **Rekenkunde** | `+N` `−N` `×N` `÷N` `√` `^N`. Eén kaartje bevat de bewerking en het getal. Het wijzigt de opgeslagen waarde van beweging of draaiing. Is het resultaat negatief, dan rijdt of draait de robot de andere kant op. De set bevat geen kaartjes √ en ^, maar u kunt ze [zelf maken](/nl/nfc). |
 | **Functie** | Roept de onderste rij aan als subprogramma. Met een herhalingskaartje wordt de onderste rij het aangegeven aantal keer uitgevoerd. |
-| **Standaardstap** | Servicekaartje. Samen met een getal wijzigt het de standaardstap. Leg bijvoorbeeld voor een raster van 10 cm het getal 100 (in millimeters). De stap blijft na uitschakelen bewaard. |
+| **Standaardstap** | Servicekaartje. Samen met een getal wijzigt het de standaardstap. Leg het bijvoorbeeld voor vakjes van 10 cm in een paar met het getal 100 (in millimeters) en druk op **▶ Start**. De stap blijft na uitschakelen bewaard. |
 
 ## 5. Standaardwaarden en opgeslagen waarde
 
 <Note>
-**Vooruit rijdt 150 mm (15 cm), een draai is 90°.** Het kaartje **«Standaardstap»** wijzigt de stap voor Vooruit en Achteruit en bewaart die na uitschakelen. Zo past de bediening zich aan speelvelden van andere robots aan.
+**Vooruit rijdt 150 mm (15 cm), een draai is 90°.** Het kaartje **“Standaardstap”** wijzigt de stap voor Vooruit en Achteruit en bewaart die na uitschakelen. Zo past de bediening zich aan speelvelden van andere robots aan.
 
-Zolang de bediening aan staat, houdt elk bewegingscommando **zijn eigen** waarde:
+Zolang de bediening aan staat, heeft elk bewegingscommando **zijn eigen** waarde:
 
 - **een getal** in het paar met het commando vervangt de laatst opgeslagen waarde of de standaardwaarde;
 - **een rekenkundig kaartje** wijzigt die waarde (`+`, `−`, `×`, `÷`, `√`, `^`);
-- een **lege** cel in het paar houdt de laatst opgeslagen waarde of de standaardwaarde.
+- een **lege** cel in het paar laat de laatst opgeslagen waarde of de standaardwaarde staan.
 
 Als de bediening uitgaat, worden de opgeslagen waarden gereset. De standaardstap blijft.
 
@@ -100,7 +100,7 @@ Als de bediening uitgaat, worden de opgeslagen waarden gereset. De standaardstap
 | --- | --- | --- |
 | `Vooruit` alleen | 150 mm (15 cm) | standaardwaarde |
 | `Vooruit` en `100` | 100 mm | het getal verving de waarde |
-| `Vooruit` en `+50` | 150 mm (was 100, er kwam 50 bij) | de rekenkunde wijzigde de waarde |
+| `Vooruit` en `+20` | 120 mm (was 100, er kwam 20 bij) | de rekenkunde wijzigde de waarde |
 | `Links` alleen | 90° | standaardwaarde |
 | `Links` en `45` | 45° | het getal verving de waarde |
 | `Links` en `−10` | 35° (was 45°, er ging 10° af) | de rekenkunde wijzigde de waarde |
@@ -140,16 +140,16 @@ Meer voorbeelden staan op de pagina [Tekenvoorbeelden](/nl/mathdrawings).
 
 1. Vooruit
 2. Draaien
-3. Herhalingen
-4. Functie
+3. Functie
+4. Herhalingen
 5. Getallen
 6. Rekenkunde
 
-Ga naar het volgende kaartje als het kind het vorige goed beheerst. Het volledige plan van 12 lessen voor jonge kinderen, met leeftijd, duur en materialen, staat in [Boek 1](/nl/book-1/book-1). Herhalingskaartjes zijn daarvoor niet nodig.
+Ga naar het volgende kaartje als het kind het vorige goed beheerst. Het volledige plan van 12 activiteiten voor jonge kinderen, met leeftijd, duur en materialen, staat in [Boek 1](/nl/book-1/book-1). Herhalingskaartjes zijn daarvoor niet nodig.
 
 **Groepswerk.** We adviseren één set per **2–4 kinderen**.
 
-**Speelvelden.** Het speelveld van elke andere educatieve robot werkt. Het kaartje **«Standaardstap»** met een getal bepaalt de celgrootte, bijvoorbeeld 100, 120 of 150 mm.
+**Speelvelden.** Het speelveld van elke andere educatieve robot werkt. Het kaartje **“Standaardstap”** met een getal bepaalt hoe groot een vakje is, bijvoorbeeld 100, 120 of 150 mm.
 
 **Zo krijgt u 10 stappen in plaats van 6.** Leg het kaartje **Functie [ ]** in het laatste (6e) paar van de bovenste rij en plak het vast met schilderstape. Nu loopt het programma als één ketting: 5 stappen boven en 5 onder, **10 stappen achter elkaar**. Dat is handig voor de kleintjes die een langer programma nodig hebben, maar voor wie het functie-concept nog te vroeg komt.
 </Tip>
@@ -164,10 +164,10 @@ Ga naar het volgende kaartje als het kind het vorige goed beheerst. Het volledig
     De bediening spreekt elk kaartje hardop uit. De stem werkt **in 22 talen**, waaronder Arabisch, Fins, Kroatisch, Litouws en Koreaans. Andere talen voegen we op verzoek toe. De stem helpt jonge kinderen die nog niet lezen. Er zijn geluiden voor de letters van het alfabet en voor plaatsen: Huis, School, Winkel, Bos en meer.
   </Card>
   <Card title="NFC-geluidsstickers en speelvelden" icon="map">
-    Plak NFC-tags op uw speelveld en zet er met uw telefoon elk beschikbaar geluid op. Onderaan de robot zit een antenne. Als de robot op een tag stopt, speelt hij het opgenomen geluid af.
+    Plak NFC-tags op uw speelveld en zet er met uw telefoon een geluidscode uit de [referentie](/nl/sounds_reference) op. Onderaan de robot zit een antenne. Als de robot op een tag stopt, speelt hij dat geluid af.
   </Card>
   <Card title="Open NFC-platform" icon="nfc">
-    Maak uw eigen kaartjes. U hebt een NFC-tag van 13,56 MHz nodig (goedkoop, op elke marktplaats te koop) en een tekstcode uit onze documentatie. Het schrijven duurt 10 seconden met de gratis app NFC Tools op uw telefoon.
+    Maak uw eigen kaartjes. Geschikt is een tag van 13,56 MHz van het type NTAG213, NTAG215 of NTAG216. De tekstcode vindt u in onze documentatie. Het schrijven duurt 10 seconden met de gratis app NFC Tools op uw telefoon.
   </Card>
 </CardGroup>
 
@@ -181,7 +181,7 @@ Ga naar het volgende kaartje als het kind het vorige goed beheerst. Het volledig
     Pedagogie, gebruik in de klas, basis van programmeren door spel.
   </Card>
   <Card title="Boek 1. Lessen" icon="graduation-cap" href="/nl/book-1/book-1">
-    12 kant-en-klare lessen voor jonge kinderen, met leeftijd, duur en printbare materialen.
+    12 kant-en-klare activiteiten voor jonge kinderen, met leeftijd, duur en printbare materialen.
   </Card>
   <Card title="Commandokaartjes" icon="nfc" href="/nl/nfc">
     Alle NFC-codes, om uw eigen kaartjes met de telefoon te maken.

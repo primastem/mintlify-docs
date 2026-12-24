@@ -18,7 +18,7 @@ PrimaSTEM lærer barn fra 4 til 10+ år programmering, logikk og matematikk uten
     Robot i tre formet som en marihøne, på to hjul. Tusjholder på toppen. Den har høyttaler, USB-C og Bluetooth.
   </Card>
   <Card title="Kontrollpanel" icon="grid-3x3">
-    Kontrollpanelet har parede celler for programmet og flerfargede indikatorer. Det har også ▶ Start/Stopp-knapp, høyttaler, USB-C og Bluetooth.
+    Kontrollpanelet har parede celler for programmet og flerfargede indikatorer. Det har også en ▶ Start/Stopp-knapp, høyttaler, USB-C og Bluetooth.
   </Card>
   <Card title="Kommandobrikker" icon="square-stack">
     Pappkvadrater med NFC-klistremerker. Én brikke gir én kommando i programmet.
@@ -31,21 +31,21 @@ PrimaSTEM lærer barn fra 4 til 10+ år programmering, logikk og matematikk uten
 
 <Steps>
   <Step title="Slå på roboten først, så kontrollpanelet" icon="power">
-    Hver enhet gir en kort lyd. Det grønne strømlyset betyr at enheten er på.
+    Av/på-knappen på roboten sitter på toppen, med en ring med en strek rundt. Knappen på kontrollpanelet sitter foran til venstre. Trykk på den samme knappen en gang til for å slå av enheten. Hver enhet gir en kort lyd. Det grønne strømlyset betyr at enheten er på. De andre lysene viser batterinivået når du slår på: grønt, gult eller rødt. Rødt betyr at det er på tide å lade (USB-C, 5 V).
   </Step>
   <Step title="Hvitt lys: tilkoblet" icon="check">
-    Ledige celler på kontrollpanelet lyser **hvitt**, robotens øyne blinker **hvitt**. Du kan begynne.
+    Øverste rad på kontrollpanelet lyser **hvitt**, robotens øyne blinker **hvitt**. Du kan begynne. Nederste rad begynner å lyse når du legger brikken «Funksjon» i øverste rad.
   </Step>
   <Step title="Lyseblått lys: ingen tilkobling" icon="bluetooth">
-    Roboten og kontrollpanelet lyser lyseblått. Hvis tilkoblingen ikke kommer, slå av andre roboter i nærheten: kontrollpanelet kan koble seg til feil robot. Hold deretter **▶ Start** på kontrollpanelet i **mer enn 10 sekunder**. Etter 5 sekunder kommer et signal: ikke slipp knappen. Enhetene kobles sammen, og roboten starter på nytt.
+    Roboten og kontrollpanelet lyser lyseblått. Hvis tilkoblingen ikke kommer, slå av andre roboter i nærheten: kontrollpanelet kan koble seg til feil robot. Hold deretter **▶ Start** på kontrollpanelet i **mer enn 10 sekunder**. Etter 5 sekunder kommer et signal: ikke slipp knappen. Enhetene kobles sammen, og roboten svinger litt og starter på nytt.
   </Step>
 </Steps>
 
-**Prøv dette først.** Legg en **Fremover**-brikke i første par, i en av de to cellene. Trykk **▶ Start**. Roboten kjører 15 cm fremover og stopper. *Du har skrevet ditt første program, med én kommando.*
+**Prøv dette først.** Sett roboten på gulvet. Hold kontrollpanelet vannrett: så lenge det ikke ligger brikker på det, kjører roboten den veien du vipper kontrollpanelet. Legg en **Fremover**-brikke i første par, i en av de to cellene. Trykk **▶ Start**. Roboten kjører 15 cm fremover og stopper. *Du har skrevet ditt første program, med én kommando.*
 
 ## 3. Hvordan et program fungerer
 
-Kontrollpanelet har **to rader med parede celler**. Legg brikker i cellene som lyser hvitt, så er programmet klart. Trykk **▶ Start**, så utfører roboten det.
+Kontrollpanelet har **to rader med parede celler**. Legg brikker i cellene i øverste rad, så er programmet klart. Trykk **▶ Start**, så utfører roboten det.
 
 <Frame caption="Skjema for kontrollpanelet. Bokstavene A–F forklares under">
   <img src="../images/book-1/control-labels.svg" alt="Kontrollpanel med merker A til F" />
@@ -58,9 +58,9 @@ Kontrollpanelet har **to rader med parede celler**. Legg brikker i cellene som l
 | **C** | **Funksjon**: 5 par celler, «Funksjon»-brikken kaller dem |
 | **D** | Én **celle** i et par |
 | **E** | **Utførelseslinje** som kobler to celler til et par |
-| **F** | **Flerfarget indikator** på hver celle |
+| **F** | **Flerfarget indikator** for paret |
 
-**Et par består av to koblede celler.** Topp og bunn spiller ingen rolle. Du legger kommandoen i en av cellene i paret, og gjentakelse, tall eller regning i den andre. Hvis den andre cellen er tom, bruker kommandoen det siste tallet den har fått siden kontrollpanelet ble slått på. Så lenge ingen tall er satt, tar roboten et steg på 15 cm og svinger 90°. Det er nok for små barn.
+**Et par består av to koblede celler.** Det spiller ingen rolle hvilken celle som er øverst. Du legger kommandoen i en av cellene i paret, og gjentakelse, tall eller regning i den andre. Hvis den andre cellen er tom, bruker kommandoen det siste tallet den har fått siden kontrollpanelet ble slått på. Så lenge ingen tall er satt, tar roboten et steg på 15 cm og svinger 90°. Det er nok for små barn.
 
 Indikatorfarger under utførelse:
 
@@ -68,7 +68,7 @@ Indikatorfarger under utførelse:
 | :---: | :---: | :---: | :---: |
 | Cellen er ledig | Kommando i paret | Kommando med tall, gjentakelse eller regning | Feil, paret hoppes over |
 
-Roboten hopper over tomme celler og røde par. Indikatoren blinker ved cellen som roboten utfører akkurat nå.
+Roboten hopper over tomme celler og røde par. Indikatoren blinker ved paret som roboten utfører akkurat nå.
 
 ## 4. Brikker etter gruppe
 
@@ -79,12 +79,12 @@ Roboten hopper over tomme celler og røde par. Indikatoren blinker ved cellen so
 | **Tall** | Fra `1` til `999`. Bestemmer avstanden i millimeter eller dreievinkelen i grader. |
 | **Regning** | `+N` `−N` `×N` `÷N` `√` `^N`. Én brikke har operasjonen og tallet. Den endrer den lagrede verdien for bevegelse eller dreining. Hvis resultatet er negativt, kjører eller svinger roboten i motsatt retning. Settet har ingen brikker for √ og ^, men du kan [lage dem selv](/no/nfc). |
 | **Funksjon** | Kaller den nederste raden som underprogram. Med en gjentakelsesbrikke kjøres den nederste raden angitt antall ganger. |
-| **Standardsteg** | Servicebrikke. Sammen med et tall endrer den standardsteget. For et rutenett på 10 cm legger du for eksempel tallet 100 (i millimeter). Steget bevares etter avslåing. |
+| **Standardsteg** | Servicebrikke. Sammen med et tall endrer den standardsteget. For et rutenett på 10 cm legger du den for eksempel i par med tallet 100 (i millimeter) og trykker **▶ Start**. Steget bevares etter avslåing. |
 
 ## 5. Standardverdier og lagret verdi
 
 <Note>
-**Fremover kjører 150 mm (15 cm), en sving er 90°.** «**Standardsteg**»-brikken endrer standardavstanden og bevarer den etter avslåing. Slik tilpasser kontrollpanelet seg spillkart fra andre roboter.
+**Fremover kjører 150 mm (15 cm), en sving er 90°.** «**Standardsteg**»-brikken endrer standardavstanden og bevarer den etter avslåing. Slik tilpasser kontrollpanelet seg spillebrett fra andre roboter.
 
 Mens kontrollpanelet er på, holder hver bevegelseskommando på **sin egen** verdi:
 
@@ -100,7 +100,7 @@ Når kontrollpanelet slås av, nullstilles de lagrede verdiene. Standardsteget b
 | --- | --- | --- |
 | `Fremover` alene | 150 mm (15 cm) | standardverdi |
 | `Fremover` og `100` | 100 mm | tallet erstattet verdien |
-| `Fremover` og `+50` | 150 mm (var 100, la til 50) | regningen endret verdien |
+| `Fremover` og `+20` | 120 mm (var 100, la til 20) | regningen endret verdien |
 | `Venstre` alene | 90° | standardverdi |
 | `Venstre` og `45` | 45° | tallet erstattet verdien |
 | `Venstre` og `−10` | 35° (var 45°, trakk fra 10°) | regningen endret verdien |
@@ -140,8 +140,8 @@ Flere eksempler finner du på siden [Tegneeksempler](/no/mathdrawings).
 
 1. Fremover
 2. Svinger
-3. Gjentakelser
-4. Funksjon
+3. Funksjon
+4. Gjentakelser
 5. Tall
 6. Regning
 
@@ -163,11 +163,11 @@ Gå videre til neste brikke når barnet mestrer den forrige trygt. Den fullstend
   <Card title="Stemme" icon="volume-2">
     Kontrollpanelet sier hver brikke høyt. Stemmen fungerer **på 22 språk**, blant dem arabisk, finsk, kroatisk, litauisk og koreansk. Andre språk legger vi til på forespørsel. Stemmen hjelper små barn som ennå ikke leser. Det finnes lyder for bokstavene i alfabetet og for steder: Hus, Skole, Butikk, Skog og flere.
   </Card>
-  <Card title="Lyd-NFC-klistremerker og spillkart" icon="map">
-    Lim NFC-merker på spillkartet ditt og legg inn hvilken som helst tilgjengelig lyd fra telefonen. Roboten har en antenne under. Når roboten stopper på et merke, spiller den av den innspilte lyden.
+  <Card title="NFC-merker med lyd og spillebrett" icon="map">
+    Lim NFC-merker på spillebrettet ditt og bruk telefonen til å legge inn en lydkode fra [referansen](/no/sounds_reference) på dem. Roboten har en antenne under. Når roboten stopper på et merke, spiller den av denne lyden.
   </Card>
   <Card title="Åpen NFC-plattform" icon="nfc">
-    Lag dine egne brikker. Du trenger en hvilken som helst NFC-tag på 13,56 MHz (billige, selges på alle markedsplasser) og en tekstkode fra dokumentasjonen vår. Skrivingen tar 10 sekunder i den gratis appen NFC Tools på telefonen.
+    Lag dine egne brikker. En tag på 13,56 MHz av typen NTAG213, NTAG215 eller NTAG216 passer. Tekstkoden finner du i dokumentasjonen vår. Skrivingen tar 10 sekunder i den gratis appen NFC Tools på telefonen.
   </Card>
 </CardGroup>
 

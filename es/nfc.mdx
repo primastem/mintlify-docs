@@ -22,7 +22,7 @@ mode: "default"
 | Repetir 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Repetir un número aleatorio de veces (de 1 a 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Función | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pausa (1–999 s; sin número usa el último número de la pausa, al principio 1 s) |  | `cwat` |
+| Pausa, la ficha con un reloj (1–999 s; sin número, repite la duración de la última pausa; al principio, 1 s) |  | `cwat` |
 
 ## 🔢 Números
 
@@ -42,28 +42,34 @@ mode: "default"
 | Raíz cuadrada de X | `sqrt` |
 | Factorial | `fact` |
 
-La aritmética cuenta de −5000 a 5000. La división y la raíz se redondean al entero más cercano. Si no hay respuesta (más de 5000, división entre 0, raíz de un número negativo, factorial mayor que 6), la celda parpadea en rojo y el número no cambia.
+La aritmética calcula entre −5000 y 5000. La división y la raíz se redondean al entero más cercano. Si no hay respuesta (más de 5000, división entre 0, raíz de un número negativo, factorial mayor que 6), la celda parpadea en rojo y el número no cambia.
 
 ## ⚙️ Configuración
 
 | Comando | Código NFC |
 | --- | --- |
-| Calibración. Sin número, el robot ajusta los motores y el giroscopio. Esto tarda unos 2 minutos. No toque el robot durante el primer medio minuto. Con una ficha `+N` o `−N`, el robot corrige los giros después de la prueba de 32 giros. Con un número simple, la ficha no funciona y la celda se pone roja. | `ccal` |
-| Paso predeterminado. Fija la longitud de paso para «Adelante» y «Atrás». «Movimiento aleatorio» también la usa (1–999 mm). Sin número, la ficha devuelve el paso a 150 mm. | `clen` |
+| Calibración, la ficha roja con un engranaje. Sin número, el robot ajusta los motores y el giroscopio. Esto tarda unos 2 minutos. No toque el robot durante el primer medio minuto. Con una ficha `+N` o `−N`, el robot corrige los giros después de la prueba de 32 giros. Con un número simple, la ficha no funciona y la celda se pone roja. | `ccal` |
+| Paso predeterminado, la ficha roja con huellas. Fija la longitud del paso de 1 a 999 mm para «Adelante» y «Atrás». «Movimiento aleatorio» también la usa. Sin número, la ficha devuelve el paso a 150 mm. | `clen` |
 
 ## 🔧 Avanzado
 
 | Comando | Código NFC |
 | --- | --- |
-| Sonido (ver [Referencia de archivos de audio](/es/sounds_reference)) | `xNNN` |
-| Frase del robot. Coloque `csou` con un número N, y el robot dice la frase xN de la [tabla de sonidos](/es/sounds_reference#-frases-del-robot-reacciones-y-mensajes-de-servicio-x001–x019) | `csou` |
+| Sonido con el número NNN (ver [Referencia de archivos de audio](/es/sounds_reference)) | `xNNN` |
+| Sonido por número. Coloque `csou` en una pareja con un número N y pulse **▶ Inicio**: el robot reproduce el sonido xN de la [tabla de sonidos](/es/sounds_reference) | `csou` |
 | Volumen del tablero y del robot (0–100, un número mayor que 100 da el máximo) | `clvl` |
+
+### Cómo usar una ficha de sonido
+
+- **En el tablero.** Ponga una ficha `xNNN` en una pareja libre sin comando. El tablero reproduce el sonido enseguida. Después de pulsar **▶ Inicio**, lo reproduce el robot cuando el programa llega a esa pareja. Al lado se puede poner una ficha de repetición.
+- **En el mapa.** Ponga la ficha en una casilla o pegue una etiqueta debajo del mapa. El robot lee la etiqueta que tiene debajo después de cada comando de movimiento y reproduce su sonido.
+- **Sin programa.** Ponga el robot sobre la etiqueta y pulse brevemente el botón del robot (no el botón de encendido).
 
 ## Cómo escribir datos en una etiqueta NFC
 
-Puede crear su propia ficha: escriba un código de texto en una etiqueta NFC. Sirve cualquier número del 1 al 999, cualquier repetición y cualquier número para operaciones aritméticas.
+Puede crear su propia ficha: escriba un código de texto en una etiqueta NFC. Sirven las etiquetas de 13,56 MHz de tipo NTAG213, NTAG215 o NTAG216. Se puede escribir cualquier número del 1 al 999, cualquier repetición y cualquier número para operaciones aritméticas.
 
-Para grabar la etiqueta, instale en su teléfono la aplicación **RFID NFC Reader** o **NFC Tools** desde Google Play Store.
+Para grabar la etiqueta, instale en su teléfono la aplicación **NFC Tools** (Android o iPhone). Añada en ella un registro de texto con un código de 4 caracteres, por ejemplo `x021`, y acerque el teléfono a la etiqueta. Para comprobarlo, ponga la etiqueta en el tablero: el tablero dirá su nombre.
 
 El vídeo muestra cómo escribir una etiqueta NFC: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

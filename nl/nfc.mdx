@@ -15,14 +15,14 @@ mode: "default"
 | Achteruit | <img src="../images/book-1/back-tile.svg" width="56" /> | `cbac` |
 | Willekeurige beweging | <img src="../images/book-1/random.movement-tile.svg" width="56" /> | `crnd` |
 
-## 🔁 Herhaling & bediening
+## 🔁 Herhaling en besturing
 
 | Commando | Kaartje | NFC-code |
 | --- | --- | --- |
 | Herhaal 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Herhaal een willekeurig aantal keer (van 1 tot 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Functie | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pauze (1–999 s; zonder getal geldt het laatste getal van de pauze, eerst 1 s) |  | `cwat` |
+| Pauze, kaartje met een klok (1–999 s; zonder getal geldt het laatste getal van de pauze, in het begin 1 s) |  | `cwat` |
 
 ## 🔢 Getallen
 
@@ -42,28 +42,34 @@ mode: "default"
 | Vierkantswortel van X | `sqrt` |
 | Faculteit | `fact` |
 
-De rekenkunde telt van −5000 tot 5000. Delen en worteltrekken worden afgerond op het dichtstbijzijnde hele getal. Is er geen antwoord (meer dan 5000, delen door 0, wortel uit een negatief getal, faculteit boven 6), dan knippert de cel rood en blijft het getal hetzelfde.
+Rekenkaartjes werken met getallen van −5000 tot 5000. Delen en worteltrekken worden afgerond op het dichtstbijzijnde hele getal. Is er geen antwoord (meer dan 5000, delen door 0, wortel uit een negatief getal, faculteit boven 6), dan knippert de cel rood en blijft het getal hetzelfde.
 
 ## ⚙️ Instellingen
 
 | Commando | NFC-code |
 | --- | --- |
-| Kalibratie. Zonder getal stelt de robot motoren en gyroscoop af. Dat duurt ongeveer 2 minuten. Raak de robot de eerste halve minuut niet aan. Met kaartje `+N` of `−N` corrigeert de robot de draaiingen na de test met 32 draaiingen. Met een gewoon getal werkt het kaartje niet en wordt de cel rood. | `ccal` |
-| Standaardstap. Stelt de staplengte in voor «Vooruit» en «Achteruit». Ook «Willekeurige beweging» gebruikt die (1–999 mm). Zonder getal zet het kaartje de stap terug op 150 mm. | `clen` |
+| Kalibratie, rood kaartje met een tandwiel. Zonder getal stelt de robot motoren en gyroscoop af. Dat duurt ongeveer 2 minuten. Raak de robot de eerste halve minuut niet aan. Met kaartje `+N` of `−N` corrigeert de robot de draaiingen na de test met 32 draaiingen. Met een gewoon getal werkt het kaartje niet en wordt de cel rood. | `ccal` |
+| Standaardstap, rood kaartje met voetsporen. Stelt de staplengte in, van 1 tot 999 mm, voor “Vooruit” en “Achteruit”. Ook “Willekeurige beweging” gebruikt die. Zonder getal zet het kaartje de stap terug op 150 mm. | `clen` |
 
 ## 🔧 Geavanceerd
 
 | Commando | NFC-code |
 | --- | --- |
-| Geluid (zie [Audiobestandenreferentie](/nl/sounds_reference)) | `xNNN` |
-| Zin van de robot. Leg `csou` en een getal N neer, dan zegt de robot zin xN uit de [geluidentabel](/nl/sounds_reference#-robotzinnen-reacties-en-servicemeldingen-x001–x019) | `csou` |
+| Geluid met nummer NNN (zie [Audiobestandenreferentie](/nl/sounds_reference)) | `xNNN` |
+| Geluid op nummer. Leg `csou` in een paar met een getal N en druk op **▶ Start**: de robot speelt geluid xN uit de [geluidentabel](/nl/sounds_reference) | `csou` |
 | Volume van de bediening en de robot (0–100, een getal boven 100 geeft het maximum) | `clvl` |
 
-## Hoe gegevens naar een NFC-tag te schrijven
+### Zo gebruikt u een geluidskaartje
 
-U kunt uw eigen kaartje maken: schrijf een tekstcode naar een NFC-tag. Elk getal van 1 tot 999, elke herhaling en elk getal voor rekenkundige bewerkingen werkt.
+- **Op de bediening.** Leg een kaartje `xNNN` in een vrij paar zonder commando. De bediening speelt het geluid meteen af. Na **▶ Start** speelt de robot het af als het programma bij dat paar is. U kunt er een herhaalkaartje bij leggen.
+- **Op het speelveld.** Leg het kaartje op een vakje of plak een tag onder het speelveld. Na elk bewegingscommando leest de robot de tag onder zich en speelt het geluid ervan af.
+- **Zonder programma.** Zet de robot op een tag en druk kort op de robotknop (niet de aan/uit-knop).
 
-Installeer hiervoor de app **RFID NFC Reader** of **NFC Tools** uit de Google Play Store op uw telefoon.
+## Zo schrijft u een code op een NFC-tag
+
+U kunt uw eigen kaartje maken: schrijf een tekstcode op een NFC-tag. Geschikt zijn tags van 13,56 MHz van het type NTAG213, NTAG215 of NTAG216. U kunt elk getal van 1 tot 999, elke herhaling en elk getal voor rekenkaartjes schrijven.
+
+Installeer hiervoor de app **NFC Tools** (Android of iPhone) op uw telefoon. Voeg in de app een tekstrecord toe met een code van 4 tekens, bijvoorbeeld `x021`, en houd de telefoon tegen de tag. Controleer het door de tag op de bediening te leggen: die spreekt hem uit.
 
 De video laat zien hoe u een NFC-tag beschrijft: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

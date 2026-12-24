@@ -11,11 +11,11 @@ import Movement from "/snippets/sounds/movement.mdx";
 import MathOperations from "/snippets/sounds/math.mdx";
 import LatinAlphabet from "/snippets/sounds/latin-alphabet.mdx";
 
-Languages: EN, DE, FR, ES, IT, JA, NB, NL, PL, SV, UK, PT-BR, TR, DA, CA, FI, HR, LT, KO, HE, AR, RU
+Voice languages: EN, DE, FR, ES, IT, JA, NB, NL, PL, SV, UK, PT-BR, TR, DA, CA, FI, HR, LT, KO, HE, AR, RU
 
 ## How NFC codes and audio files relate
 
-Each audio file in the firmware has a code that matches its filename. For example, the code `cfor` matches the file `cfor.mp3`.
+In the firmware, each audio file is named after its code. For example, the code `cfor` matches the file `cfor.mp3`.
 When the control board or robot reads an NFC token, it looks up this code and plays the matching file.
 
 Some token codes are **composite**: they have no audio file of their own.
@@ -30,9 +30,9 @@ The device builds them from several existing files to save firmware space.
 | `d003` (÷3) | `xdiv.mp3` + `n003.mp3` |
 | `e002` (X²) | `xpow.mp3` + `n002.mp3` |
 
-The full list of physical NFC token codes and kit contents is in [Command tokens](/en/nfc).
+The full list of NFC token codes is on the [Command tokens](/en/nfc) page.
 
-## 🤖 Robot phrases, reactions & service  (x001–x019)
+## 🤖 Robot phrases, reactions and status messages  (x001–x019)
 
 <RobotPhrases lang="EN" />
 
@@ -367,7 +367,7 @@ Korean only. 14 basic consonants, 10 basic vowels, 5 double consonants, 11 compo
 
 ---
 
-## 🎵 Sound effects  (addition/)
+## 🎵 Sound effects
 
 > These sounds are not made with speech synthesis. They are the same in all language folders.
 

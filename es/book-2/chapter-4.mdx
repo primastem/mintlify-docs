@@ -13,7 +13,7 @@ El orden es siempre el mismo. Está escrito en la tarjeta [«Cómo encontrar el 
 
 1. Dibuja con lápiz lo que tiene que salir.
 2. Ejecuta el programa.
-3. Compara la línea del robot con el dibujo a lápiz.
+3. Compara la línea del robot con el dibujo a lápiz. ¿No coinciden? Comprueba si el robot estaba bien colocado y si se apagó el tablero.
 4. Busca el primer comando después del cual el robot fue mal.
 5. Cambia una ficha y ejecuta de nuevo.
 
@@ -29,14 +29,14 @@ El grupo se convierte en un taller de reparaciones. El «cliente» quería la ci
 
 - Aprender a buscar el primer comando equivocado, no el último.
 - Descubrir que un giro equivocado solo se ve en la línea siguiente.
-- Aprender a nombrar el error: número equivocado, giro equivocado, dirección equivocada.
+- Aprender a nombrar el error: longitud equivocada, ángulo de giro equivocado, sentido de giro equivocado.
 
 ### Qué se necesita
 
 Para cada grupo:
 
 - el robot, el tablero y un rotulador;
-- fichas: 3 Adelante, 1 Atrás, 2 Izquierda, 1 Derecha, Función, repetición × 3;
+- fichas: 3 Adelante, 1 Atrás, 2 Izquierda, 1 Derecha, Función, repetición × 3; para la tarea adicional, también las fichas de la letra que elija el niño;
 - números: 15, 40, 50, 90, 100 (dos fichas), 120, 135 y 150;
 - la tarjeta «Cómo encontrar el error»;
 - un lápiz, una regla, cinta de carrocero y la tarjeta de roles.
@@ -81,7 +81,7 @@ Tablero: fila superior Adelante 100, Atrás 50, Izquierda 90, Adelante 100, Dere
 
 Los niños dirán «alto» en la última línea: la rayita se ha ido a la derecha. Pregunte: «La línea está mal. ¿Qué hizo el robot justo antes?». Giró a la derecha, pero tenía que girar a la izquierda. Así que el primer comando equivocado es el quinto, no el sexto.
 
-Pida a los niños que cambien una ficha: Derecha por Izquierda. El número 135 está bien, no hay que tocarlo. Ejecute el programa en la hoja con el dibujo a lápiz. Ahora las líneas coinciden.
+Pida a los niños que cambien una ficha: Derecha por Izquierda. El número 135 está bien, no hay que tocarlo. Ejecute el programa en las hojas de los niños, por turnos. Ahora las líneas coinciden.
 
 Tablero: fila superior Adelante 100, Atrás 50, Izquierda 90, Adelante 100, Izquierda 135, Adelante 40.
 
@@ -98,7 +98,7 @@ Tablero: fila superior Adelante 100, Atrás 50, Izquierda 90, Adelante 100, Izqu
 
 ### 3.ª etapa: el segundo y el tercer encargo, una banderita, 15 minutos
 
-El cliente quería una banderita: un palo de 15 cm y, encima, un triángulo pequeño. El lado izquierdo del triángulo, de 5 cm, continúa el palo hacia arriba, y la punta mira a la derecha. La banderita entera mide 20 cm de alto. Un niño dibuja esta banderita con lápiz en una hoja sin marco y los demás montan el programa de su papel.
+El cliente quería una banderita: un palo de 15 cm y, encima, un triángulo con los tres lados de 5 cm. El lado izquierdo continúa el palo hacia arriba. La punta queda a la derecha, frente a la mitad de ese lado, a poco más de 4 casillas de él. La banderita entera mide 20 cm de alto. Un niño dibuja esta banderita con lápiz en una hoja sin marco y los demás montan el programa de su papel.
 
 En las dos hojas sin marco, la salida está en la línea inferior de la cuadrícula, 8 casillas a la derecha de su esquina izquierda. El robot mira hacia arriba. Desde el punto, trace una línea de 15 casillas hacia arriba y otra de 8 casillas hacia la derecha. Dibuje una flecha en el extremo de la línea de arriba.
 
@@ -159,8 +159,8 @@ Si un grupo no encuentra el error, dele una pista: «¿La línea se ha ido hacia
 
 Ponga juntas las banderitas del segundo y del tercer encargo. Querían lo mismo, pero los errores son distintos. Pida a los niños que nombren los tres:
 
-- en el uno, la dirección equivocada: a la derecha en lugar de a la izquierda;
-- en el segundo encargo, el número equivocado: 15 en lugar de 150;
+- en el uno, el sentido de giro equivocado: a la derecha en lugar de a la izquierda;
+- en el segundo encargo, la longitud equivocada: 15 en lugar de 150;
 - en el tercer encargo, el ángulo de giro equivocado: 90 en lugar de 120.
 
 Los niños escriben en el cuaderno: «Busco el primer comando equivocado. Cambio una ficha».
@@ -168,8 +168,6 @@ Los niños escriben en el cuaderno: «Busco el primer comando equivocado. Cambio
 ### Encuentra el error
 
 Cuente a los niños: «Carlos estaba arreglando el uno. Vio que la rayita iba por donde no debía y cambió el último comando: en lugar de Adelante 40 puso Atrás 40. ¿Lo consiguió?».
-
-**Respuesta.** No. La rayita ha quedado a la izquierda, pero apunta hacia arriba y se sale del marco. Carlos cambió el comando en el que se veía el error. Pero el que estaba mal era el comando anterior, el giro.
 
 Tablero: fila superior Adelante 100, Atrás 50, Izquierda 90, Adelante 100, Derecha 135, Atrás 40.
 
@@ -183,6 +181,8 @@ Tablero: fila superior Adelante 100, Atrás 50, Izquierda 90, Adelante 100, Dere
     <img src="../../images/book-2/lessons/b2r-4-1-oneback-field.svg" alt="" />
   </Frame>
 </Columns>
+
+**Respuesta.** No. La rayita ha quedado a la izquierda, pero apunta hacia arriba y se sale del marco. Carlos cambió el comando en el que se veía el error. Pero el que estaba mal era el comando anterior, el giro.
 
 ### Para los que terminan antes
 

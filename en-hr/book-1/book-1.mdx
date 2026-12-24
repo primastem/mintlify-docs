@@ -89,7 +89,7 @@ Sadržaj ovisi o tome koji komplet imate.
 ### Kako uključiti robota i upravljačku ploču
 
 1. Uključite robota: gumb je na vrhu, a oko njega je znak za uključivanje, prsten s crticom. Zatim uključite upravljačku ploču gumbom sprijeda lijevo.
-2. Dok se ne povežu, oboje svijetle svjetloplavo. Kad se povežu, slobodni utori na ploči zasvijetle bijelo.
+2. Dok se ne povežu, oboje svijetle svjetloplavo. Kad se povežu, gornji red na ploči zasvijetli bijelo.
 3. Robot je spreman kad trepne očima.
 
 Dok na ploči nema žetona, držite je ravno: robot ide onamo kamo je ploča nagnuta. Stavite prvi žeton i to će prestati.
@@ -138,7 +138,7 @@ Da zaustavite robota, ponovno pritisnite **▶ Start**. Zatim provjerite:
 
 1. Je li robot stajao na pravom polju i gledao na pravu stranu?
 2. Jesu li svi žetoni složeni redom, slijeva nadesno?
-3. Svijetli li na ploči crvena lampica? Utor svijetli crveno kad su žetoni u njemu krivo složeni. Robot će ga preskočiti.
+3. Svijetli li na ploči crvena lampica? Par utora svijetli crveno kad su žetoni u njemu krivo složeni. Robot će ga preskočiti.
 
 ## Robot i upravljačka ploča
 
@@ -167,7 +167,7 @@ Za aktivnosti u ovoj knjizi trebaju vam žetoni Naprijed, Lijevo, Desno i Funkci
 
 - **A** je gornji red: 6 parova utora. Ovdje se slaže program.
 - **B** je gumb **▶ Start**. Pokreće program, a dok se robot kreće, zaustavlja ga.
-- **C** je donji red: 5 parova utora. Ovdje se slažu naredbe za žeton Funkcija.
+- **C** je donji red: 5 parova utora. Ovdje se slažu naredbe za žeton Funkcija. Taj red svijetli samo kad je Funkcija u gornjem redu.
 - **D** su dva utora jednog para. Naredba se obično stavlja u gornji utor, a žeton Ponovi ili broj u donji.
 - **E** je crta sa strelicama. Pokazuje kojim redom robot izvršava naredbe.
 - **F** je lampica. Ima je svaki par.
@@ -208,11 +208,16 @@ Ovdje su u donjem redu žetoni Naprijed i Desno. Kad robot u gornjem redu naiđe
 
 Žeton Funkcija možete staviti više puta. U sljedećem programu tri su takva žetona, a ispod posljednjeg je Ponovi 2. Robot će ukupno četiri puta izvršiti donji red i obići kvadrat.
 
-![](../../images/book-1/control-run-square-board.svg)
-
 [Pokrenite u simulatoru](https://simulator.primastem.com/#top=cfun,cfun,cfun.r002&fn=cfor,crig&s=l1144602&r=225-675-0&run)
 
-![](../../images/book-1/robot-square-6x6-field.svg)
+<Columns cols={2}>
+  <Frame caption="Program na ploči">
+    <img src="../../images/book-1/control-run-square-board.svg" alt="" />
+  </Frame>
+  <Frame caption="Put robota">
+    <img src="../../images/book-1/robot-square-6x6-field.svg" alt="" />
+  </Frame>
+</Columns>
 
 ### Napajanje
 
@@ -226,7 +231,7 @@ Robot i ploča sami se povezuju preko Bluetootha, na udaljenosti do 5 metara. Ni
 
 Ako imate novog robota ili se uređaji ne povezuju, ponovno ih uparite:
 
-1. Uključite robota, a zatim ploču.
+1. Ako su u blizini drugi roboti, isključite ih. Uključite svog robota, a zatim ploču.
 2. Pritisnite **▶ Start** i držite dulje od 10 sekundi. U 5. sekundi čut ćete kratak zvučni signal, ali gumb nemojte pustiti.
 3. U 10. sekundi počne povezivanje robota i ploče.
 
@@ -252,7 +257,7 @@ Prazna karta:
 
 ![](../../images/book-1/map1-2026-01-12_19-08.png)
 
-Ista karta sa slikama:
+Primjer karte sa slikama:
 
 ![](../../images/book-1/map-pictures-field.svg)
 
@@ -347,12 +352,12 @@ Upozorite djecu: „Okret ne pomiče robota na drugo polje. Robot se samo okrene
 
 ### 4. dio: isprobavamo sami, 6 minuta
 
-Djeca naizmjence slažu program od tri žetona bilo kojim redom i pokreću ga. Prije pokretanja svako dijete kaže što će robot učiniti najprije, a što zatim.
-
 Pokažite dva pravila:
 
 - u jedan par utora stavlja se jedna naredba;
 - robot izvršava naredbe slijeva nadesno.
+
+Djeca naizmjence slažu program od tri žetona bilo kojim redom i pokreću ga. Prije pokretanja svako dijete kaže što će robot učiniti najprije, a što zatim.
 
 Ako se robot približi rubu stola, zaustavite ga: ponovno pritisnite **▶ Start**.
 
@@ -477,7 +482,7 @@ Ploča: gornji red Naprijed, Naprijed, Desno, Naprijed.
 
 Djeca slože program s kartice na upravljačku ploču. Stavite zastavicu i postavite robota kao u jednoj od misija te pritisnite **▶ Start**. Robot sam prijeđe put po kojem su ga vodili rukom.
 
-Zatim odaberite drugu misiju. Žetone ne dirajte, okrenite samo robota.
+Zatim odaberite drugu misiju: premjestite zastavicu, vratite robota na start i okrenite ga kako treba za tu misiju. Žetone ne dirajte.
 
 ### Zaključak, 5 minuta
 
@@ -501,7 +506,7 @@ Djeca vide program i na poljima crtaju kako će robot voziti. Zatim crtež provj
 ### Što vam treba
 
 - listovi „[Prilog 3. Nacrtaj put prema programu](/en-hr/book-1/attachment-3)” za svako dijete;
-- olovke;
+- olovke, a za primjer i veliki list papira;
 - za provjeru: karta, robot, upravljačka ploča i žetoni: 4 Naprijed, 1 Lijevo, 1 Desno.
 
 ### 1. dio: zajednički primjer, 8 minuta
@@ -510,7 +515,7 @@ Na velikom listu nacrtajte polja i robota u donjem lijevom kutu, da gleda prema 
 
 ### 2. dio: crtamo, 17 minuta
 
-Na listovima su četiri karte. Program A vrijedi za dvije karte: robot na njima gleda na različite strane. Na listu s programom B svaka karta ima svoj program. Djeca crtaju put i označe polje na kojem će se robot zaustaviti.
+Na listovima su četiri karte. Program A vrijedi za dvije karte: robot na njima gleda na različite strane. Programi B i C imaju po jednu kartu. Djeca crtaju put i označe polje na kojem će se robot zaustaviti.
 
 Ako je djetetu teško, dajte mu malu igračku umjesto robota. Neka je pomiče po karti na listu i okreće kod svake naredbe.
 
@@ -554,7 +559,7 @@ Ploča: gornji red Naprijed, Naprijed, Naprijed.
   </Frame>
 </Columns>
 
-**Program B, prva karta.** Robot gleda prema gore, okrene se udesno i prijeđe dva polja.
+**Program B.** Robot gleda prema gore, okrene se udesno i prijeđe dva polja.
 
 Ploča: gornji red Desno, Naprijed, Naprijed.
 
@@ -569,7 +574,7 @@ Ploča: gornji red Desno, Naprijed, Naprijed.
   </Frame>
 </Columns>
 
-**Program B, druga karta.** Robot prijeđe jedno polje gore, okrene se udesno i prijeđe još jedno. Zatim se okrene ulijevo i prijeđe dva polja gore.
+**Program C.** Robot prijeđe jedno polje gore, okrene se udesno i prijeđe još jedno. Zatim se okrene ulijevo i prijeđe dva polja gore.
 
 Ploča: gornji red Naprijed, Desno, Naprijed, Lijevo, Naprijed, Naprijed.
 
@@ -692,7 +697,7 @@ Ploča: gornji red Naprijed, Naprijed, Lijevo, Naprijed.
 ### 2. dio: igramo se, 32 minute
 
 1. Prvo dijete dvaput baci kocku. Prvi broj je stupac, brojite slijeva. Drugi je red, brojite odozgo. Ostali stave zastavicu na to polje.
-2. Drugo dijete odlučuje kamo robot gleda na startu i slaže program.
+2. Drugo dijete odlučuje kamo robot gleda na startu i slaže program. Šest parova utora nije bilo dovoljno? Postavite robota tako da gleda prema zastavici i odaberite put s jednim okretom.
 3. Treće dijete rukom vodi robota prema naredbama i provjerava hoće li stići do zastavice.
 4. Vratite robota na start, okrenite ga kako ste odlučili i pritisnite **▶ Start**.
 5. Robot nije stigao? Zajedno pronađite pogrešku, ispravite je i ponovno pokrenite.
@@ -740,7 +745,7 @@ Dijete stavi dva žetona Naprijed u gornji red i pokrene robota. Robot prijeđe 
 
 ![](../../images/teachersguide/guide3a-board.svg)
 
-Sada dijete premjesti oba žetona Naprijed u donji red, a u gornji stavi jedan žeton Funkcija. Pitajte: „Što će robot učiniti?”
+Sada dijete makne oba žetona Naprijed i u gornji red stavi jedan žeton Funkcija. Donji će red zasvijetliti. Dijete ondje stavi oba žetona Naprijed. Pitajte: „Što će robot učiniti?”
 
 ![](../../images/book-1/lesson7-1-board.svg)
 
@@ -756,7 +761,7 @@ Robot će prijeći dva polja i okrenuti se udesno.
 
 ### 3. dio: četiri žetona Funkcija, 7 minuta
 
-Maknite sve iz gornjeg reda. U donjem redu ostavite jedan žeton Naprijed, a u sljedeći par udesno stavite žeton Desno. U gornji red stavite četiri žetona Funkcija.
+U gornjem redu ostavite Funkciju, maknite žeton Desno i stavite još tri žetona Funkcija. Sada ih je četiri. U donjem redu ostavite jedan žeton Naprijed, a u sljedeći par udesno stavite žeton Desno.
 
 ![](../../images/book-1/lesson7-3-board.svg)
 
@@ -797,7 +802,7 @@ Put je dug, a žetona Naprijed ima samo četiri. Djeca sama otkrivaju zašto je 
 
 Start je u donjem desnom kutu karte. Papirić s noćnim nebom stavite 4 polja gore i 4 polja ulijevo od starta: to je drugo polje slijeva u drugom redu odozgo. Na slici puta u nastavku ima i drugih crteža, ne morate ih staviti.
 
-Ako imate više skupina, svaka slaže program na stolu od žetona ili od papirića na kojima je sama nacrtala naredbe, po 4 od svake vrste. Robot i ploča trebat će samo za provjeru.
+Ako imate više skupina, a jedan komplet, s pločom radi jedna skupina. Ostale slažu program na stolu od papirića na kojima su same nacrtale naredbe, po 4 od svake vrste. Papiriće stavljaju u dva reda, kao na ploči: gore program, a dolje naredbe za žeton Funkcija. Robot i ploča trebat će tim skupinama samo za provjeru.
 
 ### 1. dio: biramo put, 10 minuta
 
@@ -807,11 +812,11 @@ Djeca pokazuju putove. Jedno dijete rukom vodi robota, a ostali broje koliko put
 
 ### 2. dio: nema dovoljno žetona, 18 minuta
 
-Zamolite djecu da slože program. Uskoro će ostati bez žetona Naprijed: ima ih četiri, a treba osam.
+Zamolite djecu da slože program: skupina s pločom stavlja žetone na ploču, a skupine bez ploče stavljaju papiriće na stol. Uskoro će ostati bez žetona Naprijed: ima ih četiri, a treba osam.
 
-Pitajte: „Koji žeton zamjenjuje nekoliko drugih?” Dajte djeci vremena da razmisle. Na stolu slažite dva reda, kao na ploči: gore program, a dolje naredbe za žeton Funkcija.
+Pitajte: „Koji žeton zamjenjuje nekoliko drugih?” Dajte djeci vremena da razmisle. Na ploči najprije stavite Funkciju u gornji red: donji će zasvijetliti i u njega se mogu stavljati naredbe.
 
-Ako ne ide, dajte natuknicu: „Stavimo sva četiri žetona Naprijed u donji red. Koliko će polja robot prijeći kad naiđe na žeton Funkcija?” Ako s odabranim putem ne uspijeva, predložite ravan put: četiri polja gore i četiri ulijevo.
+Ako ne ide, dajte natuknicu: „Stavimo Funkciju u gornji red, a sva četiri žetona Naprijed u donji. Koliko će polja robot prijeći kad naiđe na žeton Funkcija?” Ako s odabranim putem ne uspijeva, predložite ravan put: četiri polja gore i četiri ulijevo.
 
 **Prvo rješenje.** Robot prijeđe četiri polja gore, okrene se ulijevo i prijeđe još četiri.
 
@@ -828,7 +833,7 @@ Ploča: gornji red Funkcija, Lijevo, Funkcija. Donji red: Naprijed, Naprijed, Na
   </Frame>
 </Columns>
 
-**Drugo rješenje.** Robot vozi u obliku stepenica: polje gore, polje ulijevo, i tako četiri puta.
+**Drugo rješenje, stepenice.** Ono je teže. Predložite ga u 3. dijelu djeci kojoj je prvo već uspjelo, ako ostane vremena. Robot vozi ovako: polje gore, polje ulijevo, i tako četiri puta.
 
 Ploča: gornji red Funkcija, Funkcija, Funkcija, Funkcija. Donji red: Naprijed, Lijevo, Naprijed, Desno.
 
@@ -838,13 +843,13 @@ Ploča: gornji red Funkcija, Funkcija, Funkcija, Funkcija. Donji red: Naprijed, 
 
 ### 3. dio: pokrećemo, 12 minuta
 
-Djeca slože program na upravljačku ploču. Stavite robota u donji desni kut tako da gleda prema gore i pritisnite **▶ Start**.
+Stavite robota u donji desni kut tako da gleda prema gore. Skupina s pločom pritisne **▶ Start**. Zatim skupine bez ploče jedna po jedna slože na njoj svoj program od žetona i također pokrenu robota.
 
 Robot nije stigao? Pronađite žeton nakon kojeg je skrenuo krivo. Ispravite program i ponovno ga pokrenite.
 
 ### Zaključak, 5 minuta
 
-Pitajte: „Zašto su bila dovoljna četiri žetona Naprijed?” Bili su u donjem redu i robot ih je prošao dvaput. U rješenju sa stepenicama bila su dovoljna čak i dva.
+Pitajte: „Zašto su bila dovoljna četiri žetona Naprijed?” Bili su u donjem redu i robot ih je prošao dvaput. Ako su djeca isprobala stepenice, recite da su ondje bila dovoljna i dva.
 
 ---
 
@@ -905,7 +910,7 @@ Ploča: gornji red Naprijed, Lijevo, Naprijed, Desno, Naprijed.
 
 [Pokrenite u simulatoru](https://simulator.primastem.com/#top=cfor,clef,cfor,crig,cfor&s=l1144602&r=75-825-90&run)
 
-Robot je stao jedno polje ispod planine. Pitajte: „Što nedostaje?”
+Robot je stao jedno polje ispod planine. Pitajte: „Što nije u redu u programu?”
 
 **Odgovor.** Jedan žeton Naprijed iza žetona Lijevo. Ispravan je program isti kao u prvom dijelu.
 
@@ -931,8 +936,8 @@ U programima su opet pogreške, ali robota još nema na stolu. Djeca traže pogr
 ### Što vam treba
 
 - listovi „[Prilog 4. Pronađi i ispravi pogrešku u programu](/en-hr/book-1/attachment-4)” za svako dijete;
-- olovke u dvije boje;
-- za provjeru: karta, robot, upravljačka ploča i žetoni: 4 Naprijed, 1 Lijevo i 2 Desno.
+- olovke, samo ne plave: na listu su plave strelice;
+- za provjeru: karta, robot, upravljačka ploča i žetoni: 4 Naprijed, 3 Lijevo i 2 Desno.
 
 ### 1. dio: kako izgleda list, 5 minuta
 
@@ -949,10 +954,10 @@ Objasnite kakve pogreške postoje:
 Djeca na svakom programu rade ovako:
 
 1. Olovkom crtaju kako će robot voziti prema programu s pogreškom.
-2. Pronalaze mjesto na kojem se taj put odvaja od plavih strelica.
+2. Pronalaze mjesto na kojem se put odvaja od plavih strelica ili prestaje prije zastavice.
 3. Na praznu ploču nacrtaju ili napišu točan program. Umjesto riječi mogu crtati strelice.
 
-U programu 3 robot na startu gleda ulijevo, upozorite djecu na to. Zbog pogreške robot će izaći preko ruba karte, pa se i crta vodi onamo.
+Program 3 rješavajte zajedno, on je najteži. Robot na startu gleda ulijevo, pokažite to djeci. Zbog pogreške robot će izaći preko ruba karte, pa se i crta vodi onamo.
 
 Ako je djetetu teško, neka po karti pomiče malu igračku i okreće je kod svake naredbe.
 
@@ -996,7 +1001,7 @@ Na prvoj je slici pogreška označena crvenom bojom, a na drugoj je ispravljeni 
   </Frame>
 </Columns>
 
-**Program 3.** Na početku je zaboravljen drugi žeton Desno. Robot gleda ulijevo i da bi vozio udesno, mora se okrenuti dvaput.
+**Program 3.** Na početku je zaboravljen drugi žeton Desno. Robot gleda ulijevo i da bi vozio udesno, mora se okrenuti dvaput. Mogu se staviti i dva žetona Lijevo, i to je točno.
 
 <Columns cols={3}>
   <Frame caption="Program s pogreškom">
@@ -1088,7 +1093,7 @@ Robot će stići na polje koje je jedno polje iznad i jedno polje desno od start
 
 ### 2. dio: igramo se, 32 minute
 
-1. **Program.** Dijete stavi robota u kut karte. U donji red stavlja dvije naredbe, a u gornji od jednog do tri žetona, od kojih je barem jedan Funkcija.
+1. **Program.** Dijete stavi robota u kut karte. U gornji red stavlja od jednog do tri žetona, od kojih je barem jedan Funkcija. U donji stavlja dvije naredbe.
 2. **Pogađamo.** Ostali stavljaju ceduljice u kutove polja. Podsjećajte ih: „Kad vidite žeton Funkcija, pročitajte donji red”.
 3. **Provjeravamo.** Jedno dijete rukom vodi robota prema programu. Zatim djeca vrate robota u kut i pritisnu **▶ Start**.
 
@@ -1118,7 +1123,7 @@ Elektronička pločica robota upravlja dvama motorima od 5 V, dvjema lampicama u
 
 ### Vlastiti žetoni
 
-Možete napraviti dodatne žetone, na primjer Ponovi 15 ili još nekoliko žetona Naprijed. Za to trebate prazne žetone s NFC naljepnicama i telefon s NFC-om. Odgovara većina naljepnica s frekvencijom od 13,56 MHz.
+Možete napraviti dodatne žetone, na primjer Ponovi 15 ili još nekoliko žetona Naprijed. Za to trebate prazne žetone s NFC naljepnicama i telefon s NFC-om. Odgovaraju naljepnice od 13,56 MHz tipa NTAG213, NTAG215 ili NTAG216.
 
 Videoupute su na našem YouTube kanalu: https://www.youtube.com/@primastem
 

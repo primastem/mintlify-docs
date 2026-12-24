@@ -22,7 +22,7 @@ mode: "default"
 | Repeat 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Repeat a random number of times (1 to 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Function | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pause (1–999 s; without a number it uses the last pause number, at first 1 s) |  | `cwat` |
+| Pause, the token with a clock (1–999 s; without a number it reuses the last pause length, 1 s to start with) |  | `cwat` |
 
 ## 🔢 Numbers
 
@@ -48,22 +48,28 @@ Arithmetic works in the range from −5000 to 5000. Division and square root rou
 
 | Command | NFC code |
 | --- | --- |
-| Calibration. Without a number, the robot tunes its motors and gyroscope. This takes about 2 minutes. Do not touch the robot for the first half minute. With a `+N` or `−N` token, the robot corrects its turns after the 32-turn check. With a plain number, the token does not work and the cell turns red. | `ccal` |
-| Default Step. Sets the step length for “Forward” and “Backward”. “Random Movement” uses it too (1–999 mm). Without a number, the token returns the step to 150 mm. | `clen` |
+| Calibration, the red token with a gear. Without a number, the robot tunes its motors and gyroscope. This takes about 2 minutes. Do not touch the robot for the first half minute. With a `+N` or `−N` token, the robot corrects its turns after the 32-turn check. With a plain number, the token does not work and the cell turns red. | `ccal` |
+| Default Step, the red token with footprints. Sets the step length from 1 to 999 mm for “Forward” and “Backward”. “Random Movement” uses it too. Without a number, the token returns the step to 150 mm. | `clen` |
 
 ## 🔧 Advanced
 
 | Command | NFC code |
 | --- | --- |
-| Sound (see [Audio files reference](/en/sounds_reference)) | `xNNN` |
-| Robot Phrase. Place `csou` with a number N, and the robot says phrase xN from the [sounds table](/en/sounds_reference#-robot-phrases-reactions-&-service-x001–x019) | `csou` |
+| Sound with the number NNN (see [Audio files reference](/en/sounds_reference)) | `xNNN` |
+| Sound by number. Put `csou` in a pair with a number N and press **▶ Start**: the robot plays sound xN from the [sounds table](/en/sounds_reference) | `csou` |
 | Volume of the control board and robot (0–100, a number above 100 gives the maximum) | `clvl` |
+
+### How to use a sound token
+
+- **On the control board.** Put the `xNNN` token in a free pair without a command. The control board plays the sound at once. After **▶ Start**, the robot plays it when the program reaches this pair. You can put a repeat token next to it.
+- **On the map.** Put the token on a square or stick a tag under the map. The robot reads the tag under itself after each movement command and plays its sound.
+- **Without a program.** Put the robot on a tag and briefly press the robot button (not the power button).
 
 ## How to write data to an NFC tag
 
-You can make your own token: write a text code to an NFC tag. Any numbers from 1 to 999, any repeats and any numbers for arithmetic operations work.
+You can make your own token: write a text code to an NFC tag. Use 13.56 MHz tags of type NTAG213, NTAG215 or NTAG216. You can write any numbers from 1 to 999, any repeat counts and any numbers for arithmetic operations.
 
-To write a tag, install the **RFID NFC Reader** or **NFC Tools** app on your phone from the Google Play Store.
+To write a tag, install the **NFC Tools** app on your phone (Android or iPhone). In the app, add a text record with a 4-character code, for example `x021`, and hold the phone to the tag. To check it, put the tag on the control board: the board says its name.
 
 This video shows how to write an NFC tag: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

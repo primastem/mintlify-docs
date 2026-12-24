@@ -22,7 +22,7 @@ mode: "default"
 | Ripeti 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Ripeti un numero casuale di volte (da 1 a 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Funzione | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pausa (1–999 s; senza numero vale l'ultimo numero della pausa, all'inizio 1 s) |  | `cwat` |
+| Pausa, la tessera con l'orologio (1–999 s; senza numero vale l'ultimo numero della pausa, all'inizio 1 s) |  | `cwat` |
 
 ## 🔢 Numeri
 
@@ -42,28 +42,34 @@ mode: "default"
 | Radice quadrata di X | `sqrt` |
 | Fattoriale | `fact` |
 
-L'aritmetica conta da −5000 a 5000. La divisione e la radice si arrotondano all'intero più vicino. Se non c'è risposta (oltre 5000, divisione per 0, radice di un numero negativo, fattoriale oltre 6), la cella lampeggia in rosso e il numero resta quello di prima.
+L'aritmetica lavora con numeri da −5000 a 5000. La divisione e la radice si arrotondano all'intero più vicino. Se non c'è risposta (oltre 5000, divisione per 0, radice di un numero negativo, fattoriale oltre 6), la cella lampeggia in rosso e il numero resta quello di prima.
 
 ## ⚙️ Impostazioni
 
 | Comando | Codice NFC |
 | --- | --- |
-| Calibrazione. Senza numero il robot regola motori e giroscopio. Ci vogliono circa 2 minuti. Nel primo mezzo minuto non tocchi il robot. Con la tessera `+N` o `−N` il robot corregge le rotazioni dopo la prova con 32 rotazioni. Con un numero semplice la tessera non funziona e la cella diventa rossa. | `ccal` |
-| Passo predefinito. Imposta la lunghezza del passo per «Avanti» e «Indietro». Anche «Movimento casuale» la usa (1–999 mm). Senza numero la tessera riporta il passo a 150 mm. | `clen` |
+| Calibrazione, la tessera rossa con l'ingranaggio. Senza numero il robot regola motori e giroscopio. Ci vogliono circa 2 minuti. Nel primo mezzo minuto non tocchi il robot. Con la tessera `+N` o `−N` il robot corregge le rotazioni dopo la prova con 32 rotazioni. Con un numero semplice la tessera non funziona e la cella diventa rossa. | `ccal` |
+| Passo predefinito, la tessera rossa con le impronte. Imposta la lunghezza del passo da 1 a 999 mm per «Avanti» e «Indietro». La usa anche «Movimento casuale». Senza numero la tessera riporta il passo a 150 mm. | `clen` |
 
 ## 🔧 Avanzato
 
 | Comando | Codice NFC |
 | --- | --- |
-| Suono (vedi [Riferimento ai file audio](/it/sounds_reference)) | `xNNN` |
-| Frase del robot. Metta `csou` con un numero N, e il robot pronuncia la frase xN dalla [tabella dei suoni](/it/sounds_reference#-frasi-del-robot-reazioni-e-messaggi-di-servizio-x001–x019) | `csou` |
+| Suono con il numero NNN (vedi [Riferimento ai file audio](/it/sounds_reference)) | `xNNN` |
+| Suono per numero. Metta `csou` in coppia con un numero N e prema **▶ Start**: il robot riproduce il suono xN della [tabella dei suoni](/it/sounds_reference) | `csou` |
 | Volume della pulsantiera e del robot (0–100, un numero oltre 100 dà il massimo) | `clvl` |
+
+### Come usare la tessera sonora
+
+- **Sulla pulsantiera.** Metta la tessera `xNNN` in una coppia libera senza comando. La pulsantiera riproduce subito il suono. Dopo **▶ Start** lo riproduce il robot, quando il programma arriva a quella coppia. Accanto si può mettere una tessera "Ripeti".
+- **Sul tabellone.** Metta la tessera su una casella o incolli un'etichetta sotto il tabellone. Dopo ogni comando di movimento il robot legge l'etichetta che ha sotto e ne riproduce il suono.
+- **Senza programma.** Metta il robot sull'etichetta e prema brevemente il pulsante del robot (non quello di accensione).
 
 ## Come scrivere dati su un tag NFC
 
-Può creare la Sua tessera: scriva un codice testo su un tag NFC. Vanno bene tutti i numeri da 1 a 999, tutte le ripetizioni e tutti i numeri per le operazioni aritmetiche.
+Può creare la Sua tessera: scriva un codice testo su un tag NFC. Vanno bene i tag da 13,56 MHz di tipo NTAG213, NTAG215 o NTAG216. Si possono scrivere tutti i numeri da 1 a 999, tutte le ripetizioni e tutti i numeri per le operazioni aritmetiche.
 
-Per scrivere il tag, installi sul Suo telefono l'app **RFID NFC Reader** o **NFC Tools** dal Google Play Store.
+Per scrivere il tag, installi sul telefono l'app **NFC Tools** (Android o iPhone). Nell'app aggiunga un record di testo con un codice di 4 caratteri, per esempio `x021`, e avvicini il telefono al tag. Per controllare, metta il tag sulla pulsantiera: la pulsantiera ne dice il nome.
 
 Il video mostra come scrivere un tag NFC: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 

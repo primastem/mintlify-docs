@@ -22,7 +22,7 @@ mode: "default"
 | Powtórzenie 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Powtórz losową liczbę razy (od 1 do 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Funkcja | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pauza (1–999 s; bez liczby obowiązuje ostatnia liczba pauzy, na początku 1 s) |  | `cwat` |
+| Pauza, żeton z zegarem (1–999 s; bez liczby obowiązuje ostatnia liczba pauzy, na początku 1 s) |  | `cwat` |
 
 ## 🔢 Liczby
 
@@ -48,24 +48,30 @@ Arytmetyka liczy w zakresie od −5000 do 5000. Dzielenie i pierwiastek zaokrąg
 
 | Polecenie | Kod NFC |
 | --- | --- |
-| Kalibracja. Bez liczby robot ustawia silniki i żyroskop, co trwa około 2 minut. Przez pierwsze pół minuty nie należy dotykać robota. Z żetonem `+N` lub `−N` robot poprawia obroty po sprawdzeniu 32 obrotami. Ze zwykłą liczbą żeton nie działa, gniazdo świeci na czerwono. | `ccal` |
-| Domyślny krok. Ustawia długość kroku dla „Naprzód” i „Wstecz”. Tej samej długości używa „Losowy ruch” (1–999 mm). Bez liczby żeton przywraca 150 mm. | `clen` |
+| Kalibracja, czerwony żeton z kołem zębatym. Bez liczby robot ustawia silniki i żyroskop, co trwa około 2 minut. Przez pierwsze pół minuty nie należy dotykać robota. Z żetonem `+N` lub `−N` robot wprowadza poprawkę obrotów po teście z 32 obrotami. Ze zwykłą liczbą żeton nie działa, gniazdo świeci na czerwono. | `ccal` |
+| Domyślny krok, czerwony żeton ze śladami. Ustawia długość kroku od 1 do 999 mm dla „Naprzód” i „Wstecz”. Tej samej długości używa „Losowy ruch”. Bez liczby żeton przywraca 150 mm. | `clen` |
 
 ## 🔧 Zaawansowane
 
 | Polecenie | Kod NFC |
 | --- | --- |
-| Dźwięk (zobacz [Spis plików audio](/pl/sounds_reference)) | `xNNN` |
-| Fraza robota. Po włożeniu `csou` i liczby N robot mówi frazę xN z [tabeli dźwięków](/pl/sounds_reference#-frazy-robota-reakcje-i-komunikaty-serwisowe-x001–x019) | `csou` |
+| Dźwięk o numerze NNN (zobacz [Spis plików audio](/pl/sounds_reference)) | `xNNN` |
+| Dźwięk według numeru. Włożyć `csou` do pary z liczbą N i nacisnąć **▶ Start**: robot odtworzy dźwięk xN z [tabeli dźwięków](/pl/sounds_reference) | `csou` |
 | Głośność pilota i robota (0–100, liczba powyżej 100 daje maksimum) | `clvl` |
 
-## Jak zapisać dane na tagu NFC
+### Jak korzystać z żetonu dźwiękowego
 
-Mogą Państwo zrobić własny żeton: wystarczy zapisać kod tekstowy na tagu NFC. Można użyć dowolnych liczb od 1 do 999, dowolnych powtórzeń i dowolnych liczb w działaniach arytmetycznych.
+- **Na pilocie.** Włożyć żeton `xNNN` do wolnej pary bez polecenia. Pilot od razu odtworzy dźwięk. Po naciśnięciu **▶ Start** zagra go robot, gdy program dojdzie do tej pary. Obok można włożyć powtórzenie.
+- **Na mapie.** Położyć żeton na polu albo nakleić znacznik pod mapą. Robot odczytuje znacznik pod sobą po każdym poleceniu ruchu i odtwarza jego dźwięk.
+- **Bez programu.** Postawić robota na znaczniku i krótko nacisnąć przycisk robota (nie przycisk zasilania).
 
-Do zapisu należy zainstalować na telefonie aplikację **RFID NFC Reader** lub **NFC Tools** ze Sklepu Google Play.
+## Jak zapisać dane na znaczniku NFC
 
-Film pokazuje, jak zapisać tag NFC: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
+Mogą Państwo zrobić własny żeton: wystarczy zapisać kod tekstowy na znaczniku NFC. Nadają się znaczniki 13,56 MHz typu NTAG213, NTAG215 lub NTAG216. Można zapisać dowolne liczby od 1 do 999, dowolne powtórzenia i dowolne liczby do działań arytmetycznych.
+
+Do zapisu należy zainstalować na telefonie aplikację **NFC Tools** (Android lub iPhone). Dodać w niej rekord tekstowy z kodem z 4 znaków, na przykład `x021`, i przyłożyć telefon do znacznika. Aby sprawdzić, położyć znacznik na pilocie: pilot wymówi jego nazwę.
+
+Film pokazuje, jak zapisać znacznik NFC: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 
 <div
   style={{

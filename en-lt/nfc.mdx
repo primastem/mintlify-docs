@@ -22,7 +22,7 @@ mode: "default"
 | Kartojimas 2–999 | <img src="../images/book-1/repeatN-tile.svg" width="56" /> | `r002`–`r999` |
 | Kartoti atsitiktinį kartų skaičių (nuo 1 iki 6) | <img src="../images/book-1/repeat.random-tile.svg" width="56" /> | `rrnd` |
 | Funkcija | <img src="../images/book-1/function-tile.svg" width="56" /> | `cfun` |
-| Pauzė (1–999 s; be skaičiaus naudojamas paskutinis pauzės skaičius, iš pradžių 1 s) |  | `cwat` |
+| Pauzė, žetonas su laikrodžiu (1–999 s; be skaičiaus naudojamas paskutinis pauzės skaičius, iš pradžių 1 s) |  | `cwat` |
 
 ## 🔢 Skaičiai
 
@@ -48,22 +48,28 @@ Aritmetika skaičiuoja nuo −5000 iki 5000. Dalyba ir kvadratinė šaknis apval
 
 | Komanda | NFC kodas |
 | --- | --- |
-| Kalibravimas. Be skaičiaus robotas suderina variklius ir giroskopą, tai trunka apie 2 minutes. Pirmąją pusę minutės roboto nelieskite. Su žetonu `+N` arba `−N` robotas pataiso posūkius po patikros su 32 posūkiais. Su paprastu skaičiumi žetonas neveikia, lizdas šviečia raudonai. | `ccal` |
-| Numatytasis žingsnis. Nustato žingsnio ilgį komandoms „Pirmyn“ ir „Atgal“. Tą patį ilgį naudoja ir „Atsitiktinis judesys“ (1–999 mm). Be skaičiaus žetonas grąžina 150 mm. | `clen` |
+| Kalibravimas, raudonas žetonas su krumpliaračiu. Be skaičiaus robotas suderina variklius ir giroskopą, tai trunka apie 2 minutes. Pirmąją pusę minutės roboto nelieskite. Su žetonu `+N` arba `−N` robotas pataiso posūkius po 32 posūkių patikros. Su paprastu skaičiumi žetonas neveikia, lizdas šviečia raudonai. | `ccal` |
+| Numatytasis žingsnis, raudonas žetonas su pėdsakais. Nustato žingsnio ilgį nuo 1 iki 999 mm komandoms „Pirmyn“ ir „Atgal“. Tą patį ilgį naudoja ir „Atsitiktinis judesys“. Be skaičiaus žetonas grąžina 150 mm. | `clen` |
 
 ## 🔧 Išplėstinės komandos
 
 | Komanda | NFC kodas |
 | --- | --- |
-| Garsas (žr. [Garso failų sąrašas](/en-lt/sounds_reference)) | `xNNN` |
-| Roboto frazė. Padėkite `csou` ir skaičių N, ir robotas pasakys frazę xN iš [garsų lentelės](/en-lt/sounds_reference#-roboto-frazės-reakcijos-ir-tarnybiniai-pranešimai-x001–x019) | `csou` |
+| Garsas numeriu NNN (žr. [Garso failų sąrašas](/en-lt/sounds_reference)) | `xNNN` |
+| Garsas pagal numerį. Padėkite `csou` į porą su skaičiumi N ir paspauskite **▶ Start**: robotas paleis garsą xN iš [garsų lentelės](/en-lt/sounds_reference) | `csou` |
 | Valdymo pulto ir roboto garsumas (0–100, skaičius didesnis nei 100 duoda didžiausią garsumą) | `clvl` |
+
+### Kaip naudoti garso žetoną
+
+- **Pulte.** Padėkite žetoną `xNNN` į laisvą porą be komandos. Pultas iš karto paleis garsą. Paspaudus **▶ Start** jį paleis robotas, kai programa pasieks šią porą. Šalia galima padėti kartojimo žetoną.
+- **Lauke.** Padėkite žetoną ant langelio arba priklijuokite žymą po lauku. Robotas po kiekvienos judėjimo komandos nuskaito po savimi esančią žymą ir paleidžia jos garsą.
+- **Be programos.** Pastatykite robotą ant žymos ir trumpai paspauskite roboto mygtuką (ne maitinimo mygtuką).
 
 ## Kaip įrašyti duomenis į NFC žymą
 
-Galite sukurti savo žetoną: įrašykite tekstinį kodą į NFC žymą. Tinka bet kokie skaičiai nuo 1 iki 999, bet kokie kartojimai ir bet kokie skaičiai aritmetiniams veiksmams.
+Galite sukurti savo žetoną: įrašykite tekstinį kodą į NFC žymą. Tiks NTAG213, NTAG215 arba NTAG216 tipo 13,56 MHz žymos. Galima įrašyti bet kokius skaičius nuo 1 iki 999, bet kokius kartojimus ir bet kokius skaičius aritmetiniams veiksmams.
 
-Kodui įrašyti įdiekite telefone programėlę **RFID NFC Reader** arba **NFC Tools** iš „Google Play“ parduotuvės.
+Kodui įrašyti įdiekite telefone programėlę **NFC Tools** (Android arba iPhone). Joje pridėkite tekstinį įrašą su 4 simbolių kodu, pavyzdžiui, `x021`, ir priglauskite telefoną prie žymos. Patikrinkite: padėkite žymą į pultą, ir jis ją įvardys.
 
 Kaip įrašyti NFC žymą, parodyta vaizdo įraše: [youtu.be/UbKaQxZs8JA](https://youtu.be/UbKaQxZs8JA)
 
