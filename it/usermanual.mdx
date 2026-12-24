@@ -63,7 +63,7 @@ Con queste tessere si compone il programma:
 - **Indietro**: il robot va indietro (15 cm per impostazione predefinita).
 - **Funzione**: il robot esegue il sottoprogramma dalla riga inferiore della pulsantiera.
 - **Movimento casuale**: il robot fa un passo avanti o indietro, oppure ruota di 90° a sinistra o a destra e subito fa un passo avanti. Il passo ha la lunghezza predefinita. Non esiste una rotazione sul posto senza passo.
-- **Pausa**: il robot sta fermo N secondi (1–999 s; senza numero 1 s).
+- **Pausa**: il robot sta fermo N secondi (1–999 s). Senza numero vale l'ultimo numero della pausa, all'inizio 1 s.
 - **Tessere di Ripetizione (Cicli)**: hanno punti da 2 a 6 oppure un simbolo di ripetizione con il numero all'interno. La tessera con un dado dà un numero casuale di ripetizioni da 1 a 6.
 
 > Le tessere di numeri e di aritmetica ampliano il programma. Con loro si può ripetere un comando o cambiare l'angolo e la distanza.
@@ -102,9 +102,11 @@ Posizionare il robot su una superficie piana prima della connessione. Finché no
 
 Verificare la connessione: inserire la tessera «Avanti» e premere **▶ Start**.
 
-Se non c'è connessione, riavviare entrambi i dispositivi o ricaricarli. Vicino a fonti di forte campo elettromagnetico (telefono cellulare, punto Wi-Fi) la connessione può interrompersi per breve tempo.
+La pulsantiera ricorda il suo robot e si collega solo a quello. Se i kit sono più di uno, segnare quale pulsantiera appartiene a quale robot. Per cambiare robot, ripetere l'accoppiamento.
 
-> **Dopo l'aggiornamento del firmware** potrebbe essere necessario accoppiare di nuovo i dispositivi. Accendere il robot, poi la pulsantiera. Premere e tenere premuto **▶ Start** sulla pulsantiera per più di 10 secondi. Al 5° secondo si sente un breve segnale: non rilasciare il pulsante. Al 10° secondo inizia l'accoppiamento.
+Se non c'è connessione, scollegare il cavo di ricarica dal robot: durante la ricarica può non collegarsi e non muoversi. Poi spegnere e riaccendere entrambi i dispositivi. Se all'accensione la luce è rossa, ricaricare prima il dispositivo. Vicino a fonti di forte campo elettromagnetico (telefono cellulare, punto Wi-Fi) la connessione può interrompersi per breve tempo.
+
+> **Dopo l'aggiornamento del firmware** potrebbe essere necessario accoppiare di nuovo i dispositivi. Se ci sono altri robot accesi nelle vicinanze, spegnerli. Accendere il robot, poi la pulsantiera. Se la pulsantiera è bianca, è già collegata a un robot e l'accoppiamento non inizia: spegnere prima quel robot. Quando entrambi sono illuminati di azzurro, tenere premuto **▶ Start** sulla pulsantiera per più di 10 secondi. Al 5° secondo si sente un breve segnale: non rilasciare il pulsante. Al 10° secondo inizia l'accoppiamento.
 
 ### Guidare il robot inclinando la pulsantiera
 
@@ -154,8 +156,9 @@ Per impostazione predefinita:
 ### Funzioni importanti
 
 - Per **interrompere** il programma, premere di nuovo **▶ Start** durante il movimento.
+- Se si preme **▶ Start** senza tessere nella riga in alto, la pulsantiera lancia un dado: da 1 a 6 luci lilla si accendono per 2 secondi.
 - La pulsantiera ricorda l'ultimo **valore impostato** (distanza o angolo) per ogni comando di movimento finché non viene spenta. Ad esempio, se «Avanti» ha ricevuto 100, anche tutti i successivi «Avanti» percorrono 100 mm.
-- Anche i valori dopo le operazioni aritmetiche vengono salvati.
+- Anche i valori dopo le operazioni aritmetiche vengono salvati, quindi ogni nuovo avvio continua il calcolo: «Avanti» e «+50» percorre 200 mm, poi 250, poi 300. Per ricominciare da capo, spegnere e riaccendere la pulsantiera.
 - Il **passo predefinito** si cambia con la tessera di servizio «Passo predefinito». La tessera cambia il passo per «Avanti» e «Indietro». Ad esempio, per 12 cm, inserirla con il numero 120. Il valore viene salvato dopo lo spegnimento. Sono ammessi i numeri da 1 a 999. Senza numero la tessera riporta il passo a 150 mm. Con l'aritmetica o con lo zero la cella lampeggia in rosso e il passo non cambia.
 - La pulsantiera e il robot **si spengono da soli** se per 15 minuti non succede nulla.
 - Mentre il robot aspetta un comando, lampeggia con gli occhi. Così si vede che è acceso e pronto.
@@ -164,17 +167,19 @@ Per impostazione predefinita:
 - Il **suono della pulsantiera** si disattiva e si riattiva tenendo premuto **▶ Start** per 5 secondi. Attendere il breve segnale e rilasciare. Mentre un programma è in esecuzione, questo non funziona.
 - **Dopo un aggiornamento del firmware** il robot potrebbe aver bisogno della calibrazione del movimento.
 - **Reset delle impostazioni del robot**: tenere premuto il pulsante del robot per 10 secondi (dettagli nella sezione «Calibrazione del Robot»).
-- **L'accoppiamento della pulsantiera e del robot** può servire dopo l'aggiornamento del firmware. Tenere premuto **▶ Start** sulla pulsantiera per più di 10 secondi. Il segnale al 5° secondo significa che bisogna continuare a tenere premuto.
+- **L'accoppiamento della pulsantiera e del robot** può servire dopo l'aggiornamento del firmware. Quando la pulsantiera è illuminata di azzurro, tenere premuto **▶ Start** per più di 10 secondi. Il segnale al 5° secondo significa che bisogna continuare a tenere premuto.
 
 ### Calibrazione del robot
 
 - Prima di calibrare, aggiorni il robot e la pulsantiera all'ultimo firmware stabile su [update.primastem.com](https://update.primastem.com) ([come aggiornare](/it/update)). Con un firmware vecchio la calibrazione può risultare imprecisa.
 - Esegua prima la tessera «Calibrazione» senza numero. Il robot verifica la polarità dei motori, elimina i giochi e imposta il movimento in linea retta. Ci vogliono fino a 2 minuti. Nel primo mezzo minuto il robot deve stare fermo: non lo tocchi. In questo tempo il pulsante del robot non funziona.
+- Luce verde e «Memorizzato»: la calibrazione è salvata. Luce rossa e «Errore!»: la esegua di nuovo. Se il robot aggiunge «Controlla il motore» e la cosa si ripete, scriva al [supporto](/it/contacts).
+- Se all'accensione il robot dice «Calibrazione necessaria», esegua la tessera «Calibrazione» senza numero.
 - Poi calibri gli angoli di rotazione. Segni sul tavolo l'orientamento esatto del robot. Servono 32 rotazioni di 90° in senso orario: componga il programma «Ripeti 8» e «Destra» e lo esegua quattro volte. Il robot deve compiere otto giri completi (90 × 32 = 2880°) e tornare all'orientamento iniziale.
-- Guardi di quanto il robot si è scostato dal segno e applichi la correzione con la tessera «Calibrazione» e un numero. Se il robot si ferma prima del segno, aggiunga «+», ad esempio «Calibrazione» e «+5». Se lo supera, aggiunga «−», ad esempio «Calibrazione» e «−5». Poi prema **▶ Start**. Il numero indica di quanti gradi il robot ha sbagliato in tutte le 32 rotazioni insieme. Il robot accetta numeri fino a 180. Se il numero è più grande o il robot non riesce a salvare la correzione, la cella lampeggia in rosso. Un numero semplice senza «+» o «−» accanto a «Calibrazione» non funziona: la cella lampeggia in rosso.
+- Guardi di quanto il robot si è scostato dal segno e applichi la correzione con la tessera «Calibrazione» e un numero. Se il robot si ferma prima del segno, aggiunga «+», ad esempio «Calibrazione» e «+5». Se lo supera, aggiunga «−», ad esempio «Calibrazione» e «−5». Poi prema **▶ Start**. Il numero indica di quanti gradi il robot ha sbagliato in tutte le 32 rotazioni insieme. Il robot accetta numeri fino a 180. Se il numero è più grande o il robot non riesce a salvare la correzione, il robot lampeggia tre volte in rosso e dice «Errore!», e tutte le luci della pulsantiera lampeggiano in rosso. Un numero semplice senza «+» o «−» accanto a «Calibrazione» non funziona: la cella diventa subito rossa, prima di premere **▶ Start**.
 - Ripeta finché il robot non torna esattamente all'orientamento iniziale.
 - La calibrazione viene salvata dopo lo spegnimento.
-- Attenzione! Reset della calibrazione: tenga premuto il pulsante del robot per 10 secondi, le luci lampeggiano in rosso, verde, blu e bianco. Il reset cancella tutte le calibrazioni, il volume e il suono disattivato. Dopo il reset spenga e riaccenda il robot, poi ripeta la calibrazione dall'inizio.
+- Attenzione! Reset della calibrazione: tenga premuto il pulsante del robot per 10 secondi, le luci lampeggiano in rosso, verde, blu e bianco. Il reset cancella la calibrazione del movimento e delle rotazioni, il volume e il suono disattivato. L'accoppiamento con la pulsantiera resta. Dopo il reset spenga e riaccenda il robot, poi ripeta la calibrazione dall'inizio.
 
 <Accordion icon="rectangle-terminal" title="Calibrazione della prima versione del dispositivo (MVP) con robot di 10 cm di diametro">
 Questo metodo vale solo per la prima versione (MVP). Con il firmware nuovo «Calibrazione» con un numero semplice non funziona: la cella lampeggia in rosso.
@@ -196,6 +201,8 @@ Tutte le avvertenze di sicurezza e le informazioni normative sono nella pagina [
 Il dispositivo contiene batterie Li-ion. **Ricaricarle solo sotto la supervisione** di adulti, con USB 5 V standard e cavo USB-C.
 
 Una ricarica di 1 ora della pulsantiera e del robot basta per 1–2 lezioni. Una carica completa (2–3 ore) basta per 3 lezioni da 30–45 minuti. Nel tempo la capacità delle batterie può diminuire. Il venditore o un'officina di riparazione può sostituirle con batterie nuove (16340 Li-ion).
+
+All'accensione le luci mostrano la carica: verde, giallo o rosso. Rosso all'accensione: è ora di ricaricare. Quando la batteria è scarica, il dispositivo (robot o pulsantiera) dice «Ricaricami» e si spegne.
 
 Se il kit non viene usato per molto tempo, ricaricare le batterie **ogni 2–3 mesi**. Dopo una scarica profonda le batterie possono guastarsi e andranno sostituite.
 

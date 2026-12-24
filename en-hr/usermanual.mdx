@@ -63,7 +63,7 @@ Od ovih žetona slaže se program:
 - **Natrag**: robot ide unatrag (zadano 15 cm).
 - **Funkcija**: robot izvršava potprogram iz donjeg reda ploče.
 - **Nasumično kretanje**: robot napravi jedan korak naprijed ili natrag ili se okrene za 90° ulijevo ili udesno i odmah napravi korak naprijed. Duljina koraka jednaka je zadanom koraku. Okreta na mjestu bez koraka nema.
-- **Pauza**: robot stoji N sekundi (1–999 s; bez broja 1 s).
+- **Pauza**: robot stoji N sekundi (1–999 s). Bez broja vrijedi zadnji broj pauze, na početku 1 s.
 - **Žetoni ponavljanja (petlje)**: na njima su točkice od 2 do 6 ili znak ponavljanja s brojem unutra. Žeton s kockicom zadaje nasumičan broj ponavljanja od 1 do 6.
 
 > Žetoni brojeva i aritmetike proširuju program. S njima možete ponoviti naredbu ili promijeniti kut i udaljenost.
@@ -102,9 +102,11 @@ Prije povezivanja stavite robota na ravnu podlogu. Dok veze nema, robot i ploča
 
 Provjerite vezu: stavite žeton "Naprijed" i pritisnite **▶ Start**.
 
-Ako veze nema, ponovno pokrenite oba uređaja ili ih napunite. U blizini jakih izvora elektromagnetskog polja (mobitel, Wi-Fi pristupna točka) veza se može nakratko prekinuti.
+Ploča pamti svog robota i povezuje se samo s njim. Ako imate više kompleta, označite koja ploča pripada kojem robotu. Za promjenu robota ponovite uparivanje.
 
-> **Nakon ažuriranja firmwarea** uređaje ćete možda morati ponovno upariti. Uključite robota, zatim ploču. Držite tipku **▶ Start** na ploči dulje od 10 sekundi. U 5. sekundi čut ćete kratki zvučni signal: nemojte pustiti tipku. Uparivanje počinje u 10. sekundi.
+Ako veze nema, izvadite kabel za punjenje iz robota: dok se puni, robot se možda neće povezati ni voziti. Zatim isključite i uključite oba uređaja. Ako je svjetlo pri uključivanju crveno, najprije napunite uređaj. U blizini jakih izvora elektromagnetskog polja (mobitel, Wi-Fi pristupna točka) veza se može nakratko prekinuti.
+
+> **Nakon ažuriranja firmwarea** uređaje ćete možda morati ponovno upariti. Ako su u blizini uključeni drugi roboti, isključite ih. Uključite robota, zatim ploču. Ako je ploča bijela, već je povezana s robotom i uparivanje neće početi: najprije isključite tog robota. Kad oba uređaja svijetle svijetloplavo, držite tipku **▶ Start** na ploči dulje od 10 sekundi. U 5. sekundi čut ćete kratki zvučni signal: nemojte pustiti tipku. Uparivanje počinje u 10. sekundi.
 
 ### Upravljanje robotom naginjanjem upravljačke ploče
 
@@ -155,8 +157,9 @@ Zadano:
 ### Važne funkcije
 
 - Program možete **zaustaviti** ako ponovno pritisnete **▶ Start** tijekom kretanja.
+- Ako pritisnete **▶ Start** dok u gornjem redu nema žetona, ploča baca kocku: od 1 do 6 svjetala boje lila svijetli 2 sekunde.
 - Ploča pamti posljednju **zadanu vrijednost** (udaljenost ili kut) za svaku naredbu kretanja dok je ne isključite. Na primjer, ako je "Naprijed" dobio 100, i sve sljedeće naredbe "Naprijed" prijeći će 100 mm.
-- Vrijednosti nakon aritmetičkih operacija također se pamte.
+- Vrijednosti nakon aritmetičkih operacija također se pamte, pa svako novo pokretanje računa dalje: "Naprijed" i "+50" prelazi 200 mm, zatim 250, zatim 300. Za početak ispočetka isključite i uključite ploču.
 - **Zadani korak** mijenja servisni žeton "Zadani korak". On mijenja korak za "Naprijed" i "Natrag". Na primjer, za 12 cm stavite ga s brojem 120. Vrijednost se pamti i nakon isključivanja. Rade brojevi od 1 do 999. Žeton bez broja vraća korak na 150 mm. Uz aritmetiku ili nulu utor treperi crveno, a korak ostaje isti.
 - Ploča i robot **isključuju se sami** ako se 15 minuta ništa ne događa.
 - Dok robot čeka naredbu, trepće očima. Tako se vidi da je uključen i spreman.
@@ -165,17 +168,19 @@ Zadano:
 - **Zvuk ploče** isključuje se i uključuje ako držite **▶ Start** 5 sekundi. Pričekajte kratki zvučni signal i otpustite. To ne radi dok se program izvršava.
 - **Nakon ažuriranja firmwarea** robotu može trebati kalibracija kretanja.
 - **Vraćanje postavki robota na tvorničke**: držite tipku robota 10 sekundi (pojedinosti su u dijelu "Kalibracija robota" u nastavku).
-- **Uparivanje ploče i robota** može biti potrebno nakon ažuriranja firmwarea. Držite **▶ Start** na ploči dulje od 10 sekundi. Zvučni signal u 5. sekundi znači da treba nastaviti držati.
+- **Uparivanje ploče i robota** može biti potrebno nakon ažuriranja firmwarea. Kad ploča svijetli svijetloplavo, držite **▶ Start** dulje od 10 sekundi. Zvučni signal u 5. sekundi znači da treba nastaviti držati.
 
 ### Kalibracija robota
 
 - Prije kalibracije ažurirajte robota i upravljačku ploču na najnoviji stabilni firmware na [update.primastem.com](https://update.primastem.com) ([kako ažurirati](/en-hr/update)). Kalibracija napravljena na starom firmwareu može biti netočna.
 - Prvo pokrenite žeton "Kalibracija" bez broja. Robot provjerava polaritet motora, uklanja zazor i podešava pravocrtno kretanje. To traje do 2 minute. Prvih pola minute robot mora mirovati, nemojte ga dirati. Tipka robota u to vrijeme ne radi.
+- Zeleno svjetlo i "Spremljeno": kalibracija je spremljena. Crveno svjetlo i "Greška!": pokrenite je još jednom. Ako robot doda "Provjeri motor" i to se ponavlja, pišite [podršci](/en-hr/contacts).
+- Ako robot pri uključivanju kaže "Potrebna kalibracija", pokrenite žeton "Kalibracija" bez broja.
 - Zatim kalibrirajte kutove okreta. Označite točnu orijentaciju robota na podlozi. Potrebna su 32 okreta od 90° u smjeru kazaljke na satu: sastavite program od žetona "Ponovi 8" i "Desno" i pokrenite ga četiri puta. Robot treba napraviti osam punih krugova (90 × 32 = 2880°) i vratiti se u početnu orijentaciju.
-- Procijenite odstupanje od oznake i primijenite ispravak žetonom "Kalibracija" s brojem. Ako se robot zaustavi prije oznake, dodajte "+", na primjer "Kalibracija" i "+5". Ako je prijeđe, dodajte "−", na primjer "Kalibracija" i "−5". Zatim pritisnite **▶ Start**. Broj je ukupno odstupanje u stupnjevima kroz sva 32 okreta zajedno. Robot prihvaća brojeve do 180. Ako je broj veći ili robot ne može spremiti ispravak, utor treperi crveno. Običan broj bez "+" ili "−" uz "Kalibraciju" ne radi: utor treperi crveno.
+- Procijenite odstupanje od oznake i primijenite ispravak žetonom "Kalibracija" s brojem. Ako se robot zaustavi prije oznake, dodajte "+", na primjer "Kalibracija" i "+5". Ako je prijeđe, dodajte "−", na primjer "Kalibracija" i "−5". Zatim pritisnite **▶ Start**. Broj je ukupno odstupanje u stupnjevima kroz sva 32 okreta zajedno. Robot prihvaća brojeve do 180. Ako je broj veći ili robot ne može spremiti ispravak, robot tri puta zatreperi crveno i kaže "Greška!", a sva svjetla ploče zatrepere crveno. Običan broj bez "+" ili "−" uz "Kalibraciju" ne radi: utor odmah zasvijetli crveno, još prije nego što pritisnete **▶ Start**.
 - Ponavljajte dok se robot ne vrati točno u početnu orijentaciju.
 - Kalibracija se pamti i nakon isključivanja.
-- Pozor! Poništavanje kalibracije: držite tipku robota 10 sekundi, svjetla trepere crveno, zeleno, plavo i bijelo. Poništavanje briše sve kalibracije, glasnoću i isključeni zvuk. Nakon poništavanja isključite i uključite robota, pa kalibraciju ponovite od početka.
+- Pozor! Poništavanje kalibracije: držite tipku robota 10 sekundi, svjetla trepere crveno, zeleno, plavo i bijelo. Poništavanje briše kalibraciju kretanja i okreta, glasnoću i isključeni zvuk. Uparivanje s pločom ostaje. Nakon poništavanja isključite i uključite robota, pa kalibraciju ponovite od početka.
 
 <Accordion title="Kalibracija prve verzije uređaja (MVP) s robotom promjera 10 cm" icon="rectangle-terminal">
   Ova metoda vrijedi samo za prvu verziju (MVP). Na novom firmwareu "Kalibracija" s običnim brojem ne radi: utor treperi crveno.
@@ -197,6 +202,8 @@ Sva sigurnosna upozorenja i regulatorne informacije nalaze se na stranici [Upute
 U uređajima su litij-ionske baterije. **Punite ih samo uz nadzor odrasle osobe**, standardnim USB 5 V punjačem i USB-C kabelom.
 
 Punjenje ploče i robota od 1 sata dovoljno je za 1–2 lekcije. Potpuno punjenje (2–3 sata) dovoljno je za 3 lekcije od 30–45 minuta. S vremenom se kapacitet baterija može smanjiti. Prodavač ili servis može ih zamijeniti novima (16340 Li-ion).
+
+Pri uključivanju svjetla pokazuju razinu baterije: zeleno, žuto ili crveno. Crveno pri uključivanju znači da je vrijeme za punjenje. Kad se baterija isprazni, uređaj (robot ili ploča) kaže "Napuni me" i isključi se.
 
 Ako se komplet dulje ne koristi, napunite baterije **jednom u 2–3 mjeseca**. Nakon dubokog pražnjenja baterije mogu otkazati i morat ćete ih zamijeniti.
 

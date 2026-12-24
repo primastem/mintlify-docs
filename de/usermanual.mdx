@@ -63,7 +63,7 @@ Aus diesen Tokens bauen Sie das Programm:
 - **Rückwärts**: Der Roboter fährt rückwärts (standardmäßig 15 cm).
 - **Funktion**: Der Roboter führt das Unterprogramm aus der unteren Reihe des Steuerboards aus.
 - **Zufällige Bewegung**: Der Roboter macht einen Schritt vorwärts oder rückwärts oder dreht sich um 90° nach links oder rechts und macht sofort einen Schritt vorwärts. Die Schrittlänge ist der Standardschritt. Eine Drehung auf der Stelle ohne Schritt gibt es nicht.
-- **Pause**: Der Roboter bleibt N Sekunden stehen (1–999 s; ohne Zahl 1 s).
+- **Pause**: Der Roboter bleibt N Sekunden stehen (1–999 s). Ohne Zahl gilt die letzte Zahl der Pause, anfangs 1 s.
 - **Wiederholungs-Tokens (Schleifen)**: Sie zeigen Punkte von 2 bis 6 oder ein Wiederholungssymbol mit einer Zahl darin. Der Token mit einem Würfel gibt eine zufällige Anzahl von Wiederholungen von 1 bis 6.
 
 > Zahlen- und Arithmetik-Tokens erweitern das Programm. Mit ihnen können Sie einen Befehl wiederholen oder Winkel und Distanz ändern.
@@ -102,9 +102,11 @@ Stellen Sie den Roboter vor dem Verbinden auf eine ebene Fläche. Solange keine 
 
 Überprüfen Sie die Verbindung: Setzen Sie den Token "Vorwärts" ein und drücken Sie **▶ Start**.
 
-Wenn keine Verbindung besteht, starten Sie beide Geräte neu oder laden Sie sie auf. In der Nähe starker elektromagnetischer Felder (Mobiltelefon, WLAN-Hotspot) kann die Verbindung kurz abbrechen.
+Das Steuerboard merkt sich seinen Roboter und verbindet sich nur mit ihm. Wenn Sie mehrere Sets haben, markieren Sie, welches Steuerboard zu welchem Roboter gehört. Um den Roboter zu wechseln, koppeln Sie neu.
 
-> **Nach einem Firmware-Update** kann eine erneute Kopplung nötig sein. Schalten Sie den Roboter ein, dann das Steuerboard. Halten Sie **▶ Start** auf dem Steuerboard länger als 10 Sekunden gedrückt. In der 5. Sekunde ertönt ein kurzer Signalton: Lassen Sie die Taste nicht los. In der 10. Sekunde beginnt die Kopplung.
+Wenn keine Verbindung besteht, ziehen Sie das Ladekabel vom Roboter ab: Beim Laden kann es sein, dass er sich nicht verbindet und nicht fährt. Schalten Sie dann beide Geräte aus und wieder ein. Leuchtet beim Einschalten rotes Licht, laden Sie das Gerät zuerst auf. In der Nähe starker elektromagnetischer Felder (Mobiltelefon, WLAN-Hotspot) kann die Verbindung kurz abbrechen.
+
+> **Nach einem Firmware-Update** kann eine erneute Kopplung nötig sein. Sind andere Roboter in der Nähe eingeschaltet, schalten Sie sie aus. Schalten Sie den Roboter ein, dann das Steuerboard. Leuchtet das Steuerboard weiß, ist es schon mit einem Roboter verbunden und die Kopplung beginnt nicht: Schalten Sie zuerst diesen Roboter aus. Wenn beide hellblau leuchten, halten Sie **▶ Start** auf dem Steuerboard länger als 10 Sekunden gedrückt. In der 5. Sekunde ertönt ein kurzer Signalton: Lassen Sie die Taste nicht los. In der 10. Sekunde beginnt die Kopplung.
 
 ### Steuern durch Neigen des Steuerboards
 
@@ -154,8 +156,9 @@ Standardmäßig:
 ### Wichtige Funktionen
 
 - **Stoppen** Sie das Programm, indem Sie während der Fahrt erneut **▶ Start** drücken.
+- Wenn Sie **▶ Start** drücken und in der oberen Reihe kein Token liegt, würfelt das Steuerboard: 1 bis 6 fliederfarbene Lichter leuchten 2 Sekunden lang.
 - Das Steuerboard merkt sich für jeden Bewegungsbefehl den letzten **eingestellten Wert** (Distanz oder Winkel), bis Sie es ausschalten. Ein Beispiel: Hat „Vorwärts“ den Wert 100 bekommen, fahren auch alle folgenden „Vorwärts“-Befehle 100 mm.
-- Werte nach arithmetischen Operationen bleiben ebenfalls gespeichert.
+- Werte nach arithmetischen Operationen bleiben ebenfalls gespeichert, deshalb rechnet jeder neue Start weiter: „Vorwärts“ und „+50“ fährt 200 mm, dann 250, dann 300. Um von vorn zu beginnen, schalten Sie das Steuerboard aus und wieder ein.
 - Den **Standardschritt** ändert der Service-Token „Standardschritt“. Er ändert den Schritt für „Vorwärts“ und „Rückwärts“. Für 12 cm legen Sie ihn zum Beispiel mit der Zahl 120 ein. Der Wert bleibt nach dem Ausschalten erhalten. Erlaubt sind Zahlen von 1 bis 999. Ohne Zahl setzt der Token den Schritt auf 150 mm zurück. Mit Arithmetik oder Null blinkt die Zelle rot, und der Schritt bleibt unverändert.
 - Steuerboard und Roboter **schalten sich von selbst ab**, wenn 15 Minuten lang nichts passiert.
 - Solange der Roboter auf einen Befehl wartet, blinzelt er mit den Augen. So sieht man, dass er eingeschaltet und bereit ist.
@@ -164,17 +167,19 @@ Standardmäßig:
 - Der **Ton des Steuerboards** schaltet sich aus und ein, wenn Sie **▶ Start** 5 Sekunden halten. Warten Sie auf den kurzen Signalton und lassen Sie los. Während ein Programm läuft, funktioniert das Halten nicht.
 - **Nach einem Firmware-Update** braucht der Roboter eventuell eine Kalibrierung der Bewegung.
 - **Zurücksetzen der Robotereinstellungen**: Halten Sie die Robotertaste 10 Sekunden (mehr dazu unter „Roboter-Kalibrierung“).
-- **Kopplung von Steuerboard und Roboter** kann nach einem Firmware-Update nötig sein. Halten Sie **▶ Start** auf dem Steuerboard länger als 10 Sekunden. Der Signalton in der 5. Sekunde bedeutet, dass Sie weiter halten müssen.
+- **Kopplung von Steuerboard und Roboter** kann nach einem Firmware-Update nötig sein. Wenn das Steuerboard hellblau leuchtet, halten Sie **▶ Start** länger als 10 Sekunden. Der Signalton in der 5. Sekunde bedeutet, dass Sie weiter halten müssen.
 
 ### Roboter-Kalibrierung
 
 - Aktualisieren Sie vor der Kalibrierung den Roboter und das Steuerboard auf die neueste stabile Firmware unter [update.primastem.com](https://update.primastem.com) ([so geht die Aktualisierung](/de/update)). Mit alter Firmware kann die Kalibrierung ungenau werden.
 - Führen Sie zuerst den Token „Kalibrierung“ ohne Zahl aus. Der Roboter prüft die Motorpolarität, beseitigt das Spiel und stellt die Geradeausfahrt ein. Das dauert bis zu 2 Minuten. In der ersten halben Minute muss der Roboter stillstehen, berühren Sie ihn nicht. Die Robotertaste funktioniert in dieser Zeit nicht.
+- Grünes Licht und „Gespeichert“: Die Kalibrierung ist gespeichert. Rotes Licht und „Fehler!“: Starten Sie sie noch einmal. Wenn der Roboter „Prüf den Motor“ hinzufügt und sich das wiederholt, schreiben Sie an den [Support](/de/contacts).
+- Wenn der Roboter beim Einschalten „Kalibrierung nötig“ sagt, führen Sie den Token „Kalibrierung“ ohne Zahl aus.
 - Kalibrieren Sie dann die Drehwinkel. Markieren Sie auf dem Tisch die genaue Ausrichtung des Roboters. Nötig sind 32 Drehungen um 90° im Uhrzeigersinn: Bauen Sie das Programm aus „Wiederholen 8“ und „Rechts“ und führen Sie es viermal aus. Der Roboter sollte acht volle Umdrehungen (90 × 32 = 2880°) machen und in die ursprüngliche Ausrichtung zurückkehren.
-- Sehen Sie nach, wie weit der Roboter von der Marke abweicht, und korrigieren Sie mit dem Token „Kalibrierung“ und einer Zahl. Wenn der Roboter vor der Marke stoppt, fügen Sie „+“ hinzu, zum Beispiel „Kalibrierung“ und „+5“. Wenn er darüber hinausfährt, fügen Sie „−“ hinzu, zum Beispiel „Kalibrierung“ und „−5“. Drücken Sie dann **▶ Start**. Die Zahl gibt an, um wie viele Grad sich der Roboter über alle 32 Drehungen zusammen geirrt hat. Der Roboter nimmt Zahlen bis 180 an. Ist die Zahl größer oder kann der Roboter die Korrektur nicht speichern, blinkt die Zelle rot. Eine einfache Zahl ohne „+“ oder „−“ neben der „Kalibrierung“ funktioniert nicht: Die Zelle blinkt rot.
+- Sehen Sie nach, wie weit der Roboter von der Marke abweicht, und korrigieren Sie mit dem Token „Kalibrierung“ und einer Zahl. Wenn der Roboter vor der Marke stoppt, fügen Sie „+“ hinzu, zum Beispiel „Kalibrierung“ und „+5“. Wenn er darüber hinausfährt, fügen Sie „−“ hinzu, zum Beispiel „Kalibrierung“ und „−5“. Drücken Sie dann **▶ Start**. Die Zahl gibt an, um wie viele Grad sich der Roboter über alle 32 Drehungen zusammen geirrt hat. Der Roboter nimmt Zahlen bis 180 an. Ist die Zahl größer oder kann der Roboter die Korrektur nicht speichern, blinkt der Roboter dreimal rot und sagt „Fehler!“, und alle Lichter des Steuerboards blinken rot. Eine einfache Zahl ohne „+“ oder „−“ neben der „Kalibrierung“ funktioniert nicht: Die Zelle leuchtet sofort rot, noch bevor Sie **▶ Start** drücken.
 - Wiederholen Sie, bis der Roboter genau in die ursprüngliche Ausrichtung zurückkehrt.
 - Die Kalibrierung bleibt nach dem Ausschalten erhalten.
-- Achtung! Zurücksetzen der Kalibrierung: Halten Sie die Robotertaste 10 Sekunden, die Lichter blinken rot, grün, blau und weiß. Das Zurücksetzen löscht alle Kalibrierungen, die Lautstärke und den ausgeschalteten Ton. Schalten Sie den Roboter danach aus und wieder ein und wiederholen Sie die Kalibrierung von vorn.
+- Achtung! Zurücksetzen der Kalibrierung: Halten Sie die Robotertaste 10 Sekunden, die Lichter blinken rot, grün, blau und weiß. Das Zurücksetzen löscht die Kalibrierung der Fahrt und der Drehungen, die Lautstärke und den ausgeschalteten Ton. Die Kopplung mit dem Steuerboard bleibt. Schalten Sie den Roboter danach aus und wieder ein und wiederholen Sie die Kalibrierung von vorn.
 
 <Accordion icon="rectangle-terminal" title="Kalibrierung der ersten Geräteversion (MVP) mit Roboter von 10 cm Durchmesser">
 Diese Methode gilt nur für die erste Version (MVP). Mit neuer Firmware funktioniert „Kalibrierung“ mit einer einfachen Zahl nicht: Die Zelle blinkt rot.
@@ -196,6 +201,8 @@ Alle Sicherheitshinweise und rechtlichen Informationen finden Sie auf der Seite 
 Die Geräte enthalten Li-ion-Akkus. **Laden Sie sie nur unter Aufsicht** von Erwachsenen, mit einem standardmäßigen USB-Netzteil 5 V und einem USB-C-Kabel.
 
 Das Laden von Steuerboard und Roboter für 1 Stunde reicht für 1–2 Lektionen. Eine Vollladung (2–3 Stunden) reicht für 3 Lektionen à 30–45 Minuten. Mit der Zeit kann die Akkukapazität abnehmen. Der Verkäufer oder eine Werkstatt kann die Akkus gegen neue (16340 Li-ion) tauschen.
+
+Beim Einschalten zeigen die Lichter den Ladestand: grün, gelb oder rot. Rot beim Einschalten heißt: bald aufladen. Wenn der Akku leer ist, sagt das Gerät (Roboter oder Steuerboard) „Lade mich auf“ und schaltet sich aus.
 
 Wenn das Set längere Zeit nicht verwendet wird, laden Sie die Akkus **alle 2–3 Monate** auf. Nach einer Tiefentladung können die Akkus kaputtgehen und müssen dann ersetzt werden.
 

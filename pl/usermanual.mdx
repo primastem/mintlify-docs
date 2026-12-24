@@ -63,7 +63,7 @@ Z tych żetonów układa się program:
 - **Wstecz**: robot jedzie do tyłu (domyślnie 15 cm).
 - **Funkcja**: robot wykonuje podprogram z dolnego rzędu pilota.
 - **Losowy ruch**: robot robi jeden krok naprzód lub wstecz albo obraca się o 90° w lewo lub w prawo i od razu robi krok naprzód. Długość kroku jest równa domyślnemu krokowi. Obrotu w miejscu bez kroku nie ma.
-- **Pauza**: robot stoi N sekund (1–999 s; bez liczby 1 s).
+- **Pauza**: robot stoi N sekund (1–999 s). Bez liczby obowiązuje ostatnia liczba pauzy, na początku 1 s.
 - **Żetony powtórzeń (pętle)**: mają kropki od 2 do 6 albo znak powtórzenia z liczbą w środku. Żeton z kostką zadaje losową liczbę powtórzeń od 1 do 6.
 
 > Żetony liczb i działań arytmetycznych rozszerzają program. Za ich pomocą można powtórzyć polecenie albo zmienić kąt lub odległość.
@@ -102,9 +102,11 @@ Przed połączeniem prosimy postawić robota na płaskiej powierzchni. Dopóki p
 
 Aby sprawdzić połączenie, należy włożyć żeton „Naprzód” i nacisnąć **▶ Start**.
 
-Jeśli połączenia nie ma, prosimy uruchomić oba urządzenia ponownie albo je naładować. W pobliżu silnych źródeł pola elektromagnetycznego (telefon komórkowy, punkt dostępu Wi-Fi) połączenie może na chwilę zanikać.
+Pilot pamięta swojego robota i łączy się tylko z nim. Jeśli zestawów jest kilka, prosimy oznaczyć, który pilot należy do którego robota. Aby zmienić robota, należy powtórzyć parowanie.
 
-> **Po aktualizacji oprogramowania** może być potrzebne ponowne parowanie urządzeń. Należy włączyć robota, potem pilota. Potem nacisnąć i przytrzymać **▶ Start** na pilocie dłużej niż 10 sekund. W 5. sekundzie zabrzmi krótki sygnał: nie należy puszczać przycisku. W 10. sekundzie zacznie się parowanie.
+Jeśli połączenia nie ma, prosimy odłączyć kabel ładowania od robota: podczas ładowania robot może się nie łączyć i nie jechać. Potem należy wyłączyć i włączyć oba urządzenia. Jeśli przy włączeniu światło jest czerwone, najpierw należy naładować urządzenie. W pobliżu silnych źródeł pola elektromagnetycznego (telefon komórkowy, punkt dostępu Wi-Fi) połączenie może na chwilę zanikać.
+
+> **Po aktualizacji oprogramowania** może być potrzebne ponowne parowanie urządzeń. Jeśli w pobliżu są inne włączone roboty, należy je wyłączyć. Należy włączyć robota, potem pilota. Jeśli pilot świeci na biało, jest już połączony z robotem i parowanie się nie zacznie: najpierw należy wyłączyć tego robota. Gdy oba urządzenia świecą na błękitno, należy przytrzymać **▶ Start** na pilocie dłużej niż 10 sekund. W 5. sekundzie zabrzmi krótki sygnał: nie należy puszczać przycisku. W 10. sekundzie zacznie się parowanie.
 
 ### Sterowanie robotem przez przechylanie pilota
 
@@ -155,8 +157,9 @@ Domyślnie:
 ### Ważne funkcje
 
 - Program można **zatrzymać**, naciskając ponownie **▶ Start** w trakcie ruchu.
+- Jeśli nacisną Państwo **▶ Start**, gdy w górnym rzędzie nie ma żetonów, pilot rzuca kostką: na 2 sekundy zapala się od 1 do 6 liliowych świateł.
 - Pilot pamięta ostatnią **ustawioną wartość** (odległość lub kąt) każdego polecenia ruchu do wyłączenia zasilania. Na przykład jeśli „Naprzód” dostało 100, wszystkie kolejne „Naprzód” też przejadą 100 mm.
-- Wartości po działaniach arytmetycznych też są zapamiętywane.
+- Wartości po działaniach arytmetycznych też są zapamiętywane, więc każde nowe uruchomienie liczy dalej: „Naprzód” i „+50” przejedzie 200 mm, potem 250, potem 300. Aby zacząć od nowa, należy wyłączyć i włączyć pilota.
 - **Domyślny krok** zmienia żeton serwisowy „Domyślny krok”. Zmienia on krok dla „Naprzód” i „Wstecz”. Na przykład dla 12 cm należy włożyć go z liczbą 120. Wartość zostaje po wyłączeniu zasilania. Pasują liczby od 1 do 999. Bez liczby żeton przywraca 150 mm. Z działaniem arytmetycznym albo zerem gniazdo mignie na czerwono, a krok się nie zmieni.
 - Pilot i robot **wyłączają się same**, jeśli przez 15 minut nic się nie dzieje.
 - Gdy robot czeka na polecenie, mruga oczami. Widać wtedy, że jest włączony i gotowy.
@@ -165,17 +168,19 @@ Domyślnie:
 - **Dźwięk pilota** wyłączą i włączą Państwo, przytrzymując **▶ Start** przez 5 sekund. Należy poczekać na krótki sygnał i puścić przycisk. Gdy program jest wykonywany, przytrzymanie nie działa.
 - **Po aktualizacji oprogramowania** robot może potrzebować kalibracji ruchu.
 - **Reset ustawień robota**: należy przytrzymać przycisk robota przez 10 sekund (więcej w sekcji „Kalibracja robota”).
-- **Parowanie pilota z robotem** może być potrzebne po aktualizacji oprogramowania. Należy przytrzymać **▶ Start** na pilocie dłużej niż 10 sekund. Sygnał w 5. sekundzie oznacza, że trzeba trzymać dalej.
+- **Parowanie pilota z robotem** może być potrzebne po aktualizacji oprogramowania. Gdy pilot świeci na błękitno, należy przytrzymać **▶ Start** dłużej niż 10 sekund. Sygnał w 5. sekundzie oznacza, że trzeba trzymać dalej.
 
 ### Kalibracja robota
 
 - Przed kalibracją prosimy zaktualizować robota i pilota do najnowszej stabilnej wersji oprogramowania na [update.primastem.com](https://update.primastem.com) ([jak zaktualizować](/pl/update)). Na starym oprogramowaniu kalibracja może wyjść niedokładna.
 - Najpierw należy uruchomić żeton „Kalibracja” bez liczby. Robot sprawdzi biegunowość silników, usunie luzy i ustawi jazdę po linii prostej. Trwa to do 2 minut. Przez pierwsze pół minuty robot musi stać nieruchomo, prosimy go nie dotykać. Przycisk robota w tym czasie nie działa.
+- Zielone światło i „Zapisano”: kalibracja jest zapisana. Czerwone światło i „Błąd!”: należy uruchomić ją jeszcze raz. Jeśli robot doda „Sprawdź silnik” i to się powtarza, prosimy napisać do [wsparcia](/pl/contacts).
+- Jeśli po włączeniu robot mówi „Potrzebna kalibracja”, należy uruchomić żeton „Kalibracja” bez liczby.
 - Potem należy skalibrować kąty obrotu. Na blacie należy zaznaczyć dokładne ustawienie robota. Potrzeba 32 obrotów o 90° w prawo: należy zbudować program z żetonów „Powtórzenie 8” i „Prawo” i uruchomić go cztery razy. Robot powinien wykonać osiem pełnych obrotów (90 × 32 = 2880°) i wrócić do pierwotnego ustawienia.
-- Należy ocenić odchylenie od znaku i wprowadzić poprawkę żetonem „Kalibracja” z liczbą. Jeśli robot zatrzymał się przed znakiem, należy dodać „+”, na przykład „Kalibracja” i „+5”. Jeśli przekroczył znak, należy dodać „−”, na przykład „Kalibracja” i „−5”. Potem należy nacisnąć **▶ Start**. Liczba mówi, o ile stopni robot pomylił się łącznie we wszystkich 32 obrotach. Robot przyjmuje liczby do 180. Jeśli liczba jest większa albo robot nie może zapisać poprawki, gniazdo mignie na czerwono. Zwykła liczba bez „+” lub „−” przy „Kalibracji” nie działa: gniazdo mignie na czerwono.
+- Należy ocenić odchylenie od znaku i wprowadzić poprawkę żetonem „Kalibracja” z liczbą. Jeśli robot zatrzymał się przed znakiem, należy dodać „+”, na przykład „Kalibracja” i „+5”. Jeśli przekroczył znak, należy dodać „−”, na przykład „Kalibracja” i „−5”. Potem należy nacisnąć **▶ Start**. Liczba mówi, o ile stopni robot pomylił się łącznie we wszystkich 32 obrotach. Robot przyjmuje liczby do 180. Jeśli liczba jest większa albo robot nie może zapisać poprawki, robot trzy razy mignie na czerwono i powie „Błąd!”, a wszystkie światła pilota migną na czerwono. Zwykła liczba bez „+” lub „−” przy „Kalibracji” nie działa: gniazdo od razu zaświeci się na czerwono, jeszcze przed naciśnięciem **▶ Start**.
 - Powtarzać, aż robot wróci dokładnie do pierwotnego ustawienia.
 - Kalibracja zostaje po wyłączeniu zasilania.
-- Uwaga! Reset kalibracji: należy przytrzymać przycisk robota przez 10 sekund, światła mrugną na czerwono, zielono, niebiesko i biało. Reset kasuje wszystkie kalibracje, głośność i wyłączony dźwięk. Po resecie należy wyłączyć i włączyć robota, a potem powtórzyć kalibrację od początku.
+- Uwaga! Reset kalibracji: należy przytrzymać przycisk robota przez 10 sekund, światła mrugną na czerwono, zielono, niebiesko i biało. Reset kasuje kalibrację jazdy i obrotów, głośność i wyłączony dźwięk. Parowanie z pilotem zostaje. Po resecie należy wyłączyć i włączyć robota, a potem powtórzyć kalibrację od początku.
 
 <Accordion title="Kalibracja pierwszej wersji urządzenia (MVP) z robotem o średnicy 10 cm" icon="rectangle-terminal">
   Ten sposób dotyczy tylko pierwszej wersji (MVP). W nowym oprogramowaniu „Kalibracja” ze zwykłą liczbą nie działa, gniazdo mignie na czerwono.
@@ -197,6 +202,8 @@ Wszystkie ostrzeżenia dotyczące bezpieczeństwa i informacje prawne znajdą Pa
 W urządzeniach są akumulatory litowo-jonowe. **Należy je ładować tylko pod nadzorem dorosłych**, przez standardowy zasilacz USB 5 V i kabel USB-C.
 
 Ładowanie pilota i robota przez 1 godzinę wystarcza na 1–2 lekcje. Pełne naładowanie (2–3 godziny) wystarcza na 3 lekcje po 30–45 minut. Z czasem pojemność akumulatorów może spadać. Sprzedawca albo warsztat może je wymienić na nowe (Li-ion 16340).
+
+Przy włączeniu światła pokazują poziom naładowania: zielony, żółty lub czerwony. Czerwony przy włączeniu oznacza, że pora naładować. Gdy akumulator się wyczerpie, urządzenie (robot lub pilot) mówi „Naładuj mnie” i się wyłącza.
 
 Jeśli zestaw długo leży nieużywany, należy ładować akumulatory **raz na 2–3 miesiące**. Po głębokim rozładowaniu akumulatory mogą się zepsuć i trzeba będzie je wymienić.
 

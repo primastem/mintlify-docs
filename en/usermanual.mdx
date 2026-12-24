@@ -62,7 +62,7 @@ You build programs from these tokens:
 - **Left**: the robot turns 90° counterclockwise.
 - **Backward**: the robot moves backward (15 cm by default).
 - **Function**: the robot runs the subroutine from the bottom row of the control board.
-- **Pause**: the robot waits N seconds (1–999 s; without a number 1 s).
+- **Pause**: the robot waits N seconds (1–999 s). Without a number it uses the last pause number, at first 1 s.
 - **Random Movement**: the robot makes one step forward or backward, or turns 90° left or right and at once makes a step forward. The step length is the default step. There is no turn in place without a step.
 - **Repeat tokens (loops)**: they show dots from 2 to 6 or a repeat icon with a number inside. The token with a die gives a random number of repeats from 1 to 6.
 
@@ -102,9 +102,11 @@ Place the robot on a flat surface before connecting. While there is no connectio
 
 Check the connection: place the "Forward" token and press **▶ Start**.
 
-If there is no connection, restart both devices or charge them. Near strong electromagnetic field sources (mobile phone, Wi-Fi hotspot), the connection can drop for a short time.
+The control board remembers its robot and connects only to that robot. If you have several kits, mark which control board belongs to which robot. To change the robot, pair again.
 
-> **After a firmware update**, you may need to pair the devices again. Turn on the robot, then the control board. Press and hold **▶ Start** on the control board for more than 10 seconds. At the 5th second you will hear a short beep: do not release the button. Pairing starts at the 10th second.
+If there is no connection, unplug the charging cable from the robot: while charging, it may not connect and not drive. Then switch both devices off and on. If the light is red at switch-on, charge the device first. Near strong electromagnetic field sources (mobile phone, Wi-Fi hotspot), the connection can drop for a short time.
+
+> **After a firmware update**, you may need to pair the devices again. If other robots nearby are on, switch them off. Turn on the robot, then the control board. If the control board is white, it is already connected to a robot and pairing will not start: switch that robot off first. When both glow light blue, hold **▶ Start** on the control board for more than 10 seconds. At the 5th second you will hear a short beep: do not release the button. Pairing starts at the 10th second.
 
 ### Driving by tilting the control board
 
@@ -155,8 +157,9 @@ By default:
 ### Important functions
 
 - **Stop** the program: press **▶ Start** again while the robot moves.
+- If you press **▶ Start** with no tokens in the top row, the control board rolls a die: 1 to 6 lilac lights come on for 2 seconds.
 - The control board remembers the last **set value** (distance or angle) for each movement command until you switch it off. For example, if "Forward" got 100, all following "Forward" commands also move 100 mm.
-- Values after arithmetic are also saved.
+- Values after arithmetic are also saved, so every new start keeps counting: "Forward" and "+50" moves 200 mm, then 250, then 300. To start over, switch the control board off and on.
 - The service token "Default Step" changes the **default step**. It changes the step for "Forward" and "Backward". For example, for 12 cm, place it with the number 120. The value is saved after power-off. Numbers from 1 to 999 work. Without a number, the token returns the step to 150 mm. With arithmetic or zero, the cell blinks red and the step stays the same.
 - The control board and robot **switch off by themselves** if nothing happens for 15 minutes.
 - While the robot waits for a command, it blinks its eyes. This shows that it is on and ready.
@@ -165,17 +168,19 @@ By default:
 - **Control board sound** turns off and on when you hold **▶ Start** for 5 seconds. Wait for the short beep and release. This does not work while a program is running.
 - **After a firmware update**, the robot may need movement calibration.
 - **Robot settings reset**: hold the robot button for 10 seconds (details in "Robot calibration" below).
-- **Control board and robot pairing** may be needed after a firmware update. Hold **▶ Start** on the control board for more than 10 seconds. The beep at the 5th second means keep holding.
+- **Control board and robot pairing** may be needed after a firmware update. When the control board glows light blue, hold **▶ Start** for more than 10 seconds. The beep at the 5th second means keep holding.
 
 ### Robot calibration
 
 - Before calibrating, update the robot and the control board to the latest stable firmware at [update.primastem.com](https://update.primastem.com) ([how to update](/en/update)). On old firmware, calibration can be inaccurate.
 - First run the "Calibration" token without a number. The robot checks motor polarity, removes backlash and sets up straight-line movement. This takes up to 2 minutes. For the first half minute the robot must stand still, do not touch it. The robot button does not work during this time.
+- Green light and "Saved": the calibration is stored. Red light and "Error!": run it again. If the robot adds "Check the motor" and this repeats, write to [support](/en/contacts).
+- If the robot says "Calibration needed" when you switch it on, run the "Calibration" token without a number.
 - Then calibrate the turn angles. Mark the exact orientation of the robot on the table. You need 32 turns of 90° clockwise: build the program "Repeat 8" and "Right" and run it four times. The robot should make eight full rotations (90 × 32 = 2880°) and return to its original orientation.
-- Check how far the robot is off the mark, and correct it with the "Calibration" token plus a number. If the robot stops before the mark, add "+", for example "Calibration" and "+5". If it goes past, add "−", for example "Calibration" and "−5". Then press **▶ Start**. The number is how many degrees the robot was off over all 32 turns together. The robot accepts numbers up to 180. If the number is bigger, or the robot cannot save the correction, the cell blinks red. A plain number without "+" or "−" next to "Calibration" does not work: the cell blinks red.
+- Check how far the robot is off the mark, and correct it with the "Calibration" token plus a number. If the robot stops before the mark, add "+", for example "Calibration" and "+5". If it goes past, add "−", for example "Calibration" and "−5". Then press **▶ Start**. The number is how many degrees the robot was off over all 32 turns together. The robot accepts numbers up to 180. If the number is bigger, or the robot cannot save the correction, the robot flashes red three times and says "Error!", and all lights on the control board flash red. A plain number without "+" or "−" next to "Calibration" does not work: the cell turns red at once, before you press **▶ Start**.
 - Repeat until the robot returns exactly to its original orientation.
 - The calibration is saved after power-off.
-- Attention! Calibration reset: hold the robot button for 10 seconds, the lights flash red, green, blue and white. The reset erases all calibrations, the volume and the muted sound. After the reset, switch the robot off and on, then redo the calibration from the start.
+- Attention! Calibration reset: hold the robot button for 10 seconds, the lights flash red, green, blue and white. The reset erases the movement and turn calibration, the volume and the muted sound. The pairing with the control board stays. After the reset, switch the robot off and on, then redo the calibration from the start.
 
 <Accordion title="Calibration of the first device version (MVP) with a 10 cm diameter robot" icon="rectangle-terminal">
   This method is only for the first version (MVP). On new firmware, "Calibration" with a plain number does not work: the cell blinks red.
@@ -197,6 +202,8 @@ Full safety warnings and regulatory information are on the [User manual](/en/saf
 The devices contain Li-ion batteries. **Charge them only under adult supervision**, with a standard USB 5 V supply and a USB-C cable.
 
 Charging the control board and robot for 1 hour is enough for 1–2 lessons. A full charge (2–3 hours) is enough for 3 lessons of 30–45 minutes. Over time, battery capacity may decrease. The seller or a repair shop can replace the batteries with new ones (16340 Li-ion).
+
+At switch-on the lights show the battery level: green, yellow or red. Red at switch-on means charge it soon. When the battery runs out, the device (robot or control board) says "Charge me" and switches off.
 
 If the set is not used for a long time, charge the batteries **once every 2–3 months**. After a deep discharge, the batteries may fail and need replacement.
 

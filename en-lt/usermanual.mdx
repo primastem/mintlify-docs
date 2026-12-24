@@ -62,7 +62,7 @@ Iš šių žetonų sudedama programa:
 - **Kairėn**: robotas pasisuka 90° prieš laikrodžio rodyklę.
 - **Atgal**: robotas važiuoja atgal (numatytasis atstumas 15 cm).
 - **Funkcija**: robotas vykdo paprogramę iš apatinės valdymo pulto eilės.
-- **Pauzė**: robotas laukia N sekundžių (1–999 s; be skaičiaus 1 s).
+- **Pauzė**: robotas laukia N sekundžių (1–999 s). Be skaičiaus naudojamas paskutinis pauzės skaičius, iš pradžių 1 s.
 - **Atsitiktinis judesys**: robotas žengia vieną žingsnį pirmyn arba atgal arba pasisuka 90° kairėn ar dešinėn ir iš karto žengia žingsnį pirmyn. Žingsnio ilgis lygus numatytajam žingsniui. Posūkio vietoje be žingsnio nėra.
 - **Kartojimo žetonai (ciklai)**: ant jų yra taškeliai nuo 2 iki 6 arba kartojimo ženklas su skaičiumi viduje. Žetonas su kauliuku nustato atsitiktinį kartojimų skaičių nuo 1 iki 6.
 
@@ -102,9 +102,11 @@ Prieš jungdami padėkite robotą ant lygaus paviršiaus. Kol ryšio nėra, robo
 
 Patikrinkite ryšį: padėkite žetoną „Pirmyn“ ir paspauskite **▶ Start**.
 
-Jei ryšio nėra, iš naujo paleiskite abu įrenginius arba juos įkraukite. Šalia stiprių elektromagnetinio lauko šaltinių (mobiliojo telefono, Wi-Fi prieigos taško) ryšys gali trumpam dingti.
+Valdymo pultas įsimena savo robotą ir jungiasi tik prie jo. Jei turite kelis rinkinius, pažymėkite, kuris pultas kuriam robotui priklauso. Norėdami pakeisti robotą, suporuokite iš naujo.
 
-> **Atnaujinus programinę įrangą**, gali tekti įrenginius suporuoti iš naujo. Įjunkite robotą, tada valdymo pultą. Paspauskite ir laikykite pulto mygtuką **▶ Start** ilgiau nei 10 sekundžių. 5-ąją sekundę išgirsite trumpą pyptelėjimą: mygtuko neatleiskite. 10-ąją sekundę prasideda suporavimas.
+Jei ryšio nėra, atjunkite įkrovimo laidą nuo roboto: įkraunamas robotas gali neprisijungti ir nevažiuoti. Tada išjunkite ir vėl įjunkite abu įrenginius. Jei įjungus šviesa raudona, pirmiausia įkraukite įrenginį. Šalia stiprių elektromagnetinio lauko šaltinių (mobiliojo telefono, Wi-Fi prieigos taško) ryšys gali trumpam dingti.
+
+> **Atnaujinus programinę įrangą**, gali tekti įrenginius suporuoti iš naujo. Jei netoliese yra kitų įjungtų robotų, išjunkite juos. Įjunkite robotą, tada valdymo pultą. Jei pultas baltas, jis jau prijungtas prie roboto ir suporavimas neprasidės: pirmiausia išjunkite tą robotą. Kai abu šviečia žydrai, laikykite nuspaudę pulto mygtuką **▶ Start** ilgiau nei 10 sekundžių. 5-ąją sekundę išgirsite trumpą pyptelėjimą: mygtuko neatleiskite. 10-ąją sekundę prasideda suporavimas.
 
 ### Roboto valdymas pakreipiant valdymo pultą
 
@@ -155,8 +157,9 @@ Numatytosios reikšmės:
 ### Svarbios funkcijos
 
 - Programą galite **sustabdyti**, jei dar kartą paspausite **▶ Start**, kol robotas juda.
+- Jei paspausite **▶ Start**, kai viršutinėje eilėje nėra žetonų, pultas mes kauliuką: 2 sekundėms užsidegs nuo 1 iki 6 alyvinių šviesų.
 - Valdymo pultas iki išjungimo įsimena paskutinę kiekvienos judėjimo komandos **nustatytą reikšmę** (atstumą ar kampą). Pavyzdžiui, jei „Pirmyn“ gavo 100, visos kitos „Pirmyn“ komandos taip pat pavažiuos 100 mm.
-- Reikšmės po aritmetinių veiksmų taip pat išsaugomos.
+- Reikšmės po aritmetinių veiksmų taip pat išsaugomos, todėl kiekvienas naujas paleidimas skaičiuoja toliau: „Pirmyn“ ir „+50“ nuvažiuos 200 mm, paskui 250, paskui 300. Norėdami pradėti iš naujo, išjunkite ir vėl įjunkite pultą.
 - **Numatytąjį žingsnį** keičia tarnybinis žetonas „Numatytasis žingsnis“. Jis keičia žingsnį komandoms „Pirmyn“ ir „Atgal“. Pavyzdžiui, 12 cm žingsniui padėkite jį su skaičiumi 120. Reikšmė išsaugoma ir išjungus. Tinka skaičiai nuo 1 iki 999. Žetonas be skaičiaus grąžina 150 mm žingsnį. Su aritmetika arba nuliu lizdas mirksi raudonai, o žingsnis nesikeičia.
 - Valdymo pultas ir robotas **išsijungia patys**, jei 15 minučių niekas nevyksta.
 - Kol robotas laukia komandos, jis mirksi akimis. Taip matyti, kad jis įjungtas ir pasiruošęs.
@@ -165,17 +168,19 @@ Numatytosios reikšmės:
 - **Valdymo pulto garsą** galite išjungti ir įjungti, 5 sekundes laikydami nuspaudę **▶ Start**. Palaukite trumpo pyptelėjimo ir atleiskite. Kol vykdoma programa, tai neveikia.
 - **Atnaujinus programinę įrangą**, gali reikėti iš naujo kalibruoti roboto judėjimą.
 - **Roboto nustatymų atkūrimas**: 10 sekundžių laikykite nuspaudę roboto mygtuką (išsamiau žr. „Roboto kalibravimas“ žemiau).
-- **Valdymo pultą ir robotą suporuoti** gali reikėti atnaujinus programinę įrangą. Laikykite nuspaudę pulto mygtuką **▶ Start** ilgiau nei 10 sekundžių. Pyptelėjimas 5-ąją sekundę reiškia, kad reikia laikyti toliau.
+- **Valdymo pultą ir robotą suporuoti** gali reikėti atnaujinus programinę įrangą. Kai pultas šviečia žydrai, laikykite nuspaudę **▶ Start** ilgiau nei 10 sekundžių. Pyptelėjimas 5-ąją sekundę reiškia, kad reikia laikyti toliau.
 
 ### Roboto kalibravimas
 
 - Prieš kalibruodami atnaujinkite robotą ir valdymo pultą į naujausią stabilią programinę įrangą svetainėje [update.primastem.com](https://update.primastem.com) ([kaip atnaujinti](/en-lt/update)). Kalibravimas, atliktas su sena programine įranga, gali būti netikslus.
 - Pirmiausia paleiskite žetoną „Kalibravimas“ be skaičiaus. Robotas patikrina variklių poliškumą, pašalina laisvumą ir nustato tiesų judėjimą. Tai trunka iki 2 minučių. Pirmąją pusę minutės robotas turi stovėti vietoje, jo nelieskite. Šiuo metu roboto mygtukas neveikia.
+- Žalia šviesa ir „Įsiminiau“: kalibravimas išsaugotas. Raudona šviesa ir „Klaida!“: paleiskite jį dar kartą. Jei robotas priduria „Patikrink variklį“ ir tai kartojasi, rašykite [pagalbos tarnybai](/en-lt/contacts).
+- Jei įjungtas robotas sako „Reikia kalibruoti“, paleiskite žetoną „Kalibravimas“ be skaičiaus.
 - Tada kalibruokite posūkių kampus. Ant stalo paviršiaus pažymėkite tikslią roboto padėtį. Reikia 32 posūkių po 90° pagal laikrodžio rodyklę: sudėkite programą iš žetonų „Kartojimas 8“ ir „Dešinėn“ ir paleiskite ją keturis kartus. Robotas turi apsisukti aštuonis kartus (90 × 32 = 2880°) ir grįžti į pradinę padėtį.
-- Įvertinkite nuokrypį nuo žymos ir įveskite pataisą žetonu „Kalibravimas“ su skaičiumi. Jei robotas sustoja nepasiekęs žymos, pridėkite „+“, pavyzdžiui, „Kalibravimas“ ir „+5“. Jei pasisuka per toli, pridėkite „−“, pavyzdžiui, „Kalibravimas“ ir „−5“. Tada paspauskite **▶ Start**. Skaičius rodo, keliais laipsniais robotas suklydo per visus 32 posūkius kartu. Robotas priima skaičius iki 180. Jei skaičius didesnis arba robotas negali išsaugoti pataisos, lizdas mirksi raudonai. Paprastas skaičius be „+“ ar „−“ šalia „Kalibravimo“ neveikia: lizdas mirksi raudonai.
+- Įvertinkite nuokrypį nuo žymos ir įveskite pataisą žetonu „Kalibravimas“ su skaičiumi. Jei robotas sustoja nepasiekęs žymos, pridėkite „+“, pavyzdžiui, „Kalibravimas“ ir „+5“. Jei pasisuka per toli, pridėkite „−“, pavyzdžiui, „Kalibravimas“ ir „−5“. Tada paspauskite **▶ Start**. Skaičius rodo, keliais laipsniais robotas suklydo per visus 32 posūkius kartu. Robotas priima skaičius iki 180. Jei skaičius didesnis arba robotas negali išsaugoti pataisos, robotas tris kartus sumirksi raudonai ir pasako „Klaida!“, o visos pulto šviesos sumirksi raudonai. Paprastas skaičius be „+“ ar „−“ šalia „Kalibravimo“ neveikia: lizdas iš karto užsidega raudonai, dar prieš paspaudžiant **▶ Start**.
 - Kartokite, kol robotas tiksliai grįš į pradinę padėtį.
 - Kalibravimas išsaugomas ir išjungus.
-- Dėmesio! Kalibravimo atkūrimas: 10 sekundžių laikykite nuspaudę roboto mygtuką, šviesos sumirksi raudonai, žaliai, mėlynai ir baltai. Atkūrimas ištrina visus kalibravimus, garsumą ir išjungtą garsą. Po atkūrimo išjunkite ir vėl įjunkite robotą, tada atlikite kalibravimą iš pradžių.
+- Dėmesio! Kalibravimo atkūrimas: 10 sekundžių laikykite nuspaudę roboto mygtuką, šviesos sumirksi raudonai, žaliai, mėlynai ir baltai. Atkūrimas ištrina judėjimo ir posūkių kalibravimą, garsumą ir išjungtą garsą. Suporavimas su pultu išlieka. Po atkūrimo išjunkite ir vėl įjunkite robotą, tada atlikite kalibravimą iš pradžių.
 
 <Accordion title="Pirmosios įrenginio versijos (MVP) su 10 cm skersmens robotu kalibravimas" icon="rectangle-terminal">
   Šis būdas skirtas tik pirmajai versijai (MVP). Su nauja programine įranga „Kalibravimas“ su paprastu skaičiumi neveikia: lizdas mirksi raudonai.
@@ -197,6 +202,8 @@ Visi saugos įspėjimai ir teisinė informacija pateikti puslapyje [Naudotojo va
 Įrenginiuose yra ličio jonų akumuliatoriai. **Įkraukite juos tik prižiūrint suaugusiesiems**, per standartinį USB 5 V įkroviklį ir USB-C kabelį.
 
 Valdymo pulto ir roboto įkrovimo per 1 valandą pakanka 1–2 pamokoms. Visiško įkrovimo (2–3 valandos) pakanka 3 pamokoms po 30–45 minutes. Laikui bėgant akumuliatorių talpa gali sumažėti. Pakeisti juos naujais (16340 ličio jonų) akumuliatoriais gali pardavėjas arba remonto dirbtuvės.
+
+Įjungus šviesos rodo įkrovos lygį: žalia, geltona arba raudona. Raudona įjungus reiškia, kad laikas įkrauti. Kai akumuliatorius išsenka, įrenginys (robotas arba valdymo pultas) pasako „Įkrauk mane“ ir išsijungia.
 
 Jei rinkinys ilgai nenaudojamas, akumuliatorius įkraukite **kas 2–3 mėnesius**. Visiškai išsikrovę akumuliatoriai gali sugesti, tada juos reikės pakeisti.
 

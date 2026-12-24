@@ -63,7 +63,7 @@ Met deze kaartjes stelt u het programma samen:
 - **Achteruit**: de robot rijdt achteruit (standaard 15 cm).
 - **Functie**: de robot voert het subprogramma uit de onderste rij van de bediening uit.
 - **Willekeurige Beweging**: de robot zet één stap vooruit of achteruit, of draait 90° naar links of rechts en zet direct daarna een stap vooruit. De stap heeft de standaardstaplengte. Een draai op de plek zonder stap bestaat niet.
-- **Pauze**: de robot staat N seconden stil (1–999 s; zonder getal 1 s).
+- **Pauze**: de robot staat N seconden stil (1–999 s). Zonder getal geldt het laatste getal van de pauze, eerst 1 s.
 - **Herhalingskaartjes (Lussen)**: ze hebben 2 tot 6 punten of een herhalingsteken met het getal erin. Het kaartje met een dobbelsteen geeft een willekeurig aantal herhalingen van 1 tot 6.
 
 > Getal- en rekenkaartjes breiden het programma uit. Daarmee kunt u een commando herhalen of de hoek en de afstand veranderen.
@@ -102,9 +102,11 @@ Zet de robot op een vlakke ondergrond voordat u verbinding maakt. Zolang er geen
 
 Controleer de verbinding: leg het kaartje "Vooruit" neer en druk op **▶ Start**.
 
-Als er geen verbinding is, start beide apparaten opnieuw op of laad ze op. In de buurt van sterke elektromagnetische velden (mobiele telefoon, Wi-Fi-punt) kan de verbinding even wegvallen.
+De bediening onthoudt haar robot en maakt alleen met die robot verbinding. Hebt u meer sets, markeer dan welke bediening bij welke robot hoort. Wilt u een andere robot gebruiken, koppel dan opnieuw.
 
-> **Na een firmware-update** moet u de apparaten misschien opnieuw koppelen. Zet de robot aan, daarna de bediening. Houd **▶ Start** op de bediening langer dan 10 seconden ingedrukt. Na 5 seconden klinkt een kort signaal: laat de knop niet los. Na 10 seconden begint het koppelen.
+Als er geen verbinding is, haal dan de laadkabel uit de robot: tijdens het laden kan het zijn dat hij geen verbinding maakt en niet rijdt. Zet daarna beide apparaten uit en weer aan. Is het licht bij het inschakelen rood, laad het apparaat dan eerst op. In de buurt van sterke elektromagnetische velden (mobiele telefoon, Wi-Fi-punt) kan de verbinding even wegvallen.
+
+> **Na een firmware-update** moet u de apparaten misschien opnieuw koppelen. Staan er andere robots in de buurt aan, zet ze dan uit. Zet de robot aan, daarna de bediening. Is de bediening wit, dan is ze al met een robot verbonden en begint het koppelen niet: zet eerst die robot uit. Lichten beide lichtblauw op, houd dan **▶ Start** op de bediening langer dan 10 seconden ingedrukt. Na 5 seconden klinkt een kort signaal: laat de knop niet los. Na 10 seconden begint het koppelen.
 
 ### De robot besturen door de bediening te kantelen
 
@@ -154,8 +156,9 @@ Standaard:
 ### Belangrijke functies
 
 - **Onderbreek** het programma door tijdens het rijden opnieuw op **▶ Start** te drukken.
+- Drukt u op **▶ Start** terwijl er geen kaartjes in de bovenste rij liggen, dan gooit de bediening een dobbelsteen: 1 tot 6 lila lampjes branden 2 seconden.
 - De bediening onthoudt de laatste **ingestelde waarde** (afstand of hoek) voor elk bewegingscommando tot u haar uitzet. Bijvoorbeeld: als "Vooruit" 100 kreeg, rijden alle volgende "Vooruit"-commando's ook 100 mm.
-- Waarden na rekenkunde worden ook opgeslagen.
+- Waarden na rekenkunde worden ook opgeslagen, dus elke nieuwe start rekent verder: "Vooruit" en "+50" rijdt 200 mm, dan 250, dan 300. Wilt u opnieuw beginnen, zet de bediening dan uit en weer aan.
 - De **standaardstap** verandert u met het servicekaartje "Standaardstap". Het verandert de stap voor "Vooruit" en "Achteruit". Bijvoorbeeld: voor 12 cm legt u het met het getal 120. De waarde blijft na het uitschakelen bewaard. Getallen van 1 tot 999 zijn toegestaan. Zonder getal zet het kaartje de stap terug op 150 mm. Met rekenkunde of nul knippert de cel rood en blijft de stap gelijk.
 - De bediening en de robot **gaan vanzelf uit** als er 15 minuten niets gebeurt.
 - Terwijl de robot op een commando wacht, knippert hij met zijn ogen. Zo ziet u dat hij aan staat en klaar is.
@@ -164,17 +167,19 @@ Standaard:
 - Het **geluid van de bediening** gaat uit en aan als u **▶ Start** 5 seconden ingedrukt houdt. Wacht op het korte signaal en laat los. Terwijl een programma loopt, werkt dit niet.
 - **Na een firmware-update** kan de robot kalibratie van de beweging nodig hebben.
 - **Resetten van de robotinstellingen**: houd de robotknop 10 seconden ingedrukt (meer in het deel "Robotkalibratie").
-- **Koppeling van bediening en robot** kan nodig zijn na een firmware-update. Houd **▶ Start** op de bediening langer dan 10 seconden ingedrukt. Het signaal na 5 seconden betekent dat u moet blijven vasthouden.
+- **Koppeling van bediening en robot** kan nodig zijn na een firmware-update. Licht de bediening lichtblauw op, houd dan **▶ Start** langer dan 10 seconden ingedrukt. Het signaal na 5 seconden betekent dat u moet blijven vasthouden.
 
 ### Robotkalibratie
 
 - Werk vóór het kalibreren de robot en de bediening bij naar de nieuwste stabiele firmware via [update.primastem.com](https://update.primastem.com) ([zo werkt u bij](/nl/update)). Met oude firmware kan de kalibratie onnauwkeurig worden.
 - Voer eerst het kaartje "Kalibratie" zonder getal uit. De robot meet de motorpolariteit, verwijdert de speling en stelt het rechtdoor rijden in. Dit duurt tot 2 minuten. De eerste halve minuut moet de robot stilstaan, raak hem niet aan. De robotknop werkt in die tijd niet.
+- Groen licht en "Opgeslagen": de kalibratie is opgeslagen. Rood licht en "Fout!": voer haar nog een keer uit. Voegt de robot "Controleer de motor" toe en gebeurt dat steeds weer, schrijf dan naar de [klantenservice](/nl/contacts).
+- Zegt de robot bij het inschakelen "Kalibratie nodig", voer dan het kaartje "Kalibratie" zonder getal uit.
 - Kalibreer daarna de draaihoeken. Markeer de exacte richting van de robot op de tafel. Er zijn 32 draaiingen van 90° met de klok mee nodig: stel het programma "Herhaal 8" en "Rechts" samen en voer het vier keer uit. De robot moet acht volledige omwentelingen maken (90 × 32 = 2880°) en terugkeren naar zijn oorspronkelijke richting.
-- Kijk hoever de robot van de markering afwijkt en pas een correctie toe met het kaartje "Kalibratie" en een getal. Als de robot vóór de markering stopt, voeg "+" toe, bijvoorbeeld "Kalibratie" en "+5". Als hij eroverheen gaat, voeg "−" toe, bijvoorbeeld "Kalibratie" en "−5". Druk daarna op **▶ Start**. Het getal geeft aan hoeveel graden de robot er bij alle 32 draaiingen samen naast zat. De robot accepteert getallen tot 180. Is het getal groter of kan de robot de correctie niet opslaan, dan knippert de cel rood. Een gewoon getal zonder "+" of "−" naast "Kalibratie" werkt niet: de cel knippert rood.
+- Kijk hoever de robot van de markering afwijkt en pas een correctie toe met het kaartje "Kalibratie" en een getal. Als de robot vóór de markering stopt, voeg "+" toe, bijvoorbeeld "Kalibratie" en "+5". Als hij eroverheen gaat, voeg "−" toe, bijvoorbeeld "Kalibratie" en "−5". Druk daarna op **▶ Start**. Het getal geeft aan hoeveel graden de robot er bij alle 32 draaiingen samen naast zat. De robot accepteert getallen tot 180. Is het getal groter of kan de robot de correctie niet opslaan, dan knippert de robot drie keer rood en zegt hij "Fout!", en alle lampjes van de bediening knipperen rood. Een gewoon getal zonder "+" of "−" naast "Kalibratie" werkt niet: de cel wordt meteen rood, nog voordat u op **▶ Start** drukt.
 - Herhaal tot de robot precies naar zijn oorspronkelijke richting terugkeert.
 - De kalibratie blijft na het uitschakelen behouden.
-- Let op! Kalibratie resetten: houd de robotknop 10 seconden ingedrukt, de lampjes knipperen rood, groen, blauw en wit. De reset wist alle kalibraties, het volume en het uitgeschakelde geluid. Zet de robot na de reset uit en weer aan en herhaal de kalibratie vanaf het begin.
+- Let op! Kalibratie resetten: houd de robotknop 10 seconden ingedrukt, de lampjes knipperen rood, groen, blauw en wit. De reset wist de kalibratie van het rijden en draaien, het volume en het uitgeschakelde geluid. De koppeling met de bediening blijft. Zet de robot na de reset uit en weer aan en herhaal de kalibratie vanaf het begin.
 
 <Accordion icon="rectangle-terminal" title="Kalibratie van de eerste apparaatversie (MVP) met robot van 10 cm diameter">
 Deze methode geldt alleen voor de eerste versie (MVP). Met de nieuwe firmware werkt "Kalibratie" met een gewoon getal niet: de cel knippert rood.
@@ -196,6 +201,8 @@ Alle veiligheidswaarschuwingen en wettelijke informatie staan op de pagina [Gebr
 Het apparaat bevat Li-ion-batterijen. **Laad ze alleen onder toezicht** van volwassenen op, met standaard USB 5 V en een USB-C-kabel.
 
 Een uur opladen van de bediening en de robot is genoeg voor 1–2 lessen. Een volle lading (2–3 uur) is genoeg voor 3 lessen van 30–45 minuten. Na verloop van tijd kan de batterijcapaciteit afnemen. De verkoper of een reparatiewerkplaats kan de batterijen vervangen door nieuwe (16340 Li-ion).
+
+Bij het inschakelen tonen de lampjes de lading: groen, geel of rood. Rood bij het inschakelen betekent: binnenkort opladen. Als de batterij leeg is, zegt het apparaat (robot of bediening) "Laad me op" en gaat het uit.
 
 Als de set lang niet wordt gebruikt, laad de batterijen dan **om de 2–3 maanden** op. Na een diepe ontlading kunnen de batterijen kapotgaan en moeten ze vervangen worden.
 
